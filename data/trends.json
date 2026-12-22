@@ -1,5 +1,5 @@
 {
-  "source": "Google Trends RSS and YouTube Data API",
+  "source": "Google Trends RSS, YouTube Data API, and X trends via TwexAPI",
   "generatedAt": "2026-12-22T20:22:50.594Z",
   "countries": {
     "RW": {
@@ -178,8 +178,8 @@
       "youtubePath": "data/feeds/youtube/US.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/US.json",
+      "xUpdatedAt": "2026-12-22T21:51:53.332Z",
       "xError": ""
     },
     "VN": {
@@ -448,5 +448,6 @@
       "xUpdatedAt": null,
       "xError": ""
     }
-  }
+  },
+  "xUpdatedAt": "2026-12-22T21:51:53.332Z"
 }
