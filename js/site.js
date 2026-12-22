@@ -229,16 +229,123 @@
   const countryName = code =>
     countries.find(([c]) => c === code)?.[1] || 'Rwanda';
 
-  function renderWorldConsole() {
-    const grid = document.getElementById('region-grid');
-    if (!grid) return;
-  }
-
   const countryFeed = () => trendData?.countries?.[state.country];
   const countText = value => new Intl.NumberFormat().format(Number(value) || 0);
   const youtubeThumbnail = id =>
     `https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg`;
 
+  /* ------------------------------------------------------------------
+     Image resolution
+     ------------------------------------------------------------------ */
+  const BLANK_IMG = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221%22 height=%221%22/%3E';
+  const IMAGE_CACHE_KEY = 'ws-wiki-images-v2';
+  const imageMem = new Map();
+  const imageMisses = new Map();
+  let storedImages = {};
+
+  try {
+    storedImages = JSON.parse(localStorage.getItem(IMAGE_CACHE_KEY) || '{}') || {};
+  } catch {}
+
+  let persistTimer = null;
+  function persistImages() {
+    clearTimeout(persistTimer);
+    persistTimer = setTimeout(() => {
+      try { localStorage.setItem(IMAGE_CACHE_KEY, JSON.stringify(storedImages)); } catch {}
+    }, 400);
+  }
+
+  function normalizeKey(value) {
+    return String(value || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+
+  function hueFor(text) {
+    let h = 0;
+    const s = String(text || '');
+    for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360;
+    return h;
+  }
+
+  function wikiQueryFromTitle(title) {
+    return String(title || '')
+      .replace(/[_\-–—]+/g, ' ')
+      .replace(/[#"'“”‘’]+/g, ' ')
+      .replace(/\b(weather|today|live|news|update|updates|trending|trend|stream|streaming|score|scores|vs|match|game|full|movie|trailer|official|video|lyrics|highlights|result|results)\b/gi, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  async function wikiImage(title) {
+    const key = normalizeKey(title);
+    if (!key) return '';
+
+    if (imageMem.has(key)) return imageMem.get(key);
+
+    const cached = storedImages[key];
+    if (cached?.url && Date.now() - cached.at < 1000 * 60 * 60 * 24 * 7) {
+      imageMem.set(key, cached.url);
+      return cached.url;
+    }
+
+    if (imageMisses.has(key) && Date.now() - imageMisses.get(key) < 1000 * 60 * 60) {
+      return '';
+    }
+
+    const query = wikiQueryFromTitle(title) || title;
+    const endpoint = `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=640&pilicense=any`;
+
+    try {
+      const response = await fetch(endpoint);
+      if (!response.ok) throw new Error('Wikipedia request failed');
+      const data = await response.json();
+      const pages = data?.query?.pages ? Object.values(data.query.pages) : [];
+      const page = pages.find(item => item.thumbnail?.source);
+      const url = page?.thumbnail?.source || '';
+
+      if (url) {
+        imageMem.set(key, url);
+        storedImages[key] = { url, at: Date.now() };
+        persistImages();
+        return url;
+      }
+    } catch {}
+
+    imageMisses.set(key, Date.now());
+    return '';
+  }
+
+  function hydrateImages(root = document) {
+    root.querySelectorAll('[data-wiki]').forEach(async el => {
+      if (el.dataset.wikiBusy) return;
+      el.dataset.wikiBusy = '1';
+
+      const title = el.dataset.wiki;
+      const alt = el.dataset.wikiAlt || '';
+
+      let url = await wikiImage(title);
+
+      if (!url && alt) url = await wikiImage(alt);
+      if (!url && alt) url = await wikiImage(alt.split(/\s+/).slice(0, 5).join(' '));
+
+      if (url) {
+        if (el.tagName === 'IMG') {
+          el.src = url;
+        } else {
+          el.style.backgroundImage = `url("${url}")`;
+          el.classList.add('has-photo');
+        }
+      } else if (el.tagName === 'IMG') {
+        el.closest('.card-media')?.classList.add('is-fallback');
+        el.remove();
+      } else {
+        el.classList.add('no-photo');
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------
+     Helpers
+     ------------------------------------------------------------------ */
   function itemTime(item) {
     const value = item.kind === 'video'
       ? item.publishedAt
@@ -260,17 +367,8 @@
     });
   }
 
-  /* ---------- Search ---------- */
-
-  function normalizeText(value) {
-    return String(value ?? '')
-      .toLowerCase()
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '');
-  }
-
   function searchableText(item) {
-    return normalizeText([
+    return normalizeKey([
       item.title,
       item.channel,
       item.category,
@@ -283,7 +381,7 @@
 
   function visibleFeed() {
     if (!searchQuery) return feedQueue;
-    const query = normalizeText(searchQuery);
+    const query = normalizeKey(searchQuery);
     return feedQueue.filter(item => searchableText(item).includes(query));
   }
 
@@ -299,8 +397,9 @@
     updateResultCount();
   }
 
-  /* ---------- Feeds ---------- */
-
+  /* ------------------------------------------------------------------
+     Feeds
+     ------------------------------------------------------------------ */
   async function fetchGoogleDay(day, version) {
     const response = await fetch(`data/feeds/google/${state.country}/${day}.json`, { cache: 'no-store' });
     if (!response.ok) throw new Error(`Google history file ${day} returned ${response.status}`);
@@ -342,7 +441,12 @@
 
   async function fetchXFeed(version) {
     const path = countryFeed()?.xPath;
-    if (!path) throw new Error(countryFeed()?.xError || 'X trends are not connected yet.');
+    if (!path) {
+      throw new Error(
+        countryFeed()?.xError ||
+        'X trends are not connected yet. Add the TWEXAPI_KEY secret and run the Refresh X trends workflow.'
+      );
+    }
 
     const response = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
     if (!response.ok) throw new Error(`X trends feed returned ${response.status}`);
@@ -358,8 +462,9 @@
     }));
   }
 
-  /* ---------- Lead video: video only, no title ---------- */
-
+  /* ------------------------------------------------------------------
+     Lead video — video only, no title
+     ------------------------------------------------------------------ */
   async function loadFeaturedVideo(version) {
     const path = countryFeed()?.youtubePath;
     const hero = document.getElementById('lead-video');
@@ -370,9 +475,9 @@
     hero.innerHTML = '';
     lead.classList.remove('has-feature-video', 'is-playing');
 
-    try {
-      if (!path) throw new Error('No country video feed is configured.');
+    if (!path) return;
 
+    try {
       const response = await fetch(`${path}?featured=${Date.now()}`, { cache: 'no-store' });
       if (!response.ok) throw new Error(`YouTube feed returned ${response.status}`);
 
@@ -390,7 +495,7 @@
                 data-feature-video="${esc(video.id)}"
                 aria-label="Play top trending video: ${esc(video.title)}">
           <img data-video-thumb="${esc(video.id)}" data-quality="0"
-               src="${youtubeThumbnail(video.id)}" alt="">
+               src="${esc(video.thumbnail || youtubeThumbnail(video.id))}" alt="">
           <span class="featured-play" aria-hidden="true">▶</span>
         </button>
       `;
@@ -401,16 +506,17 @@
     }
   }
 
-  /* ---------- Compact list on the right ---------- */
-
+  /* ------------------------------------------------------------------
+     Compact list (right side)
+     ------------------------------------------------------------------ */
   function renderCompact(items) {
     const list = document.getElementById('trend-list');
 
     list.innerHTML = items.slice(0, 5).map((item, index) => {
       const secondary = item.kind === 'video'
-        ? `${esc(item.category || 'YouTube')} · ${esc(item.channel)}`
+        ? `${esc(item.category || 'YouTube')} · ${esc(item.channel || '')}`
         : item.kind === 'manual'
-          ? `${esc(item.category)} · Google Trends`
+          ? `${esc(item.category || 'Google Trends')} · Google Trends`
           : item.kind === 'x'
             ? 'X / Twitter · Trending topic'
             : `${esc(item.category || 'Search trend')} · Google Search`;
@@ -430,13 +536,31 @@
           : item.news?.[0]?.url ||
             `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
 
-      const photo = item.kind === 'search' && item.image
-        ? `<a class="trend-photo-link" href="${esc(destination)}" target="_blank" rel="noreferrer"
-              aria-label="Related article for ${esc(item.title)}">
-             <img data-trend-image loading="lazy" src="${esc(item.image)}"
-                  alt="${esc(item.news?.[0]?.title || item.title)}">
-           </a>`
-        : '';
+      let photo = '';
+
+      if (item.kind === 'video' && item.id) {
+        photo = `<a class="trend-photo-link" href="${esc(destination)}" target="_blank" rel="noreferrer"
+                    aria-label="Watch ${esc(item.title)}">
+                   <img loading="lazy" src="${esc(item.thumbnail || youtubeThumbnail(item.id))}"
+                        data-video-thumb="${esc(item.id)}" data-quality="0" alt="">
+                 </a>`;
+      } else if (item.image) {
+        photo = `<a class="trend-photo-link" href="${esc(destination)}" target="_blank" rel="noreferrer"
+                    aria-label="Related article for ${esc(item.title)}">
+                   <img loading="lazy" src="${esc(item.image)}" data-trend-image alt="">
+                 </a>`;
+      } else if (item.kind === 'search' || item.kind === 'x') {
+        photo = `<span class="trend-photo-link"
+                       data-wiki="${esc(item.title)}"
+                       data-wiki-alt="${esc(item.news?.[0]?.title || '')}"
+                       style="--fh:${hueFor(item.title)}"
+                       aria-hidden="true"></span>`;
+      }
+
+      const status = item.kind === 'video' ? 'VIDEO'
+        : item.kind === 'x' ? 'X'
+        : item.kind === 'manual' ? esc(item.change || 'SIGNAL')
+        : 'TREND';
 
       return `
         <article class="trend-row">
@@ -449,17 +573,22 @@
             ${photo}
           </div>
           <span class="volume">${volume}</span>
-          <span class="growth live-status">${item.kind === 'video' ? 'VIDEO' : item.kind === 'x' ? 'X' : item.kind === 'manual' ? esc(item.change || 'SIGNAL') : 'TREND'}</span>
+          <span class="growth live-status">${status}</span>
           <span class="updated">${esc(itemTime(item))}</span>
         </article>
       `;
     }).join('') || `<div class="empty">${searchQuery ? 'No loaded trends match your search.' : 'No items match this section.'}</div>`;
+
+    hydrateImages(list);
   }
 
-  /* ---------- Magazine feed cards ---------- */
-
-  function cardMarkup(item, index, featured = false) {
+  /* ------------------------------------------------------------------
+     Magazine cards
+     ------------------------------------------------------------------ */
+  function cardMarkup(item, index) {
     const number = String(index + 1).padStart(2, '0');
+    const hue = hueFor(item.title);
+
     const kindClass = item.kind === 'video'
       ? 'video-card'
       : item.kind === 'x'
@@ -468,111 +597,102 @@
           ? 'manual-card'
           : 'search-card';
 
-    const cardClass = `stream-card magazine-card ${featured ? 'is-feature' : ''} ${kindClass}`;
+    const explore = `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
+    const destination = item.kind === 'video'
+      ? item.url
+      : item.kind === 'x'
+        ? item.url
+        : item.kind === 'manual'
+          ? item.sourceUrl
+          : item.news?.[0]?.url || explore;
+
+    let media = '';
+
+    if (item.kind === 'video' && item.id) {
+      media = `
+        <button class="card-media video-thumb" type="button"
+                data-play-video="${esc(item.id)}" style="--fh:${hue}"
+                aria-label="Play ${esc(item.title)}">
+          <img loading="lazy" data-video-thumb="${esc(item.id)}" data-quality="0"
+               src="${esc(item.thumbnail || youtubeThumbnail(item.id))}" alt="">
+          <span class="play-mark" aria-hidden="true">▶</span>
+          <span class="card-index">${number}</span>
+        </button>
+      `;
+    } else {
+      const known = item.image || '';
+      const inner = known
+        ? `<img loading="lazy" src="${esc(known)}" data-media-img alt="">`
+        : `<img data-wiki="${esc(item.title)}"
+                data-wiki-alt="${esc(item.news?.[0]?.title || '')}"
+                alt="" src="${BLANK_IMG}">`;
+
+      const open = item.kind === 'manual'
+        ? `<div class="card-media" style="--fh:${hue}">`
+        : `<a class="card-media" href="${esc(destination)}" target="_blank" rel="noreferrer" style="--fh:${hue}">`;
+      const close = item.kind === 'manual' ? '</div>' : '</a>';
+
+      media = `${open}${inner}<span class="card-index">${number}</span>${close}`;
+    }
+
+    let body = '';
 
     if (item.kind === 'video') {
-      return `
-        <article class="${cardClass}">
-          <button class="video-thumb card-media" type="button"
-                  data-play-video="${esc(item.id)}"
-                  aria-label="Play ${esc(item.title)}">
-            <img loading="lazy" data-video-thumb="${esc(item.id)}" data-quality="0"
-                 src="${youtubeThumbnail(item.id)}" alt="">
-            <span class="play-mark" aria-hidden="true">▶</span>
-            <span class="card-index">${number}</span>
-          </button>
-          <div class="stream-copy card-body">
-            <span class="tag">YOUTUBE · ${esc(item.category || 'POPULAR')}</span>
-            <h3><button class="title-play" type="button" data-play-video="${esc(item.id)}">${esc(item.title)}</button></h3>
-            <p class="card-dek">${esc(item.channel)} · ${countText(item.views)} views</p>
-            <div class="card-meta">
-              <span>Published ${esc(itemTime(item))}</span>
-              <span>Video</span>
-            </div>
-          </div>
-        </article>
-      `;
-    }
-
-    if (item.kind === 'x') {
-      return `
-        <article class="${cardClass}">
-          <div class="card-media card-placeholder" aria-hidden="true">
-            <span class="card-index">${number}</span>
-            <strong>𝕏</strong>
-          </div>
-          <div class="stream-copy card-body">
-            <span class="tag">X · ${esc(countryName(state.country))} TREND</span>
-            <h3><a href="${esc(item.url)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
-            <p class="card-dek">${item.tweetCount ? `${countText(item.tweetCount)} posts` : 'Trending on X'} · trending in ${esc(countryName(state.country))}</p>
-            <div class="card-meta">
-              <span>Source: X API</span>
-              <span>${esc(itemTime(item))}</span>
-            </div>
-          </div>
-        </article>
-      `;
-    }
-
-    if (item.kind === 'manual') {
-      return `
-        <article class="${cardClass}">
-          <div class="card-media card-placeholder" aria-hidden="true">
-            <span class="card-index">${number}</span>
-            <strong>GT</strong>
-          </div>
-          <div class="stream-copy card-body">
-            <span class="tag">GOOGLE TRENDS RWANDA · ${esc(item.category)}</span>
-            <h3>${esc(item.title)}</h3>
-            <p class="card-dek">${esc(item.body)}</p>
-            <div class="card-meta">
-              <span>Google Trends</span>
-              <a class="manual-source" href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Open Explore ↗</a>
-            </div>
-          </div>
-        </article>
-      `;
-    }
-
-    const explore = `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
-    const destination = item.news?.[0]?.url || explore;
-    const news = (item.news || []).slice(0, 2).map(story => `
-      <a class="news-link" href="${esc(story.url)}" target="_blank" rel="noreferrer">
-        ${esc(story.title)} <span>↗ ${esc(story.source)}</span>
-      </a>
-    `).join('');
-
-    const media = item.image
-      ? `<a class="search-thumb card-media" href="${esc(destination)}" target="_blank" rel="noreferrer">
-           <img data-trend-image loading="lazy" src="${esc(item.image)}"
-                alt="${esc(item.news?.[0]?.title || item.title)}">
-           <span class="card-index">${number}</span>
-         </a>`
-      : `<a class="card-media card-placeholder" href="${esc(destination)}" target="_blank" rel="noreferrer"
-            aria-label="Open ${esc(item.title)}">
-           <span class="card-index">${number}</span>
-           <strong>TREND</strong>
-         </a>`;
-
-    return `
-      <article class="${cardClass}">
-        ${media}
-        <div class="stream-copy card-body">
-          <span class="tag">GOOGLE SEARCH · ${esc(item.category || 'TRENDING')}</span>
-          <h3><a href="${esc(destination)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
-          <p class="card-dek">${esc(item.traffic || 'Approximate traffic unavailable')} estimated searches · trending in ${esc(countryName(state.country))}</p>
-          ${news ? `<div class="news-links">${news}</div>` : ''}
-          <div class="card-meta">
-            <span>Snapshot ${esc(itemTime(item))}</span>
-            <span>Search</span>
-          </div>
+      body = `
+        <span class="tag">YOUTUBE · ${esc(item.category || 'POPULAR')}</span>
+        <h3><button class="title-play" type="button" data-play-video="${esc(item.id)}">${esc(item.title)}</button></h3>
+        <p class="card-dek">${esc(item.channel || '')} · ${countText(item.views)} views</p>
+        <div class="card-meta">
+          <span>${esc(itemTime(item))}</span>
+          <span>Video</span>
         </div>
-      </article>
-    `;
+      `;
+    } else if (item.kind === 'x') {
+      body = `
+        <span class="tag">X · ${esc(countryName(state.country))} TREND</span>
+        <h3><a href="${esc(item.url)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
+        <p class="card-dek">${item.tweetCount ? `${countText(item.tweetCount)} posts` : 'Trending on X'} · trending in ${esc(countryName(state.country))}</p>
+        <div class="card-meta">
+          <span>X / Twitter</span>
+          <span>${esc(itemTime(item))}</span>
+        </div>
+      `;
+    } else if (item.kind === 'manual') {
+      body = `
+        <span class="tag">GOOGLE TRENDS RWANDA · ${esc(item.category || 'SEARCH')}</span>
+        <h3>${esc(item.title)}</h3>
+        <p class="card-dek">${esc(item.body || '')}</p>
+        <div class="card-meta">
+          <span>Google Trends</span>
+          <a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Open Explore ↗</a>
+        </div>
+      `;
+    } else {
+      const story = (item.news || [])[0];
+      const news = story ? `
+        <a class="news-link" href="${esc(story.url)}" target="_blank" rel="noreferrer">
+          ${esc(story.title)} <span>↗ ${esc(story.source || '')}</span>
+        </a>
+      ` : '';
+
+      body = `
+        <span class="tag">GOOGLE SEARCH · ${esc(item.category || 'TRENDING')}</span>
+        <h3><a href="${esc(destination)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
+        <p class="card-dek">${esc(item.traffic || 'Approximate traffic unavailable')} estimated searches · trending in ${esc(countryName(state.country))}</p>
+        ${news ? `<div class="news-links">${news}</div>` : ''}
+        <div class="card-meta">
+          <span>${esc(itemTime(item))}</span>
+          <span>Search</span>
+        </div>
+      `;
+    }
+
+    return `<article class="stream-card magazine-card ${kindClass}">${media}<div class="stream-copy card-body">${body}</div></article>`;
   }
 
-  /* ---------- Pagination ---------- */
-
+  /* ------------------------------------------------------------------
+     Pagination
+     ------------------------------------------------------------------ */
   function updateResultCount() {
     const result = document.getElementById('result-count');
     if (!result) return;
@@ -618,12 +738,13 @@
     const pageItems = visible.slice(start, start + 10);
 
     stream.innerHTML = pageItems.length
-      ? pageItems.map((item, index) => cardMarkup(item, start + index, index === 0)).join('')
+      ? pageItems.map((item, index) => cardMarkup(item, start + index)).join('')
       : `<div class="magazine-empty">
            <strong>${searchQuery ? 'No matching stories' : 'No stories loaded'}</strong>
            <p>${searchQuery ? 'Try a shorter keyword or clear the search.' : 'Choose another country or platform.'}</p>
          </div>`;
 
+    hydrateImages(stream);
     updatePagination();
   }
 
@@ -671,8 +792,9 @@
     return 'https://www.facebook.com/watch/trending/';
   }
 
-  /* ---------- Load selected country/platform ---------- */
-
+  /* ------------------------------------------------------------------
+     Load selected country/platform
+     ------------------------------------------------------------------ */
   async function loadSelected() {
     const version = ++selectionVersion;
 
@@ -770,12 +892,11 @@
     }
   }
 
-  /* ---------- Header / panel labels ---------- */
-
+  /* ------------------------------------------------------------------
+     Header / panel labels
+     ------------------------------------------------------------------ */
   function render() {
     const name = countryName(state.country);
-
-    renderWorldConsole();
 
     document.getElementById('country-heading').textContent = name;
     document.getElementById('panel-kind').textContent =
@@ -879,8 +1000,9 @@
     }
   }
 
-  /* ---------- Events ---------- */
-
+  /* ------------------------------------------------------------------
+     Events
+     ------------------------------------------------------------------ */
   document.getElementById('today').textContent =
     new Intl.DateTimeFormat('en', { weekday: 'long', month: 'long', day: 'numeric' })
       .format(new Date())
@@ -996,17 +1118,10 @@
     const image = event.target;
     if (!(image instanceof HTMLImageElement)) return;
 
-    if (image.matches('[data-trend-image]')) {
+    if (image.matches('[data-trend-image],[data-media-img]')) {
       const media = image.closest('.card-media');
-      if (media) {
-        const index = media.querySelector('.card-index')?.outerHTML || '';
-        media.outerHTML = `
-          <div class="card-media card-placeholder" aria-hidden="true">
-            ${index}
-            <strong>TREND</strong>
-          </div>
-        `;
-      }
+      if (media) media.classList.add('is-fallback');
+      image.remove();
       return;
     }
 
@@ -1017,7 +1132,9 @@
     image.dataset.quality = String(next);
 
     if (next >= qualities.length) {
-      image.style.display = 'none';
+      const media = image.closest('.card-media');
+      if (media) media.classList.add('is-fallback');
+      image.remove();
       return;
     }
 
@@ -1034,11 +1151,11 @@
     const card = button.closest('.video-card');
     if (!card) return;
 
-    const media = card.querySelector('.video-thumb');
+    const media = card.querySelector('.card-media');
     if (!media) return;
 
     media.outerHTML = `
-      <div class="video-player card-media">
+      <div class="card-media video-player">
         <iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1"
                 title="YouTube video player"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"

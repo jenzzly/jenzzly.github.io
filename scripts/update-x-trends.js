@@ -10,8 +10,7 @@ const countries = {
   TR: 'Türkiye', TH: 'Thailand', VN: 'Vietnam', HK: 'Hong Kong'
 };
 
-// TwexAPI country slugs. Countries not listed here are not covered by
-// GET /twitter/{country}/trending and will get a clear xError instead.
+/* TwexAPI country slugs. Countries not in this map get a clear xError. */
 const countrySlugs = {
   US: 'united-states',
   GB: 'united-kingdom',
@@ -35,12 +34,13 @@ const countrySlugs = {
   PK: 'pakistan',
   ID: 'indonesia',
   JP: 'japan',
-  KR: 'korea',
+  KR: 'south-korea',
   RU: 'russia',
   SA: 'saudi-arabia',
   TR: 'turkey',
   TH: 'thailand',
-  VN: 'vietnam'
+  VN: 'vietnam',
+  HK: 'hong-kong'
 };
 
 const token = (process.env.TWEXAPI_KEY || '').trim();
@@ -50,8 +50,7 @@ if (!token) {
   process.exit(0);
 }
 
-// Optional: X_COUNTRY_CODES=US,GB,KE limits which countries are refreshed.
-// Empty = every country in `countries`.
+/* Optional country filter: X_COUNTRY_CODES=US,GB,KE */
 const requestedCodes = (process.env.X_COUNTRY_CODES || '')
   .split(',')
   .map(value => value.trim().toUpperCase())
@@ -65,13 +64,9 @@ function errorMessage(body, status) {
   if (body?.msg) return body.msg;
   if (body?.message) return body.message;
   if (body?.errors?.[0]?.detail) return body.errors[0].detail;
-
   if (Array.isArray(body?.detail)) {
-    return body.detail
-      .map(item => item?.msg || JSON.stringify(item))
-      .join('; ');
+    return body.detail.map(item => item?.msg || JSON.stringify(item)).join('; ');
   }
-
   return `TwexAPI returned HTTP ${status}`;
 }
 
@@ -83,7 +78,7 @@ async function request(url, attempt = 0) {
 
   const body = await response.json().catch(() => ({}));
 
-  // Free TwexAPI credits are limited to one request every 5 seconds.
+  /* Free credits allow one request every 5 seconds. */
   if (response.status === 429 && attempt < 1) {
     console.warn('TwexAPI rate limit hit; waiting 10 seconds before retry.');
     await sleep(10000);
@@ -108,11 +103,12 @@ function normalizeTrends(payload) {
 
   return raw
     .map((trend, index) => {
-      const title = trend.name || trend.topic || trend.trend_name || trend.query;
-
+      const title = trend.name || trend.topic || trend.trend_name || trend.query || trend.title;
       if (!title) return null;
 
-      const volume = Number(trend.tweet_volume ?? trend.tweetCount ?? 0);
+      const volume = Number(
+        trend.tweet_volume ?? trend.tweetCount ?? trend.tweet_count ?? trend.volume ?? 0
+      );
 
       return {
         title,
@@ -157,29 +153,20 @@ for (let index = 0; index < codes.length; index += 1) {
     console.warn(`${code}: X trends unavailable: no TwexAPI country slug.`);
   } else {
     try {
-      const payload = await request(
-        `https://api.twexapi.io/twitter/${slug}/trending`
-      );
-
+      const payload = await request(`https://api.twexapi.io/twitter/${slug}/trending`);
       const items = normalizeTrends(payload);
 
-      if (!items.length) {
-        throw new Error('TwexAPI returned no trend topics.');
-      }
+      if (!items.length) throw new Error('TwexAPI returned no trend topics.');
 
       await writeFile(
         xPath,
-        `${JSON.stringify(
-          {
-            country: code,
-            location: name,
-            slug,
-            updatedAt: capturedAt,
-            items
-          },
-          null,
-          2
-        )}\n`
+        `${JSON.stringify({
+          country: code,
+          location: name,
+          slug,
+          updatedAt: capturedAt,
+          items
+        }, null, 2)}\n`
       );
 
       manifest.countries[code] = {
@@ -204,18 +191,11 @@ for (let index = 0; index < codes.length; index += 1) {
     }
   }
 
-  if (index < codes.length - 1) {
-    await sleep(5500);
-  }
+  if (index < codes.length - 1) await sleep(5500);
 }
 
-manifest.source =
-  'Google Trends RSS, YouTube Data API, and X trends via TwexAPI';
+manifest.source = 'Google Trends RSS, YouTube Data API, and X trends via TwexAPI';
 manifest.xUpdatedAt = capturedAt;
 
-await writeFile(
-  'data/trends.json',
-  `${JSON.stringify(manifest, null, 2)}\n`
-);
-
+await writeFile('data/trends.json', `${JSON.stringify(manifest, null, 2)}\n`);
 console.log('X trends manifest updated.');
