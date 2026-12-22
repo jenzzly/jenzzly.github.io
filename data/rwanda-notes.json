@@ -1,0 +1,36 @@
+{
+  "country": "RW",
+  "edition": "The Rwanda Edition",
+  "reviewedAt": "2026-12-22T00:00:00Z",
+  "editorialNote": "Manually curated newsroom scraps. Background references are provided for readers; these notes are not a live trends ranking.",
+  "items": [
+    {
+      "category": "CITIES",
+      "title": "Kigali and the shape of a growing city",
+      "body": "Keep an eye on how mobility, housing and public spaces evolve together in the capital. This desk note is a reporting prompt, not a claim about a newly announced project.",
+      "source": "City of Kigali",
+      "sourceUrl": "https://www.kigalicity.gov.rw/"
+    },
+    {
+      "category": "INNOVATION",
+      "title": "A closer look at Rwanda’s digital economy",
+      "body": "Track the people and services bringing digital tools into everyday business, public services and creative work. Add verified local reporting here as stories develop.",
+      "source": "Rwanda ICT Chamber",
+      "sourceUrl": "https://www.ictchamber.rw/"
+    },
+    {
+      "category": "CULTURE",
+      "title": "Culture, language and a new generation of creators",
+      "body": "Follow the musicians, filmmakers, designers and community voices carrying Kinyarwanda stories to audiences at home and abroad.",
+      "source": "Rwanda Cultural Heritage Academy",
+      "sourceUrl": "https://www.rcha.gov.rw/"
+    },
+    {
+      "category": "REGION",
+      "title": "Rwanda in the wider East African conversation",
+      "body": "Regional trade, travel, climate and technology connect local developments to a wider story. Use this space for a short, sourced editor’s note when a topic rises.",
+      "source": "East African Community",
+      "sourceUrl": "https://www.eac.int/"
+    }
+  ]
+}
