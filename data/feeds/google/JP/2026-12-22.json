@@ -1,0 +1,209 @@
+{
+  "country": "JP",
+  "date": "2026-12-22",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-22T14:01:35.848Z",
+      "items": [
+        {
+          "title": "交通事故",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": []
+        },
+        {
+          "title": "東京エレクトロン 株価",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "米議会、対中AI半導体の輸出規制法案を可決──中国「断固たる対抗措置」",
+              "url": "https://news.yahoo.co.jp/articles/d71c78b621292a6b130483838e433acb26c811ba",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "時間外取引でＡＭＤなど半導体株が安い 米下院でも輸出規制法案が可決",
+              "url": "https://moneyworld.jp/news/detail?id=225419",
+              "source": "QUICK Money World"
+            },
+            {
+              "title": "経済プラス：日本など「狙い撃ち」 米国の半導体輸出規制強化、「着火剤」は",
+              "url": "https://mainichi.jp/articles/20261222/k00/00m/020/302000c",
+              "source": "毎日新聞"
+            }
+          ]
+        },
+        {
+          "title": "ファミリーヒストリー",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "ダイアン津田篤宏、母の知られざる姿に涙 今田耕司も「山ほど泣いてる」（オリコン）",
+              "url": "https://news.yahoo.co.jp/articles/d7d08e55a31babc3d10d49cbdccecd5d6d6a4dc8",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "「ファミリーヒストリー」1月12日放送回に登場するハライチ澤部",
+              "url": "https://natalie.mu/owarai/gallery/news/704007/3055203",
+              "source": "ナタリー"
+            },
+            {
+              "title": "ファミリーヒストリー＞ダイアン津田の母・きみ子さんの深い愛情に、MCの今田耕司「すごい回や。山ほど泣いてる」と大感動",
+              "url": "https://thetv.jp/news/detail/1470561/",
+              "source": "WEBザテレビジョン"
+            }
+          ]
+        },
+        {
+          "title": "山口組",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T13:40:00.000Z",
+          "news": [
+            {
+              "title": "山口組側から解決金で合意 特殊詐欺被害者、支援制度いかし初の解決（朝日新聞）",
+              "url": "https://news.yahoo.co.jp/articles/30c68ccd2f38f851b1af5d2fec8e4c20dfbef9df",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "特殊詐欺被害者側が訴訟取り下げ 被告側、詐取金を上回る解決金",
+              "url": "https://mainichi.jp/articles/20261222/k00/00m/040/315000c",
+              "source": "毎日新聞"
+            },
+            {
+              "title": "山口組トップ側が1800万円以上の解決金支払い 福岡の被害者訴訟取り下げ",
+              "url": "https://www.sankei.com/article/20261222-ZIEQK2BK7ZKCZHBOOXCO5VABD4/",
+              "source": "産経ニュース"
+            }
+          ]
+        },
+        {
+          "title": "立川志らく",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T13:40:00.000Z",
+          "news": [
+            {
+              "title": "立川志らく M-1で「一番テクニックがあって面白くて哀愁があった」コンビ告白「おびえが出て魅力的に」（スポニチアネックス）",
+              "url": "https://news.yahoo.co.jp/articles/dc6971991660b7b0d6397d60774e5f50e96afa01",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "M-1 元審査員の大物「ちゃんぴおんずの名誉のために言っておくが」 1位通過→ネタ切れ宣言→3位に",
+              "url": "https://article.auone.jp/4b62c6d5-e117-4390-8f5e-fd2a81dbc4ce",
+              "source": "au Webポータル"
+            },
+            {
+              "title": "立川志らく　M-1敗者復活出場個性派コンビ絶賛「カーネギーホールで聞きたい。アートの世界にいこうと」",
+              "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261222-0222",
+              "source": "ｄメニューニュース"
+            }
+          ]
+        },
+        {
+          "title": "国民 民主党",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:30:00.000Z",
+          "news": []
+        },
+        {
+          "title": "浜辺美波",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:30:00.000Z",
+          "news": [
+            {
+              "title": "浜辺美波、「ゴジラ-0.0」で助演女優賞「ゴジラ女優として真髄を見つけていきたい」",
+              "url": "https://news.tv-asahi.co.jp/news_geinou/articles/900207148.html",
+              "source": "テレ朝NEWS"
+            },
+            {
+              "title": "浜辺美波「不思議な気持ち」 9年ぶりに報知映画賞を受賞 2017年に『君の膵臓をたべたい』で新人賞",
+              "url": "https://news.ntv.co.jp/category/culture/877750409d3c4598a722fce1f005ab43",
+              "source": "日テレNEWS NNN"
+            },
+            {
+              "title": "浜辺美波(26) 喜びの報告に祝福の声「おめでとう」「お体に気をつけて」",
+              "url": "https://abema.tv/video/episode/89-116_s25_p17624",
+              "source": "ABEMA"
+            }
+          ]
+        },
+        {
+          "title": "小久保監督",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T13:30:00.000Z",
+          "news": [
+            {
+              "title": "巨人を自由契約となっていたウィットリー投手、ソフトバンクに入団…「あらゆる形でチームに貢献する」",
+              "url": "https://www.yomiuri.co.jp/local/kyushu/news/20261219-GYS1T00003/",
+              "source": "読売新聞"
+            },
+            {
+              "title": "ソフトバンク・小久保監督 「一気に競争が激しくなった」先発投手陣の競争歓迎 ハワイV旅行から帰国（スポニチアネックス）",
+              "url": "https://news.yahoo.co.jp/articles/756c11b15fc2ea41f8a75ce5adfbdd3180997485",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "「一気に競争が激しくなった印象」 V旅行から帰国のソフトバンク小久保裕紀監督、大型補強が続く先発陣にうれしい悩み",
+              "url": "https://nishispo.nishinippon.co.jp/article/1067682",
+              "source": "西スポWEB OTTO!"
+            }
+          ]
+        },
+        {
+          "title": "生活保護費",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-22T13:20:00.000Z",
+          "news": [
+            {
+              "title": "生活保護、11％引き上げへ 厚労省、27年10月導入（共同通信）",
+              "url": "https://news.yahoo.co.jp/articles/8f1b1be3a22c7a21af11e0e04c78f60db844662e",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "【速報】生活保護、11.1％引き上げへ",
+              "url": "https://www.47news.jp/15417761.html",
+              "source": "47NEWS"
+            },
+            {
+              "title": "生活保護受給額、モデル世帯で11.1％増額へ 物価高受け調整",
+              "url": "https://mainichi.jp/articles/20261222/k00/00m/100/264000c",
+              "source": "毎日新聞"
+            }
+          ]
+        },
+        {
+          "title": "ゆうちょ銀行",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-22T13:20:00.000Z",
+          "news": [
+            {
+              "title": "【速報】ゆうちょ銀行の通常貯金、2月8日から年0.600％に引き上げ。すでに預けたお金も対象、300万円なら1年の利息はいくら増える？（LIMO）",
+              "url": "https://news.yahoo.co.jp/articles/b075c26572c78c2d371ff3ab280ea2418b055924",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "ゆうちょ銀行、通常貯金金利0.6%に引き上げ 来年2月から",
+              "url": "https://www.nikkei.com/article/DGXZQOUA227980S6A221C2000000/",
+              "source": "日本経済新聞"
+            },
+            {
+              "title": "ゆうちょ銀行とイオン銀行、100万円を5年間預けるなら？ 散歩や買い物ついでに金利チェック！",
+              "url": "https://article.auone.jp/e79ce9a8-cc0f-426b-8aef-4253978806f0",
+              "source": "au Webポータル"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

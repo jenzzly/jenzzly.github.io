@@ -1,6 +1,6 @@
 {
   "source": "Google Trends RSS and YouTube Data API",
-  "generatedAt": "2026-12-22T13:45:25.933Z",
+  "generatedAt": "2026-12-22T14:01:35.848Z",
   "countries": {
     "RW": {
       "name": "Rwanda",
@@ -8,128 +8,7 @@
       "googleUpdatedAt": null,
       "googleError": "Google Trends returned HTTP 400",
       "youtubePath": "data/feeds/youtube/RW.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "KE": {
-      "name": "Kenya",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/KE.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "US": {
-      "name": "United States",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/US.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "BR": {
-      "name": "Brazil",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/BR.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "NG": {
-      "name": "Nigeria",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/NG.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "JP": {
-      "name": "Japan",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/JP.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "RU": {
-      "name": "Russia",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/RU.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "MX": {
-      "name": "Mexico",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/MX.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "BE": {
-      "name": "Belgium",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/BE.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "HK": {
-      "name": "Hong Kong",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/HK.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "FR": {
-      "name": "France",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/FR.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
-    },
-    "VN": {
-      "name": "Vietnam",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/VN.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
       "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
     },
     "IN": {
@@ -137,10 +16,32 @@
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/IN.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "BE": {
+      "name": "Belgium",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/BE.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "US": {
+      "name": "United States",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/US.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
       "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
     },
     "GB": {
@@ -148,21 +49,21 @@
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/GB.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
       "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
     },
-    "SA": {
-      "name": "Saudi Arabia",
+    "MX": {
+      "name": "Mexico",
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
       "googleError": "",
-      "youtubePath": "data/feeds/youtube/SA.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "youtubePath": "data/feeds/youtube/MX.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
       "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
     },
     "TH": {
@@ -170,10 +71,109 @@
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/TH.json",
-      "youtubeUpdatedAt": "2026-12-22T13:45:25.933Z",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "FR": {
+      "name": "France",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/FR.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "VN": {
+      "name": "Vietnam",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/VN.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "NG": {
+      "name": "Nigeria",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/NG.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "JP": {
+      "name": "Japan",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/JP.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "KE": {
+      "name": "Kenya",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/KE.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "BR": {
+      "name": "Brazil",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/BR.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/SA.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "HK": {
+      "name": "Hong Kong",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/HK.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+    },
+    "RU": {
+      "name": "Russia",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:01:35.848Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/RU.json",
+      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
       "youtubeError": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
     }
   }
