@@ -18,7 +18,7 @@
   document.getElementById('app').innerHTML = `
     <div class="page">
       <div class="topline"><span id="today"></span><span>Edition: <b id="edition-name">Rwanda</b> · English</span></div>
-      <header class="masthead"><div><div class="brand">THE <em>world</em> signal</div><div class="brand-sub">THE STORIES THE WORLD IS TALKING ABOUT</div></div><div class="live-badge"><i class="live-dot"></i> LIVE TREND DESK <span>ON AIR</span></div></header>
+      <header class="masthead"><a class="brand" href="index.html" aria-label="Signal Atlas home"><span class="brand-orbit" aria-hidden="true">◎</span> SIGNAL <em>ATLAS</em><small class="brand-sub">A WORLD IN MOTION</small></a><div class="live-badge"><i class="live-dot"></i> LIVE TREND DESK <span>ON AIR</span></div></header>
       <nav class="nav" aria-label="Sections"><a class="active" href="${navHome}" data-category="All sections">HOME</a><a href="${navStream}" data-category="News">WORLD</a><a href="${navStream}" data-category="Sports">SPORT</a><a href="${navStream}" data-category="Music">CULTURE</a><a href="${navStream}" data-category="Technology">TECHNOLOGY</a><a href="rwanda.html">RWANDA</a><span class="nav-right">FOLLOW THE CONVERSATION</span></nav>
       <section class="filters" aria-label="Trend filters"><span class="filters-label">DISCOVER BY</span>${select('country-filter',countries,state.country)}${select('category-filter',categories,state.category)}<span class="feed-window"><i class="live-dot"></i> LIVE · TRENDING NOW</span><div class="platforms" role="group" aria-label="Choose platform">${platforms.map(p=>`<button class="platform" type="button" data-platform="${p}">${p}</button>`).join('')}</div></section>
 
@@ -36,7 +36,7 @@
         <p class="source-note" id="source-note">Google Trends Trending Now feed. Approximate traffic is supplied by Google. Social platforms may require official embeds or API credentials.</p>
       </aside></main>
       <section class="more-feed" id="live-stream" aria-label="More live trends"><div class="more-feed-head"><div><span class="eyebrow">THE LIVE STREAM</span><h2>More from <span id="stream-country">United States</span></h2><p id="stream-description">Scroll to load older Google Trends snapshots.</p></div><span class="feed-live-mark"><i class="live-dot"></i> PAGED FEED · 10 ITEMS</span></div><div id="feed-stream" class="feed-stream"></div><nav class="feed-pagination" aria-label="Feed pages"><button id="feed-prev" type="button" disabled>← Previous</button><span id="feed-page" aria-live="polite">Loading latest feed…</span><button id="feed-next" type="button" disabled>Next →</button></nav></section>
-      <footer class="footer"><span>THE WORLD SIGNAL · A GLOBAL TREND NEWSROOM</span><span>ABOUT · METHODOLOGY · CONTACT</span></footer>
+      <footer class="footer"><span>SIGNAL ATLAS · A WORLD IN MOTION</span><span>ABOUT · METHODOLOGY · CONTACT</span></footer>
     </div>`;
 
   const countryName=code=>countries.find(([c])=>c===code)?.[1]||'Rwanda';
