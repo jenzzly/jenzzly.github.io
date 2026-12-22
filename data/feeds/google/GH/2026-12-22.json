@@ -475,6 +475,245 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T17:07:43.175Z",
+      "items": [
+        {
+          "title": "cristiano ronaldo",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T15:30:00.000Z",
+          "news": [
+            {
+              "title": "Guinness deals blow to Ronaldo's 1,000-goal ambitions, stands by Pele | Daily Sabah",
+              "url": "https://www.dailysabah.com/sports/football/guinness-deals-blow-to-ronaldos-1000-goal-ambitions-stands-by-pele",
+              "source": "Daily Sabah"
+            },
+            {
+              "title": "Ronaldo scores brace in Al-Nassr’s 4-2 win against Al-Fayha",
+              "url": "https://www.arabnews.com/saudi-pro-league/ronaldo-scores-brace-in-al-nassrs-4-2-win-against-al-fayha-3016755",
+              "source": "Arab News"
+            },
+            {
+              "title": "Cristiano Ronaldo's 991 goals explained: What counts as an official career goal?",
+              "url": "https://yen.com.gh/sports/football/317658-what-counts-official-goal-breaking-cristiano-ronaldos-991-goal-tally/",
+              "source": "Yen News"
+            }
+          ],
+          "image": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/22/thumbs/1200x675/475978.jpg",
+          "imageSource": "Daily Sabah"
+        },
+        {
+          "title": "bond",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T15:20:00.000Z",
+          "news": [
+            {
+              "title": "Emerging-Market Bond Sales Set for First Drop in Four Years",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-22/emerging-market-bond-sales-set-for-first-drop-in-four-years",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Emerging markets lose their shine as Fed tests two-year rally",
+              "url": "https://www.reuters.com/world/asia-pacific/emerging-markets-lose-their-shine-fed-tests-two-year-rally-2026-12-16/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Emerging Market Stocks Rise, Boosting Hopes for Year-End Rally",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-18/emerging-market-stocks-rise-boosting-hopes-for-year-end-rally",
+              "source": "Bloomberg.com"
+            }
+          ]
+        },
+        {
+          "title": "al-nassr fc",
+          "traffic": "100+",
+          "category": "Sports",
+          "started": "2026-12-22T15:10:00.000Z",
+          "news": [
+            {
+              "title": "How to get Al Nassr FC vs Al Riyadh tickets: Saudi Pro League prices, fixture information, last-minute sales & more",
+              "url": "https://www.goal.com/en-gh/tickets-travel/match/al-nassr-fc-al-riyadh-tickets/A~bltbcbd6fe82d82d792",
+              "source": "Goal.com"
+            },
+            {
+              "title": "How to get Al Nassr FC vs Al Kholood tickets: King Cup prices, fixture information, last-minute sales & more",
+              "url": "https://www.goal.com/en-gh/tickets-travel/match/al-nassr-fc-al-kholood-tickets/A~blt6f137909720564ea",
+              "source": "Goal.com"
+            },
+            {
+              "title": "How to get Al Fateh FC vs Al Nassr FC tickets: Saudi Pro League prices, fixture information, last-minute sales & more",
+              "url": "https://www.goal.com/en-ae/tickets-travel/match/al-fateh-fc-al-nassr-fc-tickets/A~bltf36da536fca08cb7",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://assets.goal.com/images/v3/lfTTtRwWVCyEYcyxF9WkG_DESKTOP/image.jpg",
+          "imageSource": "Goal.com"
+        },
+        {
+          "title": "public holiday",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "December 28 declared public holiday as Christmas and Boxing Day fall on Friday and Saturday",
+              "url": "https://www.graphic.com.gh/news/general-news/december-28-declared-public-holiday-as-christmas-and-boxing-day-fall-on-friday-and-saturday.html",
+              "source": "Graphic Online"
+            },
+            {
+              "title": "Interior Ministry declares December 25 and 28 public holidays",
+              "url": "https://www.pulse.com.gh/story/ghana-declares-monday-28-december-2026-public-holiday-2026122119252000451",
+              "source": "Pulse Ghana"
+            },
+            {
+              "title": "Government declares Friday, December 25 and Monday, December 28, public holidays",
+              "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Government-declares-Friday-December-25-and-Monday-December-28-public-holidays-2067061",
+              "source": "GhanaWeb"
+            }
+          ]
+        },
+        {
+          "title": "niger",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+              "url": "https://www.bbc.com/news/articles/cxvgg3pz8zl2o",
+              "source": "BBC"
+            },
+            {
+              "title": "Nigeria shuts some Niger border crossings over refugee influx",
+              "url": "https://www.reuters.com/world/africa/nigeria-shuts-some-niger-border-crossings-over-refugee-influx-2026-12-22/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Nigeria partially shuts border with Niger as expelled nomads stream in",
+              "url": "https://www.africanews.com/2026/12/22/nigeria-partially-shuts-border-with-niger-as-expelled-nomads-stream-in/",
+              "source": "Africanews"
+            }
+          ]
+        },
+        {
+          "title": "kumasi",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Accra busiest on Fridays, Kumasi on Sundays, Cape Coast leads late-night trips - Report",
+              "url": "https://www.graphic.com.gh/business/business-news/accra-busiest-on-fridays-kumasi-on-sundays-cape-coast-leads-late-night-trips.html",
+              "source": "Graphic Online"
+            },
+            {
+              "title": "Cape Coast’s late nights outpace Accra in Bolt ride data",
+              "url": "https://newsghana.com.gh/bolt-city-pulse-index-cape-coast-late-night-trips/",
+              "source": "NewsGhana"
+            },
+            {
+              "title": "Accra busiest on Fridays, Kumasi on Sundays, Cape Coast leads in late-night trip share: Bolt City Pulse Index reveals Ghana’s going-out habits",
+              "url": "https://newsghana.com.gh/accra-busiest-on-fridays-kumasi-on-sundays-cape-coast-leads-in-late-night-trip-share-bolt-city-pulse-index-reveals-ghanas-going-out-habits/",
+              "source": "NewsGhana"
+            }
+          ]
+        },
+        {
+          "title": "national democratic congress",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "LIVE🔴: LIVE COVERAGE OF THE 2026 NDC NATIONAL DELEGATES CONGRESS",
+              "url": "https://www.modernghana.com/videonews/joynews/6/775322",
+              "source": "Modern Ghana"
+            },
+            {
+              "title": "'Be gracious losers' — President Mahama tells NDC after congress",
+              "url": "https://www.graphic.com.gh/news/politics/be-gracious-losers-president-mahama-tells-ndc-after-congress.html",
+              "source": "Graphic Online"
+            },
+            {
+              "title": "President Mahama congratulates newly elected NDC executives, calls for unity",
+              "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/President-Mahama-congratulates-newly-elected-NDC-executives-calls-for-unity-2066872",
+              "source": "GhanaWeb"
+            }
+          ]
+        },
+        {
+          "title": "ukraine",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T13:30:00.000Z",
+          "news": [
+            {
+              "title": "Ukraine claims first successful FP-7 ballistic missile strike: A game changer? | DW News",
+              "url": "https://www.modernghana.com/videonews/dw/1/776397",
+              "source": "Modern Ghana"
+            },
+            {
+              "title": "Licensable picture: An explosion occurs at a site, as Zelenskiy says Ukraine used a new ballistic missile against Russian targets, near Prymorske",
+              "url": "https://www.reutersconnect.com/item/an-explosion-occurs-at-a-site-as-zelenskiy-says-ukraine-used-a-new-ballistic-missile-against-russian-targets-near-prymorske/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjNEUEFaT0xPOA",
+              "source": "Reuters Connect"
+            },
+            {
+              "title": "russia Claims Ukraine Hit Moscow With Converted S-200 Missiles Instead of Sapsan, Likely an Attempt to Imitate Success",
+              "url": "https://en.defence-ua.com/news/russia_claims_ukraine_hit_moscow_with_converted_s_200_missiles_instead_of_sapsan_likely_an_attempt_to_imitate_success-20841.html",
+              "source": "Defense Express"
+            }
+          ]
+        },
+        {
+          "title": "aircraft pilot",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T12:20:00.000Z",
+          "news": [
+            {
+              "title": "Aircraft crashes in Fond du Lac County, closes highway for hours",
+              "url": "https://www.wfrv.com/news/local-news/piper-cub-crash-highway-49/",
+              "source": "WFRV Local 5"
+            },
+            {
+              "title": "Plane crash in Fond du Lac County leaves pilot with minor injuries",
+              "url": "https://www.newsbreak.com/wsaw-1982314/5084930806603-plane-crash-in-fond-du-lac-county-leaves-pilot-with-minor-injuries",
+              "source": "NewsBreak: Local News & Alerts"
+            },
+            {
+              "title": "Single-engine plane makes emergency landing on highway in Fond du Lac County",
+              "url": "https://www.wisn.com/article/wisconsin-fond-du-lac-county-plane-emergency-landing-highway/74770844",
+              "source": "WISN"
+            }
+          ]
+        },
+        {
+          "title": "floyd mayweather jr.",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Floyd Mayweather vs. Matty Floyd New Fight Date, Schedule for Thailand Revealed After Cancellation",
+              "url": "https://bleacherreport.com/articles/25547729-floyd-mayweather-vs-matty-floyd-new-fight-date-schedule-thailand-revealed-after-cancellation",
+              "source": "Bleacher Report"
+            },
+            {
+              "title": "Floyd Mayweather trolled over Matty Floyd fight announcement",
+              "url": "https://sports.yahoo.com/boxing/articles/floyd-mayweather-trolled-over-matty-120614075.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Boxing champion Floyd Mayweather to fight in Bangkok despite $19.5 million bankruptcy claim",
+              "url": "https://www.billionaires.africa/2026/12/21/boxing-champion-floyd-mayweather-to-fight-in-bangkok-despite-19-5-million-bankruptcy-claim/",
+              "source": "Billionaires.Africa"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
