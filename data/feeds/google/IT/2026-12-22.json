@@ -477,6 +477,247 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T17:07:43.175Z",
+      "items": [
+        {
+          "title": "meteorologia",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-22T16:50:00.000Z",
+          "news": [
+            {
+              "title": "Temporal pode atingir São Carlos nesta terça; calor extremo facilita formação",
+              "url": "https://saocarlosemrede.com.br/temporal-calor-sao-carlos-previsao/",
+              "source": "São Carlos em Rede"
+            },
+            {
+              "title": "Netto Donato vistoria e determina limpeza no Córrego Gregório",
+              "url": "https://www.radiosanca.com.br/sao-carlos/outras-noticias/netto-donato-vistoria-e-determina-limpeza-no-corrego-gregorio",
+              "source": "Radio Sanca Web TV"
+            },
+            {
+              "title": "Previsão do tempo em São Carlos hoje: veja como fica o clima nesta terça-feira",
+              "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-sao-carlos-hoje-veja-como-fica-o-clima-nesta-terca-feira,2e8a0f0e250e3e62e4b0033a3c21408d34f7ix0x.html",
+              "source": "Terra"
+            }
+          ],
+          "image": "https://saocarlosemrede.com.br/wp-content/uploads/2026/12/temporal-sao-carlos.jpg",
+          "imageSource": "São Carlos em Rede"
+        },
+        {
+          "title": "strada",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T16:50:00.000Z",
+          "news": [
+            {
+              "title": "Incidente fra due auto sulla statale 280 a Marcellinara, disagi alla viabilità",
+              "url": "https://www.lametino.it/cronaca/incidente-fra-due-auto-sulla-statale-280-a-marcellinara-disagi-alla-viabilita.html",
+              "source": "il Lametino.it"
+            },
+            {
+              "title": "Catanzaro, serie di incidenti sulla statale 280 tra Germaneto e Lido: sette auto coinvolte, disagi alla circolazione · LaC News24",
+              "url": "https://www.lacnews24.it/cronaca/catanzaro-serie-di-incidenti-sulla-statale-280-tra-germaneto-e-lido-sette-auto-coinvolte-disagi-alla-circolazione-yoykswxh",
+              "source": "LaC News24"
+            },
+            {
+              "title": "Scontro sulla statale 280 a Marcellinara: un ferito e disagi verso Catanzaro",
+              "url": "https://cn24tv.it/news/scontro-sulla-statale-280-a-marcellinara-un-ferito-e-disagi-verso-catanzaro/",
+              "source": "CN24TV"
+            }
+          ],
+          "image": "https://www.lametino.it/images/anas-a3_6a7dd_201a9_ac45d_18ad7_c7bcd_4c6eb08a7de7d8b1.jpg",
+          "imageSource": "il Lametino.it"
+        },
+        {
+          "title": "le normand",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-22T16:50:00.000Z",
+          "news": [
+            {
+              "title": "Robin Le Normand, il «tapado» dell'Atletico nel mirino dell'Inter",
+              "url": "https://www.tufutbolero.com/it/notizie/robin-le-normand-il-tapado-dell-atletico-nel-mirino-dell-5cc694",
+              "source": "Tu Futbolero"
+            },
+            {
+              "title": "Mercato, ecco il nome nuovo! Marca: \"Inter su Le Normand: e se fa offerta convincente a gennaio...\"",
+              "url": "https://www.fcinter1908.it/calciomercato/mercato-inter/mercato-nome-nuovo-marca-inter-normand/",
+              "source": "FC Inter 1908"
+            },
+            {
+              "title": "Dalla Spagna - l'Inter mette nel mirino Le Normand per la difesa",
+              "url": "https://www.fcinternews.it/focus/spagna-inter-mette-mirino-normand-difesa-1026130",
+              "source": "FC Inter News"
+            }
+          ],
+          "image": "https://www.tufutbolero.com/cabeceras/v4/robin-le-normand-el-tapado-del-atletico-que-mira-el-inter-5cc694/it.jpg",
+          "imageSource": "Tu Futbolero"
+        },
+        {
+          "title": "giuseppe bergomi",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T16:50:00.000Z",
+          "news": [
+            {
+              "title": "Beppe Bergomi, fedele all’auto come all’Inter: 240.000 km con la stessa compagna",
+              "url": "https://www.virgilio.it/motori/curiosita/auto-giuseppe-bergomi-bmw-x6/361280/",
+              "source": "Virgilio"
+            },
+            {
+              "title": "C’era una volta il numero 2. Buon compleanno allo Zio Beppe Bergomi!",
+              "url": "https://www.barzacom.it/news/276513066502/cera-una-volta-il-numero-2-buon-compleanno-allo-zio-beppe-bergomi",
+              "source": "Barzacom"
+            },
+            {
+              "title": "Beppe - I Baffi",
+              "url": "https://onefootball.com/it/notizie/beppe-i-baffi-44006470",
+              "source": "OneFootball"
+            }
+          ]
+        },
+        {
+          "title": "amministratore",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T16:20:00.000Z",
+          "news": [
+            {
+              "title": "L'assemblea non può mantenere in carica l'amministratore respingendone le dimissioni",
+              "url": "https://www.condominioweb.com/assemblea-non-mantenere-carica-amministratore-respingendone-dimissioni.26052",
+              "source": "Condominio web"
+            },
+            {
+              "title": "La targa dell’amministratore condominiale: un obbligo giuridico tra trasparenza, sicurezza e limiti normativi",
+              "url": "https://www.quotidianodelcondominio.it/attualita/la-targa-dellamministratore-condominiale-un-obbligo-giuridico-tra-trasparenza-sicurezza-e-limiti-normativi/",
+              "source": "Quotidiano del Condominio"
+            },
+            {
+              "title": "Dubbi sui tempi di efficacia della revoca dell’amministratore nella crisi d’impresa",
+              "url": "https://www.eutekne.info/Sezioni/Art_1135469_dubbi_sui_tempi_di_efficacia_della_revoca_dell_amministratore.aspx",
+              "source": "Eutekne.info"
+            }
+          ]
+        },
+        {
+          "title": "pagamento adi dicembre 2026",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T16:20:00.000Z",
+          "news": [
+            {
+              "title": "Quando arriva l'Assegno di Inclusione a dicembre 2026, il calendario Inps dei pagamenti e i requisiti per ottenerlo",
+              "url": "https://www.fanpage.it/economia/quando-arriva-lassegno-di-inclusione-a-dicembre-2026-il-calendario-inps-dei-pagamenti-e-i-requisiti-per-ottenerlo/",
+              "source": "Fanpage"
+            },
+            {
+              "title": "Assegno di inclusione dicembre 2026: ricarica anticipata al 23 dicembre, chi la riceve",
+              "url": "https://www.lapiazzaweb.it/news/ultime-notizie/859944/assegno-di-inclusione-dicembre-2026-ricarica-anticipata-al-23-dicembre-chi-la-riceve.html",
+              "source": "La Piazza Web"
+            },
+            {
+              "title": "Assegno unico dicembre, oggi i pagamenti in anticipo: a chi spetta e quando arrivano gli aumenti",
+              "url": "https://www.ilmessaggero.it/economia/schede/assegno_unico_dicembre_pagamenti_oggi_anticipo_a_chi_quando_arrivano_aumenti-aumenti_nuove_soglie_isee-3-9954722.html",
+              "source": "Il Messaggero"
+            }
+          ]
+        },
+        {
+          "title": "maradona",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T16:00:00.000Z",
+          "news": [
+            {
+              "title": "Fallo por la muerte de Diego Maradona, EN VIVO: condenan a los seis acusados con duras penas a Luque, Cosachov y Forlini",
+              "url": "https://www.clarin.com/policiales/juicio-muerte-diego-maradona-vivo-sentencia-veredicto-acusados_0_vTK2Yw6hCh.html",
+              "source": "Clarin.com"
+            },
+            {
+              "title": "La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona",
+              "url": "https://www.lanacion.com.ar/seguridad/la-justicia-condeno-al-neurocirujano-leopoldo-luque-por-la-muerte-de-diego-maradona-nid22122026/",
+              "source": "La Nación"
+            },
+            {
+              "title": "Ya salieron las sentencias del juicio: a Diego Maradona lo dejaron morir...",
+              "url": "https://www.ole.com.ar/informacion-general/juicio-muerte-diego-maradona-vivo-lectura-fallo-veredicto-acusados-luque-cosachov-forlini-penas_0_Yr5Xk2jbQt.html",
+              "source": "Olé"
+            }
+          ]
+        },
+        {
+          "title": "corpo nazionale dei vigili del fuoco",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T16:00:00.000Z",
+          "news": [
+            {
+              "title": "Vigili del fuoco, Porrovecchio è il nuovo direttore: «Grande emozione e senso di responsabilità»",
+              "url": "https://www.padovaoggi.it/attualita/padova-porrovecchio-comandante-vigili-fuoco-21-dicembre-2026.html",
+              "source": "PadovaOggi"
+            },
+            {
+              "title": "PADOVA | ENRICO PORROVECCHIO E’ IL NUOVO COMANDANTE INTERREGIONALE DEI VIGILI DEL FUOCO | 21/12/2026",
+              "url": "https://antennatre.medianordest.it/196776/padova-enrico-porrovecchio-e-il-nuovo-comandante-interregionale-dei-vigili-del-fuoco-21-12-2026/",
+              "source": "ANTENNA TRE"
+            },
+            {
+              "title": "Enrico Porrovecchio è il nuovo direttore interregionale per Veneto e Trentino-Alto Adige",
+              "url": "https://www.lapiazzaweb.it/news/attualita/860228/enrico-porrovecchio-e-il-nuovo-direttore-interregionale-per-veneto-e-trentino-alto-adige.html",
+              "source": "La Piazza Web"
+            }
+          ]
+        },
+        {
+          "title": "tutto per la mia famiglia",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T16:00:00.000Z",
+          "news": [
+            {
+              "title": "Tutto per la mia famiglia: Episodio 130 Video",
+              "url": "https://mediasetinfinity.mediaset.it/video/tuttoperlamiafamiglia2/episodio-130_F313587401013004",
+              "source": "Mediaset Infinity"
+            },
+            {
+              "title": "Tutto per la mia famiglia, come finisce la seconda stagione",
+              "url": "https://mediasetinfinity.mediaset.it/news/mediasetinfinity/tuttoperlamiafamiglia/tutto-per-la-mia-famiglia-come-finisce-seconda-stagione_SE000000002688_t4bTIZmOfTeALPcHA9zgwGJ",
+              "source": "Mediaset Infinity"
+            },
+            {
+              "title": "Tutto per la mia famiglia, le anticipazioni dal 21 al 26 dicembre",
+              "url": "https://www.gazzetta.it/spettacolo-tv-gossip/storie/21-12-2026/tutto-per-la-mia-famiglia-le-anticipazioni-dal-21-al-26-dicembre/la-settimana.shtml",
+              "source": "La Gazzetta dello Sport"
+            }
+          ]
+        },
+        {
+          "title": "motociclismo",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T15:50:00.000Z",
+          "news": [
+            {
+              "title": "Motocross nella Legge di Bilancio: 6 milioni di euro per sicurezza e ammodernamento delle piste",
+              "url": "https://www.moto.it/motocross/motocross-nella-legge-di-bilancio-6-milioni-di-euro-per-sicurezza-e-ammodernamento-delle-piste.html",
+              "source": "Moto.it"
+            },
+            {
+              "title": "I cani «congedati» delle forze armate potranno continuare a vivere con gli agenti: il sì nella manovra di bilancio",
+              "url": "https://www.corriere.it/animali/cani/26_dicembre_20/i-cani-congedati-delle-forze-armate-potranno-continuare-a-vivere-con-gli-agenti-il-si-nella-manovra-di-bilancio-ff66167e-1724-45dd-893f-31ff51abaxlk.shtml",
+              "source": "Corriere della Sera"
+            },
+            {
+              "title": "Legge di Bilancio. 6 milioni di euro nel 2027 per la messa in sicurezza degli impianti di Motocross",
+              "url": "https://www.federmoto.it/legge-di-bilancio-6-milioni-di-euro-nel-2027-per-la-messa-in-sicurezza-degli-impianti-di-motocross/",
+              "source": "Federmoto"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
