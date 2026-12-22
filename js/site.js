@@ -14,6 +14,8 @@
   const platforms = ['Google Search','YouTube','X / Twitter','Facebook'];
   const categories = ['All sections','News','Sports','Music','Movies','Technology'];
 
+  const ITEMS_PER_PAGE = 12;
+
   const pageParams = new URLSearchParams(location.search);
   const initialCountry = location.pathname.endsWith('/rwanda.html')
     ? 'RW'
@@ -48,6 +50,12 @@
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
   }[c]));
+
+  const byId = id => document.getElementById(id);
+  const setText = (id, text) => {
+    const el = byId(id);
+    if (el) el.textContent = text;
+  };
 
   const select = (id, options, selected) => `
     <label class="sr-only" for="${id}">${id.replaceAll('-', ' ')}</label>
@@ -204,10 +212,10 @@
         <div class="more-feed-head">
           <div>
             <span class="eyebrow">THE LIVE STREAM</span>
-            <h2>More from <span id="stream-country">United States</span></h2>
-            <p id="stream-description">Magazine-style stories · search and browse ten items at a time.</p>
+            <h2 id="stream-heading">More from <span id="stream-country">United States</span></h2>
+            <p id="stream-description">Magazine-style stories · search and browse twelve items at a time.</p>
           </div>
-          <span class="feed-live-mark"><i class="live-dot"></i> PAGED FEED · 10 ITEMS</span>
+          <span class="feed-live-mark"><i class="live-dot"></i> PAGED FEED · 12 ITEMS</span>
         </div>
 
         <div id="feed-stream" class="feed-stream"></div>
@@ -235,10 +243,10 @@
     `https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg`;
 
   /* ------------------------------------------------------------------
-     Image resolution
+     Image resolution (Wikipedia fallback + low-res guard)
      ------------------------------------------------------------------ */
   const BLANK_IMG = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221%22 height=%221%22/%3E';
-  const IMAGE_CACHE_KEY = 'ws-wiki-images-v2';
+  const IMAGE_CACHE_KEY = 'ws-wiki-images-v3';
   const imageMem = new Map();
   const imageMisses = new Map();
   let storedImages = {};
@@ -264,6 +272,13 @@
     const s = String(text || '');
     for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 360;
     return h;
+  }
+
+  function isProbablyLowRes(url) {
+    if (!url) return true;
+    if (/gstatic|googleusercontent|encrypted-tbn/i.test(url)) return true;
+    if (/[?&](?:w|width)=(\d{2,3})(?:&|$)/i.test(url)) return true;
+    return false;
   }
 
   function wikiQueryFromTitle(title) {
@@ -292,7 +307,7 @@
     }
 
     const query = wikiQueryFromTitle(title) || title;
-    const endpoint = `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=640&pilicense=any`;
+    const endpoint = `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(query)}&gsrlimit=1&prop=pageimages&piprop=thumbnail&pithumbsize=800&pilicense=any`;
 
     try {
       const response = await fetch(endpoint);
@@ -330,6 +345,7 @@
       if (url) {
         if (el.tagName === 'IMG') {
           el.src = url;
+          el.closest('.card-media')?.classList.remove('is-fallback');
         } else {
           el.style.backgroundImage = `url("${url}")`;
           el.classList.add('has-photo');
@@ -389,7 +405,7 @@
     searchQuery = String(value || '').trim();
     feedPage = 0;
 
-    const clear = document.getElementById('search-clear');
+    const clear = byId('search-clear');
     if (clear) clear.hidden = !searchQuery;
 
     renderCompact(visibleFeed());
@@ -467,7 +483,7 @@
      ------------------------------------------------------------------ */
   async function loadFeaturedVideo(version) {
     const path = countryFeed()?.youtubePath;
-    const hero = document.getElementById('lead-video');
+    const hero = byId('lead-video');
     const lead = document.querySelector('.lead');
     if (!hero || !lead) return;
 
@@ -510,7 +526,8 @@
      Compact list (right side)
      ------------------------------------------------------------------ */
   function renderCompact(items) {
-    const list = document.getElementById('trend-list');
+    const list = byId('trend-list');
+    if (!list) return;
 
     list.innerHTML = items.slice(0, 5).map((item, index) => {
       const secondary = item.kind === 'video'
@@ -544,7 +561,7 @@
                    <img loading="lazy" src="${esc(item.thumbnail || youtubeThumbnail(item.id))}"
                         data-video-thumb="${esc(item.id)}" data-quality="0" alt="">
                  </a>`;
-      } else if (item.image) {
+      } else if (item.image && !isProbablyLowRes(item.image)) {
         photo = `<a class="trend-photo-link" href="${esc(destination)}" target="_blank" rel="noreferrer"
                     aria-label="Related article for ${esc(item.title)}">
                    <img loading="lazy" src="${esc(item.image)}" data-trend-image alt="">
@@ -620,7 +637,7 @@
         </button>
       `;
     } else {
-      const known = item.image || '';
+      const known = item.image && !isProbablyLowRes(item.image) ? item.image : '';
       const inner = known
         ? `<img loading="lazy" src="${esc(known)}" data-media-img alt="">`
         : `<img data-wiki="${esc(item.title)}"
@@ -691,10 +708,10 @@
   }
 
   /* ------------------------------------------------------------------
-     Pagination
+     Pagination — 12 items per page
      ------------------------------------------------------------------ */
   function updateResultCount() {
-    const result = document.getElementById('result-count');
+    const result = byId('result-count');
     if (!result) return;
 
     const visible = visibleFeed();
@@ -714,28 +731,34 @@
 
   function updatePagination() {
     const visible = visibleFeed();
-    const total = Math.ceil(visible.length / 10);
-    const pageEl = document.getElementById('feed-page');
+    const total = Math.ceil(visible.length / ITEMS_PER_PAGE);
+    const pageEl = byId('feed-page');
 
-    if (!visible.length) {
-      pageEl.textContent = searchQuery ? 'No matching items' : 'No items loaded';
-    } else {
-      pageEl.textContent = `Page ${feedPage + 1} of ${total} · ${visible.length} item${visible.length === 1 ? '' : 's'}`;
+    if (pageEl) {
+      if (!visible.length) {
+        pageEl.textContent = searchQuery ? 'No matching items' : 'No items loaded';
+      } else {
+        pageEl.textContent = `Page ${feedPage + 1} of ${total} · ${visible.length} item${visible.length === 1 ? '' : 's'}`;
+      }
     }
 
-    document.getElementById('feed-prev').disabled = feedPage <= 0;
+    const prevBtn = byId('feed-prev');
+    if (prevBtn) prevBtn.disabled = feedPage <= 0;
 
     const canLoadOlder = state.platform === 'Google Search' && googleDayIndex < googleDays.length - 1;
-    document.getElementById('feed-next').disabled = feedPage + 1 >= total && !canLoadOlder;
+    const nextBtn = byId('feed-next');
+    if (nextBtn) nextBtn.disabled = feedPage + 1 >= total && !canLoadOlder;
 
     updateResultCount();
   }
 
   function renderFeedPage() {
-    const stream = document.getElementById('feed-stream');
+    const stream = byId('feed-stream');
+    if (!stream) return;
+
     const visible = visibleFeed();
-    const start = feedPage * 10;
-    const pageItems = visible.slice(start, start + 10);
+    const start = feedPage * ITEMS_PER_PAGE;
+    const pageItems = visible.slice(start, start + ITEMS_PER_PAGE);
 
     stream.innerHTML = pageItems.length
       ? pageItems.map((item, index) => cardMarkup(item, start + index)).join('')
@@ -751,7 +774,7 @@
   async function goNextPage() {
     const version = selectionVersion;
     let visible = visibleFeed();
-    const nextStart = (feedPage + 1) * 10;
+    const nextStart = (feedPage + 1) * ITEMS_PER_PAGE;
 
     if (nextStart >= visible.length &&
         state.platform === 'Google Search' &&
@@ -769,7 +792,8 @@
             break;
           }
         } catch (error) {
-          document.getElementById('feed-page').textContent = `Could not load another page: ${error.message}`;
+          const pageEl = byId('feed-page');
+          if (pageEl) pageEl.textContent = `Could not load another page: ${error.message}`;
           return;
         }
       }
@@ -806,8 +830,10 @@
     googleDays = countryFeed()?.googleDays || [];
     lastUpdate = '';
 
-    document.getElementById('feed-stream').innerHTML = '';
-    document.getElementById('feed-page').textContent = 'Fetching current source data…';
+    const feedStream = byId('feed-stream');
+    if (feedStream) feedStream.innerHTML = '';
+
+    setText('feed-page', 'Fetching current source data…');
     renderCompact([]);
 
     const feed = countryFeed();
@@ -824,32 +850,50 @@
           capturedAt: notes.capturedAt
         })));
 
-        document.getElementById('rwanda-scraps').hidden = false;
-        document.querySelector('#rwanda-scraps .eyebrow').textContent = 'GOOGLE TRENDS · RWANDA';
-        document.querySelector('#rwanda-scraps .scraps-head h2').textContent = 'Top and rising searches';
-        document.querySelector('#rwanda-scraps .manual-stamp').textContent = notes.timeframe.toUpperCase();
-        document.querySelector('#rwanda-scraps .scraps-head p').textContent =
-          `${notes.editorialNote} · captured ${new Date(notes.capturedAt).toLocaleString()}`;
+        const scraps = byId('rwanda-scraps');
+        if (scraps) scraps.hidden = false;
 
-        document.getElementById('rwanda-notes').innerHTML = (notes.editorNotes || []).map(item => `
-          <article class="scrap">
-            <span>EDITOR’S READ · ${esc(item.category)}</span>
-            <h3>${esc(item.title)}</h3>
-            <p>${esc(item.body)}</p>
-          </article>
-        `).join('');
+        const scrapsEyebrow = document.querySelector('#rwanda-scraps .eyebrow');
+        if (scrapsEyebrow) scrapsEyebrow.textContent = 'GOOGLE TRENDS · RWANDA';
+
+        const scrapsTitle = document.querySelector('#rwanda-scraps .scraps-head h2');
+        if (scrapsTitle) scrapsTitle.textContent = 'Top and rising searches';
+
+        const stamp = document.querySelector('#rwanda-scraps .manual-stamp');
+        if (stamp) stamp.textContent = (notes.timeframe || '').toUpperCase();
+
+        const scrapsDesc = document.querySelector('#rwanda-scraps .scraps-head p');
+        if (scrapsDesc) {
+          scrapsDesc.textContent =
+            `${notes.editorialNote || ''} · captured ${new Date(notes.capturedAt).toLocaleString()}`;
+        }
+
+        const notesEl = byId('rwanda-notes');
+        if (notesEl) {
+          notesEl.innerHTML = (notes.editorNotes || []).map(item => `
+            <article class="scrap">
+              <span>EDITOR’S READ · ${esc(item.category)}</span>
+              <h3>${esc(item.title)}</h3>
+              <p>${esc(item.body)}</p>
+            </article>
+          `).join('');
+        }
       } else if (state.platform === 'Google Search') {
-        document.getElementById('rwanda-scraps').hidden = true;
+        const scraps = byId('rwanda-scraps');
+        if (scraps) scraps.hidden = true;
         if (!googleDays.length) throw new Error(feed?.googleError || 'No Google Trends history has been published yet.');
         feedQueue = await fetchGoogleDay(googleDays[0], version);
       } else if (state.platform === 'YouTube') {
-        document.getElementById('rwanda-scraps').hidden = true;
+        const scraps = byId('rwanda-scraps');
+        if (scraps) scraps.hidden = true;
         feedQueue = await fetchYouTubeFeed(version);
       } else if (state.platform === 'X / Twitter') {
-        document.getElementById('rwanda-scraps').hidden = true;
+        const scraps = byId('rwanda-scraps');
+        if (scraps) scraps.hidden = true;
         feedQueue = await fetchXFeed(version);
       } else {
-        document.getElementById('rwanda-scraps').hidden = state.country !== 'RW';
+        const scraps = byId('rwanda-scraps');
+        if (scraps) scraps.hidden = state.country !== 'RW';
         throw new Error(`${state.platform} does not have an approved data feed connected.`);
       }
 
@@ -870,25 +914,34 @@
     } catch (error) {
       if (version !== selectionVersion) return;
 
-      document.getElementById('trend-list').innerHTML = `
-        <div class="source-empty">
-          <strong>${esc(state.platform)} data unavailable.</strong>
-          <p>${esc(error.message)}</p>
-          <a href="${platformUrl(state.platform)}" target="_blank" rel="noreferrer">Open source ↗</a>
-        </div>
-      `;
+      const trendList = byId('trend-list');
+      if (trendList) {
+        trendList.innerHTML = `
+          <div class="source-empty">
+            <strong>${esc(state.platform)} data unavailable.</strong>
+            <p>${esc(error.message)}</p>
+            <a href="${platformUrl(state.platform)}" target="_blank" rel="noreferrer">Open source ↗</a>
+          </div>
+        `;
+      }
 
-      document.getElementById('feed-stream').innerHTML = `
-        <div class="magazine-empty">
-          <strong>${esc(state.platform)} data unavailable</strong>
-          <p>${esc(error.message)}</p>
-        </div>
-      `;
+      const feedStreamEl = byId('feed-stream');
+      if (feedStreamEl) {
+        feedStreamEl.innerHTML = `
+          <div class="magazine-empty">
+            <strong>${esc(state.platform)} data unavailable</strong>
+            <p>${esc(error.message)}</p>
+          </div>
+        `;
+      }
 
-      document.getElementById('result-count').textContent = 'No sample content displayed';
-      document.getElementById('feed-page').textContent = 'Source connection needed.';
-      document.getElementById('feed-prev').disabled = true;
-      document.getElementById('feed-next').disabled = true;
+      setText('result-count', 'No sample content displayed');
+      setText('feed-page', 'Source connection needed.');
+
+      const prev = byId('feed-prev');
+      const next = byId('feed-next');
+      if (prev) prev.disabled = true;
+      if (next) next.disabled = true;
     }
   }
 
@@ -898,104 +951,121 @@
   function render() {
     const name = countryName(state.country);
 
-    document.getElementById('country-heading').textContent = name;
-    document.getElementById('panel-kind').textContent =
+    setText('country-heading', name);
+    setText('panel-kind',
       state.platform === 'YouTube' ? 'videos' :
-      state.platform === 'X / Twitter' ? 'topics' : 'searches';
+      state.platform === 'X / Twitter' ? 'topics' : 'searches');
 
-    document.getElementById('volume-label').textContent =
+    setText('volume-label',
       state.country === 'RW' && state.platform === 'Google Search' ? 'INDEX' :
       state.platform === 'YouTube' ? 'VIEWS' :
-      state.platform === 'X / Twitter' ? 'POSTS' : 'SEARCHES';
+      state.platform === 'X / Twitter' ? 'POSTS' : 'SEARCHES');
 
-    document.getElementById('table-label').textContent =
+    setText('table-label',
       state.country === 'RW' && state.platform === 'Google Search' ? 'GOOGLE QUERY' :
       state.platform === 'YouTube' ? 'POPULAR VIDEO' :
-      state.platform === 'X / Twitter' ? 'X TREND' : 'TRENDING QUERY';
+      state.platform === 'X / Twitter' ? 'X TREND' : 'TRENDING QUERY');
 
-    document.getElementById('edition-name').textContent = name;
-    document.getElementById('stream-country').textContent = name;
-    document.getElementById('region-label').textContent = name;
-    document.getElementById('country-source-link').href = platformUrl(state.platform);
+    setText('edition-name', name);
+    setText('region-label', name);
+
+    const countrySource = byId('country-source-link');
+    if (countrySource) countrySource.href = platformUrl(state.platform);
 
     document.querySelectorAll('.platform').forEach(button => {
       button.classList.toggle('active', button.dataset.platform === state.platform);
     });
 
     const feed = countryFeed();
-    document.getElementById('source-link').href = platformUrl(state.platform);
+    const sourceLink = byId('source-link');
+    if (sourceLink) sourceLink.href = platformUrl(state.platform);
 
-    document.getElementById('rwanda-scraps').hidden =
-      state.country !== 'RW' || state.platform !== 'Google Search';
+    const scraps = byId('rwanda-scraps');
+    if (scraps) {
+      scraps.hidden = state.country !== 'RW' || state.platform !== 'Google Search';
+    }
 
-    document.getElementById('panel-desc').textContent =
+    setText('panel-desc',
       state.country === 'RW' && state.platform === 'Google Search'
         ? 'Google Trends Explore · Past year · manually captured snapshot'
         : state.platform === 'YouTube'
           ? 'YouTube · Most popular chart by country'
           : state.platform === 'X / Twitter'
             ? 'X API · country trends · updated on manual refresh'
-            : 'Google Trends · Explore and Trending Now';
+            : 'Google Trends · Explore and Trending Now');
 
-    document.querySelector('.section-kicker .eyebrow').textContent =
-      state.country === 'RW' ? 'THE RWANDA EDITION' : 'THE GLOBAL BRIEFING';
+    const kickerEyebrow = document.querySelector('.section-kicker .eyebrow');
+    if (kickerEyebrow) {
+      kickerEyebrow.textContent =
+        state.country === 'RW' ? 'THE RWANDA EDITION' : 'THE GLOBAL BRIEFING';
+    }
 
-    document.getElementById('stream-description').textContent =
+    setText('stream-description',
       state.platform === 'X / Twitter'
         ? `X trend topics for ${name} · select a topic to view it on X.`
         : state.category === 'Technology'
           ? 'Live technology stories and videos, filtered from connected country feeds.'
           : state.country === 'RW' && state.platform === 'Google Search'
-            ? 'Google Trends Explore past-year snapshot · top and rising searches, ten entries per page.'
+            ? 'Google Trends Explore past-year snapshot · top and rising searches, twelve entries per page.'
             : state.platform === 'YouTube'
               ? 'YouTube country chart · select a video to play it here.'
-              : 'Latest Google Trends snapshot · magazine cards, ten stories at a time.';
+              : 'Latest Google Trends snapshot · magazine cards, twelve stories at a time.');
 
-    document.querySelector('.more-feed-head h2').innerHTML =
-      state.platform === 'X / Twitter'
-        ? `X trends · ${esc(name)}`
-        : state.category === 'Technology'
-          ? 'The Technology Desk'
-          : state.country === 'RW' && state.platform === 'Google Search'
-            ? 'Rwanda · Google Trends signals'
-            : `More from <span id="stream-country">${esc(name)}</span>`;
+    // Keep heading structure stable: never remove #stream-heading / #stream-country from the DOM permanently.
+    const streamHeading = byId('stream-heading');
+    if (streamHeading) {
+      if (state.platform === 'X / Twitter') {
+        streamHeading.textContent = `X trends · ${name}`;
+      } else if (state.category === 'Technology') {
+        streamHeading.textContent = 'The Technology Desk';
+      } else if (state.country === 'RW' && state.platform === 'Google Search') {
+        streamHeading.textContent = 'Rwanda · Google Trends signals';
+      } else {
+        streamHeading.innerHTML = `More from <span id="stream-country">${esc(name)}</span>`;
+      }
+    }
 
-    document.getElementById('source-note').textContent =
+    setText('stream-country', name);
+
+    setText('source-note',
       state.country === 'RW' && state.platform === 'Google Search'
         ? 'Source: Google Trends Explore · Rwanda · Past year. Search-interest indices are relative to the selected timeframe and are not search counts.'
         : state.platform === 'YouTube'
           ? 'Source: YouTube Data API · country-specific mostPopular chart. Video details are returned by YouTube.'
           : state.platform === 'X / Twitter'
             ? 'Source: X Trends API · country-level trending topics, refreshed manually.'
-            : 'Source: Google Trends RSS. Each query opens its Google Explore country view; traffic is approximate.';
+            : 'Source: Google Trends RSS. Each query opens its Google Explore country view; traffic is approximate.');
 
-    document.getElementById('feed-state').textContent =
+    setText('feed-state',
       state.platform === 'X / Twitter'
         ? (feed?.xUpdatedAt ? 'LIVE' : 'WAIT')
-        : (feed ? 'LIVE' : 'WAIT');
+        : (feed ? 'LIVE' : 'WAIT'));
 
     loadSelected();
   }
 
   async function loadTrends() {
-    const button = document.getElementById('refresh-trends');
-    button.disabled = true;
-    button.textContent = 'FETCHING…';
-    document.getElementById('feed-state').textContent = '…';
+    const button = byId('refresh-trends');
+    if (button) {
+      button.disabled = true;
+      button.textContent = 'FETCHING…';
+    }
+    setText('feed-state', '…');
 
     try {
       const response = await fetch(`data/trends.json?t=${Date.now()}`, { cache: 'no-store' });
       if (!response.ok) throw new Error(`Feed index returned ${response.status}`);
 
       trendData = await response.json();
-      document.getElementById('region-detail').textContent =
-        `Index updated ${new Date(trendData.generatedAt).toLocaleString()}`;
+      setText('region-detail', `Index updated ${new Date(trendData.generatedAt).toLocaleString()}`);
     } catch (error) {
-      document.getElementById('region-detail').textContent = 'Feed refresh pending on GitHub Pages';
+      setText('region-detail', 'Feed refresh pending on GitHub Pages');
       console.warn('Could not load live trend index:', error);
     } finally {
-      button.disabled = false;
-      button.textContent = 'FETCH LATEST ↻';
+      if (button) {
+        button.disabled = false;
+        button.textContent = 'FETCH LATEST ↻';
+      }
       render();
     }
   }
@@ -1003,52 +1073,65 @@
   /* ------------------------------------------------------------------
      Events
      ------------------------------------------------------------------ */
-  document.getElementById('today').textContent =
+  setText('today',
     new Intl.DateTimeFormat('en', { weekday: 'long', month: 'long', day: 'numeric' })
       .format(new Date())
-      .toUpperCase();
+      .toUpperCase());
 
-  document.getElementById('country-filter').addEventListener('change', event => {
-    state.country = event.target.value;
-    const url = new URL(location.href);
-    url.searchParams.set('edition', state.country);
-    history.replaceState(null, '', url);
-    render();
-  });
+  const countryFilter = byId('country-filter');
+  if (countryFilter) {
+    countryFilter.addEventListener('change', event => {
+      state.country = event.target.value;
+      const url = new URL(location.href);
+      url.searchParams.set('edition', state.country);
+      history.replaceState(null, '', url);
+      render();
+    });
+  }
 
-  document.getElementById('category-filter').addEventListener('change', event => {
-    state.category = event.target.value;
-    render();
-  });
+  const categoryFilter = byId('category-filter');
+  if (categoryFilter) {
+    categoryFilter.addEventListener('change', event => {
+      state.category = event.target.value;
+      render();
+    });
+  }
 
-  document.querySelector('.platforms').addEventListener('click', event => {
-    const button = event.target.closest('[data-platform]');
-    if (!button) return;
-    state.platform = button.dataset.platform;
-    render();
-  });
+  const platformsEl = document.querySelector('.platforms');
+  if (platformsEl) {
+    platformsEl.addEventListener('click', event => {
+      const button = event.target.closest('[data-platform]');
+      if (!button) return;
+      state.platform = button.dataset.platform;
+      render();
+    });
+  }
 
-  const searchForm = document.getElementById('search-form');
-  const searchInput = document.getElementById('search-input');
-  const searchClear = document.getElementById('search-clear');
+  const searchForm = byId('search-form');
+  const searchInput = byId('search-input');
+  const searchClear = byId('search-clear');
   let searchTimer;
 
-  searchForm.addEventListener('submit', event => {
-    event.preventDefault();
-    clearTimeout(searchTimer);
-    applySearch(searchInput.value);
-  });
+  if (searchForm && searchInput) {
+    searchForm.addEventListener('submit', event => {
+      event.preventDefault();
+      clearTimeout(searchTimer);
+      applySearch(searchInput.value);
+    });
 
-  searchInput.addEventListener('input', () => {
-    clearTimeout(searchTimer);
-    searchTimer = setTimeout(() => applySearch(searchInput.value), 160);
-  });
+    searchInput.addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => applySearch(searchInput.value), 160);
+    });
+  }
 
-  searchClear.addEventListener('click', () => {
-    searchInput.value = '';
-    applySearch('');
-    searchInput.focus();
-  });
+  if (searchClear && searchInput) {
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      applySearch('');
+      searchInput.focus();
+    });
+  }
 
   document.querySelectorAll('[data-category]').forEach(link => {
     link.addEventListener('click', event => {
@@ -1075,44 +1158,54 @@
 
         if (category === 'Technology') state.platform = 'YouTube';
 
-        document.getElementById('category-filter').value = category;
+        const catFilter = byId('category-filter');
+        if (catFilter) catFilter.value = category;
+
         document.querySelectorAll('.nav a').forEach(item => {
           item.classList.toggle('active', item === link);
         });
 
         render();
 
-        document.getElementById(category === 'All sections' ? 'top' : 'live-stream')
-          .scrollIntoView({ behavior: 'smooth', block: 'start' });
+        const target = byId(category === 'All sections' ? 'top' : 'live-stream');
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         return;
       }
 
       state.category = link.dataset.category;
-      document.getElementById('category-filter').value = state.category;
+      const catFilter = byId('category-filter');
+      if (catFilter) catFilter.value = state.category;
       render();
     });
   });
 
-  document.getElementById('refresh-trends').addEventListener('click', loadTrends);
+  const refreshBtn = byId('refresh-trends');
+  if (refreshBtn) refreshBtn.addEventListener('click', loadTrends);
 
-  document.querySelector('.lead').addEventListener('click', event => {
-    const button = event.target.closest('[data-feature-video]');
-    if (!button) return;
+  const leadEl = document.querySelector('.lead');
+  if (leadEl) {
+    leadEl.addEventListener('click', event => {
+      const button = event.target.closest('[data-feature-video]');
+      if (!button) return;
 
-    const id = button.dataset.featureVideo;
-    if (!/^[\w-]{11}$/.test(id)) return;
+      const id = button.dataset.featureVideo;
+      if (!/^[\w-]{11}$/.test(id)) return;
 
-    document.getElementById('lead-video').innerHTML = `
-      <div class="featured-player">
-        <iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1"
-                title="Top trending YouTube video"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen></iframe>
-      </div>
-    `;
-    document.querySelector('.lead').classList.add('is-playing');
-  });
+      const hero = byId('lead-video');
+      if (hero) {
+        hero.innerHTML = `
+          <div class="featured-player">
+            <iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1"
+                    title="Top trending YouTube video"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+          </div>
+        `;
+      }
+      leadEl.classList.add('is-playing');
+    });
+  }
 
   document.addEventListener('error', event => {
     const image = event.target;
@@ -1141,38 +1234,45 @@
     image.src = `https://i.ytimg.com/vi/${image.dataset.videoThumb}/${qualities[next]}.jpg`;
   }, true);
 
-  document.getElementById('feed-stream').addEventListener('click', event => {
-    const button = event.target.closest('[data-play-video]');
-    if (!button) return;
+  const feedStreamEl = byId('feed-stream');
+  if (feedStreamEl) {
+    feedStreamEl.addEventListener('click', event => {
+      const button = event.target.closest('[data-play-video]');
+      if (!button) return;
 
-    const id = button.dataset.playVideo;
-    if (!/^[\w-]{11}$/.test(id)) return;
+      const id = button.dataset.playVideo;
+      if (!/^[\w-]{11}$/.test(id)) return;
 
-    const card = button.closest('.video-card');
-    if (!card) return;
+      const card = button.closest('.video-card');
+      if (!card) return;
 
-    const media = card.querySelector('.card-media');
-    if (!media) return;
+      const media = card.querySelector('.card-media');
+      if (!media) return;
 
-    media.outerHTML = `
-      <div class="card-media video-player">
-        <iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1"
-                title="YouTube video player"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerpolicy="strict-origin-when-cross-origin"
-                allowfullscreen></iframe>
-      </div>
-    `;
-  });
+      media.outerHTML = `
+        <div class="card-media video-player">
+          <iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1"
+                  title="YouTube video player"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen></iframe>
+        </div>
+      `;
+    });
+  }
 
-  document.getElementById('feed-prev').addEventListener('click', () => {
-    if (feedPage > 0) {
-      feedPage--;
-      renderFeedPage();
-    }
-  });
+  const prevBtn = byId('feed-prev');
+  if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+      if (feedPage > 0) {
+        feedPage--;
+        renderFeedPage();
+      }
+    });
+  }
 
-  document.getElementById('feed-next').addEventListener('click', goNextPage);
+  const nextBtn = byId('feed-next');
+  if (nextBtn) nextBtn.addEventListener('click', goNextPage);
 
   loadTrends();
 })();
