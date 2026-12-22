@@ -61,6 +61,8 @@ body{background:var(--paper);color:var(--ink)}
 .manual-stamp,.scrap>span{color:var(--red);border-color:var(--red)}
 .feed-pagination button:not(:disabled):hover{border-color:var(--red);color:var(--red)}
 .trend-term-link{color:var(--ink);text-decoration:none}.trend-term-link:hover{color:var(--red);text-decoration:underline}
+.term-copy{flex:1;min-width:0}.trend-photo-link{flex:0 0 58px;width:58px;height:42px;margin-left:5px;overflow:hidden;border-radius:2px;background:#dce6e2}.trend-photo-link img{display:block;width:100%;height:100%;object-fit:cover}
+.search-card{grid-template-columns:72px minmax(0,1fr) minmax(140px,24%);align-items:center}.search-thumb{display:block;align-self:center;color:var(--muted);font-size:9px;text-decoration:none}.search-thumb img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#e5ebe8;border-radius:2px}.search-thumb small{display:block;margin-top:5px;color:var(--muted);font-size:9px}
 .lead.has-feature-video:after{z-index:1}.lead.has-feature-video .lead-copy{z-index:2}.lead.has-feature-video .lead-art{display:none}
 .lead:after{pointer-events:none}.lead.has-feature-video .lead h1{max-width:min(700px,82%);font-size:clamp(20px,2.8vw,34px);line-height:1.14;letter-spacing:-.2px;margin:9px 0 7px}.lead.has-feature-video .lead-description{font-size:12px}
 .lead-play{display:inline-flex;align-items:center;gap:8px;margin-top:11px;padding:9px 13px;border:1px solid #ffffffb0;border-radius:3px;background:var(--red);color:#fff;font-size:10px;font-weight:800;letter-spacing:.7px}.lead-play:hover{background:#075f6a}.lead-play[hidden]{display:none}
@@ -90,5 +92,6 @@ body{background:var(--paper);color:var(--ink)}
   .video-thumb,.video-player{width:100%;aspect-ratio:16/9}
   .video-card .stream-copy h3{font-size:20px}
   .stream-card{grid-template-columns:28px minmax(0,1fr)}
+  .search-card{grid-template-columns:28px minmax(0,1fr)}.search-card .search-thumb{grid-column:2;grid-row:2;width:min(100%,360px);margin-top:10px}.trend-photo-link{flex-basis:46px;width:46px;height:34px}
   .footer{flex-wrap:wrap}
 }
