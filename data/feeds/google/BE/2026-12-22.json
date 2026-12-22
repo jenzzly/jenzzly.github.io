@@ -220,6 +220,241 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T14:25:34.230Z",
+      "items": [
+        {
+          "title": "supermarché",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Une grande enseigne de supermarché procède au rappel d’un produit phare de Noël",
+              "url": "https://www.lesoir.be/789815/article/2026-12-22/une-grande-enseigne-de-supermarche-procede-au-rappel-dun-produit-phare-de-noel",
+              "source": "Le Soir"
+            },
+            {
+              "title": "Vous avez acheté une dinde chez Intermarché ? Attention, elle doit être rapportée",
+              "url": "https://www.rtl.be/actu/conso/vous-avez-achete-une-dinde-chez-intermarche-attention-elle-doit-etre-rapportee/2026-12-22/article/810742",
+              "source": "RTL Info"
+            },
+            {
+              "title": "C’est le repas de nombreux Belges à Noël : attention si vous avez acheté ce produit chez Intermarché, il ne faut surtout pas le consommer",
+              "url": "https://www.sudinfo.be/id1244379/article/2026-12-22/cest-le-repas-de-nombreux-belges-noel-attention-si-vous-avez-achete-ce-produit",
+              "source": "Sudinfo"
+            }
+          ]
+        },
+        {
+          "title": "venezuela",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Detienen a Erika \"N\" tras su extradición a México por probable participación en feminicidio en CDMX",
+              "url": "https://es-us.noticias.yahoo.com/detienen-erika-n-extradici%C3%B3n-m%C3%A9xico-032604856.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "El final de la huida de Érika Herrera, la mujer que disparó seis veces a su nuera Carolina Flores porque “la hizo enojar”",
+              "url": "https://elpais.com/mexico/2026-12-22/el-final-de-la-huida-de-erika-herrera-la-mujer-que-disparo-seis-veces-a-su-nuera-carolina-flores-porque-la-hizo-enojar.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Portada Impresa",
+              "url": "https://cronicadexalapa.com.mx/portada-impresa-1443/",
+              "source": "Crónica de Xalapa"
+            }
+          ]
+        },
+        {
+          "title": "conférence de presse",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Annonce surprise au MR : Jean-Denis Lejeune rejoint les rangs des libéraux",
+              "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/22/que-va-annoncer-le-parti-le-mr-donne-une-conference-de-presse-sur-le-coup-de-14h30-T6YHM7WU7ZDE7LEZHHEPT2F4AY/",
+              "source": "La Libre.be"
+            },
+            {
+              "title": "Georges-Louis Bouchez convoque la presse ce mardi à 14h30 : va-t-il annoncer l’arrivée d’une « personnalité » bien connue en Belgique dans les rangs du MR ?",
+              "url": "https://www.sudinfo.be/id1244378/article/2026-12-22/suivez-la-conference-de-presse-de-georges-louis-bouchez-en-direct-va-t-il",
+              "source": "Sudinfo"
+            },
+            {
+              "title": "Jean-Denis Lejeune, père de Julie, victime de Marc Dutroux, rejoint le MR",
+              "url": "https://www.lesoir.be/789857/article/2026-12-22/jean-denis-lejeune-pere-de-julie-victime-de-marc-dutroux-rejoint-le-mr",
+              "source": "Le Soir"
+            }
+          ]
+        },
+        {
+          "title": "xbox",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Is Xbox Network Down Right Now? Xbox Live Server Status (December 22)",
+              "url": "https://www.vice.com/en/article/is-the-xbox-network-down-december-22-202/",
+              "source": "VICE"
+            },
+            {
+              "title": "Is Minecraft Down? The Latest on the Outage",
+              "url": "https://www.mensjournal.com/news/is-minecraft-down-the-latest-on-the-outage",
+              "source": "Men's Journal"
+            },
+            {
+              "title": "Xbox Servers Down: GTA 6 Players and Cloud Gaming Users Hit by Reported Outage",
+              "url": "https://beebom.com/xbox-server-outage-december-22-gta-6-cloud-users-impacted/",
+              "source": "Beebom"
+            }
+          ]
+        },
+        {
+          "title": "prix",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Les acheteurs américains ont payé des prix records en décembre, selon JD Power",
+              "url": "https://ch.zonebourse.com/actualite-bourse/les-acheteurs-americains-ont-paye-des-prix-records-en-decembre-selon-jd-power-ce7850d3d08cf026",
+              "source": "Zonebourse Suisse"
+            },
+            {
+              "title": "Costco baisse considérablement les prix du café, du papier toilette et des steaks après un remboursement massif de droits de douane de 489 millions de dollars — voici ce que les New-Yorkais peuvent économiser sur",
+              "url": "https://secretnyc.co/fr/baisses-de-prix-chez-costco-remboursement-des-droits-de-douane-de-489-millions/",
+              "source": "Secret NYC"
+            },
+            {
+              "title": "Costco réduit les prix de Kirkland Signature avec près de 490 millions de dollars de remboursements de tarifs.",
+              "url": "https://fr.qz.com/costco-kirkland-signature-price-cuts-tariff-refunds-122226",
+              "source": "Quartz en Français"
+            }
+          ]
+        },
+        {
+          "title": "liefde",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Henk Krol (76) vond nieuwe liefde bij begrafenis: 'Was beetje gênant'",
+              "url": "https://www.nu.nl/achterklap/6420414/henk-krol-76-vond-nieuwe-liefde-bij-begrafenis-was-beetje-genant.html",
+              "source": "NU"
+            },
+            {
+              "title": "Henk Krol (76) dolgelukkig met 19 jaar jongere Alex: oud-politicus vond nieuwe liefde tijdens een uitvaart",
+              "url": "https://www.telegraaf.nl/entertainment/sterren/henk-krol-76-dolgelukkig-met-19-jaar-jongere-alex-oud-politicus-vond-nieuwe-liefde-tijdens-een-uitvaart/166462484.html",
+              "source": "De Telegraaf"
+            },
+            {
+              "title": "Henk Krol blikt terug op pijnlijke breuk met Aldo: 'Van echte liefde geen sprake'",
+              "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/henk-krol-blikt-terug-op-pijnlijke-breuk-met-aldo-echte-liefde-geen-sprake",
+              "source": "Shownieuws"
+            }
+          ]
+        },
+        {
+          "title": "manon bakker",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Manon Bakker heeft nog steeds geen aanbieding op zak: “Verbaast mezelf en iedereen”",
+              "url": "https://www.wielerflits.nl/nieuws/manon-bakker-heeft-nog-steeds-geen-aanbieding-op-zak-verbaast-mezelf-en-iedereen/",
+              "source": "Wielerflits"
+            },
+            {
+              "title": "Ploegloze Manon Bakker vertelt opmerkelijk koersverhaal",
+              "url": "https://www.indeleiderstrui.nl/veldrijden/manon-bakker-strijdt-in-nederlandse-groep-om-podiumplekken-maar-een-contract-heeft-ploegloze-nog-niet",
+              "source": "In de Leiderstrui"
+            },
+            {
+              "title": "De harde realiteit van het vrouwenveldrijden",
+              "url": "https://www.wielerkrant.be/nieuws/2026-12-22/de-harde-realiteit-van-het-vrouwenveldrijden-topresultaten-leveren-renster-niets-op",
+              "source": "Wielerkrant.be"
+            }
+          ]
+        },
+        {
+          "title": "kevin durant",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+              "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "“All Hell Is Breaking Loose”: Stephen A. Smith Sends Cryptic Warning to LeBron James After Nike Abruptly Drops Kevin Durant",
+              "url": "https://sports.yahoo.com/nba/articles/hell-breaking-loose-stephen-smith-021834327.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "EXPLAINED | Kevin Durant's lifetime deal with Nike lasted just three years. Is LeBron James next?",
+              "url": "https://openthemagazine.com/business/explained-kevin-durants-lifetime-deal-with-nike-lasted-just-three-years-is-lebron-james-next",
+              "source": "Open Magazine"
+            }
+          ]
+        },
+        {
+          "title": "ind vs sl",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T13:30:00.000Z",
+          "news": [
+            {
+              "title": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
+              "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview",
+              "source": "Cricinfo"
+            },
+            {
+              "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+              "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Parthiv Patel backs Sooryavanshi ahead of Sri Lanka T20Is, says youngster has nothing to fear",
+              "url": "https://www.crictracker.com/cricket-news/parthiv-patel-backs-sooryavanshi-ahead-of-sri-lanka-t20is-says-youngster-has-nothing-to-fear-0278/",
+              "source": "CricTracker"
+            }
+          ]
+        },
+        {
+          "title": "première frappe",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T13:20:00.000Z",
+          "news": [
+            {
+              "title": "Grande première dans la guerre en Ukraine : Zelensky fait une annonce qui prouve que son pays est entré dans une nouvelle ère",
+              "url": "https://www.rtl.be/actu/monde/international/grande-premiere-dans-la-guerre-en-ukraine-zelensky-fait-une-annonce-qui-prouve/2026-12-22/article/810738",
+              "source": "RTL Info"
+            },
+            {
+              "title": "EN DIRECT, guerre en Ukraine : Kiev développera son missile balistique FP-9 « quoi qu’il arrive », promet Volodymyr Zelensky",
+              "url": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-kiev-developpera-son-missile-balistique-fp-9-quoi-qu-il-arrive-promet-volodymyr-zelensky_6823647_3210.html",
+              "source": "Le Monde.fr"
+            },
+            {
+              "title": "Une première: l’Ukraine frappe une cible russe avec ses propres missiles balistiques FP-7",
+              "url": "https://www.7sur7.be/monde/une-premiere-lukraine-frappe-une-cible-russe-avec-ses-propres-missiles-balistiques-fp-7~a33fdd82/",
+              "source": "7sur7.be"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
