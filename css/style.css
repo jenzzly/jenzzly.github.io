@@ -60,6 +60,8 @@ body{background:var(--paper);color:var(--ink)}
 .feed-pagination button:not(:disabled):hover{border-color:var(--red);color:var(--red)}
 .trend-term-link{color:var(--ink);text-decoration:none}.trend-term-link:hover{color:var(--red);text-decoration:underline}
 .lead.has-feature-video:after{z-index:1}.lead.has-feature-video .lead-copy{z-index:2}.lead.has-feature-video .lead-art{display:none}
+.lead:after{pointer-events:none}.lead.has-feature-video .lead h1{max-width:min(700px,82%);font-size:clamp(20px,2.8vw,34px);line-height:1.14;letter-spacing:-.2px;margin:9px 0 7px}.lead.has-feature-video .lead-description{font-size:12px}
+.lead-play{display:inline-flex;align-items:center;gap:8px;margin-top:11px;padding:9px 13px;border:1px solid #ffffffb0;border-radius:3px;background:var(--red);color:#fff;font-size:10px;font-weight:800;letter-spacing:.7px}.lead-play:hover{background:#075f6a}.lead-play[hidden]{display:none}
 .lead-video{position:absolute;inset:0;z-index:0}.lead-video[hidden]{display:none}.featured-video,.featured-player{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#0b2932}.featured-video img{display:block;width:100%;height:100%;object-fit:cover}.featured-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:72px;height:52px;border-radius:9px;background:var(--red);color:white;font-size:23px;box-shadow:0 5px 20px #061a2080}.featured-player iframe{display:block;width:100%;height:100%;border:0}
 @media(max-width:760px){
   .page{padding:0 14px}
@@ -78,6 +80,7 @@ body{background:var(--paper);color:var(--ink)}
   .layout{gap:20px}
   .lead{height:350px}
   .lead h1{font-size:clamp(29px,8vw,37px)}
+  .lead.has-feature-video .lead-copy{left:18px;right:18px;bottom:18px}.lead.has-feature-video .lead h1{max-width:100%;font-size:clamp(19px,5.5vw,27px)}.lead-play{margin-top:8px;padding:8px 11px}
   .trend-panel{padding-top:19px}
   .video-card{grid-template-columns:minmax(0,1fr);gap:0}
   .video-card .stream-copy{padding:11px 0 0}
