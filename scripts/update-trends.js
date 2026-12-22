@@ -1,9 +1,12 @@
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 
 const regions = {
-  RW: 'Rwanda', US: 'United States', GB: 'United Kingdom', KE: 'Kenya', NG: 'Nigeria',
-  IN: 'India', BR: 'Brazil', JP: 'Japan', FR: 'France', BE: 'Belgium', MX: 'Mexico',
-  RU: 'Russia', SA: 'Saudi Arabia', TH: 'Thailand', VN: 'Vietnam', HK: 'Hong Kong'
+  RW: 'Rwanda', US: 'United States', GB: 'United Kingdom', CA: 'Canada', AU: 'Australia',
+  DE: 'Germany', FR: 'France', ES: 'Spain', IT: 'Italy', BE: 'Belgium', BR: 'Brazil',
+  MX: 'Mexico', AR: 'Argentina', CO: 'Colombia', ZA: 'South Africa', EG: 'Egypt',
+  NG: 'Nigeria', GH: 'Ghana', KE: 'Kenya', ET: 'Ethiopia', TZ: 'Tanzania', IN: 'India',
+  PK: 'Pakistan', ID: 'Indonesia', JP: 'Japan', KR: 'South Korea', RU: 'Russia',
+  SA: 'Saudi Arabia', TR: 'Türkiye', TH: 'Thailand', VN: 'Vietnam', HK: 'Hong Kong'
 };
 const categoryNames = {'1':'Movies','2':'Autos & Vehicles','10':'Music','15':'Pets & Animals','17':'Sports','19':'Travel','20':'Gaming','22':'People & Blogs','23':'Comedy','24':'Entertainment','25':'News','26':'Howto & Style','27':'Education','28':'Technology','29':'Nonprofits'};
 
@@ -13,7 +16,7 @@ function classify(query){const v=query.toLowerCase();if(/football|soccer|basketb
 function newsStories(item){return[...item.matchAll(/<(?:(?:[\w.-]+):)?news_item(?:\s[^>]*)?>([\s\S]*?)<\/(?:(?:[\w.-]+):)?news_item\s*>/gi)].map(([,news])=>({title:tag(news,'news_item_title'),url:tag(news,'news_item_url'),source:tag(news,'news_item_source')})).filter(story=>story.title&&/^https?:\/\//i.test(story.url))}
 function parseGoogle(xml){return[...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map(([,item])=>{const title=tag(item,'title');if(!title)return null;const date=new Date(tag(item,'pubDate'));return{title,traffic:tag(item,'approx_traffic')||'—',category:classify(title),started:Number.isNaN(date.valueOf())?'':date.toISOString(),news:newsStories(item)}}).filter(Boolean)}
 async function fetchGoogle(code){const response=await fetch(`https://trends.google.com/trending/rss?geo=${code}`,{headers:{'user-agent':'TheWorldSignal/1.0 (GitHub Pages trend monitor)'},signal:AbortSignal.timeout(25000)});if(!response.ok)throw new Error(`Google Trends returned HTTP ${response.status}`);const items=parseGoogle(await response.text());if(!items.length)throw new Error('Google Trends returned no search items');return items}
-async function fetchYouTube(code,key){if(!key)return{items:[],error:'Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts.'};const items=[];let pageToken='';for(let page=0;page<4;page++){const url=new URL('https://youtube.googleapis.com/youtube/v3/videos');url.search=new URLSearchParams({part:'snippet,statistics,contentDetails',chart:'mostPopular',regionCode:code,maxResults:'50',key,...(pageToken?{pageToken}:{})}).toString();const response=await fetch(url,{signal:AbortSignal.timeout(25000)});const body=await response.json();if(!response.ok)throw new Error(body.error?.message||`YouTube returned HTTP ${response.status}`);items.push(...(body.items||[]).map(video=>({id:video.id,title:video.snippet?.title||'',channel:video.snippet?.channelTitle||'',category:categoryNames[video.snippet?.categoryId]||'Video',publishedAt:video.snippet?.publishedAt||'',thumbnail:video.snippet?.thumbnails?.medium?.url||video.snippet?.thumbnails?.default?.url||'',views:Number(video.statistics?.viewCount||0),url:`https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}`})));pageToken=body.nextPageToken||'';if(!pageToken)break}return{items,error:items.length?'':'YouTube returned no popular videos for this region.'}}
+async function fetchYouTube(code,key){if(!key)return{items:[],error:'Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts.'};const items=[];let pageToken='';for(let page=0;page<4;page++){const url=new URL('https://youtube.googleapis.com/youtube/v3/videos');url.search=new URLSearchParams({part:'snippet,statistics,contentDetails',chart:'mostPopular',regionCode:code,maxResults:'50',key,...(pageToken?{pageToken}:{})}).toString();const response=await fetch(url,{signal:AbortSignal.timeout(25000)});const body=await response.json();if(!response.ok)throw new Error(body.error?.message||`YouTube returned HTTP ${response.status}`);items.push(...(body.items||[]).map(video=>{const thumbs=video.snippet?.thumbnails||{};return{id:video.id,title:video.snippet?.title||'',channel:video.snippet?.channelTitle||'',category:categoryNames[video.snippet?.categoryId]||'Video',publishedAt:video.snippet?.publishedAt||'',thumbnail:thumbs.maxres?.url||thumbs.standard?.url||thumbs.high?.url||thumbs.medium?.url||thumbs.default?.url||'',views:Number(video.statistics?.viewCount||0),url:`https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}`}}));pageToken=body.nextPageToken||'';if(!pageToken)break}return{items,error:items.length?'':'YouTube returned no popular videos for this region.'}}
 const readJson=async path=>{try{return JSON.parse(await readFile(path,'utf8'))}catch{return null}};
 const capturedAt=new Date().toISOString();
 const dayKey=capturedAt.slice(0,10);
@@ -44,7 +47,7 @@ await Promise.all(Object.entries(regions).map(async([code,name])=>{
   await mkdir('data/feeds/youtube',{recursive:true});
   const youtube=youtubeResult.status==='fulfilled'?youtubeResult.value:{items:[],error:youtubeResult.reason.message};
   if(youtubeResult.status==='fulfilled')await writeFile(youtubePath,`${JSON.stringify({country:code,updatedAt:capturedAt,...youtube},null,2)}\n`);
-  manifestCountries[code]={name,googleDays,googleUpdatedAt,googleError,youtubePath,youtubeUpdatedAt:youtubeResult.status==='fulfilled'?capturedAt:old.youtubeUpdatedAt||null,youtubeError:youtubeResult.status==='rejected'?youtubeResult.reason.message:youtube.error||''};
+  manifestCountries[code]={...old,name,googleDays,googleUpdatedAt,googleError,youtubePath,youtubeUpdatedAt:youtubeResult.status==='fulfilled'?capturedAt:old.youtubeUpdatedAt||null,youtubeError:youtubeResult.status==='rejected'?youtubeResult.reason.message:youtube.error||'',xPath:old.xPath||'',xUpdatedAt:old.xUpdatedAt||null,xError:old.xError||''};
   console.log(`${code}: Google ${googleResult.status==='fulfilled'?googleResult.value.length:'unavailable'}; YouTube ${youtube.items.length||'unavailable'}`);
 }));
 
