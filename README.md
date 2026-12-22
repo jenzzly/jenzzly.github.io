@@ -15,3 +15,5 @@ In the GitHub repository, open **Settings → Secrets and variables → Actions 
 The refresh workflow runs on pushes affecting the feed script and every 30 minutes. You can also start it from **Actions → Refresh Google Trends feed → Run workflow**.
 
 Google Trends category labels are inferred from query text because the public RSS feed does not include category metadata. YouTube categories come from the YouTube API response.
+
+Google currently returns no Trending Now RSS results for Rwanda. The site defaults to the United States feed so the homepage has live content; Rwanda remains selectable and its Google Explore link is available from the source controls.
