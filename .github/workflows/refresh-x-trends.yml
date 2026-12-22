@@ -2,14 +2,18 @@ name: Refresh X trends
 
 on:
   schedule:
-    # 06:00 UTC every day. GitHub cron always runs in UTC — adjust if you prefer a different hour.
     - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       countries:
-        description: "Comma-separated ISO codes to refresh (empty = all supported countries)"
+        description: "Comma-separated ISO codes (empty = X_COUNTRY_CODES variable or all supported)"
         required: false
         default: ""
+      force:
+        description: "Run even if a successful refresh already happened today"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -21,16 +25,21 @@ concurrency:
 
 jobs:
   guard:
-    name: Check for a successful run today
     runs-on: ubuntu-latest
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
-      - name: Decide whether to run
-        id: check
+      - id: check
         uses: actions/github-script@v7
         with:
           script: |
+            const force = "${{ inputs.force }}" === "true";
+            if (force) {
+              core.setOutput("should_run", "true");
+              core.info("Force run requested.");
+              return;
+            }
+
             const now = new Date();
             const midnightUtc = new Date(Date.UTC(
               now.getUTCFullYear(),
@@ -57,7 +66,6 @@ jobs:
     if: needs.guard.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
-
     steps:
       - name: Check out site
         uses: actions/checkout@v4
@@ -77,6 +85,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin master
           git add data/trends.json data/feeds/x/
           git diff --cached --quiet || git commit -m "Refresh country X trends"
           git push
