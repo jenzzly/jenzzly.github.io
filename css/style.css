@@ -58,6 +58,9 @@ body{background:var(--paper);color:var(--ink)}
 .rwanda-scraps{border-color:var(--red)}
 .manual-stamp,.scrap>span{color:var(--red);border-color:var(--red)}
 .feed-pagination button:not(:disabled):hover{border-color:var(--red);color:var(--red)}
+.trend-term-link{color:var(--ink);text-decoration:none}.trend-term-link:hover{color:var(--red);text-decoration:underline}
+.lead.has-feature-video:after{z-index:1}.lead.has-feature-video .lead-copy{z-index:2}.lead.has-feature-video .lead-art{display:none}
+.lead-video{position:absolute;inset:0;z-index:0}.lead-video[hidden]{display:none}.featured-video,.featured-player{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#0b2932}.featured-video img{display:block;width:100%;height:100%;object-fit:cover}.featured-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:72px;height:52px;border-radius:9px;background:var(--red);color:white;font-size:23px;box-shadow:0 5px 20px #061a2080}.featured-player iframe{display:block;width:100%;height:100%;border:0}
 @media(max-width:760px){
   .page{padding:0 14px}
   .topline{height:auto;min-height:32px;gap:8px;font-size:8px}
