@@ -471,6 +471,241 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T14:34:31.451Z",
+      "items": [
+        {
+          "title": "kxan weather",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": [
+            {
+              "title": "First Warning Weather: Severe weather possible as a front arrives tonight",
+              "url": "https://www.kxan.com/weather/forecast/severe-weather-possible-as-a-front-arrives-tonight/",
+              "source": "KXAN Austin"
+            },
+            {
+              "title": "Flooding, large hail and damaging winds possible across North Texas Tuesday ahead of Christmas",
+              "url": "https://www.cbsnews.com/texas/video/flooding-large-hail-and-damaging-winds-possible-across-north-texas-tuesday-ahead-of-christmas/",
+              "source": "CBS News"
+            },
+            {
+              "title": "Texas faces severe storms, snow and a Christmas freeze. Here's where.",
+              "url": "https://www.chron.com/weather/article/storms-snow-freeze-texas-forecast-22590589.php",
+              "source": "Chron"
+            }
+          ]
+        },
+        {
+          "title": "harry potter series fan reactions",
+          "traffic": "200+",
+          "category": "Movies",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
+              "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+              "source": "The Guardian"
+            },
+            {
+              "title": "JK Rowling and the world’s most pathetic protest",
+              "url": "https://www.thetimes.com/comment/columnists/article/jk-rowling-pathetic-protest-harry-potter-602gtxd9r",
+              "source": "The Times"
+            },
+            {
+              "title": "Photos: Stars Arrive At ‘Harry Potter’ TV Series Red Carpet Premiere",
+              "url": "https://www.forbes.com/sites/timlammers/2026/12/16/photos-stars-arrive-at-harry-potter-tv-series-red-carpet-premiere/",
+              "source": "Forbes"
+            }
+          ]
+        },
+        {
+          "title": "cold front",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Dallas Weather: Storms and strong cold front to bring holiday chill",
+              "url": "https://www.fox4news.com/weather/dallas-weather-storms-strong-cold-front-bring-holiday-chill",
+              "source": "FOX 4 News Dallas-Fort Worth"
+            },
+            {
+              "title": "Severe storms possible Tuesday as cold front arrives in North Texas. Here's when",
+              "url": "https://www.dallasnews.com/news/weather/article/north-texas-see-hail-damaging-winds-tuesday-see-22592165.php",
+              "source": "Dallas News"
+            },
+            {
+              "title": "DFW Weather: Storm system could bring showers, storms Tuesday ahead of strong cold front",
+              "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-north-texas-weather-during-week-christmas-all-over-place-here-what-expect/287-2b696d54-a987-45c5-b08e-66e3850f659a",
+              "source": "WFAA"
+            }
+          ]
+        },
+        {
+          "title": "dementia jab",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Why a very early Alzheimer's jab trial is showing promise",
+              "url": "https://www.bbc.com/news/articles/crjww3pj4pzyo",
+              "source": "BBC"
+            },
+            {
+              "title": "Dementia jab offers major hope for cure",
+              "url": "https://www.telegraph.co.uk/news/2026/12/20/alzheimers-jab-raises-hopes-of-a-cure/",
+              "source": "The Telegraph"
+            },
+            {
+              "title": "Scientists hail ‘major step forward’ with jab that could halt dementia",
+              "url": "https://www.the-independent.com/news/uk/home-news/alzheimers-dementia-jab-aro-mapt-uk-symptoms-b3106785.html",
+              "source": "The Independent"
+            }
+          ]
+        },
+        {
+          "title": "bo bragason",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "‘In the Olympic Village’: All About Nick Robinson & Bo Bragason’s Rom-Com",
+              "url": "https://www.imdb.com/news/ni66161924/?ref_=nwc_art_perm",
+              "source": "IMDb"
+            },
+            {
+              "title": "‘In the Olympic Village’: All About Nick Robinson & Bo Bragason’s Rom-Com",
+              "url": "https://www.tvinsider.com/swooon/1326260/in-the-olympic-village-movie-cast-release-date-plot-nick-robinson-updates/",
+              "source": "TV Insider"
+            },
+            {
+              "title": "All About Nick Robinson’s ‘In the Olympic Village’ Rom-Com",
+              "url": "https://www.newsbreak.com/tv-insider-332879323/5081650318665-all-about-nick-robinson-s-in-the-olympic-village-rom-com",
+              "source": "NewsBreak: Local News & Alerts"
+            }
+          ]
+        },
+        {
+          "title": "iran news",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Israeli PM Eisenkot says he was not aware of Netanyahu's Iran attack plan",
+              "url": "https://www.politico.com/news/2026/12/22/israels-new-pm-eisenkot-says-he-was-not-aware-of-iran-attack-plan",
+              "source": "Politico"
+            },
+            {
+              "title": "Hours before Trump-Eisenkot meeting, Netanyahu repeats Iran strike claim to Fox News",
+              "url": "https://www.timesofisrael.com/liveblog_entry/hours-before-trump-eisenkot-meeting-netanyahu-repeats-iran-strike-claim-to-fox-news/",
+              "source": "The Times of Israel"
+            },
+            {
+              "title": "Eisenkot Calls for Urgent Knesset Probe Into Netanyahu's Iran Strike Order",
+              "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-22/ty-article/.premium/eisenkot-calls-for-urgent-knesset-probe-into-netanyahus-iran-strike-order/000001a2-9d6c-d3ee-a9eb-bf6db0ce0000",
+              "source": "Haaretz"
+            }
+          ]
+        },
+        {
+          "title": "len blavatnik",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Len Blavatnik Buys Out Brian Roberts’s Stake in Versant",
+              "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/",
+              "source": "The Hollywood Reporter"
+            },
+            {
+              "title": "Brian Roberts sells stake in Versant",
+              "url": "https://www.cnbc.com/video/2026/12/22/brian-roberts-sells-stake-in-versant.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik",
+              "url": "https://deadline.com/2026/12/brian-roberts-selling-versant-shares-to-len-blavatnik-1237256452/",
+              "source": "Deadline"
+            }
+          ]
+        },
+        {
+          "title": "sam neill",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-22T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Why Sam Neill was more interested in ‘Pretty Woman’ than playing James Bond",
+              "url": "https://faroutmagazine.co.uk/why-sam-neill-was-more-interested-in-pretty-woman-than-playing-james-bond/",
+              "source": "Far Out Magazine"
+            },
+            {
+              "title": "Sam Neill Recalled Missing James Bond and Pretty Woman Roles",
+              "url": "https://demokratis.co.id/en/sam-neill-missed-acting-roles",
+              "source": "Demokratis.co.id"
+            },
+            {
+              "title": "He Beat a Rare Blood Cancer and Planned to Act Again, Then Sam Neill Died Suddenly at 78 — What His Family Revealed",
+              "url": "https://www.mcgoo.com.au/he-beat-a-rare-blood-cancer-and-planned-to-act-again-then-sam-neill-died-suddenly-at-78-what-his-family-revealed/",
+              "source": "www.mcgoo.com.au"
+            }
+          ]
+        },
+        {
+          "title": "harry hamlin",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Married Nearly 30 Years, This Passionate Couple Are Proof Opposites Attract",
+              "url": "https://www.thelist.com/2344905/married-nearly-30-years-passionate-couple-proof-opposites-attracted/",
+              "source": "The List"
+            },
+            {
+              "title": "Lisa Rinna and Harry Hamlin’s Secret to a ‘Wonderful Life’",
+              "url": "https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-life-broadway.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Lisa Rinna and Harry Hamlin Share Secrets of Their Love Story (Exclusive)",
+              "url": "https://people.com/lisa-rinna-and-harry-hamlin-share-secrets-of-their-love-story-exclusive-12357692",
+              "source": "People.com"
+            }
+          ]
+        },
+        {
+          "title": "lsu quarterback situation next season",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Lane Kiffin Reportedly Sent Newly Hired OC on Private Plane to Address LSU’s QB Situation for Next Season",
+              "url": "https://sports.yahoo.com/college-football/articles/lane-kiffin-reportedly-sent-newly-020610682.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Inside the Search: Where LSU's defensive coordinator search stands — and other staff openings to monitor",
+              "url": "https://247sports.com/college/tennessee/article/lsu-tigers-football-lane-kiffin-coaching-search-jeremy-pruitt-dj-durkin-defensive-coordinator-blake-baker-294736738/",
+              "source": "247Sports"
+            },
+            {
+              "title": "Two Truths and a Lie: Change is coming with Kiffin’s staff",
+              "url": "https://www.louisianasports.net/2026/12/20/two-truths-and-a-lie-2/sec-sports/",
+              "source": "LouisianaSports.Net"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,2007 @@
 {
   "country": "KE",
-  "updatedAt": "2026-12-22T14:01:35.848Z",
-  "items": [],
-  "error": "Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts."
+  "updatedAt": "2026-12-22T14:34:31.451Z",
+  "items": [
+    {
+      "id": "kX78z7ZfuVU",
+      "title": "Khaligraph Jones - Kamati (Official Video)",
+      "channel": "Khaligraph Jones",
+      "category": "Music",
+      "publishedAt": "2026-12-18T14:18:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/kX78z7ZfuVU/mqdefault.jpg",
+      "views": 1895191,
+      "url": "https://www.youtube.com/watch?v=kX78z7ZfuVU"
+    },
+    {
+      "id": "N2lvDRyQvQE",
+      "title": "KIKUYU COMEDIANS CHRISTMAS MOVIE (Official Trailer)",
+      "channel": "Dada Sarah",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-21T16:10:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/N2lvDRyQvQE/mqdefault.jpg",
+      "views": 14442,
+      "url": "https://www.youtube.com/watch?v=N2lvDRyQvQE"
+    },
+    {
+      "id": "1duwogQKvPc",
+      "title": "POOR to RICH 💸",
+      "channel": "Peter",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T06:15:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/1duwogQKvPc/mqdefault.jpg",
+      "views": 1615453,
+      "url": "https://www.youtube.com/watch?v=1duwogQKvPc"
+    },
+    {
+      "id": "6bNQVoS9b7o",
+      "title": "BIEN – Omoka (Live Visual Performance)",
+      "channel": "Bien",
+      "category": "Music",
+      "publishedAt": "2026-12-16T16:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/6bNQVoS9b7o/mqdefault.jpg",
+      "views": 380210,
+      "url": "https://www.youtube.com/watch?v=6bNQVoS9b7o"
+    },
+    {
+      "id": "lbnbHkpQRPw",
+      "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
+      "channel": "Paramount Pictures",
+      "category": "Movies",
+      "publishedAt": "2026-12-09T14:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/lbnbHkpQRPw/mqdefault.jpg",
+      "views": 21661782,
+      "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw"
+    },
+    {
+      "id": "bP2L2Eqx_JY",
+      "title": "🔴Arsenal vs Manchester United - Premier League 26/27 | eFootball Match | Pes 21 Gameplay",
+      "channel": "Football TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T21:11:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/bP2L2Eqx_JY/mqdefault.jpg",
+      "views": 445605,
+      "url": "https://www.youtube.com/watch?v=bP2L2Eqx_JY"
+    },
+    {
+      "id": "6RtGPyCa1eU",
+      "title": "Mr Eazi - Sugar Daddy (Audio Visual)",
+      "channel": "Mr Eazi",
+      "category": "Music",
+      "publishedAt": "2026-12-10T23:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/6RtGPyCa1eU/mqdefault.jpg",
+      "views": 1840408,
+      "url": "https://www.youtube.com/watch?v=6RtGPyCa1eU"
+    },
+    {
+      "id": "ICA0FzFn1eE",
+      "title": "KING | Official Hindi Trailer | Shah Rukh Khan | Siddharth Anand | In cinemas 24.12.26",
+      "channel": "Red Chillies Entertainment",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-15T06:45:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/ICA0FzFn1eE/mqdefault.jpg",
+      "views": 131781802,
+      "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE"
+    },
+    {
+      "id": "avQwgO42FTM",
+      "title": "Arsenal vs Manchester United Match HIGHLIGHTS! ⚽️| Premier League 26/27 Simulation",
+      "channel": "十Loork Football",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T19:35:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/avQwgO42FTM/mqdefault.jpg",
+      "views": 414668,
+      "url": "https://www.youtube.com/watch?v=avQwgO42FTM"
+    },
+    {
+      "id": "03QQbsbYB78",
+      "title": "SEANMMG-HIVO HIVO feat. YBWSmith X FENA GITU(OFFICIAL MUSIC VIDEO)",
+      "channel": "SEAN MMG",
+      "category": "Music",
+      "publishedAt": "2026-12-17T09:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/03QQbsbYB78/mqdefault.jpg",
+      "views": 317928,
+      "url": "https://www.youtube.com/watch?v=03QQbsbYB78"
+    },
+    {
+      "id": "UySjQViNx40",
+      "title": "BETWEEN TWO WORLDS: THE PRICE OF POWER | KENYAN MOVIE (Trailer)",
+      "channel": "Samuel ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-18T09:50:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/UySjQViNx40/mqdefault.jpg",
+      "views": 22898,
+      "url": "https://www.youtube.com/watch?v=UySjQViNx40"
+    },
+    {
+      "id": "FRvuovuyUhE",
+      "title": "ROBLOX IN THIS WORLD..",
+      "channel": "Foltyn",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T21:45:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/FRvuovuyUhE/mqdefault.jpg",
+      "views": 2037772,
+      "url": "https://www.youtube.com/watch?v=FRvuovuyUhE"
+    },
+    {
+      "id": "EpwMfK6AoR8",
+      "title": "\"POLITE 2.0\" - BREEDER LW X SHEIKHSPEARE (Official Music Video)",
+      "channel": "BREEDER LW",
+      "category": "Music",
+      "publishedAt": "2026-12-08T08:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/EpwMfK6AoR8/mqdefault.jpg",
+      "views": 928240,
+      "url": "https://www.youtube.com/watch?v=EpwMfK6AoR8"
+    },
+    {
+      "id": "FN42T38Ok4k",
+      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+      "channel": "MAPPA CHANNEL",
+      "category": "Movies",
+      "publishedAt": "2026-12-20T03:29:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/FN42T38Ok4k/mqdefault.jpg",
+      "views": 9863766,
+      "url": "https://www.youtube.com/watch?v=FN42T38Ok4k"
+    },
+    {
+      "id": "LSKR1NUtAM4",
+      "title": "$100 Every Second You Survive 6 Stars",
+      "channel": "MrBeast Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T17:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/mqdefault.jpg",
+      "views": 32415549,
+      "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
+    },
+    {
+      "id": "-uv5wFUy0R4",
+      "title": "Njerae, Nyashinski - Satisfy (Visualizer)",
+      "channel": "NjeraeVEVO",
+      "category": "Music",
+      "publishedAt": "2026-12-04T14:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/-uv5wFUy0R4/mqdefault.jpg",
+      "views": 2294519,
+      "url": "https://www.youtube.com/watch?v=-uv5wFUy0R4"
+    },
+    {
+      "id": "WxMTTQo7pj4",
+      "title": "The fog came for my FAMILY! ",
+      "channel": "Xenost ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-12T04:51:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/WxMTTQo7pj4/mqdefault.jpg",
+      "views": 3850716,
+      "url": "https://www.youtube.com/watch?v=WxMTTQo7pj4"
+    },
+    {
+      "id": "-QuW5yUjo6M",
+      "title": "Sewersydaa - \"Ggrrgadiz\" ft. Toxic Lyrikali & Skillo (Official Audio)",
+      "channel": "Wakadinali",
+      "category": "Music",
+      "publishedAt": "2026-12-17T22:14:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/-QuW5yUjo6M/mqdefault.jpg",
+      "views": 181719,
+      "url": "https://www.youtube.com/watch?v=-QuW5yUjo6M"
+    },
+    {
+      "id": "bo5afWaqQNs",
+      "title": "Arsenal vs Man United | English Premier League 26/27 | Video Game Simulation",
+      "channel": "Kick-Off Vive",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T20:59:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/bo5afWaqQNs/mqdefault.jpg",
+      "views": 348415,
+      "url": "https://www.youtube.com/watch?v=bo5afWaqQNs"
+    },
+    {
+      "id": "75nKpMyWj6I",
+      "title": "MAKAMANDA - MIC CHECK (Official Video)",
+      "channel": "MAKAMANDA",
+      "category": "Music",
+      "publishedAt": "2026-12-18T07:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/75nKpMyWj6I/mqdefault.jpg",
+      "views": 143104,
+      "url": "https://www.youtube.com/watch?v=75nKpMyWj6I"
+    },
+    {
+      "id": "su9pGLsvBYg",
+      "title": "Nobody Has Seen My Face",
+      "channel": "ianrocks",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T15:35:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/su9pGLsvBYg/mqdefault.jpg",
+      "views": 1045636,
+      "url": "https://www.youtube.com/watch?v=su9pGLsvBYg"
+    },
+    {
+      "id": "lrzs_0gQb4w",
+      "title": "TURI OHAMWE BY WANJA ASALI (official video)",
+      "channel": "wanja asali",
+      "category": "Music",
+      "publishedAt": "2026-12-15T07:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/lrzs_0gQb4w/mqdefault.jpg",
+      "views": 171329,
+      "url": "https://www.youtube.com/watch?v=lrzs_0gQb4w"
+    },
+    {
+      "id": "WV9cnfK-E9E",
+      "title": "24 H in MR BEAST CHALLANGE WITH MY CRUSH❤️",
+      "channel": "Dino Rants",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T14:38:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/WV9cnfK-E9E/mqdefault.jpg",
+      "views": 540694,
+      "url": "https://www.youtube.com/watch?v=WV9cnfK-E9E"
+    },
+    {
+      "id": "LhxCYa9r-L0",
+      "title": "NDIGAKUNOGOKA - RACHAEL NGIGI  | Skiza Tune  *811*72410959# ",
+      "channel": "Rachael Ngigi International",
+      "category": "Music",
+      "publishedAt": "2026-12-18T07:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/LhxCYa9r-L0/mqdefault.jpg",
+      "views": 126248,
+      "url": "https://www.youtube.com/watch?v=LhxCYa9r-L0"
+    },
+    {
+      "id": "K6uibj37Wrg",
+      "title": "What If You Secretly Trained in Prison for 1,000 Years?",
+      "channel": "What If Hero",
+      "category": "Movies",
+      "publishedAt": "2026-12-18T21:17:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/K6uibj37Wrg/mqdefault.jpg",
+      "views": 988628,
+      "url": "https://www.youtube.com/watch?v=K6uibj37Wrg"
+    },
+    {
+      "id": "pYv2vd3d8gg",
+      "title": "MU PHIRAUNI BY SAMMY IRUNGU *811*95217348# SKIZA",
+      "channel": "SAMMY IRUNGU",
+      "category": "Music",
+      "publishedAt": "2026-12-10T15:18:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/pYv2vd3d8gg/mqdefault.jpg",
+      "views": 342000,
+      "url": "https://www.youtube.com/watch?v=pYv2vd3d8gg"
+    },
+    {
+      "id": "RQsxTi9wxIw",
+      "title": "HUNTER vs SKIN DEEP SPEEDRUNNER In Minecraft!",
+      "channel": "TechyCraft",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T13:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/RQsxTi9wxIw/mqdefault.jpg",
+      "views": 698655,
+      "url": "https://www.youtube.com/watch?v=RQsxTi9wxIw"
+    },
+    {
+      "id": "kGKfT2lMNQE",
+      "title": "Moti the NRG Feat. Scar Mkadinali & WeGlobal Music Empire - Sorcerer (Official Music Video)",
+      "channel": "Moti the NRG",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-21T07:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/kGKfT2lMNQE/mqdefault.jpg",
+      "views": 82456,
+      "url": "https://www.youtube.com/watch?v=kGKfT2lMNQE"
+    },
+    {
+      "id": "wLcCkl3WxVw",
+      "title": "I Modded a Phone That Controls My Friend in GTA 5...",
+      "channel": "TechyCrew",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/wLcCkl3WxVw/mqdefault.jpg",
+      "views": 584665,
+      "url": "https://www.youtube.com/watch?v=wLcCkl3WxVw"
+    },
+    {
+      "id": "Ni8m5gkECr8",
+      "title": "Happy - Abongo Jakabwana (Official Music Video)",
+      "channel": "Abongo Jakabwana",
+      "category": "Music",
+      "publishedAt": "2026-12-14T08:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ni8m5gkECr8/mqdefault.jpg",
+      "views": 202209,
+      "url": "https://www.youtube.com/watch?v=Ni8m5gkECr8"
+    },
+    {
+      "id": "gXfuLyS5NdM",
+      "title": "Never Kill This Ragdoll..",
+      "channel": "fiveuy",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-20T23:36:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/gXfuLyS5NdM/mqdefault.jpg",
+      "views": 3908673,
+      "url": "https://www.youtube.com/watch?v=gXfuLyS5NdM"
+    },
+    {
+      "id": "GBiCWanpHtc",
+      "title": "Kapitani - Banana (Official Video) ft. Savara",
+      "channel": "Kapitani",
+      "category": "Music",
+      "publishedAt": "2026-11-27T07:30:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/GBiCWanpHtc/mqdefault.jpg",
+      "views": 4596165,
+      "url": "https://www.youtube.com/watch?v=GBiCWanpHtc"
+    },
+    {
+      "id": "37XNjhjLQ1A",
+      "title": "Everyone Was Chosen by a God… Except Me",
+      "channel": "Chronoweft",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-19T15:25:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/37XNjhjLQ1A/mqdefault.jpg",
+      "views": 399619,
+      "url": "https://www.youtube.com/watch?v=37XNjhjLQ1A"
+    },
+    {
+      "id": "rXtb1c0tRBI",
+      "title": "Marioo X Harmonize - Tukunywe (Visualizer)",
+      "channel": "MariooOfficial",
+      "category": "Music",
+      "publishedAt": "2026-12-20T06:44:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/rXtb1c0tRBI/mqdefault.jpg",
+      "views": 560956,
+      "url": "https://www.youtube.com/watch?v=rXtb1c0tRBI"
+    },
+    {
+      "id": "QrGUvGeV7kc",
+      "title": "My Hair Turns Purple 💜 The Day My Family Stopped Seeing Me 😭 (Full Story) #roblox #brookhavenrp",
+      "channel": "StarPlayz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-14T21:59:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/QrGUvGeV7kc/mqdefault.jpg",
+      "views": 995115,
+      "url": "https://www.youtube.com/watch?v=QrGUvGeV7kc"
+    },
+    {
+      "id": "SQKBxabSZEs",
+      "title": "COLLOBLUE - DANCE OKWONKWO ft TESLAH & JOEFES(Official music video)",
+      "channel": "Colloblue ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-02T07:45:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/SQKBxabSZEs/mqdefault.jpg",
+      "views": 1919647,
+      "url": "https://www.youtube.com/watch?v=SQKBxabSZEs"
+    },
+    {
+      "id": "XQhR3k28MNI",
+      "title": "FANTA Rises Every Second in GTA 5..",
+      "channel": "Waffloos",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/XQhR3k28MNI/mqdefault.jpg",
+      "views": 179221,
+      "url": "https://www.youtube.com/watch?v=XQhR3k28MNI"
+    },
+    {
+      "id": "Xk4j3DG8-gI",
+      "title": "Mbosso, Lava Lava, S2kizzy, Chino Kidd - IZO (Official Video)",
+      "channel": "Mbosso",
+      "category": "Music",
+      "publishedAt": "2026-12-19T08:06:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/Xk4j3DG8-gI/mqdefault.jpg",
+      "views": 391734,
+      "url": "https://www.youtube.com/watch?v=Xk4j3DG8-gI"
+    },
+    {
+      "id": "2r05Ktqqyv8",
+      "title": "My CRUSH Tried To SAVE ME Without KNOWING I BREATHE Under WATER",
+      "channel": "Fraby",
+      "category": "Gaming",
+      "publishedAt": "2026-12-15T01:34:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/2r05Ktqqyv8/mqdefault.jpg",
+      "views": 2715093,
+      "url": "https://www.youtube.com/watch?v=2r05Ktqqyv8"
+    },
+    {
+      "id": "4CQwZJKIhkQ",
+      "title": "Nani Kama Wewe | Deep Swahili Worship Cover By Minister James",
+      "channel": "Minister James",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-12T14:44:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/4CQwZJKIhkQ/mqdefault.jpg",
+      "views": 84840,
+      "url": "https://www.youtube.com/watch?v=4CQwZJKIhkQ"
+    },
+    {
+      "id": "vKhEwAI9WzY",
+      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+      "channel": "Gamer Robot",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T03:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/mqdefault.jpg",
+      "views": 3993541,
+      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
+    },
+    {
+      "id": "kNseMStmohA",
+      "title": "Ssaru Ft Papa Nyosto - Bango Biee (Official Music Video)",
+      "channel": "Ssaru",
+      "category": "Music",
+      "publishedAt": "2026-12-11T10:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/kNseMStmohA/mqdefault.jpg",
+      "views": 251838,
+      "url": "https://www.youtube.com/watch?v=kNseMStmohA"
+    },
+    {
+      "id": "fvTVn2bWm70",
+      "title": "Becoming The SEA EATER to Troll My Friends in Minecraft!",
+      "channel": "Cash",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-20T15:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/fvTVn2bWm70/mqdefault.jpg",
+      "views": 879790,
+      "url": "https://www.youtube.com/watch?v=fvTVn2bWm70"
+    },
+    {
+      "id": "jHv71Ci9sM4",
+      "title": "Unclean, JayLo, Mauru Gwash - Wingi (Official Video)",
+      "channel": "Thirtyfourbrick",
+      "category": "Music",
+      "publishedAt": "2026-12-18T12:15:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/jHv71Ci9sM4/mqdefault.jpg",
+      "views": 80304,
+      "url": "https://www.youtube.com/watch?v=jHv71Ci9sM4"
+    },
+    {
+      "id": "kt3qhZoOkhU",
+      "title": "Your BLOOD Decides Your Rank (Roblox Movie)",
+      "channel": "GantzRBLX",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-19T20:33:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/kt3qhZoOkhU/mqdefault.jpg",
+      "views": 754150,
+      "url": "https://www.youtube.com/watch?v=kt3qhZoOkhU"
+    },
+    {
+      "id": "rNCiqzOgdb0",
+      "title": "Neema Gospel Choir - Amefanya Tena (Live Music Video)",
+      "channel": "Neema Gospel Choir",
+      "category": "Music",
+      "publishedAt": "2026-12-16T07:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/rNCiqzOgdb0/mqdefault.jpg",
+      "views": 342048,
+      "url": "https://www.youtube.com/watch?v=rNCiqzOgdb0"
+    },
+    {
+      "id": "HPxNEHxmyLs",
+      "title": "ROBLOX KIDNAP YOUR FAVORITE STREAMER!",
+      "channel": "FoltynPlays",
+      "category": "Gaming",
+      "publishedAt": "2026-12-17T16:21:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/HPxNEHxmyLs/mqdefault.jpg",
+      "views": 1459921,
+      "url": "https://www.youtube.com/watch?v=HPxNEHxmyLs"
+    },
+    {
+      "id": "-vjrBqk-dNo",
+      "title": "Asake - Wa (Official Video)",
+      "channel": "AsakeVEVO",
+      "category": "Music",
+      "publishedAt": "2026-12-13T10:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/-vjrBqk-dNo/mqdefault.jpg",
+      "views": 1818974,
+      "url": "https://www.youtube.com/watch?v=-vjrBqk-dNo"
+    },
+    {
+      "id": "pDRFvVbc0Kw",
+      "title": "1 Hour Of The Best \"In This World\" Stories To Fall Asleep To",
+      "channel": "GreenBroRants",
+      "category": "Gaming",
+      "publishedAt": "2026-12-14T22:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/pDRFvVbc0Kw/mqdefault.jpg",
+      "views": 1567655,
+      "url": "https://www.youtube.com/watch?v=pDRFvVbc0Kw"
+    },
+    {
+      "id": "y_82dJTADVA",
+      "title": "Charisma - Jaribu ft. Zaituni (official music video)",
+      "channel": "Charisma KE",
+      "category": "Music",
+      "publishedAt": "2026-12-16T07:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/y_82dJTADVA/mqdefault.jpg",
+      "views": 109704,
+      "url": "https://www.youtube.com/watch?v=y_82dJTADVA"
+    },
+    {
+      "id": "3pgZF86in88",
+      "title": "Arsenal vs Manchester United Match | Premier League 2026/2027 | eFootball PES21 Match Simulation",
+      "channel": "FootballPESLive",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T21:54:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/3pgZF86in88/mqdefault.jpg",
+      "views": 144186,
+      "url": "https://www.youtube.com/watch?v=3pgZF86in88"
+    },
+    {
+      "id": "MUJqtGYFTnY",
+      "title": "YBW SMITH  FT  MR RIGHT  {BURUKLYN BOYZ}- JUICE  [ OFFICIAL MUSIC VIDEO]",
+      "channel": "YBW Smith TV",
+      "category": "Music",
+      "publishedAt": "2026-12-22T08:15:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/MUJqtGYFTnY/mqdefault.jpg",
+      "views": 54971,
+      "url": "https://www.youtube.com/watch?v=MUJqtGYFTnY"
+    },
+    {
+      "id": "_NlMo7G9cHQ",
+      "title": "I Secretly Followed My Crush For 24 Hours...",
+      "channel": "Techy Plays",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T17:08:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/_NlMo7G9cHQ/mqdefault.jpg",
+      "views": 428952,
+      "url": "https://www.youtube.com/watch?v=_NlMo7G9cHQ"
+    },
+    {
+      "id": "hTX9kwW3Ar8",
+      "title": "Lilmaina-mawazo(official music video)",
+      "channel": "Lilmaina ",
+      "category": "Music",
+      "publishedAt": "2026-12-18T15:17:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/hTX9kwW3Ar8/mqdefault.jpg",
+      "views": 124258,
+      "url": "https://www.youtube.com/watch?v=hTX9kwW3Ar8"
+    },
+    {
+      "id": "y8ZDtmZK56M",
+      "title": "100,000 Player Minecraft War: Nether VS Overworld",
+      "channel": "Parrot",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T20:59:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/mqdefault.jpg",
+      "views": 11033171,
+      "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M"
+    },
+    {
+      "id": "LokPBmPmPi0",
+      "title": "Ibraah - Usela (Official Music Video)",
+      "channel": "Ibraah",
+      "category": "Music",
+      "publishedAt": "2026-12-14T15:16:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/LokPBmPmPi0/mqdefault.jpg",
+      "views": 668161,
+      "url": "https://www.youtube.com/watch?v=LokPBmPmPi0"
+    },
+    {
+      "id": "1uEetZ3-Euo",
+      "title": "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron man vs venom funny Game GTA 5 superhero",
+      "channel": "GTA HYPE",
+      "category": "Music",
+      "publishedAt": "2026-12-18T10:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/1uEetZ3-Euo/mqdefault.jpg",
+      "views": 4167674,
+      "url": "https://www.youtube.com/watch?v=1uEetZ3-Euo"
+    },
+    {
+      "id": "zb6PfO0gSz0",
+      "title": "MTALIBANI HALISI-SAI (official video)",
+      "channel": "MTALIBANI HALISI ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-10T09:31:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/zb6PfO0gSz0/mqdefault.jpg",
+      "views": 273623,
+      "url": "https://www.youtube.com/watch?v=zb6PfO0gSz0"
+    },
+    {
+      "id": "lCu8vwb0PfU",
+      "title": "I PLAYED AND RANKED ALL NEW FREE 7 EPIC | FESTIVE SEASON REWARD 🔥 eFootball mobile ",
+      "channel": "9AL Games",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T12:28:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/lCu8vwb0PfU/mqdefault.jpg",
+      "views": 283142,
+      "url": "https://www.youtube.com/watch?v=lCu8vwb0PfU"
+    },
+    {
+      "id": "pRPRVMlW1Qw",
+      "title": "Fally Ipupa - Je n'aime que toi (Clip officiel)",
+      "channel": "Fally Ipupa",
+      "category": "Music",
+      "publishedAt": "2026-12-11T11:07:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/pRPRVMlW1Qw/mqdefault.jpg",
+      "views": 2904757,
+      "url": "https://www.youtube.com/watch?v=pRPRVMlW1Qw"
+    },
+    {
+      "id": "tD79SC-lKGc",
+      "title": "How I Accidentally Met The World's Creepiest Man",
+      "channel": "His Story",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-15T17:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/tD79SC-lKGc/mqdefault.jpg",
+      "views": 676243,
+      "url": "https://www.youtube.com/watch?v=tD79SC-lKGc"
+    },
+    {
+      "id": "bN8BW9Wtc4g",
+      "title": "Harmonize & S2kizzy - UA (Visualizer)",
+      "channel": "Harmonize",
+      "category": "Music",
+      "publishedAt": "2026-12-04T09:46:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/bN8BW9Wtc4g/mqdefault.jpg",
+      "views": 2052653,
+      "url": "https://www.youtube.com/watch?v=bN8BW9Wtc4g"
+    },
+    {
+      "id": "mfwAXKjvxUs",
+      "title": "ROBLOX DON'T TRUST YOUR FRIENDS...",
+      "channel": "Techys",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T17:45:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/mfwAXKjvxUs/mqdefault.jpg",
+      "views": 605765,
+      "url": "https://www.youtube.com/watch?v=mfwAXKjvxUs"
+    },
+    {
+      "id": "aKBR5GsPaUU",
+      "title": "D Voice ft Diamond Platnumz - Wewe (Lyric Video)",
+      "channel": "D Voice",
+      "category": "Music",
+      "publishedAt": "2026-12-04T22:29:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/aKBR5GsPaUU/mqdefault.jpg",
+      "views": 1652362,
+      "url": "https://www.youtube.com/watch?v=aKBR5GsPaUU"
+    },
+    {
+      "id": "M5ANf1s7uiE",
+      "title": "BACON Snucks Into Only GIRL BOSSES Pool Party!",
+      "channel": "Zoomy",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T11:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/M5ANf1s7uiE/mqdefault.jpg",
+      "views": 1664489,
+      "url": "https://www.youtube.com/watch?v=M5ANf1s7uiE"
+    },
+    {
+      "id": "X4PUu7Jmzks",
+      "title": "Keteh - Umebant (Official Music Video)",
+      "channel": "Keteh",
+      "category": "Music",
+      "publishedAt": "2026-12-01T18:01:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/X4PUu7Jmzks/mqdefault.jpg",
+      "views": 912864,
+      "url": "https://www.youtube.com/watch?v=X4PUu7Jmzks"
+    },
+    {
+      "id": "J090yyqvRZ4",
+      "title": "I Am The Strongest Person In This World.. (Roblox)",
+      "channel": "Ashyyy",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T14:50:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/J090yyqvRZ4/mqdefault.jpg",
+      "views": 161304,
+      "url": "https://www.youtube.com/watch?v=J090yyqvRZ4"
+    },
+    {
+      "id": "1vovDA7AsLQ",
+      "title": "Werikyuk By Mwalimu Kendagor HSC",
+      "channel": "MWALIMU KENDAGOR, HSC, CHEMELTIBIK",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-15T07:17:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/1vovDA7AsLQ/mqdefault.jpg",
+      "views": 99070,
+      "url": "https://www.youtube.com/watch?v=1vovDA7AsLQ"
+    },
+    {
+      "id": "3qB80g7Cyn8",
+      "title": "Testing EVERY CAR vs CLIFF in GTA 6",
+      "channel": "Caylus  ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T20:15:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/3qB80g7Cyn8/mqdefault.jpg",
+      "views": 224319,
+      "url": "https://www.youtube.com/watch?v=3qB80g7Cyn8"
+    },
+    {
+      "id": "1patELOMI_U",
+      "title": "Virusi Mbaya - Tempted To Touch ft Kapitani ",
+      "channel": "Virusi Mbaya",
+      "category": "Music",
+      "publishedAt": "2026-12-02T05:38:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/1patELOMI_U/mqdefault.jpg",
+      "views": 857917,
+      "url": "https://www.youtube.com/watch?v=1patELOMI_U"
+    },
+    {
+      "id": "T8_dI11fS9g",
+      "title": "IN THIS WORLD EVERYONE IS BORN WITH LEVEL",
+      "channel": "RealDanty",
+      "category": "Gaming",
+      "publishedAt": "2026-12-17T23:25:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/T8_dI11fS9g/mqdefault.jpg",
+      "views": 241670,
+      "url": "https://www.youtube.com/watch?v=T8_dI11fS9g"
+    },
+    {
+      "id": "_8_kaC7cG8A",
+      "title": "Billnass & Harmonize - Sio Kitu (Visualizer)",
+      "channel": "Billnass",
+      "category": "Music",
+      "publishedAt": "2026-12-11T07:58:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/_8_kaC7cG8A/mqdefault.jpg",
+      "views": 971147,
+      "url": "https://www.youtube.com/watch?v=_8_kaC7cG8A"
+    },
+    {
+      "id": "7AFe0hkJdHE",
+      "title": "I'm The ONLY One Who Takes BATHS...",
+      "channel": "Gelo Stories",
+      "category": "Gaming",
+      "publishedAt": "2026-12-13T21:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/7AFe0hkJdHE/mqdefault.jpg",
+      "views": 897565,
+      "url": "https://www.youtube.com/watch?v=7AFe0hkJdHE"
+    },
+    {
+      "id": "Rj4dELX4EOg",
+      "title": "B2k Mnyama - Na Mimi (Official Music Video )",
+      "channel": "B2K Mnyama",
+      "category": "Music",
+      "publishedAt": "2026-12-14T09:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rj4dELX4EOg/mqdefault.jpg",
+      "views": 252349,
+      "url": "https://www.youtube.com/watch?v=Rj4dELX4EOg"
+    },
+    {
+      "id": "bruhoklHHEg",
+      "title": "JJ and Mikey escape MAZE WITH KEYS O ALGO & HELP THE KEYS ARE CHASING ME in Minecraft! (Maizen)",
+      "channel": "Cody Toon",
+      "category": "Gaming",
+      "publishedAt": "2026-12-12T13:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/bruhoklHHEg/mqdefault.jpg",
+      "views": 2902310,
+      "url": "https://www.youtube.com/watch?v=bruhoklHHEg"
+    },
+    {
+      "id": "p7yBNSdw6ro",
+      "title": "Ayra Starr Ft ZAYN - Heaven Baby Parody By Dogo Charlie ",
+      "channel": "Dogo Charlie",
+      "category": "Music",
+      "publishedAt": "2026-12-15T08:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/p7yBNSdw6ro/mqdefault.jpg",
+      "views": 220734,
+      "url": "https://www.youtube.com/watch?v=p7yBNSdw6ro"
+    },
+    {
+      "id": "qAvorWz3UXA",
+      "title": "I'm The Most Hated Kid In My Town (Roblox)",
+      "channel": "AshFilms",
+      "category": "Movies",
+      "publishedAt": "2026-12-20T15:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/qAvorWz3UXA/mqdefault.jpg",
+      "views": 220296,
+      "url": "https://www.youtube.com/watch?v=qAvorWz3UXA"
+    },
+    {
+      "id": "DeJqNTY6j0I",
+      "title": "Mr P, Jux & Stonebwoy - No Case (Official Video)",
+      "channel": "Mr. P ",
+      "category": "Music",
+      "publishedAt": "2026-12-16T16:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/DeJqNTY6j0I/mqdefault.jpg",
+      "views": 2863409,
+      "url": "https://www.youtube.com/watch?v=DeJqNTY6j0I"
+    },
+    {
+      "id": "v4rcM5YdUBA",
+      "title": "I've Tested & Ranked ALL 7 Festive Season EPICS! 🎁 CHOOSE WISELY! | eFootball 2027",
+      "channel": "Mednasah",
+      "category": "Gaming",
+      "publishedAt": "2026-12-17T17:32:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/v4rcM5YdUBA/mqdefault.jpg",
+      "views": 307403,
+      "url": "https://www.youtube.com/watch?v=v4rcM5YdUBA"
+    },
+    {
+      "id": "eGjy-c5JslA",
+      "title": "Chege & Yammi - Balaa (Official Music Video)",
+      "channel": "Chege Chigunda",
+      "category": "Music",
+      "publishedAt": "2026-12-11T15:30:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/eGjy-c5JslA/mqdefault.jpg",
+      "views": 712569,
+      "url": "https://www.youtube.com/watch?v=eGjy-c5JslA"
+    },
+    {
+      "id": "4NEFdjkGTxE",
+      "title": "🔴 Chelsea vs Aston Villa 0 - 2 | HIGHLIGHTS & GOALS | Premier League 2026 | eFootball PES 21",
+      "channel": "PRS SOUL",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T15:40:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/4NEFdjkGTxE/mqdefault.jpg",
+      "views": 50451,
+      "url": "https://www.youtube.com/watch?v=4NEFdjkGTxE"
+    },
+    {
+      "id": "mSeXTKI8Dzs",
+      "title": "YoungBoy Never Broke Again - Exit [Official Video]",
+      "channel": "YoungBoy Never Broke Again",
+      "category": "Music",
+      "publishedAt": "2026-12-14T22:33:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/mSeXTKI8Dzs/mqdefault.jpg",
+      "views": 7437855,
+      "url": "https://www.youtube.com/watch?v=mSeXTKI8Dzs"
+    },
+    {
+      "id": "tF_p3acDYK0",
+      "title": "ROBLOX ROAD TO AREA 51...",
+      "channel": "More Techy",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T17:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/tF_p3acDYK0/mqdefault.jpg",
+      "views": 759830,
+      "url": "https://www.youtube.com/watch?v=tF_p3acDYK0"
+    },
+    {
+      "id": "pASKNAKFLF0",
+      "title": "OnlyMoh - Mbegu Mbili [ Visualizer ]",
+      "channel": "OnlyMoh",
+      "category": "Music",
+      "publishedAt": "2026-12-10T05:07:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/pASKNAKFLF0/mqdefault.jpg",
+      "views": 169662,
+      "url": "https://www.youtube.com/watch?v=pASKNAKFLF0"
+    },
+    {
+      "id": "m58xembP4uE",
+      "title": "GTA, But Every NPC Wants To Kill Me!",
+      "channel": "FoltynGaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T01:33:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/m58xembP4uE/mqdefault.jpg",
+      "views": 605446,
+      "url": "https://www.youtube.com/watch?v=m58xembP4uE"
+    },
+    {
+      "id": "o42uxZiOW_s",
+      "title": "Kontawa Ft Whozu : Namna IYO (Official Music Video)",
+      "channel": "kontawa",
+      "category": "Music",
+      "publishedAt": "2026-12-14T06:30:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/o42uxZiOW_s/mqdefault.jpg",
+      "views": 533448,
+      "url": "https://www.youtube.com/watch?v=o42uxZiOW_s"
+    },
+    {
+      "id": "rgZvlNc1umc",
+      "title": "ISLAND with Every Giant Horror Mod",
+      "channel": "Maizen",
+      "category": "Gaming",
+      "publishedAt": "2026-12-08T03:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/rgZvlNc1umc/mqdefault.jpg",
+      "views": 5105830,
+      "url": "https://www.youtube.com/watch?v=rgZvlNc1umc"
+    },
+    {
+      "id": "hLlbdgTzv-A",
+      "title": "MATATA - KANAIRO (Official Visualizer)",
+      "channel": "MATATA OFFICIAL",
+      "category": "Music",
+      "publishedAt": "2026-12-18T08:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/hLlbdgTzv-A/mqdefault.jpg",
+      "views": 92665,
+      "url": "https://www.youtube.com/watch?v=hLlbdgTzv-A"
+    },
+    {
+      "id": "wl0PhFDpGG4",
+      "title": "THE LAST GUARDIAN – Season 1🪽 (Roblox Animation)",
+      "channel": "AzureBlox",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-06T11:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/wl0PhFDpGG4/mqdefault.jpg",
+      "views": 2147155,
+      "url": "https://www.youtube.com/watch?v=wl0PhFDpGG4"
+    },
+    {
+      "id": "kQl9zgsKBmI",
+      "title": "GTA VI - METRO STUNNA, DEZIAN & KAIZA 6IXX (Official Video)",
+      "channel": "METRO STUNNA ",
+      "category": "Music",
+      "publishedAt": "2026-12-15T12:05:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/kQl9zgsKBmI/mqdefault.jpg",
+      "views": 82506,
+      "url": "https://www.youtube.com/watch?v=kQl9zgsKBmI"
+    },
+    {
+      "id": "xW-k4tDuVV4",
+      "title": "I Finally Won the Ballon d'Or...",
+      "channel": "MoreS2G",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T19:43:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/xW-k4tDuVV4/mqdefault.jpg",
+      "views": 425676,
+      "url": "https://www.youtube.com/watch?v=xW-k4tDuVV4"
+    },
+    {
+      "id": "2WdVKCYlwWI",
+      "title": "Moji Shortbabaa ft Garvey Royal and Desito - Teleza (Official video)",
+      "channel": "Moji Shortbabaa",
+      "category": "Music",
+      "publishedAt": "2026-12-15T06:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/2WdVKCYlwWI/mqdefault.jpg",
+      "views": 80749,
+      "url": "https://www.youtube.com/watch?v=2WdVKCYlwWI"
+    },
+    {
+      "id": "KkbpBdxS_FU",
+      "title": "Franklin's NEW BIKE in GTA 5!",
+      "channel": "Nought",
+      "category": "Gaming",
+      "publishedAt": "2026-12-17T19:24:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/KkbpBdxS_FU/mqdefault.jpg",
+      "views": 156580,
+      "url": "https://www.youtube.com/watch?v=KkbpBdxS_FU"
+    },
+    {
+      "id": "yiEO-ikQ47Q",
+      "title": "Alex Warren - Ordinary (Lyrics)",
+      "channel": "Rock Universe",
+      "category": "Music",
+      "publishedAt": "2026-12-18T11:15:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/yiEO-ikQ47Q/mqdefault.jpg",
+      "views": 541258,
+      "url": "https://www.youtube.com/watch?v=yiEO-ikQ47Q"
+    },
+    {
+      "id": "dUpwFYA6_Do",
+      "title": "Anne Kicked Hacker Dash Out of the Island",
+      "channel": "Dash",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/dUpwFYA6_Do/mqdefault.jpg",
+      "views": 285873,
+      "url": "https://www.youtube.com/watch?v=dUpwFYA6_Do"
+    },
+    {
+      "id": "VW7o3jaPCu4",
+      "title": "Ayra Starr, Johnny Drille - Heaven Baby (Johnny's Room Live 8)",
+      "channel": "Johnny Drille",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-04T17:58:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/VW7o3jaPCu4/mqdefault.jpg",
+      "views": 2131497,
+      "url": "https://www.youtube.com/watch?v=VW7o3jaPCu4"
+    },
+    {
+      "id": "Lwx6IW9Afy4",
+      "title": "Triple Flatbed Trailer McQueen Transportation with Truck - Speedbumps vs Cars vs Train - BeamNG #436",
+      "channel": "Marksbek BNG Games",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:30:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/Lwx6IW9Afy4/mqdefault.jpg",
+      "views": 595101,
+      "url": "https://www.youtube.com/watch?v=Lwx6IW9Afy4"
+    },
+    {
+      "id": "lA1R6TlXvUM",
+      "title": "Umetukuka | Deep Swahili Worship Music | Sifa Melodies",
+      "channel": "Sifa Melodies",
+      "category": "Music",
+      "publishedAt": "2026-12-06T15:41:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/lA1R6TlXvUM/mqdefault.jpg",
+      "views": 85739,
+      "url": "https://www.youtube.com/watch?v=lA1R6TlXvUM"
+    },
+    {
+      "id": "aNO7cCBePoA",
+      "title": "I Played Payback 3...",
+      "channel": "RICHLEV GAMING",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T00:30:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/aNO7cCBePoA/mqdefault.jpg",
+      "views": 286560,
+      "url": "https://www.youtube.com/watch?v=aNO7cCBePoA"
+    },
+    {
+      "id": "LjJAWjGNGng",
+      "title": "PAPA NYOSTO - SHA (Official Music Video)",
+      "channel": "PAPA NYOSTO",
+      "category": "Music",
+      "publishedAt": "2026-11-27T08:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/LjJAWjGNGng/mqdefault.jpg",
+      "views": 1208066,
+      "url": "https://www.youtube.com/watch?v=LjJAWjGNGng"
+    },
+    {
+      "id": "nRRadCD75-M",
+      "title": "Epic Escape vs Superheroes: Lightning McQueen vs GIANT TANK CANNON MONSTER TRUCK in BeamNG.Drive",
+      "channel": "McQueen Pro Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-16T11:36:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/nRRadCD75-M/mqdefault.jpg",
+      "views": 4141116,
+      "url": "https://www.youtube.com/watch?v=nRRadCD75-M"
+    },
+    {
+      "id": "8eP2y9CqhlQ",
+      "title": "Jux & Tiwa Savage & Shoday - TENSION (Official Music Video)",
+      "channel": "JUX",
+      "category": "Music",
+      "publishedAt": "2026-11-29T15:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/8eP2y9CqhlQ/mqdefault.jpg",
+      "views": 12248596,
+      "url": "https://www.youtube.com/watch?v=8eP2y9CqhlQ"
+    },
+    {
+      "id": "AgHcy2WbbqI",
+      "title": "My Mom Lost Her Voice Cheering for Me 🏀",
+      "channel": "Little Horns",
+      "category": "Gaming",
+      "publishedAt": "2026-12-14T10:41:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/AgHcy2WbbqI/mqdefault.jpg",
+      "views": 361635,
+      "url": "https://www.youtube.com/watch?v=AgHcy2WbbqI"
+    },
+    {
+      "id": "zs9InDrQIIw",
+      "title": "Somebody's Daughter",
+      "channel": "ywaya tajiri - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-09T10:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/zs9InDrQIIw/mqdefault.jpg",
+      "views": 36292,
+      "url": "https://www.youtube.com/watch?v=zs9InDrQIIw"
+    },
+    {
+      "id": "VIgb50YXFTk",
+      "title": "JJ and Mikey: FAT vs STRONG - Who Can DESTROY The World First?",
+      "channel": "Maizen - Minecraft Family",
+      "category": "Gaming",
+      "publishedAt": "2026-12-11T12:15:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/VIgb50YXFTk/mqdefault.jpg",
+      "views": 2529938,
+      "url": "https://www.youtube.com/watch?v=VIgb50YXFTk"
+    },
+    {
+      "id": "GGlqYImhAUQ",
+      "title": "NINA IMANI | Powerful Praise & Worship |Soul Uplifting Song | Inspiration Neema Sound Records",
+      "channel": "Neema Sound Records",
+      "category": "Music",
+      "publishedAt": "2026-11-23T14:56:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/GGlqYImhAUQ/mqdefault.jpg",
+      "views": 468038,
+      "url": "https://www.youtube.com/watch?v=GGlqYImhAUQ"
+    },
+    {
+      "id": "MreX_dvNz98",
+      "title": "Minecraft, But Everything I Touch Turns to Squishy Butter",
+      "channel": "EYstreem",
+      "category": "Gaming",
+      "publishedAt": "2026-12-18T01:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/MreX_dvNz98/mqdefault.jpg",
+      "views": 1252469,
+      "url": "https://www.youtube.com/watch?v=MreX_dvNz98"
+    },
+    {
+      "id": "f4nOnj-4dLo",
+      "title": "Ilkacase Qays | Guyaal iyo Guyaal | Official Music video 2026",
+      "channel": "Ilkacase Qays",
+      "category": "Music",
+      "publishedAt": "2026-12-21T02:01:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/f4nOnj-4dLo/mqdefault.jpg",
+      "views": 58280,
+      "url": "https://www.youtube.com/watch?v=f4nOnj-4dLo"
+    },
+    {
+      "id": "IbTSpQ7mf7o",
+      "title": "ARSENAL vs MANCHESTER UNITED | Premier League 2026/2027 | Live SIMULATION eFootball PES 2021",
+      "channel": "FERA HD",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T22:50:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/IbTSpQ7mf7o/mqdefault.jpg",
+      "views": 72038,
+      "url": "https://www.youtube.com/watch?v=IbTSpQ7mf7o"
+    },
+    {
+      "id": "QOGrjw1e3s8",
+      "title": "MBOYA SYA MAMI -KIAMATA KYU (OFFICIAL AUDIO)",
+      "channel": "KIAMATA KYU",
+      "category": "Music",
+      "publishedAt": "2026-12-08T07:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/QOGrjw1e3s8/mqdefault.jpg",
+      "views": 130276,
+      "url": "https://www.youtube.com/watch?v=QOGrjw1e3s8"
+    },
+    {
+      "id": "3eA7VDCS3eM",
+      "title": "We Spent 24 Hours On Top a TRUCK in GTA 5...",
+      "channel": "Daaash",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T17:54:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/3eA7VDCS3eM/mqdefault.jpg",
+      "views": 171785,
+      "url": "https://www.youtube.com/watch?v=3eA7VDCS3eM"
+    },
+    {
+      "id": "fRw5yyFMnXg",
+      "title": "MORGAN BAHATI - ZOZA (NIKIFIKA 18)",
+      "channel": "Bahati Kenya",
+      "category": "People & Blogs",
+      "publishedAt": "2026-11-20T09:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/fRw5yyFMnXg/mqdefault.jpg",
+      "views": 7961065,
+      "url": "https://www.youtube.com/watch?v=fRw5yyFMnXg"
+    },
+    {
+      "id": "XOHHEYVyP9k",
+      "title": "In a new world, I fought a monster STRONGER than me!",
+      "channel": "GORILLA DAD",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-14T10:06:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/XOHHEYVyP9k/mqdefault.jpg",
+      "views": 1034928,
+      "url": "https://www.youtube.com/watch?v=XOHHEYVyP9k"
+    },
+    {
+      "id": "CBuU4pPcqmg",
+      "title": "Jay Melody & S2kizzy - Smile (Clip Officiel)",
+      "channel": "Jay Melody",
+      "category": "Music",
+      "publishedAt": "2026-12-05T07:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/CBuU4pPcqmg/mqdefault.jpg",
+      "views": 715542,
+      "url": "https://www.youtube.com/watch?v=CBuU4pPcqmg"
+    },
+    {
+      "id": "anV6WA5IAwU",
+      "title": "Triple Flatbed Truck McQueen   Transportation with Truck   Pothole vs Car #127   BeamNG Drive",
+      "channel": "PoPo BNG",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-20T11:20:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/anV6WA5IAwU/mqdefault.jpg",
+      "views": 1992615,
+      "url": "https://www.youtube.com/watch?v=anV6WA5IAwU"
+    },
+    {
+      "id": "eOCx2_jdA7c",
+      "title": "Shida Gani",
+      "channel": "Mr Right 107 - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-02T16:27:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/eOCx2_jdA7c/mqdefault.jpg",
+      "views": 119220,
+      "url": "https://www.youtube.com/watch?v=eOCx2_jdA7c"
+    },
+    {
+      "id": "CQYpeu8hZYk",
+      "title": "JJ and Mikey STEAL BODY PARTS From POLAR BEAR 2026, ELEPHANT 2028 & PANDA 2030 - Minecraft (Maizen)",
+      "channel": "Mikey Chilly",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T10:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/CQYpeu8hZYk/mqdefault.jpg",
+      "views": 510853,
+      "url": "https://www.youtube.com/watch?v=CQYpeu8hZYk"
+    },
+    {
+      "id": "nzXrvk2P1Kg",
+      "title": "FATHERMOH - SEREMALA FT. BREEDER LW (OFFICIAL MUSIC VIDEO)",
+      "channel": "Fathermoh Official",
+      "category": "Music",
+      "publishedAt": "2026-12-04T08:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/nzXrvk2P1Kg/mqdefault.jpg",
+      "views": 313695,
+      "url": "https://www.youtube.com/watch?v=nzXrvk2P1Kg"
+    },
+    {
+      "id": "Lfx4lqX-DJo",
+      "title": "[LIVE] Arsenal vs Manchester United | Premier League 2026/27 | Match Simulation/Recreation",
+      "channel": "Shab Gameplay",
+      "category": "Sports",
+      "publishedAt": "2026-12-20T19:07:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/Lfx4lqX-DJo/mqdefault.jpg",
+      "views": 57513,
+      "url": "https://www.youtube.com/watch?v=Lfx4lqX-DJo"
+    },
+    {
+      "id": "f7gJYjtKb_Q",
+      "title": "We Are Nubia - Champagne (Official Music Video)",
+      "channel": "We are Nubia",
+      "category": "Music",
+      "publishedAt": "2026-12-03T08:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/f7gJYjtKb_Q/mqdefault.jpg",
+      "views": 846559,
+      "url": "https://www.youtube.com/watch?v=f7gJYjtKb_Q"
+    },
+    {
+      "id": "gaSaevL8rEU",
+      "title": "I Traveled 1,000,000 Blocks in Minecraft",
+      "channel": "Kiply",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T19:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/gaSaevL8rEU/mqdefault.jpg",
+      "views": 263029,
+      "url": "https://www.youtube.com/watch?v=gaSaevL8rEU"
+    },
+    {
+      "id": "u4NBvo7sovg",
+      "title": "Rayvanny, Bruce Melodie & S2kizzy - YOU (Visualizer)",
+      "channel": "Rayvanny",
+      "category": "Music",
+      "publishedAt": "2026-12-06T17:44:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/u4NBvo7sovg/mqdefault.jpg",
+      "views": 1001199,
+      "url": "https://www.youtube.com/watch?v=u4NBvo7sovg"
+    },
+    {
+      "id": "00X6vqC3pVE",
+      "title": "The NEW Blox Fruits Update is HERE!",
+      "channel": "WinterKloudz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T04:49:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/00X6vqC3pVE/mqdefault.jpg",
+      "views": 150733,
+      "url": "https://www.youtube.com/watch?v=00X6vqC3pVE"
+    },
+    {
+      "id": "NtvF_KPUU-Y",
+      "title": "Kodak Black - Picture Me [Official Music Video]",
+      "channel": "Kodak Black",
+      "category": "Music",
+      "publishedAt": "2026-12-17T18:52:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/NtvF_KPUU-Y/mqdefault.jpg",
+      "views": 3224357,
+      "url": "https://www.youtube.com/watch?v=NtvF_KPUU-Y"
+    },
+    {
+      "id": "a7tn4mPzxe4",
+      "title": "sakadung apple 29",
+      "channel": "Veynor",
+      "category": "Gaming",
+      "publishedAt": "2026-12-15T13:51:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/a7tn4mPzxe4/mqdefault.jpg",
+      "views": 4809982,
+      "url": "https://www.youtube.com/watch?v=a7tn4mPzxe4"
+    },
+    {
+      "id": "GIYSisH0RYw",
+      "title": "MACHOZI YANGU(Official Video)-REDEMPTION MINISTERS KISII",
+      "channel": "KISII REDEMPTION MINISTRY",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-11T15:47:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/GIYSisH0RYw/mqdefault.jpg",
+      "views": 69685,
+      "url": "https://www.youtube.com/watch?v=GIYSisH0RYw"
+    },
+    {
+      "id": "DeTSw-IS85s",
+      "title": "I Got KIDNAPPED by Snake Girls for 100 Days!",
+      "channel": "ZASTEY",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-19T15:41:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/DeTSw-IS85s/mqdefault.jpg",
+      "views": 146865,
+      "url": "https://www.youtube.com/watch?v=DeTSw-IS85s"
+    },
+    {
+      "id": "k5EcRVg8HAY",
+      "title": "MUNGU KWANZA - YOUR VOICE MELODY [OFFICIAL VIDEO]@kingsstudioz254",
+      "channel": "YOUR VOICE STUDIOZ",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-04T13:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/k5EcRVg8HAY/mqdefault.jpg",
+      "views": 227320,
+      "url": "https://www.youtube.com/watch?v=k5EcRVg8HAY"
+    },
+    {
+      "id": "rbisXVgQUMc",
+      "title": "THIS MONSTER THINKS HE'S ME..",
+      "channel": "Tyler & Snowi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T16:42:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/rbisXVgQUMc/mqdefault.jpg",
+      "views": 1107900,
+      "url": "https://www.youtube.com/watch?v=rbisXVgQUMc"
+    },
+    {
+      "id": "8z4I2Qw9Q3E",
+      "title": "Savara - Sherehe ya Disco ft. Okello Max (Lyric Visualizer)",
+      "channel": "Savara ",
+      "category": "Music",
+      "publishedAt": "2026-12-21T07:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/8z4I2Qw9Q3E/mqdefault.jpg",
+      "views": 45069,
+      "url": "https://www.youtube.com/watch?v=8z4I2Qw9Q3E"
+    },
+    {
+      "id": "bto509_s9Ts",
+      "title": "Slowpoke: The Movie 🐢",
+      "channel": "Blocko",
+      "category": "Gaming",
+      "publishedAt": "2026-11-30T18:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/bto509_s9Ts/mqdefault.jpg",
+      "views": 3132435,
+      "url": "https://www.youtube.com/watch?v=bto509_s9Ts"
+    },
+    {
+      "id": "SMhthWXxKLY",
+      "title": "GONGA UTAT  X  COLORADO - BRO CODE  (OFFICIAL MUSIC VIDEO)",
+      "channel": "GONGA UTAT",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-04T11:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/SMhthWXxKLY/mqdefault.jpg",
+      "views": 253219,
+      "url": "https://www.youtube.com/watch?v=SMhthWXxKLY"
+    },
+    {
+      "id": "HkGjS-mG6iw",
+      "title": "JJ Built a House inside Mikey’s Pillow in Minecraft (Maizen)",
+      "channel": "mikey_turtle",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T11:30:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/HkGjS-mG6iw/mqdefault.jpg",
+      "views": 114408,
+      "url": "https://www.youtube.com/watch?v=HkGjS-mG6iw"
+    },
+    {
+      "id": "2mVVBm3EM60",
+      "title": "Anastacia Muema - Naitazama Imani Yangu (Official Video)",
+      "channel": "Anastacia Muema",
+      "category": "Music",
+      "publishedAt": "2026-12-05T11:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/2mVVBm3EM60/mqdefault.jpg",
+      "views": 218488,
+      "url": "https://www.youtube.com/watch?v=2mVVBm3EM60"
+    },
+    {
+      "id": "lD4hM0P7hBI",
+      "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
+      "channel": "Dream",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T17:30:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/lD4hM0P7hBI/mqdefault.jpg",
+      "views": 3649216,
+      "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI"
+    },
+    {
+      "id": "9P5TIB_ZgoY",
+      "title": "IKIA FULLSTOP MAMA by TAWA STARS BAND latest audio #subscribe#share 0734953691",
+      "channel": "TAWA STARS BAND OFFICIAL ",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T08:04:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/9P5TIB_ZgoY/mqdefault.jpg",
+      "views": 23672,
+      "url": "https://www.youtube.com/watch?v=9P5TIB_ZgoY"
+    },
+    {
+      "id": "FGUdulFOYt8",
+      "title": "1 Goal = 1 Premier League Pack",
+      "channel": "More Chuff",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T09:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/FGUdulFOYt8/mqdefault.jpg",
+      "views": 275488,
+      "url": "https://www.youtube.com/watch?v=FGUdulFOYt8"
+    },
+    {
+      "id": "2J_IRDURzBE",
+      "title": "Stephen Kasolo  - Mbambatye Kilasi (Official 4K Video) SMS skiza 9372206 to 811",
+      "channel": "Stephen Kasolo Official",
+      "category": "Music",
+      "publishedAt": "2026-12-07T06:54:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/2J_IRDURzBE/mqdefault.jpg",
+      "views": 148620,
+      "url": "https://www.youtube.com/watch?v=2J_IRDURzBE"
+    },
+    {
+      "id": "85kqV0K8YVs",
+      "title": "ROBLOX STEAL A PHONE..",
+      "channel": "CashBlox",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-20T11:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/85kqV0K8YVs/mqdefault.jpg",
+      "views": 527110,
+      "url": "https://www.youtube.com/watch?v=85kqV0K8YVs"
+    },
+    {
+      "id": "_aEoI0IiTqA",
+      "title": "Alikiba - Kagawa (Visualizer) DJ set",
+      "channel": "Alikiba",
+      "category": "Music",
+      "publishedAt": "2026-12-21T16:15:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/_aEoI0IiTqA/mqdefault.jpg",
+      "views": 133375,
+      "url": "https://www.youtube.com/watch?v=_aEoI0IiTqA"
+    },
+    {
+      "id": "PKeIQbFH0Ko",
+      "title": "Minecraft Mob Cards: THE MOVIE",
+      "channel": "Salt",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T16:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/PKeIQbFH0Ko/mqdefault.jpg",
+      "views": 269130,
+      "url": "https://www.youtube.com/watch?v=PKeIQbFH0Ko"
+    },
+    {
+      "id": "5ss6BhWFsP8",
+      "title": "OMAH LAY - BACK TO LAGOS FT GUNNA (Official Music Video)",
+      "channel": "Omah Lay",
+      "category": "Music",
+      "publishedAt": "2026-12-08T18:58:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/5ss6BhWFsP8/mqdefault.jpg",
+      "views": 2395579,
+      "url": "https://www.youtube.com/watch?v=5ss6BhWFsP8"
+    },
+    {
+      "id": "xxD6e08GcNs",
+      "title": "I Pretended to Be a BEGINNER, but I'm the STRONGEST WIZARD in the WORLD 😱🔮 | Roblox Animation",
+      "channel": "CusterkTWO",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T19:21:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/xxD6e08GcNs/mqdefault.jpg",
+      "views": 128349,
+      "url": "https://www.youtube.com/watch?v=xxD6e08GcNs"
+    },
+    {
+      "id": "f6Li7IGFlHY",
+      "title": "Tommy Lee Sparta - Belated (Official Music Video) | Money Walk Riddim",
+      "channel": "TommyLeeSpartaVEVO",
+      "category": "Music",
+      "publishedAt": "2026-12-20T17:50:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/f6Li7IGFlHY/mqdefault.jpg",
+      "views": 293623,
+      "url": "https://www.youtube.com/watch?v=f6Li7IGFlHY"
+    },
+    {
+      "id": "GYRyjjoB_TM",
+      "title": "I Survived 100 Days on a Pokémon SMP!",
+      "channel": "Bionic",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T20:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/GYRyjjoB_TM/mqdefault.jpg",
+      "views": 594229,
+      "url": "https://www.youtube.com/watch?v=GYRyjjoB_TM"
+    },
+    {
+      "id": "VY3cxJ4Qqao",
+      "title": "K.O KENYA FT KAMANDA BUSHI (MAKAMANDA) -DIGI DIGI (OFFICIAL VIDEO)",
+      "channel": "K.O Kenya Official",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-10T09:31:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/VY3cxJ4Qqao/mqdefault.jpg",
+      "views": 108792,
+      "url": "https://www.youtube.com/watch?v=VY3cxJ4Qqao"
+    },
+    {
+      "id": "CYTZqx4cqL8",
+      "title": "In this world Roblox Stories Compilation Movie 🎥 (#4) [SUPER ABILITY EDITION]",
+      "channel": "Your Rin",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-22T03:13:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/CYTZqx4cqL8/mqdefault.jpg",
+      "views": 67171,
+      "url": "https://www.youtube.com/watch?v=CYTZqx4cqL8"
+    },
+    {
+      "id": "CfHaLOduMtU",
+      "title": "HII NDIO INAKULA (feat. Domani Munga)",
+      "channel": "Dyana Cods - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-14T15:55:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/CfHaLOduMtU/mqdefault.jpg",
+      "views": 45407,
+      "url": "https://www.youtube.com/watch?v=CfHaLOduMtU"
+    },
+    {
+      "id": "sYX7XPBrF_8",
+      "title": "I DRANK ALL the WATER in the OCEAN in Minecraft!",
+      "channel": "PrestonPlayz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T15:15:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/sYX7XPBrF_8/mqdefault.jpg",
+      "views": 1436428,
+      "url": "https://www.youtube.com/watch?v=sYX7XPBrF_8"
+    },
+    {
+      "id": "TDwS_8xjQ1g",
+      "title": "YOYO ZING - Tugugap Ngwanduni Chon (Official Music Video)",
+      "channel": "YOYO ZING",
+      "category": "Music",
+      "publishedAt": "2026-12-10T07:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/TDwS_8xjQ1g/mqdefault.jpg",
+      "views": 89991,
+      "url": "https://www.youtube.com/watch?v=TDwS_8xjQ1g"
+    },
+    {
+      "id": "-jXEDhAAKZE",
+      "title": "Every Arrest, My Police Car Gets More Expensive in GTA",
+      "channel": "SpeirsTheAmazingHD",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T16:18:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/-jXEDhAAKZE/mqdefault.jpg",
+      "views": 194793,
+      "url": "https://www.youtube.com/watch?v=-jXEDhAAKZE"
+    },
+    {
+      "id": "ZpCegSZwM7s",
+      "title": "Squash - Shame On You (FDO) | Official Music Video",
+      "channel": "Squash",
+      "category": "Music",
+      "publishedAt": "2026-12-17T00:05:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZpCegSZwM7s/mqdefault.jpg",
+      "views": 3018302,
+      "url": "https://www.youtube.com/watch?v=ZpCegSZwM7s"
+    },
+    {
+      "id": "JGutRJU9xG0",
+      "title": "HE IS INSANE! ZLATAN X VILLA on eFootball!",
+      "channel": "NickRTFM",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T02:05:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/JGutRJU9xG0/mqdefault.jpg",
+      "views": 67816,
+      "url": "https://www.youtube.com/watch?v=JGutRJU9xG0"
+    },
+    {
+      "id": "0OM3bbHfiEo",
+      "title": "ShakaMan YKTV, Lowbass Djy & Royal MusiQ - Xigubu (Visualizer) (feat. Djy Mash SA & Ag'zo)",
+      "channel": "ShakaMan YKTV",
+      "category": "Music",
+      "publishedAt": "2026-12-09T16:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/0OM3bbHfiEo/mqdefault.jpg",
+      "views": 2895930,
+      "url": "https://www.youtube.com/watch?v=0OM3bbHfiEo"
+    },
+    {
+      "id": "CSTtFA9x1YE",
+      "title": "POOR Friends Kicked MONEY JJ and Mikey Off Their Island in Minecraft - Maizen",
+      "channel": "Mikey Build",
+      "category": "Gaming",
+      "publishedAt": "2026-12-17T10:09:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/CSTtFA9x1YE/mqdefault.jpg",
+      "views": 533911,
+      "url": "https://www.youtube.com/watch?v=CSTtFA9x1YE"
+    },
+    {
+      "id": "vfMkhxXZzWs",
+      "title": "VINNY FLAVA - MURIMA RMX [OFFICIAL MUSIC VIDEO]",
+      "channel": "Vinny Flava Official",
+      "category": "Music",
+      "publishedAt": "2026-12-18T09:10:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/vfMkhxXZzWs/mqdefault.jpg",
+      "views": 86845,
+      "url": "https://www.youtube.com/watch?v=vfMkhxXZzWs"
+    },
+    {
+      "id": "_ZE_uSExNaY",
+      "title": "Prof BOF CRASHES OUT🤬European Clubs Attackers Pack Opening Goes WRONG😭109 IBRAHIMOVIĆ, VILLA & OWEN",
+      "channel": "Bof games",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T10:14:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/_ZE_uSExNaY/mqdefault.jpg",
+      "views": 40277,
+      "url": "https://www.youtube.com/watch?v=_ZE_uSExNaY"
+    },
+    {
+      "id": "oilhH1uLJ7g",
+      "title": "PITA NYUMBANI KWANGU- GEORGE HAULE FT BONNY MWAITEGE (OFFICIAL VIDEO)",
+      "channel": "George haule",
+      "category": "Music",
+      "publishedAt": "2026-12-04T13:30:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/oilhH1uLJ7g/mqdefault.jpg",
+      "views": 109874,
+      "url": "https://www.youtube.com/watch?v=oilhH1uLJ7g"
+    },
+    {
+      "id": "Ar2DSYDbleA",
+      "title": "I Played the Entire Career of JJ Gabriel...",
+      "channel": "S2G",
+      "category": "Gaming",
+      "publishedAt": "2026-12-15T18:46:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ar2DSYDbleA/mqdefault.jpg",
+      "views": 1749687,
+      "url": "https://www.youtube.com/watch?v=Ar2DSYDbleA"
+    },
+    {
+      "id": "2l-vLGWG1a4",
+      "title": "Polite 2.0",
+      "channel": "$heikh - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-14T05:54:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/2l-vLGWG1a4/mqdefault.jpg",
+      "views": 27044,
+      "url": "https://www.youtube.com/watch?v=2l-vLGWG1a4"
+    },
+    {
+      "id": "sjWGAg-n-Qs",
+      "title": "ROBLOX THINK FAST...",
+      "channel": "Dash Roblox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T15:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/sjWGAg-n-Qs/mqdefault.jpg",
+      "views": 168734,
+      "url": "https://www.youtube.com/watch?v=sjWGAg-n-Qs"
+    },
+    {
+      "id": "yhnl8nAhyFw",
+      "title": "Toxic Lyrikali - Reminisce (Official Video)",
+      "channel": "Toxic Lyrikali",
+      "category": "Music",
+      "publishedAt": "2026-11-22T17:10:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/yhnl8nAhyFw/mqdefault.jpg",
+      "views": 1762362,
+      "url": "https://www.youtube.com/watch?v=yhnl8nAhyFw"
+    },
+    {
+      "id": "bSAvb1d1goI",
+      "title": "Big & Small McQueen Crocodile & Shark VS Train | BeamNG.drive",
+      "channel": "McQueen Faza ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-19T12:30:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/bSAvb1d1goI/mqdefault.jpg",
+      "views": 1944501,
+      "url": "https://www.youtube.com/watch?v=bSAvb1d1goI"
+    },
+    {
+      "id": "c0sIBGCio30",
+      "title": "SAT B - Tanganyika Boys X @Champurumakhenzo  (Official video dance)",
+      "channel": "Sat-B",
+      "category": "Music",
+      "publishedAt": "2026-12-20T05:26:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/c0sIBGCio30/mqdefault.jpg",
+      "views": 959406,
+      "url": "https://www.youtube.com/watch?v=c0sIBGCio30"
+    },
+    {
+      "id": "AiIkeLB_iIU",
+      "title": "Roblox Obby But We Shrink Every Level",
+      "channel": "CaylusBlox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T20:15:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/AiIkeLB_iIU/mqdefault.jpg",
+      "views": 272123,
+      "url": "https://www.youtube.com/watch?v=AiIkeLB_iIU"
+    },
+    {
+      "id": "rl3FFTYnsJg",
+      "title": "Dyana Cods - Mary Magdalene (Official  Music Video)",
+      "channel": "Dyana Cods",
+      "category": "Music",
+      "publishedAt": "2026-11-27T15:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/rl3FFTYnsJg/mqdefault.jpg",
+      "views": 559977,
+      "url": "https://www.youtube.com/watch?v=rl3FFTYnsJg"
+    },
+    {
+      "id": "qZ5KnTibokY",
+      "title": "JJ Waited 70 Years for Mikey...",
+      "channel": "Cuty Block",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-15T04:41:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/qZ5KnTibokY/mqdefault.jpg",
+      "views": 484199,
+      "url": "https://www.youtube.com/watch?v=qZ5KnTibokY"
+    },
+    {
+      "id": "sOfYRRcH5sg",
+      "title": "Sharma Boy - Bando (Official Music Video)",
+      "channel": "Sharma Boy$Icon",
+      "category": "Music",
+      "publishedAt": "2026-12-06T12:27:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/sOfYRRcH5sg/mqdefault.jpg",
+      "views": 1389659,
+      "url": "https://www.youtube.com/watch?v=sOfYRRcH5sg"
+    },
+    {
+      "id": "9oFeH4SvNew",
+      "title": "I Turned Into DOCTOR DOOM in Roblox",
+      "channel": "Silver",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T12:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/9oFeH4SvNew/mqdefault.jpg",
+      "views": 836275,
+      "url": "https://www.youtube.com/watch?v=9oFeH4SvNew"
+    },
+    {
+      "id": "kt-3LDnrH8Q",
+      "title": "EMKAY64 -CONTROL {Official Music Video}",
+      "channel": "Emkay64",
+      "category": "Music",
+      "publishedAt": "2026-12-19T06:33:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/kt-3LDnrH8Q/mqdefault.jpg",
+      "views": 21859,
+      "url": "https://www.youtube.com/watch?v=kt-3LDnrH8Q"
+    },
+    {
+      "id": "UZt5ipcCg8I",
+      "title": "Liverpool 2 vs 1 Tottenham (Highlights) | Premier League 2026/27 Game Simulation Challenge",
+      "channel": "Wavear",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T16:34:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/UZt5ipcCg8I/mqdefault.jpg",
+      "views": 104871,
+      "url": "https://www.youtube.com/watch?v=UZt5ipcCg8I"
+    },
+    {
+      "id": "bGJkPkGS0n0",
+      "title": "Skillibeng, Xkappe - She Like Killa (Official Music Video)",
+      "channel": "SkillibengVEVO",
+      "category": "Music",
+      "publishedAt": "2026-12-21T21:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/bGJkPkGS0n0/mqdefault.jpg",
+      "views": 158384,
+      "url": "https://www.youtube.com/watch?v=bGJkPkGS0n0"
+    },
+    {
+      "id": "FfYXjDYL3m8",
+      "title": "Chelsea vs Aston Villa | Premier League 2026/27 | eFootball PES 2021",
+      "channel": "Torcida Gamers",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T04:19:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/FfYXjDYL3m8/mqdefault.jpg",
+      "views": 29519,
+      "url": "https://www.youtube.com/watch?v=FfYXjDYL3m8"
+    },
+    {
+      "id": "tPUWkksWaNs",
+      "title": "Who is Your God official video by Bismark music ",
+      "channel": "Bismark music",
+      "category": "Music",
+      "publishedAt": "2026-11-20T12:41:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/tPUWkksWaNs/mqdefault.jpg",
+      "views": 3163705,
+      "url": "https://www.youtube.com/watch?v=tPUWkksWaNs"
+    },
+    {
+      "id": "bIdWAlGefqY",
+      "title": "[LIVE] Chelsea vs Aston Villa Premier League 26/27 Full Match - Video Game Simulation",
+      "channel": "Kampleng Com",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T22:02:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/bIdWAlGefqY/mqdefault.jpg",
+      "views": 54433,
+      "url": "https://www.youtube.com/watch?v=bIdWAlGefqY"
+    },
+    {
+      "id": "9SPv_V80tkI",
+      "title": "Otile Brown - Ntala Nawe (Official Video)",
+      "channel": "Otile Brown Official",
+      "category": "Music",
+      "publishedAt": "2026-11-27T08:30:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/9SPv_V80tkI/mqdefault.jpg",
+      "views": 571381,
+      "url": "https://www.youtube.com/watch?v=9SPv_V80tkI"
+    },
+    {
+      "id": "Phf9zP5Cr9Y",
+      "title": "Payback 3 Android Gameplay Walkthrough Part 1",
+      "channel": "Techzamazing",
+      "category": "Gaming",
+      "publishedAt": "2026-12-15T16:53:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/Phf9zP5Cr9Y/mqdefault.jpg",
+      "views": 503928,
+      "url": "https://www.youtube.com/watch?v=Phf9zP5Cr9Y"
+    },
+    {
+      "id": "d-tZB2DTIBY",
+      "title": "Yesu Ni Wa Milele",
+      "channel": "Official Tikiti - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T16:56:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/d-tZB2DTIBY/mqdefault.jpg",
+      "views": 50749,
+      "url": "https://www.youtube.com/watch?v=d-tZB2DTIBY"
+    },
+    {
+      "id": "TFTACxDmTa8",
+      "title": "JJ and Mikey ALTERNATES Under YOUR Bed - Maizen Minecraft Animation",
+      "channel": "MSToons",
+      "category": "Gaming",
+      "publishedAt": "2026-12-16T16:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/TFTACxDmTa8/mqdefault.jpg",
+      "views": 3461928,
+      "url": "https://www.youtube.com/watch?v=TFTACxDmTa8"
+    },
+    {
+      "id": "dOkLnbRMU5c",
+      "title": "Kana Nicko  25 DECEMBER (Official Audio Visualizer)",
+      "channel": "Kana Nicko",
+      "category": "Music",
+      "publishedAt": "2026-12-07T07:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/dOkLnbRMU5c/mqdefault.jpg",
+      "views": 111846,
+      "url": "https://www.youtube.com/watch?v=dOkLnbRMU5c"
+    },
+    {
+      "id": "uSbvXxDOZS0",
+      "title": "🔴Live : Arsenal vs Manchester United Premier League 26/27 Full Match - Efootball Pes 21 Simulation",
+      "channel": "Sellykona",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T09:54:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/uSbvXxDOZS0/mqdefault.jpg",
+      "views": 61570,
+      "url": "https://www.youtube.com/watch?v=uSbvXxDOZS0"
+    },
+    {
+      "id": "qT6xL1Fel10",
+      "title": "Mungu Wangu | Sounds of Afrika  (Lyrical Video)",
+      "channel": "Sounds of Afrika",
+      "category": "Music",
+      "publishedAt": "2026-12-17T06:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/qT6xL1Fel10/mqdefault.jpg",
+      "views": 20604,
+      "url": "https://www.youtube.com/watch?v=qT6xL1Fel10"
+    },
+    {
+      "id": "0LKR3PuO3NQ",
+      "title": "Minecraft but I survive in MONEY CIVILIZATION",
+      "channel": "Evbo",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T22:33:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/0LKR3PuO3NQ/mqdefault.jpg",
+      "views": 1378782,
+      "url": "https://www.youtube.com/watch?v=0LKR3PuO3NQ"
+    },
+    {
+      "id": "1RxFkV0GV-c",
+      "title": "Willy Paul - Bom Bom ( Official Music Video )",
+      "channel": "Willy Paul Thee Pozze",
+      "category": "Music",
+      "publishedAt": "2026-11-28T15:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/1RxFkV0GV-c/mqdefault.jpg",
+      "views": 611248,
+      "url": "https://www.youtube.com/watch?v=1RxFkV0GV-c"
+    },
+    {
+      "id": "4Of5cAPZ49c",
+      "title": "Mikey and JJ: NOOB vs POR EPIC TRUCK Battle in Minecraft - Maizen",
+      "channel": "Plomby – Mikey & JJ Minecraft",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T08:15:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/4Of5cAPZ49c/mqdefault.jpg",
+      "views": 151459,
+      "url": "https://www.youtube.com/watch?v=4Of5cAPZ49c"
+    },
+    {
+      "id": "AOn7hwQuDy8",
+      "title": "ALEX KASAU KATOMBI-NDAWA(OFFICIAL AUDIO)",
+      "channel": "Alex Kasau Katombi",
+      "category": "Music",
+      "publishedAt": "2026-12-04T09:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/AOn7hwQuDy8/mqdefault.jpg",
+      "views": 291748,
+      "url": "https://www.youtube.com/watch?v=AOn7hwQuDy8"
+    },
+    {
+      "id": "f5D-XxhuUvw",
+      "title": "Big & Small McQueen Crocodile VS Monster Trucks | BeamNG.drive",
+      "channel": "McQueen Jelly",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-17T12:30:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/f5D-XxhuUvw/mqdefault.jpg",
+      "views": 788840,
+      "url": "https://www.youtube.com/watch?v=f5D-XxhuUvw"
+    },
+    {
+      "id": "oFMXGDD6-34",
+      "title": "2nd junior kotestes fit kilel jazz SO NEE",
+      "channel": "2nd Junior kotestes",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-02T14:12:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/oFMXGDD6-34/mqdefault.jpg",
+      "views": 151003,
+      "url": "https://www.youtube.com/watch?v=oFMXGDD6-34"
+    },
+    {
+      "id": "t4QP8dlKQlw",
+      "title": "How Far Would 5 AIs Go to Stay Alive?",
+      "channel": "cenotshi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T21:54:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/t4QP8dlKQlw/mqdefault.jpg",
+      "views": 303070,
+      "url": "https://www.youtube.com/watch?v=t4QP8dlKQlw"
+    },
+    {
+      "id": "0_q5n0UfL6I",
+      "title": "Sailors 254 - Berita | Official Visualizer",
+      "channel": "Sailors 254 Official",
+      "category": "Music",
+      "publishedAt": "2026-12-11T08:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/0_q5n0UfL6I/mqdefault.jpg",
+      "views": 148426,
+      "url": "https://www.youtube.com/watch?v=0_q5n0UfL6I"
+    },
+    {
+      "id": "dlhr0wMApJk",
+      "title": "I joined Rivals $250,000 ESPORTS TOURNAMENT...",
+      "channel": "MiniBloxia",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T22:06:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/dlhr0wMApJk/mqdefault.jpg",
+      "views": 86521,
+      "url": "https://www.youtube.com/watch?v=dlhr0wMApJk"
+    },
+    {
+      "id": "rKuRhfxsm8E",
+      "title": "RIKANIKA SENIOR - TOGENDE NGORANGORA",
+      "channel": "rikanika senior band",
+      "category": "Music",
+      "publishedAt": "2026-12-14T07:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/rKuRhfxsm8E/mqdefault.jpg",
+      "views": 39148,
+      "url": "https://www.youtube.com/watch?v=rKuRhfxsm8E"
+    },
+    {
+      "id": "xMwzGT_iS28",
+      "title": "ROBLOX BOUNCE FOR EGGS!",
+      "channel": "RoBros",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T20:49:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/xMwzGT_iS28/mqdefault.jpg",
+      "views": 191467,
+      "url": "https://www.youtube.com/watch?v=xMwzGT_iS28"
+    },
+    {
+      "id": "lHQTu2NdSSc",
+      "title": "Vanillah & Jose Chameleon - Ukweni (Visualizer)",
+      "channel": "Vanillah",
+      "category": "Music",
+      "publishedAt": "2026-12-04T10:42:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/lHQTu2NdSSc/mqdefault.jpg",
+      "views": 800744,
+      "url": "https://www.youtube.com/watch?v=lHQTu2NdSSc"
+    },
+    {
+      "id": "_WHEu8gqTGQ",
+      "title": "I Tried Every Country's Most Popular Football Game",
+      "channel": "Jamie Fussell",
+      "category": "Sports",
+      "publishedAt": "2026-12-15T16:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/_WHEu8gqTGQ/mqdefault.jpg",
+      "views": 581246,
+      "url": "https://www.youtube.com/watch?v=_WHEu8gqTGQ"
+    },
+    {
+      "id": "MxViPybfSA0",
+      "title": "JABIDII, HYPE DANABY & STORM THEE MOVE – WAMTELEZ (OFFICIAL MUSIC VIDEO)",
+      "channel": "Jabidii Music",
+      "category": "Music",
+      "publishedAt": "2026-12-04T09:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/MxViPybfSA0/mqdefault.jpg",
+      "views": 141922,
+      "url": "https://www.youtube.com/watch?v=MxViPybfSA0"
+    },
+    {
+      "id": "Ag_Vrffp-dY",
+      "title": "Arsenal vs Man United | English Premier League 26/27 | eFootball PES21 Simulation",
+      "channel": "Goal By Goal Live",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T20:39:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ag_Vrffp-dY/mqdefault.jpg",
+      "views": 71214,
+      "url": "https://www.youtube.com/watch?v=Ag_Vrffp-dY"
+    },
+    {
+      "id": "gVQB17WQN1E",
+      "title": "Mama, Don't Close Your Eyes 🖤 Bjorn Bonebreaker | Mother & Daughter | Viking Music",
+      "channel": "Viking Echo",
+      "category": "Music",
+      "publishedAt": "2026-12-10T15:18:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/gVQB17WQN1E/mqdefault.jpg",
+      "views": 846714,
+      "url": "https://www.youtube.com/watch?v=gVQB17WQN1E"
+    },
+    {
+      "id": "_3rR5TDaeYg",
+      "title": "Adoptado por FAMILIA TRANSFORMER en Minecraft!",
+      "channel": "Dagar",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T21:03:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/_3rR5TDaeYg/mqdefault.jpg",
+      "views": 1436385,
+      "url": "https://www.youtube.com/watch?v=_3rR5TDaeYg"
+    },
+    {
+      "id": "x5NLvEkcw5M",
+      "title": "Kama Nimefikisha December – ASANI 254 | Swahili Thanksgiving Worship Song 🙏",
+      "channel": "ASANI 254",
+      "category": "Music",
+      "publishedAt": "2026-11-29T10:48:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/x5NLvEkcw5M/mqdefault.jpg",
+      "views": 187912,
+      "url": "https://www.youtube.com/watch?v=x5NLvEkcw5M"
+    }
+  ],
+  "error": ""
 }

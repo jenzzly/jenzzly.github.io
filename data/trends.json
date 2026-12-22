@@ -1,6 +1,6 @@
 {
   "source": "Google Trends RSS and YouTube Data API",
-  "generatedAt": "2026-12-22T14:25:34.230Z",
+  "generatedAt": "2026-12-22T14:34:31.451Z",
   "countries": {
     "RW": {
       "name": "Rwanda",
@@ -9,172 +9,172 @@
       "googleError": "Google Trends returned HTTP 400",
       "youtubePath": "data/feeds/youtube/RW.json",
       "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "JP": {
-      "name": "Japan",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/JP.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "NG": {
-      "name": "Nigeria",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/NG.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
+      "youtubeError": "The <code>regionCode</code> parameter specifies an invalid region code."
     },
     "GB": {
       "name": "United Kingdom",
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/GB.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "BR": {
-      "name": "Brazil",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/BR.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
     },
     "US": {
       "name": "United States",
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/US.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "HK": {
-      "name": "Hong Kong",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/HK.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "SA": {
-      "name": "Saudi Arabia",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/SA.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "RU": {
-      "name": "Russia",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/RU.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "BE": {
-      "name": "Belgium",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/BE.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "IN": {
-      "name": "India",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/IN.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "FR": {
-      "name": "France",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/FR.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
-    },
-    "VN": {
-      "name": "Vietnam",
-      "googleDays": [
-        "2026-12-22"
-      ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/VN.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
     },
     "MX": {
       "name": "Mexico",
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/MX.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "BR": {
+      "name": "Brazil",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/BR.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "FR": {
+      "name": "France",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/FR.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "BE": {
+      "name": "Belgium",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/BE.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "NG": {
+      "name": "Nigeria",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/NG.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "VN": {
+      "name": "Vietnam",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/VN.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "IN": {
+      "name": "India",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/IN.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "JP": {
+      "name": "Japan",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/JP.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/SA.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
     },
     "TH": {
       "name": "Thailand",
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/TH.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "HK": {
+      "name": "Hong Kong",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/HK.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
+    },
+    "RU": {
+      "name": "Russia",
+      "googleDays": [
+        "2026-12-22"
+      ],
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/RU.json",
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
     },
     "KE": {
       "name": "Kenya",
       "googleDays": [
         "2026-12-22"
       ],
-      "googleUpdatedAt": "2026-12-22T14:25:34.230Z",
+      "googleUpdatedAt": "2026-12-22T14:34:31.451Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/KE.json",
-      "youtubeUpdatedAt": "2026-12-22T14:01:35.848Z",
-      "youtubeError": "Permission denied on the service."
+      "youtubeUpdatedAt": "2026-12-22T14:34:31.451Z",
+      "youtubeError": ""
     }
   }
 }
