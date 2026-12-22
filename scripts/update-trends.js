@@ -1,0 +1,51 @@
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+
+const regions = {
+  RW: 'Rwanda', US: 'United States', GB: 'United Kingdom', KE: 'Kenya', NG: 'Nigeria',
+  IN: 'India', BR: 'Brazil', JP: 'Japan', FR: 'France', BE: 'Belgium', MX: 'Mexico',
+  RU: 'Russia', SA: 'Saudi Arabia', TH: 'Thailand', VN: 'Vietnam', HK: 'Hong Kong'
+};
+const categoryNames = {'1':'Movies','2':'Autos & Vehicles','10':'Music','15':'Pets & Animals','17':'Sports','19':'Travel','20':'Gaming','22':'People & Blogs','23':'Comedy','24':'Entertainment','25':'News','26':'Howto & Style','27':'Education','28':'Technology','29':'Nonprofits'};
+
+const decodeXml = value => value.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;|&apos;/g,"'").replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&#x([\da-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16))).trim();
+function tag(xml,name){const safe=name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');const match=xml.match(new RegExp(`<(?:(?:[\\w.-]+):)?${safe}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/(?:(?:[\\w.-]+):)?${safe}\\s*>`,'i'));return match?decodeXml(match[1].replace(/<[^>]+>/g,'')):''}
+function classify(query){const v=query.toLowerCase();if(/football|soccer|basketball|cricket|match|league|fc\b|score|cup|olympic|nba|nfl|tennis/.test(v))return'Sports';if(/song|music|singer|album|concert|lyrics|artist|band/.test(v))return'Music';if(/movie|film|cinema|trailer|series|actor|actress|netflix|anime/.test(v))return'Movies';if(/ai\b|technology|tech|iphone|android|software|app\b|computer|robot/.test(v))return'Technology';return'News'}
+function newsStories(item){return[...item.matchAll(/<(?:(?:[\w.-]+):)?news_item(?:\s[^>]*)?>([\s\S]*?)<\/(?:(?:[\w.-]+):)?news_item\s*>/gi)].map(([,news])=>({title:tag(news,'news_item_title'),url:tag(news,'news_item_url'),source:tag(news,'news_item_source')})).filter(story=>story.title&&/^https?:\/\//i.test(story.url))}
+function parseGoogle(xml){return[...xml.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)].map(([,item])=>{const title=tag(item,'title');if(!title)return null;const date=new Date(tag(item,'pubDate'));return{title,traffic:tag(item,'approx_traffic')||'—',category:classify(title),started:Number.isNaN(date.valueOf())?'':date.toISOString(),news:newsStories(item)}}).filter(Boolean)}
+async function fetchGoogle(code){const response=await fetch(`https://trends.google.com/trending/rss?geo=${code}`,{headers:{'user-agent':'TheWorldSignal/1.0 (GitHub Pages trend monitor)'},signal:AbortSignal.timeout(25000)});if(!response.ok)throw new Error(`Google Trends returned HTTP ${response.status}`);const items=parseGoogle(await response.text());if(!items.length)throw new Error('Google Trends returned no search items');return items}
+async function fetchYouTube(code,key){if(!key)return{items:[],error:'Add a YOUTUBE_API_KEY GitHub Actions secret to enable live YouTube charts.'};const items=[];let pageToken='';for(let page=0;page<4;page++){const url=new URL('https://youtube.googleapis.com/youtube/v3/videos');url.search=new URLSearchParams({part:'snippet,statistics,contentDetails',chart:'mostPopular',regionCode:code,maxResults:'50',key,...(pageToken?{pageToken}:{})}).toString();const response=await fetch(url,{signal:AbortSignal.timeout(25000)});const body=await response.json();if(!response.ok)throw new Error(body.error?.message||`YouTube returned HTTP ${response.status}`);items.push(...(body.items||[]).map(video=>({id:video.id,title:video.snippet?.title||'',channel:video.snippet?.channelTitle||'',category:categoryNames[video.snippet?.categoryId]||'Video',publishedAt:video.snippet?.publishedAt||'',thumbnail:video.snippet?.thumbnails?.medium?.url||video.snippet?.thumbnails?.default?.url||'',views:Number(video.statistics?.viewCount||0),url:`https://www.youtube.com/watch?v=${encodeURIComponent(video.id)}`})));pageToken=body.nextPageToken||'';if(!pageToken)break}return{items,error:items.length?'':'YouTube returned no popular videos for this region.'}}
+const readJson=async path=>{try{return JSON.parse(await readFile(path,'utf8'))}catch{return null}};
+const capturedAt=new Date().toISOString();
+const dayKey=capturedAt.slice(0,10);
+const cutoff=Date.now()-7*24*60*60*1000;
+let previous=await readJson('data/trends.json')||{countries:{}};
+const manifestCountries={};
+await Promise.all(Object.entries(regions).map(async([code,name])=>{
+  const old=previous.countries?.[code]||{};
+  const [googleResult,youtubeResult]=await Promise.allSettled([fetchGoogle(code),fetchYouTube(code,process.env.YOUTUBE_API_KEY)]);
+  const googlePath=`data/feeds/google/${code}`;
+  await mkdir(googlePath,{recursive:true});
+  let googleDays=(old.googleDays||[]).filter(day=>Date.parse(`${day}T00:00:00Z`)>=cutoff);
+  let googleError=googleResult.status==='rejected'?googleResult.reason.message:'';
+  let googleUpdatedAt=old.googleUpdatedAt||null;
+  if(googleResult.status==='fulfilled'){
+    const priorDay=await readJson(`${googlePath}/${dayKey}.json`);
+    const snapshots=priorDay?.snapshots||[];
+    snapshots.push({capturedAt,items:googleResult.value});
+    await writeFile(`${googlePath}/${dayKey}.json`,`${JSON.stringify({country:code,date:dayKey,snapshots},null,2)}\n`);
+    googleDays=[dayKey,...googleDays.filter(day=>day!==dayKey)];
+    googleUpdatedAt=capturedAt;
+    googleError='';
+  }
+  googleDays=[...new Set(googleDays)].sort().reverse();
+  const existingFiles=await readdir(googlePath).catch(()=>[]);
+  await Promise.all(existingFiles.filter(file=>/^\d{4}-\d{2}-\d{2}\.json$/.test(file)&&Date.parse(`${file.slice(0,10)}T00:00:00Z`)<cutoff).map(file=>rm(`${googlePath}/${file}`,{force:true})));
+  const youtubePath=`data/feeds/youtube/${code}.json`;
+  await mkdir('data/feeds/youtube',{recursive:true});
+  const youtube=youtubeResult.status==='fulfilled'?youtubeResult.value:{items:[],error:youtubeResult.reason.message};
+  if(youtubeResult.status==='fulfilled')await writeFile(youtubePath,`${JSON.stringify({country:code,updatedAt:capturedAt,...youtube},null,2)}\n`);
+  manifestCountries[code]={name,googleDays,googleUpdatedAt,googleError,youtubePath,youtubeUpdatedAt:youtubeResult.status==='fulfilled'?capturedAt:old.youtubeUpdatedAt||null,youtubeError:youtubeResult.status==='rejected'?youtubeResult.reason.message:youtube.error||''};
+  console.log(`${code}: Google ${googleResult.status==='fulfilled'?googleResult.value.length:'unavailable'}; YouTube ${youtube.items.length||'unavailable'}`);
+}));
+
+await writeFile('data/trends.json',`${JSON.stringify({source:'Google Trends RSS and YouTube Data API',generatedAt:capturedAt,countries:manifestCountries},null,2)}\n`);
