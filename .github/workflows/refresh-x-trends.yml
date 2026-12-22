@@ -2,7 +2,6 @@ name: Refresh X trends
 
 on:
   schedule:
-    # 06:00 UTC daily. Remove this block if you want manual-only to save credits.
     - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
@@ -76,6 +75,12 @@ jobs:
         with:
           node-version: 20
 
+      - name: Sync latest master before modifying files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin master
+
       - name: Fetch X trend topics
         env:
           TWEXAPI_KEY: ${{ secrets.TWEXAPI_KEY }}
@@ -86,7 +91,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin master
+
           git add data/trends.json data/feeds/x/
-          git diff --cached --quiet || git commit -m "Refresh country X trends"
-          git push
+
+          if git diff --cached --quiet; then
+            echo "No X changes to commit."
+            exit 0
+          fi
+
+          git commit -m "Refresh country X trends"
+
+          # Tree is clean now because changes are committed.
+          git pull --rebase origin master
+
+          git push origin master

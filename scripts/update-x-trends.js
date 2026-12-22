@@ -10,7 +10,6 @@ const countries = {
   TR: 'Türkiye', TH: 'Thailand', VN: 'Vietnam', HK: 'Hong Kong'
 };
 
-// TwexAPI country slugs. Countries not listed here get a clear xError.
 const countrySlugs = {
   US: 'united-states',
   GB: 'united-kingdom',
@@ -52,7 +51,6 @@ if (!token) {
   process.exit(0);
 }
 
-// Optional: X_COUNTRY_CODES=US,GB,KE limits which countries are refreshed.
 const requestedCodes = (process.env.X_COUNTRY_CODES || '')
   .split(',')
   .map(value => value.trim().toUpperCase())
@@ -80,7 +78,6 @@ async function request(url, attempt = 0) {
 
   const body = await response.json().catch(() => ({}));
 
-  // Free Starter credits allow one request every 5 seconds.
   if (response.status === 429 && attempt < 1) {
     console.warn('TwexAPI rate limit hit; waiting 10 seconds before retry.');
     await sleep(10000);
@@ -99,40 +96,56 @@ async function request(url, attempt = 0) {
 }
 
 function normalizeTrends(payload) {
-  const raw = Array.isArray(payload?.data)
-    ? payload.data
-    : Array.isArray(payload?.data?.trends)
-      ? payload.data.trends
-      : Array.isArray(payload?.trends)
-        ? payload.trends
-        : [];
+  let raw = [];
+
+  if (Array.isArray(payload?.data)) {
+    raw = payload.data;
+  } else if (Array.isArray(payload?.data?.trends)) {
+    raw = payload.data.trends;
+  } else if (Array.isArray(payload?.trends)) {
+    raw = payload.trends;
+  } else if (Array.isArray(payload?.data?.items)) {
+    raw = payload.data.items;
+  } else if (Array.isArray(payload?.items)) {
+    raw = payload.items;
+  }
 
   return raw
     .map((trend, index) => {
+      if (typeof trend === 'string') {
+        return {
+          title: trend.trim(),
+          tweetCount: null,
+          category: 'X / Twitter',
+          url: `https://x.com/search?q=${encodeURIComponent(trend.trim())}`,
+          rank: index + 1
+        };
+      }
+
       const title =
-        trend.topic ||
-        trend.name ||
-        trend.trend_name ||
-        trend.query ||
-        trend.title ||
+        trend?.topic ||
+        trend?.name ||
+        trend?.trend_name ||
+        trend?.query ||
+        trend?.title ||
         '';
 
       if (!title) return null;
 
       const volume = Number(
-        trend.tweet_volume ??
-        trend.tweetCount ??
-        trend.tweet_count ??
-        trend.volume ??
+        trend?.tweet_volume ??
+        trend?.tweetCount ??
+        trend?.tweet_count ??
+        trend?.volume ??
         0
       );
 
       return {
         title: String(title).trim(),
         tweetCount: Number.isFinite(volume) && volume > 0 ? volume : null,
-        category: trend.category || 'X / Twitter',
-        url: trend.url || `https://x.com/search?q=${encodeURIComponent(title)}`,
-        rank: Number(trend.rank ?? index + 1)
+        category: trend?.category || 'X / Twitter',
+        url: trend?.url || `https://x.com/search?q=${encodeURIComponent(title)}`,
+        rank: Number(trend?.rank ?? index + 1)
       };
     })
     .filter(Boolean);
@@ -180,6 +193,8 @@ for (let index = 0; index < codes.length; index += 1) {
       const items = normalizeTrends(payload);
 
       if (!items.length) {
+        console.warn(`${code}: raw payload keys:`, Object.keys(payload || {}));
+        console.warn(`${code}: raw payload sample:`, JSON.stringify(payload).slice(0, 500));
         throw new Error('TwexAPI returned no trend topics.');
       }
 
@@ -215,7 +230,6 @@ for (let index = 0; index < codes.length; index += 1) {
     }
   }
 
-  // 5 second spacing between countries to respect Starter rate limits.
   if (index < codes.length - 1) await sleep(5500);
 }
 

@@ -456,16 +456,22 @@
   }
 
   async function fetchXFeed(version) {
-    const path = countryFeed()?.xPath;
-    if (!path) {
-      throw new Error(
-        countryFeed()?.xError ||
-        'X trends are not connected yet. Add the TWEXAPI_KEY secret and run the Refresh X trends workflow.'
+    const path = countryFeed()?.xPath || `data/feeds/x/${state.country}.json`;
+
+    if (!countryFeed()?.xPath) {
+      console.warn(
+        `Manifest xPath is empty for ${state.country}; trying direct feed file data/feeds/x/${state.country}.json`
       );
     }
 
     const response = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
-    if (!response.ok) throw new Error(`X trends feed returned ${response.status}`);
+
+    if (!response.ok) {
+      throw new Error(
+        countryFeed()?.xError ||
+        `X trends feed not found at ${path} (HTTP ${response.status}). Add TWEXAPI_KEY secret and run Refresh X trends.`
+      );
+    }
 
     const data = await response.json();
     if (version !== selectionVersion) return [];
