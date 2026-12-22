@@ -1,36 +1,212 @@
 {
   "country": "RW",
   "edition": "The Rwanda Edition",
-  "reviewedAt": "2026-12-22T00:00:00Z",
-  "editorialNote": "Manually curated newsroom scraps. Background references are provided for readers; these notes are not a live trends ranking.",
+  "capturedAt": "2026-12-22T17:20:00+02:00",
+  "timeframe": "Past year",
+  "source": "https://trends.google.com/explore?geo=RW",
+  "editorialNote": "Google Trends Explore snapshot captured on Dec 22, 2026. Rankings and relative search-interest signals below are manually transcribed from the Rwanda “Top searches” and “Rising searches” tables; this is a past-year view, not a live 24-hour ranking.",
   "items": [
     {
-      "category": "CITIES",
-      "title": "Kigali and the shape of a growing city",
-      "body": "Keep an eye on how mobility, housing and public spaces evolve together in the capital. This desk note is a reporting prompt, not a claim about a newly announced project.",
-      "source": "City of Kigali",
-      "sourceUrl": "https://www.kigalicity.gov.rw/"
+      "category": "TOP SEARCHES",
+      "title": "winner",
+      "body": "Google Trends search-interest index: 100/100 · change: +600%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 100,
+      "change": "+600%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
     },
     {
-      "category": "INNOVATION",
-      "title": "A closer look at Rwanda’s digital economy",
-      "body": "Track the people and services bringing digital tools into everyday business, public services and creative work. Add verified local reporting here as stories develop.",
-      "source": "Rwanda ICT Chamber",
-      "sourceUrl": "https://www.ictchamber.rw/"
+      "category": "TOP SEARCHES",
+      "title": "livescore",
+      "body": "Google Trends search-interest index: 52/100 · change: +20%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 52,
+      "change": "+20%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
     },
     {
-      "category": "CULTURE",
-      "title": "Culture, language and a new generation of creators",
-      "body": "Follow the musicians, filmmakers, designers and community voices carrying Kinyarwanda stories to audiences at home and abroad.",
-      "source": "Rwanda Cultural Heritage Academy",
-      "sourceUrl": "https://www.rcha.gov.rw/"
+      "category": "TOP SEARCHES",
+      "title": "youtube",
+      "body": "Google Trends search-interest index: 51/100 · change: −4%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 51,
+      "change": "−4%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
     },
     {
-      "category": "REGION",
-      "title": "Rwanda in the wider East African conversation",
-      "body": "Regional trade, travel, climate and technology connect local developments to a wider story. Use this space for a short, sourced editor’s note when a topic rises.",
-      "source": "East African Community",
-      "sourceUrl": "https://www.eac.int/"
+      "category": "TOP SEARCHES",
+      "title": "whatsapp",
+      "body": "Google Trends search-interest index: 41/100 · change: +7%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 41,
+      "change": "+7%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "TOP SEARCHES",
+      "title": "bet",
+      "body": "Google Trends search-interest index: 40/100 · change: +20%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 40,
+      "change": "+20%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "TOP SEARCHES",
+      "title": "betpawa",
+      "body": "Google Trends search-interest index: 39/100 · change: −80%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 39,
+      "change": "−80%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "TOP SEARCHES",
+      "title": "chatgpt",
+      "body": "Google Trends search-interest index: 33/100 · change: +10%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 33,
+      "change": "+10%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "TOP SEARCHES",
+      "title": "winner rwanda",
+      "body": "Google Trends search-interest index: 32/100 · change: +500%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 32,
+      "change": "+500%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "TOP SEARCHES",
+      "title": "winner bet",
+      "body": "Google Trends search-interest index: 29/100 · change: +850%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 29,
+      "change": "+850%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "TOP SEARCHES",
+      "title": "web whatsapp",
+      "body": "Google Trends search-interest index: 26/100 · change: +1%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 26,
+      "change": "+1%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "karame berulo",
+      "body": "Google Trends search-interest index: 3/100 · change: Breakout. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 3,
+      "change": "Breakout",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "nesa results 2026",
+      "body": "Google Trends search-interest index: 3/100 · change: Breakout. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 3,
+      "change": "Breakout",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "www winner bet rwanda",
+      "body": "Google Trends search-interest index: 2/100 · change: +4,900%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 2,
+      "change": "+4,900%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "tmp",
+      "body": "Google Trends search-interest index: 3/100 · change: +4,450%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 3,
+      "change": "+4,450%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "fifa world cup 2026",
+      "body": "Google Trends search-interest index: 3/100 · change: +3,250%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 3,
+      "change": "+3,250%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "tmp app",
+      "body": "Google Trends search-interest index: 1/100 · change: +3,150%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 1,
+      "change": "+3,150%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "ef corporate learning",
+      "body": "Google Trends search-interest index: 2/100 · change: +2,850%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 2,
+      "change": "+2,850%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "world cup 2026",
+      "body": "Google Trends search-interest index: 6/100 · change: +2,100%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 6,
+      "change": "+2,100%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "winn",
+      "body": "Google Trends search-interest index: 2/100 · change: +1,550%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 2,
+      "change": "+1,550%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    },
+    {
+      "category": "RISING SEARCHES",
+      "title": "camel live",
+      "body": "Google Trends search-interest index: 2/100 · change: +1,200%. The index is relative interest for Rwanda during the selected timeframe, not a count of searches.",
+      "searchInterest": 2,
+      "change": "+1,200%",
+      "source": "Google Trends Explore · Rwanda",
+      "sourceUrl": "https://trends.google.com/explore?geo=RW"
+    }
+  ],
+  "editorNotes": [
+    {
+      "category": "SPORTS",
+      "title": "Live scores and football searches stand out",
+      "body": "“livescore” sits near the top of the Rwanda query table, while FIFA World Cup terms appear in the rising list. The trend shows search attention; it does not explain the reason behind it."
+    },
+    {
+      "category": "DIGITAL LIFE",
+      "title": "Everyday platforms remain visible",
+      "body": "YouTube, WhatsApp, web WhatsApp and ChatGPT all appear among top searches or related topics in the Explore view."
+    },
+    {
+      "category": "EDUCATION",
+      "title": "NESA results appears as a breakout query",
+      "body": "Google Trends marks “nesa results 2026” as a breakout rising search. The label indicates a sharp rise in searches, not confirmation that results have been published."
+    },
+    {
+      "category": "WORLD CUP",
+      "title": "World Cup phrases are rising",
+      "body": "“fifa world cup 2026” and “world cup 2026” are among the rising search queries in the selected past-year view."
     }
   ]
 }
