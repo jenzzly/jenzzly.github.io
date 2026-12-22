@@ -108,8 +108,8 @@
       "youtubePath": "data/feeds/youtube/NG.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/NG.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "AU": {
@@ -150,8 +150,8 @@
       "youtubePath": "data/feeds/youtube/BR.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/BR.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "PK": {
@@ -179,7 +179,7 @@
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/US.json",
-      "xUpdatedAt": "2026-12-22T21:51:53.332Z",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "VN": {
@@ -220,8 +220,8 @@
       "youtubePath": "data/feeds/youtube/KE.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/KE.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "KR": {
@@ -248,8 +248,8 @@
       "youtubePath": "data/feeds/youtube/IN.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/IN.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "BE": {
@@ -276,8 +276,8 @@
       "youtubePath": "data/feeds/youtube/GB.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/GB.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "TR": {
@@ -346,8 +346,8 @@
       "youtubePath": "data/feeds/youtube/FR.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/FR.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "TH": {
@@ -388,8 +388,8 @@
       "youtubePath": "data/feeds/youtube/JP.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/JP.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "DE": {
@@ -416,8 +416,8 @@
       "youtubePath": "data/feeds/youtube/ZA.json",
       "youtubeUpdatedAt": "2026-12-22T20:22:50.594Z",
       "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
+      "xPath": "data/feeds/x/ZA.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
     "SA": {
@@ -449,5 +449,5 @@
       "xError": ""
     }
   },
-  "xUpdatedAt": "2026-12-22T21:51:53.332Z"
+  "xUpdatedAt": "2026-12-22T21:59:45.631Z"
 }
