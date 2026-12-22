@@ -718,6 +718,241 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T20:05:36.318Z",
+      "items": [
+        {
+          "title": "thời tiết",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Đợt rét đậm rét hại mới ở Miền Bắc, nhiệt độ giảm sâu sau đêm Giáng sinh",
+              "url": "https://tienphong.vn/dot-ret-dam-ret-hai-moi-o-mien-bac-nhiet-do-giam-sau-sau-dem-giang-sinh-post1905149.tpo",
+              "source": "Báo Tiền Phong"
+            },
+            {
+              "title": "Miền Bắc sắp đón thêm đợt không khí lạnh cường độ mạnh",
+              "url": "https://dantri.com.vn/thoi-tiet/mien-bac-sap-don-them-dot-khong-khi-lanh-cuong-do-manh-20261222205533552.htm",
+              "source": "Báo Dân trí"
+            },
+            {
+              "title": "Dự báo thời tiết đêm nay, ngày mai - 23/12/2026",
+              "url": "https://truyenhinhnghean.vn/media/chuyen-muc/ban-tin-thoi-tiet/202612/du-bao-thoi-tiet-dem-nay-ngay-mai-23122026-e8f2933/",
+              "source": "Báo và Phát thanh, Truyền hình Nghệ An"
+            }
+          ]
+        },
+        {
+          "title": "inter vs lazio",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T19:30:00.000Z",
+          "news": [
+            {
+              "title": "Eto'o spirit! Lautaro channels Inter legend's winning motto ahead of blockbuster Lazio final",
+              "url": "https://www.goal.com/en-au/news/lautaro-martinez-samuel-etoo-inter-lazio-supercoppa-italiana/bltb4957b5bf8d70812",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Internazionale vs Lazio - Prediction, where to watch, kick-off time and line-ups 22-12-2026",
+              "url": "https://onefootball.com/en/betting/predictions/internazionale-vs-lazio-22-12-2026",
+              "source": "OneFootball"
+            },
+            {
+              "title": "Licensable picture: SOCCER - Super Cup - Inter - FC Internazionale vs. SS Lazio",
+              "url": "https://www.reutersconnect.com/item/soccer-super-cup-inter-fc-internazionale-vs-ss-lazio/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDSDZHSlg",
+              "source": "Reuters Connect"
+            }
+          ]
+        },
+        {
+          "title": "spacex",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T19:30:00.000Z",
+          "news": [
+            {
+              "title": "SpaceX Starship Flight 16 live updates: TOWER CATCH! Starship landing nails 'holy grail of rocketry'",
+              "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+              "source": "Space"
+            },
+            {
+              "title": "SpaceX successfully catches booster after Starship rocket launch",
+              "url": "https://www.bbc.com/news/videos/cqg77970yn5lo",
+              "source": "BBC"
+            },
+            {
+              "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
+              "url": "https://www.reuters.com/business/media-telecom/spacex-launches-16th-starship-aiming-first-tower-catch-entire-vehicle-2026-12-21/",
+              "source": "Reuters"
+            }
+          ]
+        },
+        {
+          "title": "weather",
+          "traffic": "50000+",
+          "category": "News",
+          "started": "2026-12-22T19:20:00.000Z",
+          "news": [
+            {
+              "title": "Catastrophic fire warnings as heatwave sweeps across south-east Australia",
+              "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            },
+            {
+              "title": "Cool change expected after fires in southern states",
+              "url": "https://www.canberratimes.com.au/story/9413420/cool-change-expected-after-fires-in-southern-states/",
+              "source": "The Canberra Times"
+            },
+            {
+              "title": "Bushfires continue to burn across southern Australia after power cut to thousands",
+              "url": "https://www.nine.com.au/australia-news/sa/fire-heatwave-warnings-australia-20261222-p61o9q.html",
+              "source": "Nine.com.au"
+            }
+          ]
+        },
+        {
+          "title": "날씨",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T19:20:00.000Z",
+          "news": [
+            {
+              "title": "동지 아침 전국 대부분 영하권…낮에 추위 다소 누그러져",
+              "url": "https://www.yna.co.kr/view/AKR20261222028300530",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "눈은 안 오고 북극이 온다…성탄절 오후부터 올겨울 최강 한파",
+              "url": "https://weekly.chosun.com/news/articleView.html?idxno=60989",
+              "source": "주간조선"
+            },
+            {
+              "title": "[날씨/XR] 내일 초미세먼지 나쁨…성탄절 찬 바람에 해소",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905375",
+              "source": "SBS 뉴스"
+            }
+          ]
+        },
+        {
+          "title": "x",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T18:50:00.000Z",
+          "news": [
+            {
+              "title": "X Is Down for Everyone",
+              "url": "https://lifehacker.com/tech/x-is-down-for-everyone",
+              "source": "Lifehacker"
+            },
+            {
+              "title": "X is down for thousands — live updates on massive outage",
+              "url": "https://www.tomsguide.com/news/live/x-outage-december-22-2026",
+              "source": "Tom's Guide"
+            },
+            {
+              "title": "Is X Down? Outage Reports Surge Tuesday",
+              "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/22/x-outage-reports-surge-heres-what-we-know/",
+              "source": "Forbes"
+            }
+          ]
+        },
+        {
+          "title": "tax",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T18:40:00.000Z",
+          "news": [
+            {
+              "title": "How retiree couples can earn over $315,000 a year tax-free via super",
+              "url": "https://www.theaustralian.com.au/wealth/superannuation/how-retiree-couples-can-earn-over-315000-a-year-taxfree-via-super/news-story/8e238bf4854c090a07645f9a32a5e9c6",
+              "source": "The Australian"
+            },
+            {
+              "title": "New Rules for Croatian Private Landlords Start Soon: Who Will Pay More?",
+              "url": "https://total-croatia-news.com/news/new-rules-croatian-landlords/",
+              "source": "Total Croatia"
+            },
+            {
+              "title": "New tax changes are coming to Croatia for 2027 – here’s what you need to know",
+              "url": "https://www.croatiaweek.com/croatia-proposed-tax-changes-2027/",
+              "source": "Croatia Week"
+            }
+          ]
+        },
+        {
+          "title": "microsoft xbox outages",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-22T18:20:00.000Z",
+          "news": [
+            {
+              "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+              "url": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
+              "source": "BBC"
+            },
+            {
+              "title": "Xbox is down, stopping users from signing in and playing games",
+              "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+              "source": "The Verge"
+            },
+            {
+              "title": "Xbox Says Most Players Can Now Sign In After ‘Major Outage’",
+              "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/22/xbox-live-down-in-major-outage/",
+              "source": "Forbes"
+            }
+          ]
+        },
+        {
+          "title": "weather radar",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T18:10:00.000Z",
+          "news": [
+            {
+              "title": "When Doppler Radar Underestimates Extreme Rainfall: The Value of Forensic Meteorology in Litigation",
+              "url": "https://www.accuweather.com/en/blogs-webinars/when-doppler-radar-underestimates-extreme-rainfall-the-value-of-forensic-meteorology-in-litigation/1968357",
+              "source": "AccuWeather"
+            },
+            {
+              "title": "Congress Passes Weather Forecasting Modernization Act",
+              "url": "https://eos.org/research-and-developments/congress-passes-weather-forecasting-modernization-act",
+              "source": "Eos"
+            },
+            {
+              "title": "U.S. Senator Katie Britt's bipartisan Water Research Optimization Act passes house, heads to President’s desk",
+              "url": "https://www.wvua23.com/news/u-s-senator-katie-britts-bipartisan-water-research-optimization-act-passes-house-heads-to-president/article_68f9bd64-de90-4e7f-982f-758554b1d559.html",
+              "source": "WVUA 23"
+            }
+          ]
+        },
+        {
+          "title": "radar",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T17:50:00.000Z",
+          "news": [
+            {
+              "title": "Emtech Bilişim launches Predics, a domestic radar cross-section simulation tool for stealth analysis",
+              "url": "https://ssbulten.com.tr/en/gundem/detay/emtech-bilisim-launches-predics-a-domestic-radar-cross-section-simulation-tool-for-stealth-analysis--33809",
+              "source": "ssbulten.com.tr"
+            },
+            {
+              "title": "India Signs $47.6M Deal for Homegrown Warship Radar-Jamming Suites",
+              "url": "https://thedefensepost.com/2026/12/22/india-warship-radar-jamming-suites/",
+              "source": "The Defense Post"
+            },
+            {
+              "title": "Defence Ministry signs contract with BEL for 2 Shakti Electronic Warfare Systems for Indian Navy",
+              "url": "https://psuwatch.com/defencewatch/defence-ministry-signs-contract-with-bel-for-2-shakti-electronic-warfare-systems-for-indian-navy",
+              "source": "PSU Watch"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
