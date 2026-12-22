@@ -5,6 +5,9 @@
   const platforms = ['Google Search','YouTube','X / Twitter','Facebook'];
   const categories = ['All sections','News','Sports','Music','Movies','Technology'];
   const initialCountry=(new URLSearchParams(location.search).get('edition')==='RW'||location.pathname.endsWith('/rwanda.html'))?'RW':'US';
+  const isRwandaPage=location.pathname.endsWith('/rwanda.html');
+  const navHome=isRwandaPage?'index.html#top':'#top';
+  const navStream=isRwandaPage?'index.html#live-stream':'#live-stream';
   const state = { country:initialCountry, platform:'Google Search', category:'All sections' };
   let trendData = null;
   let feedQueue = [];
@@ -16,7 +19,7 @@
     <div class="page">
       <div class="topline"><span id="today"></span><span>Edition: <b id="edition-name">Rwanda</b> · English</span></div>
       <header class="masthead"><div><div class="brand">THE <em>world</em> signal</div><div class="brand-sub">THE STORIES THE WORLD IS TALKING ABOUT</div></div><div class="live-badge"><i class="live-dot"></i> LIVE TREND DESK <span>ON AIR</span></div></header>
-      <nav class="nav" aria-label="Sections"><a class="active" href="#top" data-category="All sections">HOME</a><a href="#live-stream" data-category="News">WORLD</a><a href="#live-stream" data-category="Sports">SPORT</a><a href="#live-stream" data-category="Music">CULTURE</a><a href="#live-stream" data-category="Technology">TECHNOLOGY</a><a href="rwanda.html">RWANDA</a><span class="nav-right">FOLLOW THE CONVERSATION</span></nav>
+      <nav class="nav" aria-label="Sections"><a class="active" href="${navHome}" data-category="All sections">HOME</a><a href="${navStream}" data-category="News">WORLD</a><a href="${navStream}" data-category="Sports">SPORT</a><a href="${navStream}" data-category="Music">CULTURE</a><a href="${navStream}" data-category="Technology">TECHNOLOGY</a><a href="rwanda.html">RWANDA</a><span class="nav-right">FOLLOW THE CONVERSATION</span></nav>
       <section class="filters" aria-label="Trend filters"><span class="filters-label">DISCOVER BY</span>${select('country-filter',countries,state.country)}${select('category-filter',categories,state.category)}<span class="feed-window"><i class="live-dot"></i> LIVE · TRENDING NOW</span><div class="platforms" role="group" aria-label="Choose platform">${platforms.map(p=>`<button class="platform" type="button" data-platform="${p}">${p}</button>`).join('')}</div></section>
 
       <div class="section-kicker"><span class="eyebrow">THE GLOBAL BRIEFING</span><span class="subtle">TODAY’S MOST IMPORTANT MOMENTS</span></div>
