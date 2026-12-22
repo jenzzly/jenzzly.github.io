@@ -37,7 +37,7 @@ await Promise.all(Object.entries(regions).map(async([code,name])=>{
     const snapshots=priorDay?.snapshots||[];
     const oldImages=new Map(snapshots.flatMap(snapshot=>snapshot.items||[]).filter(item=>item.image).map(item=>[item.title.toLowerCase(),{image:item.image,imageSource:item.imageSource||item.news?.[0]?.source||'Related coverage'}]));
     const items=googleResult.value.map(item=>({...item,...(oldImages.has(item.title.toLowerCase())?oldImages.get(item.title.toLowerCase()):{})}));
-    await Promise.all(items.slice(0,3).map(async item=>{if(item.image)return;for(const story of (item.news||[]).slice(0,2)){const image=await articlePreviewImage(story.url);if(image){item.image=image;item.imageSource=story.source||'Related coverage';break}}}));
+    if(!snapshots.length)await Promise.all(items.slice(0,3).map(async item=>{if(item.image)return;for(const story of (item.news||[]).slice(0,2)){const image=await articlePreviewImage(story.url);if(image){item.image=image;item.imageSource=story.source||'Related coverage';break}}}));
     snapshots.push({capturedAt,items});
     await writeFile(`${googlePath}/${dayKey}.json`,`${JSON.stringify({country:code,date:dayKey,snapshots},null,2)}\n`);
     googleDays=[dayKey,...googleDays.filter(day=>day!==dayKey)];
