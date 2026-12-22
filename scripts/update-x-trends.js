@@ -10,7 +10,7 @@ const countries = {
   TR: 'Türkiye', TH: 'Thailand', VN: 'Vietnam', HK: 'Hong Kong'
 };
 
-/* TwexAPI country slugs. Countries not in this map get a clear xError. */
+// TwexAPI country slugs. Countries not listed here get a clear xError.
 const countrySlugs = {
   US: 'united-states',
   GB: 'united-kingdom',
@@ -30,11 +30,13 @@ const countrySlugs = {
   NG: 'nigeria',
   GH: 'ghana',
   KE: 'kenya',
+  ET: 'ethiopia',
+  TZ: 'tanzania',
   IN: 'india',
   PK: 'pakistan',
   ID: 'indonesia',
   JP: 'japan',
-  KR: 'south-korea',
+  KR: 'korea',
   RU: 'russia',
   SA: 'saudi-arabia',
   TR: 'turkey',
@@ -50,7 +52,7 @@ if (!token) {
   process.exit(0);
 }
 
-/* Optional country filter: X_COUNTRY_CODES=US,GB,KE */
+// Optional: X_COUNTRY_CODES=US,GB,KE limits which countries are refreshed.
 const requestedCodes = (process.env.X_COUNTRY_CODES || '')
   .split(',')
   .map(value => value.trim().toUpperCase())
@@ -78,16 +80,18 @@ async function request(url, attempt = 0) {
 
   const body = await response.json().catch(() => ({}));
 
-  /* Free credits allow one request every 5 seconds. */
+  // Free Starter credits allow one request every 5 seconds.
   if (response.status === 429 && attempt < 1) {
     console.warn('TwexAPI rate limit hit; waiting 10 seconds before retry.');
     await sleep(10000);
     return request(url, attempt + 1);
   }
 
-  const code = Number(body.code);
+  if (!response.ok) {
+    throw new Error(errorMessage(body, response.status));
+  }
 
-  if (!response.ok || (body.code !== undefined && code !== 200)) {
+  if (body.code !== undefined && Number(body.code) !== 200) {
     throw new Error(errorMessage(body, response.status));
   }
 
@@ -99,38 +103,55 @@ function normalizeTrends(payload) {
     ? payload.data
     : Array.isArray(payload?.data?.trends)
       ? payload.data.trends
-      : [];
+      : Array.isArray(payload?.trends)
+        ? payload.trends
+        : [];
 
   return raw
     .map((trend, index) => {
-      const title = trend.name || trend.topic || trend.trend_name || trend.query || trend.title;
+      const title =
+        trend.topic ||
+        trend.name ||
+        trend.trend_name ||
+        trend.query ||
+        trend.title ||
+        '';
+
       if (!title) return null;
 
       const volume = Number(
-        trend.tweet_volume ?? trend.tweetCount ?? trend.tweet_count ?? trend.volume ?? 0
+        trend.tweet_volume ??
+        trend.tweetCount ??
+        trend.tweet_count ??
+        trend.volume ??
+        0
       );
 
       return {
-        title,
+        title: String(title).trim(),
         tweetCount: Number.isFinite(volume) && volume > 0 ? volume : null,
         category: trend.category || 'X / Twitter',
         url: trend.url || `https://x.com/search?q=${encodeURIComponent(title)}`,
-        rank: trend.rank ?? index + 1
+        rank: Number(trend.rank ?? index + 1)
       };
     })
     .filter(Boolean);
 }
 
-const capturedAt = new Date().toISOString();
-
-let manifest;
-
-try {
-  manifest = JSON.parse(await readFile('data/trends.json', 'utf8'));
-} catch {
-  throw new Error('Could not read the published trends manifest.');
+async function loadManifest() {
+  try {
+    return JSON.parse(await readFile('data/trends.json', 'utf8'));
+  } catch {
+    return {
+      source: 'Google Trends RSS and YouTube Data API',
+      generatedAt: new Date().toISOString(),
+      countries: {}
+    };
+  }
 }
 
+const capturedAt = new Date().toISOString();
+const manifest = await loadManifest();
 manifest.countries ||= {};
 
 await mkdir('data/feeds/x', { recursive: true });
@@ -149,14 +170,18 @@ for (let index = 0; index < codes.length; index += 1) {
       xUpdatedAt: null,
       xError: `TwexAPI does not publish X trends for ${name}.`
     };
-
     console.warn(`${code}: X trends unavailable: no TwexAPI country slug.`);
   } else {
     try {
-      const payload = await request(`https://api.twexapi.io/twitter/${slug}/trending`);
+      const payload = await request(
+        `https://api.twexapi.io/twitter/${encodeURIComponent(slug)}/trending`
+      );
+
       const items = normalizeTrends(payload);
 
-      if (!items.length) throw new Error('TwexAPI returned no trend topics.');
+      if (!items.length) {
+        throw new Error('TwexAPI returned no trend topics.');
+      }
 
       await writeFile(
         xPath,
@@ -186,16 +211,20 @@ for (let index = 0; index < codes.length; index += 1) {
         xUpdatedAt: null,
         xError: error.message
       };
-
       console.warn(`${code}: X trends unavailable: ${error.message}`);
     }
   }
 
+  // 5 second spacing between countries to respect Starter rate limits.
   if (index < codes.length - 1) await sleep(5500);
 }
 
 manifest.source = 'Google Trends RSS, YouTube Data API, and X trends via TwexAPI';
 manifest.xUpdatedAt = capturedAt;
 
-await writeFile('data/trends.json', `${JSON.stringify(manifest, null, 2)}\n`);
+await writeFile(
+  'data/trends.json',
+  `${JSON.stringify(manifest, null, 2)}\n`
+);
+
 console.log('X trends manifest updated.');
