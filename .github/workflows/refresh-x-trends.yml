@@ -1,25 +1,78 @@
 name: Refresh X trends
 
 on:
+  schedule:
+    # 06:00 UTC every day. GitHub cron always runs in UTC — adjust if you prefer a different hour.
+    - cron: "0 6 * * *"
   workflow_dispatch:
+    inputs:
+      countries:
+        description: "Comma-separated ISO codes to refresh (empty = all supported countries)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
+  actions: read
+
+concurrency:
+  group: refresh-x-trends
+  cancel-in-progress: false
 
 jobs:
-  refresh:
+  guard:
+    name: Check for a successful run today
     runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Decide whether to run
+        id: check
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const now = new Date();
+            const midnightUtc = new Date(Date.UTC(
+              now.getUTCFullYear(),
+              now.getUTCMonth(),
+              now.getUTCDate(),
+              0, 0, 0
+            )).toISOString();
+
+            const runs = await github.rest.actions.listWorkflowRuns({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              workflow_id: "refresh-x-trends.yml",
+              status: "success",
+              created: `>=${midnightUtc}`,
+              per_page: 1
+            });
+
+            const shouldRun = runs.data.total_count === 0;
+            core.setOutput("should_run", shouldRun.toString());
+            core.info(`Successful runs since ${midnightUtc}: ${runs.data.total_count}`);
+
+  refresh:
+    needs: guard
+    if: needs.guard.outputs.should_run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
     steps:
       - name: Check out site
         uses: actions/checkout@v4
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
+
       - name: Fetch X trend topics
         env:
-          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          TWEXAPI_KEY: ${{ secrets.TWEXAPI_KEY }}
+          X_COUNTRY_CODES: ${{ inputs.countries || vars.X_COUNTRY_CODES }}
         run: node scripts/update-x-trends.js
+
       - name: Publish refreshed X feed
         run: |
           git config user.name "github-actions[bot]"
