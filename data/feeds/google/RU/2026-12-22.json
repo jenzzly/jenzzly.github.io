@@ -706,6 +706,241 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T14:38:21.584Z",
+      "items": [
+        {
+          "title": "сочи",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Авиасообщение между Краснодаром и Сочи планируют возобновить в апреле",
+              "url": "https://south.vedomosti.ru/south/news/2026/12/22/1422938-krasnodarom",
+              "source": "Ведомости Юг"
+            },
+            {
+              "title": "Россия выделит Абхазии средства на транспорт, медицину и финансирование авиабилетов",
+              "url": "https://www.interfax.ru/business/1137944",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Россия выделит Абхазии миллиард рублей на новые дороги",
+              "url": "https://www.bfm.ru/news/627605",
+              "source": "BFM.ru"
+            }
+          ]
+        },
+        {
+          "title": "краматорск",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Дроны ВС РФ контролируют Краматорск: на Украине заговорили о штурме",
+              "url": "https://voennoedelo.com/posts/id93396-drony-vs-rf-kontrolirujut-kramatorsk-na-ukraine-zagovorili-o-shturme",
+              "source": "Военное дело"
+            },
+            {
+              "title": "Жителей Краматорска призвали не медлить с выездом: что известно о ситуации в городе",
+              "url": "https://www.rbc.ua/ukr/news/meshkantsiv-kramatorska-zaklikali-zvolikati-1797862100.html",
+              "source": "РБК-Україна"
+            },
+            {
+              "title": "Как переживает зиму Краматорск – город на линии фронта",
+              "url": "https://www.rfi.fr/ru/%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE/20261221-%D0%BA%D0%B0%D0%BA-%D0%BF%D0%B5%D1%80%D0%B5%D0%B6%D0%B8%D0%B2%D0%B0%D0%B5%D1%82-%D0%B7%D0%B8%D0%BC%D1%83-%D0%BA%D1%80%D0%B0%D0%BC%D0%B0%D1%82%D0%BE%D1%80%D1%81%D0%BA-%E2%80%93-%D0%B3%D0%BE%D1%80%D0%BE%D0%B4-%D0%BD%D0%B0-%D0%BB%D0%B8%D0%BD%D0%B8%D0%B8-%D1%84%D1%80%D0%BE%D0%BD%D1%82%D0%B0",
+              "source": "RFI"
+            }
+          ]
+        },
+        {
+          "title": "«металлург» магнитогорск",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Магнитогорский \"Металлург\", что с тобой?",
+              "url": "https://allhockey.ru/article/show/620607-Magnitogorskij_Metallurg_chto_s_toboj",
+              "source": "Allhockey.ru"
+            },
+            {
+              "title": "В «Металлурге» не угадали с тренером. Скоро клуб возглавит кто-то из бывших легенд НХЛ?",
+              "url": "https://www.championat.ru/hockey/article-6749104-v-magnitogorskom-metallurge-ne-ugadali-s-trenerom-posle-uvolneniya-andreya-razina-kto-mozhet-zamenit-konstantina-shafranova.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "В курортном режиме не выиграть Кубок. Почему у «Металлурга» начались проблемы без Разина",
+              "url": "https://www.sport-express.net/hockey/khl/reviews/v-kurortnom-rezhime-ne-vyigrat-kubok-pochemu-u-metallurga-nachalis-problemy-bez-razina-2488718/",
+              "source": "sport-express.net"
+            }
+          ]
+        },
+        {
+          "title": "скидка",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Скидка до 40% на автомобиль: кому положена и какие машины подходят",
+              "url": "https://auto.mail.ru/article/137980-lgotnyj-avtokredit/",
+              "source": "Авто Mail"
+            },
+            {
+              "title": "Льготные автокредиты в России могут распространить на машины из дружественных стран",
+              "url": "https://110km.ru/art/deputat-predlozhil-rasshirit-spisok-avto-dlya-lgotnoy-pokupki-veteranami-svo-191371.html",
+              "source": "110km.ru"
+            },
+            {
+              "title": "В России возобновили льготные автокредиты со скидкой до 40 %",
+              "url": "https://katun24.ru/news/v-rossii-vozobnovili-lgotnye-avtokredity-so-skidkoy-do-40",
+              "source": "Катунь 24"
+            }
+          ]
+        },
+        {
+          "title": "хабиб нурмагомедов",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Дана Уайт согласился с мнением, что Хабиб не может быть претендентом на статус GOAT UFC",
+              "url": "https://www.championat.ru/boxing/news-6750270-dana-uajt-soglasilsya-s-mneniem-chto-habib-ne-mozhet-byt-pretendentom-na-status-goat-v-ufc.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Дана Уайт сделал признание о конфликте Хабиба и Макгрегора",
+              "url": "https://www.sports.kz/news/dana-uayt-sdelal-priznanie-o-konflikte-habiba-i-makgregora",
+              "source": "Sports.kz"
+            },
+            {
+              "title": "Дана Уайт объяснил, почему не любит массовые потасовки и скандалы в UFC",
+              "url": "https://mma.metaratings.ru/news/dana-uait-obyasnil-pochemu-ne-lyubit-massovye-potasovki-i-skandaly-v-ufc-683159/",
+              "source": "Meta MMA"
+            }
+          ]
+        },
+        {
+          "title": "джо руссо",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Доработки сценария и длительные простои: Vulture рассказал о проблемных съемках «Мстители: Доктор Дум»",
+              "url": "https://t-j.ru/news/vulture-avengers-doomsday-problems/",
+              "source": "Т—Ж"
+            },
+            {
+              "title": "Производственный хаос «Мстителей: Доктор Дум»: что пошло не так?",
+              "url": "https://www.kinometro.ru/news/show/name/avengers_productionmess_21122026",
+              "source": "Бюллетень кинопрокатчика"
+            },
+            {
+              "title": "Звезды «Мстителей: Доктор Дум» вспомнили курьезы на съемках у братьев Руссо",
+              "url": "https://kino.mail.ru/news/148614-zvezdy-mstitelej-doktor-dum-vspomnili-kurezy-na-semkah-u-bratev-russo/",
+              "source": "Кино Mail"
+            }
+          ]
+        },
+        {
+          "title": "лукашенко",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Лукашенко извинился перед Арменией за возможные некорректные слова",
+              "url": "https://news.ru/cis/lukashenko-izvinilsya-pered-armeniej-za-vozmozhnye-nekorrektnye-slova",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "Лукашенко – Пашиняну: «Нам нужна предсказуемая Армения»",
+              "url": "https://www.business-gazeta.ru/news/718777",
+              "source": "БИЗНЕС Online — Новости Казани"
+            },
+            {
+              "title": "Лукашенко «извинился» за некорректные выражения: Если это действительно так, я хочу принести извинения, Армения нам не чужая",
+              "url": "https://news.am/ru/video/1082966",
+              "source": "NEWS.am"
+            }
+          ]
+        },
+        {
+          "title": "майнинг",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Госдума приняла закон об уголовном наказании за незаконный майнинг",
+              "url": "https://www.vedomosti.ru/finance/news/2026/12/22/1422928-nakazanii-za-maining",
+              "source": "Ведомости"
+            },
+            {
+              "title": "В России будут штрафовать за незаконный майнинг",
+              "url": "https://ura.news/news/1053155271",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Принят закон об административных штрафах за нарушения при майнинге криптовалют",
+              "url": "https://www.interfax.ru/russia/1138150",
+              "source": "Интерфакс"
+            }
+          ]
+        },
+        {
+          "title": "23 декабря",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:30:00.000Z",
+          "news": [
+            {
+              "title": "Гороскоп на 23 декабря 2026 года для всех знаков зодиака",
+              "url": "https://ysia.ru/goroskop-na-23-dekabrya-2026-goda-dlya-vseh-znakov-zodiaka/",
+              "source": "ЯСИА"
+            },
+            {
+              "title": "Гороскоп на 23 декабря",
+              "url": "https://www.sb.by/articles/goroskop-na-23-dekabrya2026.html",
+              "source": "СБ. Беларусь сегодня"
+            },
+            {
+              "title": "Гороскоп на 23 декабря: Раку и Льву — молчать до вечера",
+              "url": "https://news.ru/society/goroskop-na-23-dekabrya-raku-i-lvu-molchat-do-vechera",
+              "source": "NEWS.ru"
+            }
+          ]
+        },
+        {
+          "title": "sri lanka vs india",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:30:00.000Z",
+          "news": [
+            {
+              "title": "'He's Only One Player': Kusal Mendis' Blunt Take On Vaibhav Sooryavanshi Ahead Of 1st T20I",
+              "url": "https://www.ndtvprofit.com/sports/india-vs-sri-lanka-1st-t20i-kusal-mendis-message-for-vaibhav-sooryavanshi-12498459",
+              "source": "NDTV Profit"
+            },
+            {
+              "title": "Why are Mohammed Siraj & Gurnoor Brar not playing in IND vs SL 1st T20I?",
+              "url": "https://khelnow.com/cricket/why-mohammed-siraj-gurnoor-brar-miss-ind-vs-sl-1st-t20i-202612",
+              "source": "Khel Now"
+            },
+            {
+              "title": "'Jealous Of Sooryavanshi?' Iyer Faces Backlash",
+              "url": "https://www.rediff.com/cricket/report/jealous-of-sooryavanshi-iyer-faces-backlash/20261222.htm",
+              "source": "Rediff.com"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

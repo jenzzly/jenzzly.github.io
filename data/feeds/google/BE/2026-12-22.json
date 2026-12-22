@@ -674,6 +674,225 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T14:38:21.584Z",
+      "items": [
+        {
+          "title": "caixa geral de depósitos",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Portugal's Caixa Geral de Depositos targeted by cyberattack",
+              "url": "https://www.reuters.com/world/portugals-caixa-geral-de-depositos-targeted-by-cyberattack-2026-12-21/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Portugal’s largest bank latest victim in string of cyber attacks across Europe",
+              "url": "https://www.the-independent.com/news/world/europe/portugal-caixa-geral-de-depositos-cyber-attack-b3106426.html",
+              "source": "The Independent"
+            },
+            {
+              "title": "Cyberattacks hit Europe: Portugal's biggest bank, IKEA, Fnac Darty and Spain's traffic authority affected",
+              "url": "https://www.livemint.com/technology/cyberattacks-hit-europe-portugals-biggest-bank-ikea-fnac-darty-and-spains-traffic-authority-affected-11797909493405.html",
+              "source": "Livemint"
+            }
+          ]
+        },
+        {
+          "title": "wezel sport",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T14:20:00.000Z",
+          "news": []
+        },
+        {
+          "title": "supermarché",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Une grande enseigne de supermarché procède au rappel d’un produit phare de Noël",
+              "url": "https://www.lesoir.be/789815/article/2026-12-22/une-grande-enseigne-de-supermarche-procede-au-rappel-dun-produit-phare-de-noel",
+              "source": "Le Soir"
+            },
+            {
+              "title": "Vous avez acheté une dinde chez Intermarché ? Attention, elle doit être rapportée",
+              "url": "https://www.rtl.be/actu/conso/vous-avez-achete-une-dinde-chez-intermarche-attention-elle-doit-etre-rapportee/2026-12-22/article/810742",
+              "source": "RTL Info"
+            },
+            {
+              "title": "C’est le repas de nombreux Belges à Noël : attention si vous avez acheté ce produit chez Intermarché, il ne faut surtout pas le consommer",
+              "url": "https://www.sudinfo.be/id1244379/article/2026-12-22/cest-le-repas-de-nombreux-belges-noel-attention-si-vous-avez-achete-ce-produit",
+              "source": "Sudinfo"
+            }
+          ]
+        },
+        {
+          "title": "conférence de presse",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Annonce surprise au MR : Jean-Denis Lejeune rejoint les rangs des libéraux",
+              "url": "https://www.lalibre.be/belgique/politique-belge/2026/12/22/que-va-annoncer-le-parti-le-mr-donne-une-conference-de-presse-sur-le-coup-de-14h30-T6YHM7WU7ZDE7LEZHHEPT2F4AY/",
+              "source": "La Libre.be"
+            },
+            {
+              "title": "Georges-Louis Bouchez convoque la presse ce mardi à 14h30 : va-t-il annoncer l’arrivée d’une « personnalité » bien connue en Belgique dans les rangs du MR ?",
+              "url": "https://www.sudinfo.be/id1244378/article/2026-12-22/suivez-la-conference-de-presse-de-georges-louis-bouchez-en-direct-va-t-il",
+              "source": "Sudinfo"
+            },
+            {
+              "title": "Jean-Denis Lejeune, père de Julie, victime de Marc Dutroux, rejoint le MR",
+              "url": "https://www.lesoir.be/789857/article/2026-12-22/jean-denis-lejeune-pere-de-julie-victime-de-marc-dutroux-rejoint-le-mr",
+              "source": "Le Soir"
+            }
+          ]
+        },
+        {
+          "title": "venezuela",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Detienen a Erika \"N\" tras su extradición a México por probable participación en feminicidio en CDMX",
+              "url": "https://es-us.noticias.yahoo.com/detienen-erika-n-extradici%C3%B3n-m%C3%A9xico-032604856.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "El final de la huida de Érika Herrera, la mujer que disparó seis veces a su nuera Carolina Flores porque “la hizo enojar”",
+              "url": "https://elpais.com/mexico/2026-12-22/el-final-de-la-huida-de-erika-herrera-la-mujer-que-disparo-seis-veces-a-su-nuera-carolina-flores-porque-la-hizo-enojar.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Portada Impresa",
+              "url": "https://cronicadexalapa.com.mx/portada-impresa-1443/",
+              "source": "Crónica de Xalapa"
+            }
+          ]
+        },
+        {
+          "title": "xbox",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Is Xbox Network Down Right Now? Xbox Live Server Status (December 22)",
+              "url": "https://www.vice.com/en/article/is-the-xbox-network-down-december-22-202/",
+              "source": "VICE"
+            },
+            {
+              "title": "Is Minecraft Down? The Latest on the Outage",
+              "url": "https://www.mensjournal.com/news/is-minecraft-down-the-latest-on-the-outage",
+              "source": "Men's Journal"
+            },
+            {
+              "title": "Xbox Servers Down: GTA 6 Players and Cloud Gaming Users Hit by Reported Outage",
+              "url": "https://beebom.com/xbox-server-outage-december-22-gta-6-cloud-users-impacted/",
+              "source": "Beebom"
+            }
+          ]
+        },
+        {
+          "title": "liefde",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Henk Krol (76) vond nieuwe liefde bij begrafenis: 'Was beetje gênant'",
+              "url": "https://www.nu.nl/achterklap/6420414/henk-krol-76-vond-nieuwe-liefde-bij-begrafenis-was-beetje-genant.html",
+              "source": "NU"
+            },
+            {
+              "title": "Henk Krol (76) dolgelukkig met 19 jaar jongere Alex: oud-politicus vond nieuwe liefde tijdens een uitvaart",
+              "url": "https://www.telegraaf.nl/entertainment/sterren/henk-krol-76-dolgelukkig-met-19-jaar-jongere-alex-oud-politicus-vond-nieuwe-liefde-tijdens-een-uitvaart/166462484.html",
+              "source": "De Telegraaf"
+            },
+            {
+              "title": "Henk Krol blikt terug op pijnlijke breuk met Aldo: 'Van echte liefde geen sprake'",
+              "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/henk-krol-blikt-terug-op-pijnlijke-breuk-met-aldo-echte-liefde-geen-sprake",
+              "source": "Shownieuws"
+            }
+          ]
+        },
+        {
+          "title": "prix",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Pour une bonne carte mémoire à prix abordable, privilégiez...",
+              "url": "https://www.lesnumeriques.com/carte-micro-sd/pour-une-bonne-carte-memoire-a-prix-abordable-privilegiez-n269937.html",
+              "source": "Les Numériques"
+            },
+            {
+              "title": "Test Biwin MS100 32 Go : avis sur la carte microSD UHS-I A1",
+              "url": "https://dosyahaber.com/fr/tests-produits/biwin-ms100-32-go-carte-microsd-uhs-i-b0ffm5",
+              "source": "Dosya Haber"
+            },
+            {
+              "title": "Test Lot de 2 Cartes MicroSD 32 Go UHS-I : un stockage d'appoint fiable ?",
+              "url": "https://dosyahaber.com/fr/tests-produits/lot-de-2-cartes-microsd-32-go-uhs-i-a1-c10-avec-adaptateur-b0cysm",
+              "source": "Dosya Haber"
+            }
+          ]
+        },
+        {
+          "title": "kevin durant",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
+              "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Kevin Durant ‘shocked’ by Nike terminating lifetime contract over rival U18 league - The Athletic",
+              "url": "https://www.nytimes.com/athletic/7882049/2026/12/21/kevin-durant-nike-contract-terminated/",
+              "source": "The New York Times"
+            },
+            {
+              "title": "EXPLAINED | Kevin Durant's lifetime deal with Nike lasted just three years. Is LeBron James next?",
+              "url": "https://openthemagazine.com/business/explained-kevin-durants-lifetime-deal-with-nike-lasted-just-three-years-is-lebron-james-next",
+              "source": "Open Magazine"
+            }
+          ]
+        },
+        {
+          "title": "manon bakker",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Manon Bakker heeft nog steeds geen aanbieding op zak: “Verbaast mezelf en iedereen”",
+              "url": "https://www.wielerflits.nl/nieuws/manon-bakker-heeft-nog-steeds-geen-aanbieding-op-zak-verbaast-mezelf-en-iedereen/",
+              "source": "Wielerflits"
+            },
+            {
+              "title": "Ploegloze Manon Bakker vertelt opmerkelijk koersverhaal",
+              "url": "https://www.indeleiderstrui.nl/veldrijden/manon-bakker-strijdt-in-nederlandse-groep-om-podiumplekken-maar-een-contract-heeft-ploegloze-nog-niet",
+              "source": "In de Leiderstrui"
+            },
+            {
+              "title": "De harde realiteit van het vrouwenveldrijden",
+              "url": "https://www.wielerkrant.be/nieuws/2026-12-22/de-harde-realiteit-van-het-vrouwenveldrijden-topresultaten-leveren-renster-niets-op",
+              "source": "Wielerkrant.be"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
