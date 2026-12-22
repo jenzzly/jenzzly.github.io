@@ -1160,6 +1160,229 @@
           ]
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-22T17:01:05.861Z",
+      "items": [
+        {
+          "title": "уэйн руни",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T16:40:00.000Z",
+          "news": [
+            {
+              "title": "Уэйн Руни в новом футбольном квиз-шоу на BBC",
+              "url": "https://futbolpressa.ru/news/ueyn-rouni-novoe-futbolnoe-kviz-shou-bbc",
+              "source": "futbolpressa.ru"
+            },
+            {
+              "title": "Руни обратился к игрокам «Манчестер Юнайтед»",
+              "url": "https://www.euro-football.ru/article/31/1006457375_runi_obratilsya_k_igrokam_manchester_yunayted",
+              "source": "Евро-Футбол"
+            },
+            {
+              "title": "Руни ожидает, что МЮ возникнут сложности с привлечением игроков в январе",
+              "url": "https://fapl.ru/posts/126427/",
+              "source": "FAPL.ru"
+            }
+          ],
+          "image": "https://www.euro-football.ru/images/gallery/bcf6c62fb0bac4feefba5fb7cea2def42aaec6b6.jpg",
+          "imageSource": "Евро-Футбол"
+        },
+        {
+          "title": "спартак – динамо москва",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-22T16:30:00.000Z",
+          "news": [
+            {
+              "title": "Анонс матча «Спартак» — «Динамо» Москва",
+              "url": "https://dynamo.ru/news/232258-anons_matcha___spartak__________dinamo___moskva",
+              "source": "Хоккейный клуб «Динамо» Москва"
+            },
+            {
+              "title": "Спартак — Динамо: прогноз (кэф 1.97) на 22 декабря 2026",
+              "url": "https://stavka.tv/matches/ice-hockey/22-12-2026-spartak-moscow-dynamo-moscow",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "Состав Спартака на дерби против Динамо / Московское «Динамо» выйдет на дерби со «Спартаком» без 11 игроков основного состава",
+              "url": "https://fanat1k.ru/news-426684-sostav-spartaka-na-derbi-protiv-dinamo.php",
+              "source": "Fanat1k.ru"
+            }
+          ]
+        },
+        {
+          "title": "владимир потанин",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T16:30:00.000Z",
+          "news": [
+            {
+              "title": "Взгляд БКС. Норникель планирует извлекать больше никеля и драгметаллов из отходов",
+              "url": "https://bcs-express.ru/novosti-i-analitika/analitika-bks/vzgliad-bks-nornikel-planiruet-izvlekat-bol-she-nikelia-i-dragmetallov-iz-otkhodov",
+              "source": "БКС Экспресс"
+            },
+            {
+              "title": "Владимир Потанин: у «Норникеля» нет существенного источника для выплаты дивидендов",
+              "url": "https://expert.ru/news/vladimir-potanin-u-nornikelya-net-istochnikov-dlya-vyplaty-dividendov",
+              "source": "Эксперт"
+            },
+            {
+              "title": "Потанин считает высокие, но стабильные налоги лучше разовых фискальных мер",
+              "url": "https://www.interfax.ru/business/1138093",
+              "source": "Интерфакс"
+            }
+          ],
+          "image": "https://expert.ru/storage/2026/12/22/dde8d823c3b386584d224ae1cd7aa7ce4bb38176.jpg",
+          "imageSource": "Эксперт"
+        },
+        {
+          "title": "2026",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-22T16:10:00.000Z",
+          "news": [
+            {
+              "title": "AI changed work in 2026 – just not how most predicted",
+              "url": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
+              "source": "The Guardian"
+            },
+            {
+              "title": "2026: The Year of Overwork and Overwhelm",
+              "url": "https://hbr.org/2026/12/2026-the-year-of-overwork-and-overwhelm",
+              "source": "Harvard Business Review"
+            },
+            {
+              "title": "Book of jobs",
+              "url": "https://www.cfobrew.com/issues/book-of-jobs",
+              "source": "CFO Brew"
+            }
+          ]
+        },
+        {
+          "title": "торпедо – ска",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-22T16:10:00.000Z",
+          "news": [
+            {
+              "title": "Три матча «Кубка Первых» в день 80-летнего юбилея отечественного хоккея. Превью 22 декабря",
+              "url": "https://www.khl.ru/news/2026/12/22/576178.html",
+              "source": "KHL"
+            },
+            {
+              "title": "Торпедо — СКА: прогноз (кэф 2.04) на 22 декабря 2026",
+              "url": "https://stavka.tv/matches/ice-hockey/22-12-2026-torpedo-n-novgorod-ska-st-petersburg",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "Прогноз на матч Торпедо - СКА 22 декабря 2026 - ставки и коэффициенты букмекеров",
+              "url": "https://legalbet.ru/hockey/torpedo-ska-22-12-2026/",
+              "source": "legalbet.ru"
+            }
+          ]
+        },
+        {
+          "title": "цска – автомобилист",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-22T16:10:00.000Z",
+          "news": [
+            {
+              "title": "ЦСКА - Автомобилист 22 декабря 2026: 2.00 прогноз на матч и ставки на Sportsdaily.ru",
+              "url": "https://www.sportsdaily.ru/prognozy-na-sport/hockey/cz-ska-avtomobilist-22-dekabrya-2026-2-00/",
+              "source": "Спорт день за днем"
+            },
+            {
+              "title": "Прогноз на матч ЦСКА – Автомобилист. Екатеринбуржцы способны одолеть лидера лиги",
+              "url": "https://metaratings.ru/prognozy/hokkey/cska-avtomobilist-prognoz-na-match-khl-22-dekabrya-2026-goda/",
+              "source": "Metaratings"
+            },
+            {
+              "title": "КХЛ. ЦСКА — «Автомобилист». Видеотрансляция матча: смотреть онлайн",
+              "url": "https://sport24.ru/hockey/news-907189-kkhl-tsska-avtomobilist-videotranslyatsiya-matcha-smotret-onlayn",
+              "source": "Sport24.ru"
+            }
+          ]
+        },
+        {
+          "title": "sunlight",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T16:10:00.000Z",
+          "news": [
+            {
+              "title": "Zebra-inspired fabric turns sunlight into freshwater and recover valuable salts",
+              "url": "https://www.eurekalert.org/news-releases/1156641",
+              "source": "EurekAlert!"
+            },
+            {
+              "title": "Zebra stripes inspired a new way to make fresh water with sunlight",
+              "url": "https://www.earth.com/science/zebra-stripes-inspired-a-new-way-to-make-fresh-water-with-sunlight/",
+              "source": "Earth.com"
+            },
+            {
+              "title": "Winter solstice marks shortest day of the year",
+              "url": "https://www.cbsnews.com/newyork/video/winter-solstice-marks-shortest-day-of-the-year/",
+              "source": "CBS News"
+            }
+          ]
+        },
+        {
+          "title": "армения",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-22T16:00:00.000Z",
+          "news": [
+            {
+              "title": "Лукашенко извинился перед армянским народом",
+              "url": "https://vfokuse.mail.ru/articles/69657087-lukashenko-izvinilsya-pered-armyanskim-narodom/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Лукашенко извинился перед Армений после претензий Пашиняна: 22 декабря, подробности",
+              "url": "https://ura.news/news/1053155357",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Лукашенко извинился перед армянами за слова о «ненужной Армении»",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/22/1423014-lukashenko-izvinilsya",
+              "source": "Ведомости"
+            }
+          ]
+        },
+        {
+          "title": "цска – самара",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T16:00:00.000Z",
+          "news": [
+            {
+              "title": "По законам спорта",
+              "url": "https://cskabasket.ru/news/n/2026-12-22-cska-samara-news-preview/",
+              "source": "ПБК ЦСКА"
+            },
+            {
+              "title": "ЦСКА встретится с «Самарой», «Зенит» примет «Динамо». Превью 22 декабря",
+              "url": "https://vtb-league.com/ru/news/tsska-vstretitsya-s-samaroj-zenit-primet-dinamo-prevyu-22-dekabrya/",
+              "source": "VTB United League"
+            },
+            {
+              "title": "Прогноз редакции на матч ЦСКА - Самара 22 декабря 2026",
+              "url": "https://stavka.tv/matches/basketball/22-12-2026-cska-moscow-samara",
+              "source": "Ставка ТВ"
+            }
+          ]
+        },
+        {
+          "title": "валерий харламов",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T15:50:00.000Z",
+          "news": []
+        }
+      ]
     }
   ]
 }
