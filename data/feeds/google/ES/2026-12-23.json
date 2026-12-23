@@ -251,6 +251,261 @@
           "imageSource": "Las Provincias"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-23T06:44:40.265Z",
+      "items": [
+        {
+          "title": "víctor manuel",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Víctor Manuel: \"No llamaré estúpido a nadie que haya votado a Abascal\"",
+              "url": "https://www.elmundo.es/papel/cultura/2026/12/22/6b2aa1dde9cf4aeb3a8b4572.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "Víctor Manuel (79 años), cantautor, sobre la muerte: \"Yo me acerqué a mi madre, le dije: '¿Mamá, yo me tengo que morir?'\"",
+              "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-22/victor-manuel-cantautor-muerte-acerque-madre_4491317/",
+              "source": "Vanitatis"
+            },
+            {
+              "title": "Víctor Manuel (79 años): \"Uno acaba harto de los hoteles, son todos iguales, muy parecidos, es lo que más me pesa al final de una gira\"",
+              "url": "https://www.trendencias.com/silver/victor-manuel-79-anos-uno-acaba-harto-hoteles-todos-iguales-muy-parecidos-que-me-pesa-al-final-gira",
+              "source": "Trendencias"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9bvsSHo5zCtnYMqil5O2qKSkfYn475f7rGw5D5HKdDBqVnreK4K_s5RdSPk4",
+          "imageSource": "El Mundo"
+        },
+        {
+          "title": "huelga aeropuerto barcelona",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Los trabajadores de los controles de seguridad del aeropuerto de Barcelona desconvocan la huelga",
+              "url": "https://elpais.com/espana/catalunya/2026-12-22/largas-colas-en-la-segunda-jornada-de-huelga-en-el-prat-he-venido-con-mas-de-cinco-horas-de-antelacion.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Las colas en El Prat siguen a la espera de un acuerdo para desconvocar la huelga",
+              "url": "https://www.lavanguardia.com/local/baix-llobregat/20261222/11714750/colas-40-minutos-aeropuerto-prat-huelga-vigilantes-seguridad.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "Suspendida la huelga por Navidad de los vigilantes del aeropuerto de El Prat",
+              "url": "https://www.elperiodico.com/es/economia/20261222/huelga-aeropuerto-barcelona-navidad-suspendida-vigilantes-seguridad-137769632",
+              "source": "El Periódico"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrbbO7R3Jvm0RnVWhAbbsU8gBgTioXpnMM-PBkNVfx32VEXq2EzIXvkHridiA",
+          "imageSource": "EL PAÍS"
+        },
+        {
+          "title": "ciberataque",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-23T05:30:00.000Z",
+          "news": [
+            {
+              "title": "INCIBE recuerda cómo reforzar la ciberseguridad ante los recientes ciberataques",
+              "url": "https://www.incibe.es/incibe/sala-de-prensa/incibe-recuerda-como-reforzar-la-ciberseguridad-ante-los-recientes",
+              "source": "INCIBE"
+            },
+            {
+              "title": "La oleada de hackeos en España se alimenta de ‘tokens’ de IA robados a las propias empresas",
+              "url": "https://theobjective.com/tecnologia/2026-12-22/oleada-hackeos-espana-tokens-ia-robados/",
+              "source": "The Objective"
+            },
+            {
+              "title": "De la DGT a Renfe o el Santander sufren ciberataques",
+              "url": "https://www.atresplayer.com/antena3/noticias/noticias-2/clips/de-la-dgt-a-renfe-o-el-santander-sufren-ciberataques_6b2ae10e712fdb0007ebb01e/",
+              "source": "atresplayer"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYJk-7V8HPh5iDbM4VsNhRmu1yO5hj3hheho04PqHTrehNsHsESaUIxYihBJE",
+          "imageSource": "INCIBE"
+        },
+        {
+          "title": "playstation store",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T05:30:00.000Z",
+          "news": [
+            {
+              "title": "PlayStation Store arranca sus Rebajas de enero con miles de descuentos y estos nueve juegazos de PS5 y PS4 por menos de 10 euros",
+              "url": "https://www.vidaextra.com/ps5/playstation-store-arranca-sus-rebajas-enero-miles-descuentos-estos-nueve-juegazos-ps5-ps4-10-euros",
+              "source": "VidaExtra"
+            },
+            {
+              "title": "PlayStation activa las rebajas de enero en PS Store, dejando ofertas para PS4 y PS5",
+              "url": "https://www.hobbyconsolas.com/videojuegos/las-rebajas-enero-llegan-ps-store-con-ofertas-como-battlefield-6-hellblade-2-con-75-descuento-007-first-light-50-descuento-dying-light-2-por-6-99-euros_7076497_0.html",
+              "source": "Hobbyconsolas"
+            },
+            {
+              "title": "Regálate un juego de PlayStation VR2 de oferta hasta el 9 de enero",
+              "url": "https://www.realovirtual.com/noticias/17397/regalate-juego-playstation-vr2-oferta-hasta-9-enero",
+              "source": "Real o Virtual"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOeqgfZTIOIziOtk4865XbBhRaC49FyyvqLGaMARGxl9-OcFDIiwO4qntcIlY",
+          "imageSource": "VidaExtra"
+        },
+        {
+          "title": "basket zaragoza",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T05:20:00.000Z",
+          "news": [
+            {
+              "title": "La fuerza del grupo nos da otra victoria",
+              "url": "https://www.casademontzaragoza.es/noticias/la-fuerza-del-grupo-nos-da-otra-victoria",
+              "source": "Basket Zaragoza |"
+            },
+            {
+              "title": "Araski-Casademont Zaragoza: el último viaje con Mariona Ortiz",
+              "url": "https://www.heraldo.es/noticias/deportes/baloncesto/2026/12/22/araski-casademont-zaragoza-ultimo-viaje-con-mariona-ortiz-2079016.html",
+              "source": "Heraldo de Aragón"
+            },
+            {
+              "title": "La crónica del Kutxabank Araski - Casademont Zaragoza: Plácida victoria a medio gas (73-92)",
+              "url": "https://www.elperiodicodearagon.com/baloncesto-zaragoza/2026/12/22/kutxabank-araski-casademont-zaragoza-directo-137745345.html",
+              "source": "El Periódico de Aragón"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCbIhusXx5qQXdfi5g7hcYcg6VovC2WJzWQgJz6fS-pQxOAWEXznHig6X9ag",
+          "imageSource": "Basket Zaragoza |"
+        },
+        {
+          "title": "xavier garcía albiol",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T05:00:00.000Z",
+          "news": [
+            {
+              "title": "Una respuesta necesaria",
+              "url": "https://elpais.com/espana/2026-12-23/una-respuesta-necesaria.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+              "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "La utilidad del freno de mano",
+              "url": "https://www.lavanguardia.com/opinion/20261223/11714993/utilidad-freno-mano.html",
+              "source": "La Vanguardia"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7S5v97r1dDmnxF3JUuIeRzlha7Zk7TeqvrnsCqJEarMCox3KI4eKGqIIDr8k",
+          "imageSource": "EL PAÍS"
+        },
+        {
+          "title": "aday mara",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T05:00:00.000Z",
+          "news": [
+            {
+              "title": "Aday cumple; Oklahoma, no",
+              "url": "https://as.com/baloncesto/nba/aday-cumple-oklahoma-no-f202612-n/",
+              "source": "Diario AS"
+            },
+            {
+              "title": "A Aday Mara no le frena ni una plaga en la NBA: \"Va camino de la grandeza\"",
+              "url": "https://www.marca.com/baloncesto/nba/2026/12/23/aday-mara-le-frena-plaga-nba-camino-grandeza.html",
+              "source": "MARCA"
+            },
+            {
+              "title": "Un descomunal Aday Mara vuelve por sus fueros pero con un desliz",
+              "url": "https://www.mundodeportivo.com/baloncesto/nba/20261223/1004266193/descomunal-aday-mara-vuelve-fueros-desliz.html",
+              "source": "Mundo Deportivo"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdjDdz6omE5K_0bxVntmPj62kNoqiR85qNmYTCeaNIrmXPnT-tq_goowFwnyg",
+          "imageSource": "Diario AS"
+        },
+        {
+          "title": "sarah santaolalla",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T04:50:00.000Z",
+          "news": [
+            {
+              "title": "La Séptima rectifica una información emitida en el programa de Sarah Santaolalla",
+              "url": "https://www.elcorreo.com/gente-estilo/septima-rectifica-informacion-emitida-programa-sarah-santaolalla-20261222172029-nt.html",
+              "source": "El Correo"
+            },
+            {
+              "title": "La Séptima exonera a Sarah Santaolalla y atribuye a un error en redes la polémica sobre Pablo Lucini",
+              "url": "https://www.marca.com/tiramillas/television/2026/12/22/septima-exonera-sarah-santaolalla-atribuye-error-redes-polemica-sobre-pablo-lucini.html",
+              "source": "MARCA"
+            },
+            {
+              "title": "La Séptima rectifica una información ambigua sobre Pablo Lucini y aclara que el error no fue de Sarah Santaolalla",
+              "url": "https://www.elperiodico.com/es/tele/yotele/20261222/septima-ve-obligada-rectificar-informacion-falsa-programa-sarah-santaolalla-137753059",
+              "source": "El Periódico"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS09I-g5AbFtufQdyo3uvmXpblhOY-J3gxZJSzsm4aV1prW3EAYmKK8FBSgE98",
+          "imageSource": "El Correo"
+        },
+        {
+          "title": "muere clint eastwood",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T04:50:00.000Z",
+          "news": [
+            {
+              "title": "Muere a los 96 años Clint Eastwood, la leyenda del western que cambió la industria cinematográfica",
+              "url": "https://cadenaser.com/nacional/2026/12/23/muere-a-los-96-anos-clint-eastwood-la-leyenda-del-western-que-cambio-la-industria-cinematografica-cadena-ser/",
+              "source": "Cadena SER"
+            },
+            {
+              "title": "El mundo del cine rinde tributo a la leyenda Clint Eastwood: \"No era solo una estrella, era Hollywood\"",
+              "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b66c7fc6c83a11b8b45ab.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "Clint Eastwood, gigante de Hollywood, fallece a los 96 años",
+              "url": "https://www.diariovasco.com/culturas/cine/clint-eastwood-fallece-20261223064607-nt.html",
+              "source": "El Diario Vasco"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIRbKd-l4l-aIvclKmgwy_Ejqh5jPHGrZ8b64-GO0_IFur-zYGzMdMm4oICMo",
+          "imageSource": "Cadena SER"
+        },
+        {
+          "title": "hola",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T04:30:00.000Z",
+          "news": [
+            {
+              "title": "Blanca Romero nos habla de su ruptura con Quique Sánchez Flores: \"La última vez que hablé con él fue el día antes de ir a televisión. O hay boda o no le veo en mi vida\"",
+              "url": "https://www.hola.com/actualidad/20261223942380/blanca-romero-ruptura-quique-sanchez-flores-antes-ir-television-boda-o-no/",
+              "source": "HOLA"
+            },
+            {
+              "title": "Blanca Romero: “Yo soy andaluza. El ‘Romero’ me viene de Huelva, de Cortegana, de Andalucía. No os metáis con los andaluces porque os metéis conmigo”",
+              "url": "https://www.lecturas.com/actualidad/blanca-romero-yo-soy-andaluza-romero-me-viene-huelva-cortegana-andalucia-no-os-metais-andaluces-porque-os-meteis-conmigo_203105",
+              "source": "Lecturas"
+            },
+            {
+              "title": "Blanca Romero zanja su polémica con los andaluces y carga contra su ex: \"No fue mi gentleman\"",
+              "url": "https://www.libertaddigital.com/chic/corazon/2026-12-17/blanca-romero-zanja-su-polemica-con-los-andaluces-y-carga-contra-su-ex-no-fue-mi-gentleman-7506806/",
+              "source": "Libertad Digital"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8Xn9swlR1d1MMdloxThOmcpOPDtbalJi3HOL2lOUn9izrZN0TidiortQGw0A",
+          "imageSource": "HOLA"
+        }
+      ]
     }
   ]
 }

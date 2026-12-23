@@ -251,6 +251,261 @@
           "imageSource": "The Guardian"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-23T06:44:40.265Z",
+      "items": [
+        {
+          "title": "meteorite",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Scientists Found Strange Spheres On the Ocean Floor. Their Chemistry Doesn’t Match Our Solar System.",
+              "url": "https://www.popularmechanics.com/science/a74738284/strange-spheres-on-the-ocean-floor/",
+              "source": "Popular Mechanics"
+            },
+            {
+              "title": "Harvard professor claims mysterious spheres on ocean floor are of interstellar origin. Others aren't convinced.",
+              "url": "https://www.livescience.com/space/harvard-professor-claims-mysterious-spheres-on-ocean-floor-are-of-interstellar-origin-others-arent-convinced",
+              "source": "Live Science"
+            },
+            {
+              "title": "Discovery of Isotopic Evidence for Materials from Outside the Solar System at the Site of an Interstellar Meteor",
+              "url": "https://avi-loeb.medium.com/discovery-of-isotopic-evidence-for-materials-from-outside-the-solar-system-at-the-site-of-an-504218a890fc",
+              "source": "Avi Loeb – Medium"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQvtMyw1EGXRJoVOZD491B7XHuJ06ePSs3piscgft-UKdBUsODBGOjGbELlZWA",
+          "imageSource": "Popular Mechanics"
+        },
+        {
+          "title": "ford",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Ford sued by families of college students who died due to carbon monoxide leak in Bronco vehicle",
+              "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
+              "source": "CBS News"
+            },
+            {
+              "title": "College Couple Died Feet from Dorm Due to Hidden Defect in Vehicle That Manufacturer Allegedly Knew About: Lawsuit",
+              "url": "https://people.com/college-couple-died-feet-from-dorm-due-to-hidden-defect-in-vehicle-that-manufacturer-allegedly-knew-about-12406853",
+              "source": "People.com"
+            },
+            {
+              "title": "College students die of carbon monoxide poisoning in Ford Bronco Sport",
+              "url": "https://www.detroitnews.com/picture-gallery/business/autos/ford/2026/12/22/luke-reimer-mary-mich-steubenville-university-students-die-ford-bronco-sport-carbon-monoxide-recall/93349399007/",
+              "source": "The Detroit News"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6MDcfVn4-aTTw9rsBKG4k4JlYmaBb-z5wjpb2u8SmqZH81-BWddBlLHPM56k",
+          "imageSource": "CBS News"
+        },
+        {
+          "title": "artex",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+              "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+              "source": "Cloudflare Blog"
+            },
+            {
+              "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+              "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+              "source": "Unit 42"
+            },
+            {
+              "title": "Cyber attacks have put Chinese-developed ARTEX in the spotlight",
+              "url": "https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrL9Yv6NcD7xIBBmN5jazVUjToKu1xr8zfo8FBmlLeJ9FW3t4wloZy9wrVyv4",
+          "imageSource": "Cloudflare Blog"
+        },
+        {
+          "title": "zaccharie risacher",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Mavericks Notes: Risacher, Lively, Irving, Flagg, May",
+              "url": "https://www.hoopsrumors.com/2026/12/mavericks-notes-risacher-lively-irving-flagg-may.html",
+              "source": "Hoops Rumors"
+            },
+            {
+              "title": "Former No. 1 pick Zaccharie Risacher has found his niche in role with Mavericks",
+              "url": "https://www.dallasnews.com/sports/mavericks/article/zaccharie-risacher-defense-guarding-perimeter-22584017.php",
+              "source": "Dallas News"
+            },
+            {
+              "title": "Zaccharie Risacher is starting to look like the player the Mavericks need him to be",
+              "url": "https://thesmokingcuban.com/zaccharie-risacher-starting-look-like-player-mavericks-need-him-be",
+              "source": "The Smoking Cuban"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfQZRW_XY5wZEaQr-h0Jtv_oTRbSiOZXDt83LR7W5c6LsXOna-SCW5S0Zm7Lo",
+          "imageSource": "Hoops Rumors"
+        },
+        {
+          "title": "brandin podziemski",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Warriors' Yaxel Lendeborg lauds Brandin Podziemski as a ‘natural-born leader'",
+              "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/yaxel-lendeborg-brandin-podziemski-praise/1990065/",
+              "source": "NBC Sports Bay Area & California"
+            },
+            {
+              "title": "NBA Roundup: Warriors Face Leadership Question After Curry, Jalen Brunson Update Raises Concerns, Bucks HC Breaks Silence on NBA Punishment",
+              "url": "https://www.newsbreak.com/essentially-sports-363861119/5083275208336-nba-roundup-warriors-face-leadership-question-after-curry-jalen-brunson-update-raises-concerns-bucks-hc-breaks-silence-on-nba-punishment",
+              "source": "NewsBreak: Local News & Alerts"
+            },
+            {
+              "title": "\"He is a natural-born leader\" - Yaxel Lendeborg reveals who he sees taking the reins from Stephen Curry",
+              "url": "https://www.basketballnetwork.net/latest-news/yaxel-lendeborg-reveals-who-he-sees-taking-the-reins-from-stephen-curry",
+              "source": "Basketball Network"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf4nOu0UJXa4guyWr3Hh3n9Ap9PdvDHlNc5e6DnSdCrVhWaoOXbr3GhFwkVC0",
+          "imageSource": "NBC Sports Bay Area & California"
+        },
+        {
+          "title": "naji marshall",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Aday Mara turns in 16/7/6/1/2 line vs. Detroit",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-22/aday-mara-turns-in-16-7-6-1-2-line-vs-detroit",
+              "source": "NBC Sports"
+            },
+            {
+              "title": "Hartenstein records another double-double",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-22/hartenstein-records-another-double-double",
+              "source": "NBC Sports"
+            },
+            {
+              "title": "Naji Marshall (shoulder) available vs. GSW",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-22/naji-marshall-shoulder-available-vs-gsw",
+              "source": "NBC Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2LBFdTwXbJVxrq-xjo5ncfvB5UZ2_czSsorPQ8KGn1VXTpIg8xT-jOe2CY4",
+          "imageSource": "NBC Sports"
+        },
+        {
+          "title": "yaxel lendeborg",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T05:20:00.000Z",
+          "news": [
+            {
+              "title": "Warriors want Lendeborg to ‘just hoop’ — and his game in Milwaukee shows why",
+              "url": "https://www.mercurynews.com/2026/12/21/warriors-yaxel-lendeborg-fastbreak-giannis-podziemski-brewers/",
+              "source": "The Mercury News"
+            },
+            {
+              "title": "Warriors' Steve Kerr Doesn't Hold Back On Lendeborg In Transition",
+              "url": "https://www.yardbarker.com/nba/articles/warriors_steve_kerr_doesnt_hold_back_on_lendeborg_in_transition/s1_17810_44750596",
+              "source": "Yardbarker"
+            },
+            {
+              "title": "Yaxel Lendeborg’s Second-Half Turnarounds Showcase His Growth",
+              "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-second-half-turnarounds-180231580.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaDaBZcb8X9iibFTI0RXfXPVgUbzJJ-NiKzD4vNSL9KIpuw7-0YPXINMQ41y8",
+          "imageSource": "The Mercury News"
+        },
+        {
+          "title": "sydney weather forecast",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T05:10:00.000Z",
+          "news": [
+            {
+              "title": "Weather report for Southern",
+              "url": "https://www.dailytelegraph.com.au/newslocal/southern-courier/hyperlocal/heres-what-you-can-expect-with-todays-southern-weather/news-story/c7cb03b33dd5defded0f03cf51af2f64",
+              "source": "The Daily Telegraph"
+            },
+            {
+              "title": "Weather report for Central Sydney",
+              "url": "https://www.dailytelegraph.com.au/newslocal/central-sydney/hyperlocal/heres-what-you-can-expect-with-todays-central-sydney-weather/news-story/64d4f4f1ff6ae9231f4a0da38b287c26",
+              "source": "The Daily Telegraph"
+            },
+            {
+              "title": "Weather report for North Shore",
+              "url": "https://www.dailytelegraph.com.au/newslocal/north-shore/hyperlocal/heres-what-you-can-expect-with-todays-north-shore-weather/news-story/c2e7dc98d78b429840677f0247f84eeb",
+              "source": "The Daily Telegraph"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdujBzKoFKDzfsvFI7fjEDy_uVl4Vbyacclfxc04BKnS1e04tOZCCDyAPq1ac",
+          "imageSource": "The Daily Telegraph"
+        },
+        {
+          "title": "power outage near me",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T05:00:00.000Z",
+          "news": [
+            {
+              "title": "Severe weather threatens busy US holiday travel",
+              "url": "https://www.bbc.com/news/articles/crn88j3z3w00o",
+              "source": "BBC"
+            },
+            {
+              "title": "Christmas week storm brings South threat of strong tornadoes",
+              "url": "https://weather.com/2026/12/22/storms/severe/christmas-week-severe-storms-forecast",
+              "source": "The Weather Channel"
+            },
+            {
+              "title": "Snow is coming to Minnesota, but might be less than predicted",
+              "url": "https://www.startribune.com/snow-is-coming-to-minnesota-but-might-be-less-than-predicted/601952347",
+              "source": "Star Tribune"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlGR5VbItxf1QscQbMYvWjK5JlUBOco_maRjaIYq6MqVANTnGDyrp4wZOoiTA",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "rockstar games gta vi",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T04:50:00.000Z",
+          "news": [
+            {
+              "title": "Rockstar Reveals Why [SPOILER] Was a Perfect Character to Bring Back in GTA 6",
+              "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
+              "source": "IGN"
+            },
+            {
+              "title": "Niko Bellic returns to GTA VI 18 years after GTA IV.",
+              "url": "https://en.gamegpu.com/news/igry/niko-bellik-vernulsya-v-gta-vi-spustya-18-let-posle-vykhoda-gta-iv?shem=dsdf%2Csharefoc%2Cagadiscoversdl%2Cadpse%2C%2Csh%2Fx%2Fdiscover%2Fm5%2F4",
+              "source": "GameGPU"
+            },
+            {
+              "title": "Rockstar Shares the Reason Behind GTA VI’s Returning Character",
+              "url": "https://www.gamerbraves.com/rockstar-shares-the-reason-behind-gta-vis-returning-character/",
+              "source": "GamerBraves"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC3j7cXA6RiCXvgw-r0rY7FeImdgrqT3-h_8QQZqxngtr-ZQkIL_UOOxqU96c",
+          "imageSource": "IGN"
+        }
+      ]
     }
   ]
 }

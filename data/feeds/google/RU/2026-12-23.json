@@ -251,6 +251,261 @@
           "imageSource": "URA.RU"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-23T06:44:40.265Z",
+      "items": [
+        {
+          "title": "миннесота уайлд",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T06:30:00.000Z",
+          "news": [
+            {
+              "title": "«Кингз» разгромили «Миннесоту» при родных трибунах со счётом 9:3. У Панарина — 1+3",
+              "url": "https://www.championat.ru/hockey/news-6751222-minnesota-uajld-los-andzheles-kingz-rezultat-matcha-23-dekabrya-2026-schyot-3-9-regulyarnyj-chempionat-nhl-2026-2027.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Лос-Анджелес Кингз — Миннесота Уайлд 9:3, 22.12.2026 | Протокол матча НХЛ",
+              "url": "https://nhl.ru/protocol/show/40103.html",
+              "source": "NHL.RU"
+            },
+            {
+              "title": "«Лос‑Анджелес» разгромил «Миннесоту» в матче НХЛ, Панарин оформил ассистентский хет‑трик",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/NHL/spbnews_NI2399073_LosAndzheles_razgromil_Minnesotu_v_matche_NKhL_Panarin_oformil_assistentskij_khettrik",
+              "source": "Sportbox"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3bnZdn999G1YO5fddTc16g5T_md0HFFsyX1XpDIF7MjssgOX_7Dy_1gCox2M",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "лионель месси",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T06:20:00.000Z",
+          "news": [
+            {
+              "title": "«Кажется, я всё испортил». Тевес рассказал, как Месси согласился приехать на его матч",
+              "url": "https://www.championat.ru/football/news-6748820-kazhetsya-ya-vsyo-isportil-teves-rasskazal-kak-messi-soglasilsya-priehat-na-ego-match.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Франко Колапинто сыграл с Лионелем Месси",
+              "url": "https://www.f1news.ru/news/f1-193634.html",
+              "source": "F1News"
+            },
+            {
+              "title": "«Ответил, что приеду без проблем». Месси сыграл в прощальном матче Тевеса после свадьбы",
+              "url": "https://matchtv.ru/football/matchtvnews_NI2398561_Otvetil_chto_prijedu_bez_problem_Messi_sygral_v_proshhalnom_matche_Tevesa_posle_svadby",
+              "source": "Матч ТВ"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHUGNIPA8W2sAE6TZUoZqfDMsAAIJVexbtJx0YZSmYQTlGuixljpMcdJJa0pQ",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "премьер-министр израиля",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Трамп принял нового премьер-министра Израиля Айзенкота и заявил, что новых ударов по Ирану не планируется",
+              "url": "https://www.bbc.com/russian/articles/cq622m0zrlx5o",
+              "source": "BBC"
+            },
+            {
+              "title": "Трамп заявил, что Израилю больше не нужна финансовая помощь США с обороной",
+              "url": "https://www.interfax.ru/world/1138331",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Премьер-министр Израиля и Трамп обменялись жестами во время встречи",
+              "url": "https://vfokuse.mail.ru/news/69657187-premer-ministr-izrailya-i-tramp-obmenyalis-zhestami-vo-vremya-vstrechi/",
+              "source": "ВФокусе Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQZu2I-HQ4zOD60-uCYUZvJ6iUOFWel6CzoQBFviI6zqkb1YoXtnE3NAmPAPJM",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "федеральная служба безопасности российской федерации",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Что известно о предотвращенном теракте на железной дороге в Подмосковье",
+              "url": "https://www.vedomosti.ru/society/articles/2026/12/22/1422802-o-terakte",
+              "source": "Ведомости"
+            },
+            {
+              "title": "ФСБ сообщила о предотвращении теракта в Подмосковье",
+              "url": "https://expert.ru/news/fsb-soobschila-o-predotvraschenii-terakta-v-podmoskove",
+              "source": "Эксперт"
+            },
+            {
+              "title": "ФСБ сообщила о задержании в Подмосковье мужчины, собиравшегося совершить теракт",
+              "url": "https://www.interfax.ru/russia/1138080",
+              "source": "Интерфакс"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjnXbBn7B8PnTuZSNnqTESdlSYn10CiaZ6Y8RbtxuYh8HX2gcOvWUGWDMDevA",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "голос. дети",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Ване Дмитриенко потребовалась помощь врача в прямом эфире",
+              "url": "https://muz-tv.ru/news/vane-dmitrienko-potrebovalas-pomoshch-vracha-v-pryamom-efire/",
+              "source": "muz-tv.ru"
+            },
+            {
+              "title": "Ваня Дмитриенко потерял сознание в прямом эфире шоу «Голос. Дети» 19 декабря",
+              "url": "https://tv.mail.ru/news/148544-vanya-dmitrienko-obyasnil-pochemu-poteryal-soznanie-na-semkah-shou-golos-deti/",
+              "source": "ТВ Mail"
+            },
+            {
+              "title": "Воробьев заявил, что Дмитриенко лишился чувств из-за волнения за участников",
+              "url": "https://newsroom24.ru/news/art/2026/news_396356/",
+              "source": "Newsroom24"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQrwfWTSOC03GzWFeZTZB0wHuNcGeGETIUbtCKXxNFChF90zlnejiRY-vtGH6U",
+          "imageSource": "muz-tv.ru"
+        },
+        {
+          "title": "министерство иностранных дел российской федерации",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T05:20:00.000Z",
+          "news": [
+            {
+              "title": "Лавров обсудил по телефону с главой МИД Туркменистана актуальные вопросы сотрудничества",
+              "url": "https://www.interfax.ru/russia/1138015",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Главы МИД Туркменистана и России провели телефонный разговор",
+              "url": "http://turkmenistan.ru/ru/node/22148",
+              "source": "Turkmenistan.ru"
+            },
+            {
+              "title": "Главы МИД Туркменистана и России провели телефонный разговор",
+              "url": "https://turkmenportal.com/ru/news/107884-glavy-mid-turkmenistana-i-rossii-proveli-telefonnyy-razgovor",
+              "source": "Turkmenportal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSb2SGw1AuR5JZyGihY0PycDaRu7o5xLYpVyBP5otmzyRUJjnMWpibEBc8NH7c",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "банкротство",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T05:10:00.000Z",
+          "news": [
+            {
+              "title": "ВС обязал суды сообщать в следственные органы о нарушениях арбитражных управляющих",
+              "url": "https://www.interfax.ru/russia/1138090",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Пленум ВС дал разъяснения по банкротству граждан - новости Право.ру",
+              "url": "https://pravo.ru/news/267310/",
+              "source": "ПРАВО.Ru"
+            },
+            {
+              "title": "Верховный суд объяснил, как будут судить по видеосвязи",
+              "url": "https://www.amur.life/news/2026/12/23/verhovnyy-sud-obyasnil-kak-budut-sudit-po-videosvyazi",
+              "source": "Amur.life"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSVwoPxo5kjl1cM4dBiNyZECRzS6mECrfOz5CaxlDLsVzdJHruhT1S3Fs7dQb8",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "ближневосточный респираторный синдром",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-23T04:50:00.000Z",
+          "news": [
+            {
+              "title": "Роспотребнадзор назвал основные симптомы коронавируса MERS",
+              "url": "https://www.vedomosti.ru/society/news/2026/12/23/1423129-rospotrebnadzor-nazval-osnovnie",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Роспотребнадзор не фиксировал случаев заражения коронавирусом MERS",
+              "url": "https://www.interfax.ru/russia/1138088",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Роспотребнадзор запросил у Китая дополнительные данные о коронавирусе MERS",
+              "url": "https://www.bfm.ru/news/627682",
+              "source": "BFM.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3RQXopf15OFx2W5JI1b9PL_7PFsoDuZ1agDe7Q-yI_XGgfI8Fhxv-dbtLg0E",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "смешанные боевые искусства",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T04:40:00.000Z",
+          "news": [
+            {
+              "title": "Интер - Лацио. Суперкубок Италии",
+              "url": "https://matchtv.ru/football/supercoppa_italia/matchtvvideo_NI2396931_translation_Inter___Lacio_Superkubok_Italii",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "«Это было немного странно». Дана Уайт — о победе Диего Лопеса над Чарльзом Оливейрой",
+              "url": "https://www.championat.ru/boxing/news-6738708-dana-uajt-prokommentiroval-pobedu-diego-lopesa-nad-charlzom-olivejroj.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Кормье: Оливейра после нокаута две минуты боролся с рефери (ВИДЕО)",
+              "url": "https://valetudo.ru/mma/news/korme-olivejra-posle-nokauta-dve-minuty-borolsya-s-referi-video",
+              "source": "Valetudo.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjP1FN7bNx5YjwEKnjYl8brEXgMxWbuomiOoQx1Sdjoc0J1qSQDlNH5QzJ-3E",
+          "imageSource": "Матч ТВ"
+        },
+        {
+          "title": "крис хемсворт",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T04:30:00.000Z",
+          "news": [
+            {
+              "title": "«Замолчи, папа, я поняла» — Крис Хемсворт рассказал о съёмках с 14-летней дочерью в новых «Мстителях»",
+              "url": "https://unn.ua/ru/news/zamolchi-papa-ya-ponyala-kris-khemsvort-rasskazal-o-syomkakh-s-14-letnei-docheryu-v-novikh-mstitelyakh",
+              "source": "Українські Національні Новини (УНН)"
+            },
+            {
+              "title": "Как Крис Хемсворт готовился к роли Тора в фильме «Мстители: Доктор Дум»?",
+              "url": "https://vk.ru/wall-160025073_268715",
+              "source": "ВКонтакте"
+            },
+            {
+              "title": "Крис Хемсворт поблагодарил фанатов за поддержку Тора и намекнул на прощание с ролью",
+              "url": "https://www.playground.ru/misc/news/kris_hemsvort_poblagodaril_fanatov_za_podderzhku_tora_i_nameknul_na_proschanie_s_rolyu-1902198",
+              "source": "PlayGround.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZ2qfWcnEL7YdRTpTCV_0NLKOmGcPGonwoAG3Fa2UHcPyi5LRf0QaJK-4hLK4",
+          "imageSource": "Українські Національні Новини (УНН)"
+        }
+      ]
     }
   ]
 }
