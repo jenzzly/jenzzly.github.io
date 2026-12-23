@@ -1,0 +1,256 @@
+{
+  "country": "RU",
+  "date": "2026-12-23",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-23T00:36:55.464Z",
+      "items": [
+        {
+          "title": "погода томск",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Мороз до −35 °C ожидается в Томске 22 декабря, по области — до −42 °C",
+              "url": "https://www.tomsk.ru/news/pogoda/moroz-do-35-c-ozhidaetsya-v-tomske-22-dekabrya-po-oblasti-do-42-c",
+              "source": "Tomsk.ru"
+            },
+            {
+              "title": "Ночные морозы до -35°C ожидаются в Томске в начале недели",
+              "url": "https://vtomske.ru/news/217777-nochnye-morozy-do-35-c-ojidayutsya-v-tomske-v-nachale-nedeli",
+              "source": "vtomske.ru"
+            },
+            {
+              "title": "Ночные минус 35 градусов ожидаются в Томске в ближайшие пару суток",
+              "url": "https://www.riatomsk.ru/article/20261221/nochnie-minus-35-gradusov-ozhidayutsya-v-tomske-v-blizhaishie-paru-sutok",
+              "source": "РИА Томск"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQFgwr3tIM0i82zG9jDEEN243ndUOOmv2j2XMJUhp9yNtK9Q8f3DcB0YgCuoNo",
+          "imageSource": "Tomsk.ru"
+        },
+        {
+          "title": "краби",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Туристов из Сибири вместо Пхукета везут в Краби",
+              "url": "https://www.tourdom.ru/news/turistov-iz-sibiri-vmesto-pkhuketa-vezut-v-krabi.html",
+              "source": "TourDom.ru"
+            },
+            {
+              "title": "Таиланд: на необитаемом острове обнаружены более 120 мигрантов",
+              "url": "https://ru.euronews.com/2026/12/21/thailand-migrants-discovered",
+              "source": "Euronews"
+            },
+            {
+              "title": "ФОТО: в Таиланде рядом с популярными курортами обнаружили тайные лагеря, где сотни людей держали в плену",
+              "url": "https://rus.jauns.lv/article/novosti/743704-foto-v-tailande-riadom-s-populiarnymi-kurortami-obnaruzili-tainye-lageria-gde-sotni-liudei-derzali-v-plenu",
+              "source": "Otkrito.lv"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSq1nwOb89KnwiwkcjPenlp6YeU1RKRiYJp1r0s0HTVHziPWX-fBhvQWtLAr3c",
+          "imageSource": "TourDom.ru"
+        },
+        {
+          "title": "погода новокузнецк",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Местами до -39: синоптики дали прогноз погоды на 23 декабря в Кузбассе",
+              "url": "https://gazeta.a42.ru/lenta/news/237619-mestami-do-39-sinoptiki-dali-prognoz-pogody-na-23-dekabrya-v-kuzbasse",
+              "source": "gazeta@a42"
+            },
+            {
+              "title": "В Кузбассе ожидаются морозы под -40: что будет в Новокузнецке",
+              "url": "https://vashgorod.ru/post11109444",
+              "source": "ВашГород"
+            },
+            {
+              "title": "Во вторник в Кузбассе ожидается снег, ночью местами похолодание до -31",
+              "url": "https://prokopievsk.ru/news/drugie-novosti/vo-vtornik-v-kuzbasse-ozhidaetsya-sneg-nochyu-mest",
+              "source": "Новости Прокопьевска и Кузбасса"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKLlR6yQblFfDa2GVc35rOkAv4tkkMKeQyhXbKhuCvtoEarppi4gdHz5K4a-A",
+          "imageSource": "gazeta@a42"
+        },
+        {
+          "title": "погода в новосибирске",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Какая погода ждет Красноярск в январе?",
+              "url": "https://prmira.ru/news/2026-12-21/kakaya-pogoda-zhdet-krasnoyarsk-v-yanvare-5763542",
+              "source": "prmira.ru"
+            },
+            {
+              "title": "Ударят ли морозы в новогоднюю ночь в Новосибирске — прогноз погоды на 31 декабря",
+              "url": "https://atas.info/news/2026-12-21/udaryat-li-morozy-v-novogodnyuyu-noch-v-novosibirske-prognoz-pogody-na-31-dekabrya-5764030",
+              "source": "Atas.info"
+            },
+            {
+              "title": "Какой будет погода в новогоднюю ночь-2027 в Новосибирске и области — раскрыл синоптик",
+              "url": "https://berdsk-online.ru/news/obshchestvo/kakoj-budet-pogoda-v-novogodnyuyu-noch-2027-v-novosibirske-i-oblasti-raskryl-sinoptik/",
+              "source": "Бердск-Онлайн"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJPcSp5dPQ-F-RUohWMraYiSinBc2u-3pmK3UqJqUIqsGSP9JwCWTshiCgfso",
+          "imageSource": "prmira.ru"
+        },
+        {
+          "title": "погода новосибирск",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Минус 34 градуса: синоптики УГМС прогнозируют пик холодов в Новосибирской области",
+              "url": "https://www.nsk.om1.ru/news/pogoda/444939-minus_34_gradusa_sinoptiki_ugms_prognozirujut_pik_kholodov_v_novosibirskojj_oblasti/",
+              "source": "Om1 Новосибирск"
+            },
+            {
+              "title": "Снег и морозы до −21 градуса ожидаются в Новосибирской области 21 декабря",
+              "url": "https://pogoda.mail.ru/news/73550031/",
+              "source": "Погода Mail"
+            },
+            {
+              "title": "Сколько будут стоять морозы до -30℃. Новосибирцев предупредили о гололеде",
+              "url": "https://ngs.ru/text/health/2026/12/23/76849840/?erid=2SDnjcfks5e",
+              "source": "нгс.новости"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTAzpfmwJ0Q5cBJdqkltq_aC5xdwyYcdC9KCVRwSp0VkYwm2kjyZQJVnRgEzk",
+          "imageSource": "Om1 Новосибирск"
+        },
+        {
+          "title": "погода красноярск",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T23:50:00.000Z",
+          "news": [
+            {
+              "title": "В Красноярске среда станет самым морозным днем на этой неделе",
+              "url": "https://newslab.ru/news/1450931",
+              "source": "Newslab"
+            },
+            {
+              "title": "Неделя контрастов: синоптики предупредили жителей Красноярского края о температурных качелях » Запад24",
+              "url": "https://zapad24.ru/news/territory/124561-nedelja-kontrastov-sinoptiki-predupredili-zhitelej-kraja-o-temperaturnyh-kacheljah.html",
+              "source": "Запад24"
+            },
+            {
+              "title": "С каждым днем отметки все ниже: Красноярск ожидает серьезное похолодание",
+              "url": "https://ngs24.ru/text/winter/2026/12/23/76850238/",
+              "source": "ngs24.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOWWnH1U9X-gYGZPWM5dwJfJNagE3upZFO8ozvhbsPlnXIlkchGUVq5-PGB8o",
+          "imageSource": "Newslab"
+        },
+        {
+          "title": "погода кемерово",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-22T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Отмена занятий в школах Оренбуржья: идти ли детям на уроки 22 декабря?",
+              "url": "https://56orb.ru/news/2026-12-22/otmena-zanyatiy-v-shkolah-orenburzhya-idti-li-detyam-na-uroki-22-dekabrya-5764572",
+              "source": "56orb.ru"
+            },
+            {
+              "title": "Морозы вместо уроков: когда новосибирским школьникам разрешено остаться дома",
+              "url": "https://www.nsk.om1.ru/news/society/444954-morozy_vmesto_urokov_kogda_novosibirskim_shkolnikam_razresheno_ostatsja_doma/",
+              "source": "Om1 Новосибирск"
+            },
+            {
+              "title": "Из-за мороза в ряде школ Оренбуржья отменили занятия",
+              "url": "https://ria56.ru/posts/iz-za-moroza-v-shkolah-orenburzhya-otmenyayut-zanyatiya-v-shkolah/",
+              "source": "RIA56"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_VcrbjQW9Z-4SMdg2syL_foWd3BCJITNv_2sdfzFsBflKn_w3BGeZ4hqTfSg",
+          "imageSource": "56orb.ru"
+        },
+        {
+          "title": "ресторан",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-22T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Госдума приняла закон о доле российского вина в магазинах и кафе",
+              "url": "https://vfokuse.mail.ru/news/69657059-gosduma-prinyala-zakon-o-dole-rossijskogo-vina-v-magazinah-i-kafe/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "В России установили минимальную долю российского вина в ресторанах и магазинах",
+              "url": "https://expert.ru/news/v-rossii-ustanovili-minimalnuyu-dolyu-rossiyskogo-vina-v-restoranakh-i-magazinakh",
+              "source": "Эксперт"
+            },
+            {
+              "title": "Правительство сможет поднять долю российских вин в магазинах до 70%",
+              "url": "https://www.vedomosti.ru/business/articles/2026/12/22/1422753-pravitelstvo-smozhet-podnyat-dolyu-vin",
+              "source": "Ведомости"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR17Kseb4pQPp5RSZ441IgDWy5C0GMff3zxocHIrc6EhEyBdOz4D-p-DUWUF5M",
+          "imageSource": "ВФокусе Mail"
+        },
+        {
+          "title": "погода братск",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Погода в Братске 23 декабря",
+              "url": "https://bst.bratsk.ru/news/83447",
+              "source": "Братская студия телевидения"
+            },
+            {
+              "title": "Погода в Братске 22 декабря",
+              "url": "https://bst.bratsk.ru/news/83429",
+              "source": "Братская студия телевидения"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbNBiXYQjChQSC9hbsChTs9GkhzTG7oSYfG4npZOhbt_FC8cdHgJEa5ucKg00",
+          "imageSource": "Братская студия телевидения"
+        },
+        {
+          "title": "залужный",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-22T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Залужный нашел лазейку в НАТО: Киеву предложили обходной путь",
+              "url": "https://ura.news/news/1053155420",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Залужный заявил о разрушении прежнего миропорядка и баланса сил",
+              "url": "https://www.gazeta.press/politics/news/2026/12/22/30024505.shtml",
+              "source": "Газета"
+            },
+            {
+              "title": "Стало известно о плане Залужного получить гарантии безопасности для Украины",
+              "url": "https://lenta.news/news/2026/12/23/stalo-izvestno-o-plane-zaluzhnogo-poluchit-garantii-bezopasnosti-dlya-ukrainy/",
+              "source": "Lenta News"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRX9JYvT_OtFJq7q_KAb2rH-9VBFHkwEh2Qx7YOV19MKUOiJYBODkzfPdap6bM",
+          "imageSource": "URA.RU"
+        }
+      ]
+    }
+  ]
+}
