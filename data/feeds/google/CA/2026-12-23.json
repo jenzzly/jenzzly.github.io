@@ -493,6 +493,246 @@
           "imageSource": "TheStreet"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-23T14:30:15.449Z",
+      "items": [
+        {
+          "title": "salma hayek",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Salma Hayek's Daughter Valentina's Gorgeous Transformation",
+              "url": "https://www.yahoo.com/entertainment/videos/salma-hayeks-daughter-valentinas-gorgeous-131500746.html",
+              "source": "Yahoo"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzGOx3szlEqWLZ7qZCFV_ekeZtCBnhXm0aqECQ5M-iVnKQaNAmI0j0SJXTvv0",
+          "imageSource": "Yahoo"
+        },
+        {
+          "title": "chine",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T14:20:00.000Z",
+          "news": [
+            {
+              "title": "La Bourse de New York souffre des difficultés des puces électroniques",
+              "url": "https://www.lapresse.ca/affaires/marches/2026-12-22/la-bourse-de-new-york-souffre-des-difficultes-des-puces-electroniques.php",
+              "source": "La Presse"
+            },
+            {
+              "title": "Trump jette le doute sur un possible veto à la loi de restriction des exportations de puces",
+              "url": "https://www.tvanouvelles.ca/2026/12/22/trump-jette-le-doute-sur-un-possible-veto-a-la-loi-de-restriction-des-exportations-de-puces",
+              "source": "TVA Nouvelles"
+            },
+            {
+              "title": "Le Congrès américain adopte une loi pour limiter l’exportation de puces informatiques",
+              "url": "https://ici.radio-canada.ca/article/info/2308803/loi-congres-etats-unis-puces-informatique",
+              "source": "Radio-Canada"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdpg8R-ruAJyXttfTsGKWYbCLbfYqdaLtkvv89rmx-mQyKgMF63e1KQcqcEAs",
+          "imageSource": "La Presse"
+        },
+        {
+          "title": "artificial intelligence",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T14:00:00.000Z",
+          "news": [
+            {
+              "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
+              "url": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+              "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+              "source": "The Guardian"
+            },
+            {
+              "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+              "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+              "source": "Axios"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLRmXirBXpqZ48BUQAzeBgONOCSasnZX_ZYwPZHYCFRG1FsVZPz1eqsmeVSxM",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "fondaction",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Fondaction a généré un rendement de 0,1% lors des six derniers mois",
+              "url": "https://www.lesaffaires.com/bourse/fondaction-a-genere-un-rendement-de-01-lors-des-six-derniers-mois/",
+              "source": "Les Affaires"
+            },
+            {
+              "title": "L’action de Fondaction fixée à 18,25 $, en légère hausse pour le dernier semestre",
+              "url": "https://www.journaldemontreal.com/2026/12/23/laction-de-fondaction-fixee-a-1825--en-legere-hausse-pour-le-dernier-semestre",
+              "source": "Le Journal de Montréal"
+            },
+            {
+              "title": "Fondaction a généré un rendement de 0,1 % lors des six derniers mois",
+              "url": "https://www.noovo.info/nouvelles/economie/article/fondaction-a-genere-un-rendement-de-01-lors-des-six-derniers-mois/",
+              "source": "Noovo Info"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSK8LxfHKM1BFyOOI8ocpxzfOlReFcslTU52ex6ipiV5Pe54JS3wwL3RI8hHqw",
+          "imageSource": "Les Affaires"
+        },
+        {
+          "title": "mosaic",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
+              "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Alexander the Great's ancient 'paradise garden' mosaic is unearthed",
+              "url": "https://www.reuters.com/science/alexander-greats-ancient-paradise-garden-mosaic-is-unearthed-2026-12-22/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Mosaic found at school where Aristotle taught Alexander the Great",
+              "url": "https://www.bbc.com/news/articles/c9j3356xl2rno",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRwBiKyTW-yfdfX737rQf9ZDZ9TlmqIm04nqcTDSHcSIpFhJw5QzmCHfoxtPyI",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "ana de armas",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Ana de Armas' (Very) R-Rated 125-Minute Action Thriller Flop Is Officially a Streaming Hit",
+              "url": "https://movieweb.com/ballerina-ana-de-armas-streaming-hit-prime-video-2026/",
+              "source": "MovieWeb"
+            },
+            {
+              "title": "Ana De Armas' 8 R-Rated & NC-17 Movies, Ranked From Worst To Best",
+              "url": "https://screenrant.com/ana-de-armas-r-rated-nc-17-movies-ranked-worst-best/",
+              "source": "ScreenRant"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLInhw2FYgP8wt2sz_0x5Q7526xiso-9X5xFlYdfDRYQ5wzCcwqgx6qhS3vKU",
+          "imageSource": "MovieWeb"
+        },
+        {
+          "title": "supermoon christmas eve",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T13:50:00.000Z",
+          "news": [
+            {
+              "title": "How to see the year's biggest supermoon just before Christmas",
+              "url": "https://www.cbc.ca/news/science/december-2026-supermoon-9.7470529",
+              "source": "CBC"
+            },
+            {
+              "title": "The Perigee Supermoon, 2026's biggest, brightest Full Moon, shines this week",
+              "url": "https://www.theweathernetwork.com/en/news/science/space/2026-perigee-supermoon-biggest-brightest-full-moon-of-the-year-shines-wednesday-night",
+              "source": "The Weather Network"
+            },
+            {
+              "title": "The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines",
+              "url": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-23-2026/",
+              "source": "Astronomy Magazine"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWfdpYLAwvOt4tKfWFq5bDjLAI76lWob0-SkQK1QZMN8nyAxthy4Radw5wc_k",
+          "imageSource": "CBC"
+        },
+        {
+          "title": "musician",
+          "traffic": "200+",
+          "category": "Music",
+          "started": "2026-12-23T13:40:00.000Z",
+          "news": [
+            {
+              "title": "In Memoriam: Stars We Lost in 2026",
+              "url": "https://www.imdb.com/best-of/stars-we-lost-in-2026/ls4154313445/mediaviewer/rm3866946562/",
+              "source": "IMDb"
+            },
+            {
+              "title": "The Musicians We Lost in 2026",
+              "url": "https://www.nytimes.com/2026/12/22/arts/music/amplifier-musicians-we-lost-in-2026.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Notable deaths of 2026",
+              "url": "https://www.france24.com/en/live-news/20261223-notable-deaths-of-2026",
+              "source": "France 24"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQa1GKO41-LkCe5hK3bZuxDn3RYh_kG2BdG2NWC1dDlMJkpuI0kYzpl3d7QPM",
+          "imageSource": "IMDb"
+        },
+        {
+          "title": "nbc",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Severe weather threatens busy US holiday travel",
+              "url": "https://www.bbc.com/news/articles/crn88j3z3w00o",
+              "source": "BBC"
+            },
+            {
+              "title": "Christmas storm snarls holiday travel with deadly tornadoes and blizzards",
+              "url": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100",
+              "source": "NBC News"
+            },
+            {
+              "title": "Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.",
+              "url": "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html",
+              "source": "The New York Times"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQlGR5VbItxf1QscQbMYvWjK5JlUBOco_maRjaIYq6MqVANTnGDyrp4wZOoiTA",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "plaques d immatriculation",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-23T13:40:00.000Z",
+          "news": [
+            {
+              "title": "«Maîtres chez nous» sur les plaques d’immatriculation: «C’est une mauvaise idée», estime Gaétan Barrette",
+              "url": "https://www.tvanouvelles.ca/2026/12/22/maitres-chez-nous-sur-les-plaques-dimmatriculation-cest-une-mauvaise-idee-estime-gaetan-barrette",
+              "source": "TVA Nouvelles"
+            },
+            {
+              "title": "«Maîtres chez nous» sur les plaques: une «drôle d'idée», selon Steven Guilbeault",
+              "url": "https://www.985fm.ca/audio/823849/maitre-chez-nous-sur-les-plaques-une-drole-d-idee-selon-steven-guilbeault",
+              "source": "98.5 Montréal"
+            },
+            {
+              "title": "Plaques d’immatriculation | Paul St-Pierre Plamondon veut changer la devise pour « Maîtres chez nous »",
+              "url": "https://www.lapresse.ca/actualites/2026-12-22/plaques-d-immatriculation/paul-st-pierre-plamondon-veut-changer-la-devise-pour-maitres-chez-nous.php",
+              "source": "La Presse"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBP6-1KBj04e9HPfESqiHtyMzMR2twQ6_Wl9HU411T3OsQ0zvKJVWBPZbTTQM",
+          "imageSource": "TVA Nouvelles"
+        }
+      ]
     }
   ]
 }

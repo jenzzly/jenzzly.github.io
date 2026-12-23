@@ -511,6 +511,243 @@
           "imageSource": "Globo"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-23T14:30:15.449Z",
+      "items": [
+        {
+          "title": "defesa civil",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Calorão de quase 39°C e temporais: como fica o tempo até o Natal no RS",
+              "url": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/23/calorao-temporais-como-fica-o-tempo-ate-o-natal-rs.ghtml",
+              "source": "G1"
+            },
+            {
+              "title": "Defesa Civil de Porto Alegre emite alerta para chuvas intensas nesta quarta (23) e quinta (24)",
+              "url": "https://sul21.com.br/geral-1/2026/12/defesa-civil-de-porto-alegre-emite-alerta-para-chuvas-intensas-nesta-quarta-23-e-quinta-24/",
+              "source": "Sul 21"
+            },
+            {
+              "title": "Tempestades voltam a atingir o Rio Grande do Sul a partir desta segunda-feira (21)",
+              "url": "https://www.estado.rs.gov.br/tempestades-voltam-a-atingir-o-rio-grande-do-sul-a-partir-desta-segunda-feira-21",
+              "source": "Portal do Estado do Rio Grande do Sul"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1A677AjEb-PVGm62mtLpRlSGMI3p6kfEjWvTUxTPZIEodw_CLSdFQBEuPKJs",
+          "imageSource": "G1"
+        },
+        {
+          "title": "advogado",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Polícia Federal abre inquérito para investigar advogado que ameaçou matar Lula e apoiadores do PT",
+              "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/23/policia-federal-abre-inquerito-para-investigar-advogado-que-incitou-morte-de-lula-e-apoiadores-na-posse-de-5-de-janeiro.ghtml",
+              "source": "G1"
+            },
+            {
+              "title": "PF abre inquérito após advogado bolsonarista sugerir atentado contra Lula",
+              "url": "https://sbtnews.sbt.com.br/colunas/coluna-da-basilia/pf-abre-inquerito-contra-advogado-bolsonarista-que-convocou-ataques-contra-lula",
+              "source": "SBT News"
+            },
+            {
+              "title": "Polícia investiga advogado que gravou vídeo incitando assassinato de Lula",
+              "url": "https://www.metropoles.com/sao-paulo/policia-investiga-advogado-que-gravou-video-incentivando-morte-de-lula",
+              "source": "Metrópoles"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeYLXaMN8RVB8zNV2jynMNSj25Hkn4Rj0uOcFUObhqT6Vlak3QRFtJ8BKEz8c",
+          "imageSource": "G1"
+        },
+        {
+          "title": "santa",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Why the US military tracks Santa",
+              "url": "https://www.vox.com/videos/514854/us-military-santa-tracker-norad",
+              "source": "Vox"
+            },
+            {
+              "title": "Where in the world is Jolly Saint Nick? A joint military operation in Colorado can tell you",
+              "url": "https://apnews.com/article/norad-tracks-santa-christmas-6053acbc17ac1c73cb499c1d8215a19e",
+              "source": "AP News"
+            },
+            {
+              "title": "The U.S. Military Is Getting Ready to Track Santa—Here’s How Your Kids Can Follow Along",
+              "url": "https://www.rd.com/article/norad-santa-claus-tracker/",
+              "source": "Reader's Digest"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLd8SeeKxvaNBqp4OqsJnMVtmKugNwRAsBRS6buDa-2e29iHWwKzAiuS6fhWo",
+          "imageSource": "Vox"
+        },
+        {
+          "title": "karagumruk x rizespor",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T14:00:00.000Z",
+          "news": []
+        },
+        {
+          "title": "alerta vermelho: onda de calor",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Inmet emite alerta vermelho de onda de calor para mais de 60 cidades da Paraíba",
+              "url": "https://g1.globo.com/pb/paraiba/noticia/2026/12/23/inmet-emite-alerta-vermelho-de-onda-de-calor-para-mais-de-60-cidades-da-paraiba.ghtml",
+              "source": "G1"
+            },
+            {
+              "title": "Resseca até 20% em 927 cidades de 12 estados e mantém alerta amarelo; a pergunta é quem sente mais primeiro",
+              "url": "https://www.otempo.com.br/tempo/2026/12/23/resseca-ate-20-em-927-cidades-de-12-estados-e-mantem-alerta-amarelo-a-pergunta-e-quem-sente-mais-primeiro",
+              "source": "O Tempo"
+            },
+            {
+              "title": "Ceará tem 71 municípios sob aviso de baixa umidade; confira lista",
+              "url": "https://www.opovo.com.br/noticias/ceara/2026/12/15/ceara-tem-71-cidades-sob-aviso-de-baixa-umidade-veja-quais.html",
+              "source": "O POVO"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8jIYApIw4uWK2lkOy-5T8Wvmkm91R24aN9RAAJxXjawCy4aKcxl3UvwaOeGQ",
+          "imageSource": "G1"
+        },
+        {
+          "title": "samuel l. jackson",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Taylor Sheridan Reveals Why He Changed the Setting of Samuel L. Jackson’s Frisco King from New Orleans to Texas",
+              "url": "https://people.com/taylor-sheridan-why-frisco-king-not-new-orleans-12402780",
+              "source": "People.com"
+            },
+            {
+              "title": "‘Frisco King’ star Samuel L. Jackson brings some much-welcomed fun to the Sheridan-verse",
+              "url": "https://ew.com/frisco-king-samuel-l-jackson-taylor-sheridan-cover-story-12328156",
+              "source": "Entertainment Weekly"
+            },
+            {
+              "title": "‘Frisco King’ Review: Samuel L. Jackson’s Endless Charisma Can’t Save a Baffling ‘Tulsa King’ Spinoff",
+              "url": "https://variety.com/2026/tv/reviews/frisco-king-review-samuel-l-jackson-1236972623/",
+              "source": "Variety"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh15_taD_aVNrD0KwvBSYGXybLDr2HQMvpynUvOVq6rMf-_rDdoMu4aCl255A",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "christmas",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Christmas week storm brings South threat of strong tornadoes",
+              "url": "https://weather.com/2026/12/23/storms/severe/christmas-week-severe-storms-forecast",
+              "source": "The Weather Channel"
+            },
+            {
+              "title": "TSA expects to screen 43.5 million passengers over the holidays",
+              "url": "https://abcnews.com/US/tsa-expects-screen-435-million-passengers-holidays/story?id=139135409",
+              "source": "ABC News - Breaking News, Latest News and Videos"
+            },
+            {
+              "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+              "url": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+              "source": "The New York Times"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqSeUTEp-denUyC9pXm_Cd22GiXbGyHxA_TIL_VBctwK_RlkpTYMoIbi1FP2Q",
+          "imageSource": "The Weather Channel"
+        },
+        {
+          "title": "mahershala ali",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Production Designer Akin McKenzie Finds the Sacred in the Everyday in “Your Mother Your Mother Your Mother”",
+              "url": "https://www.motionpictures.org/2026/12/production-designer-akin-mckenzie-finds-the-sacred-in-the-everyday-in-your-mother-your-mother-your-mother/",
+              "source": "Motion Picture Association"
+            },
+            {
+              "title": "Mahershala Ali, John Cho and and Bassam Tariq comment on faith and spirituality in Your Mother Your Mother Your Mother",
+              "url": "https://www.soundspheremag.com/spotlight/mahershala-ali-john-cho-and-and-bassam-tariq-comment-on-faith-and-spirituality-in-your-mother-your-mother-your-mother/",
+              "source": "Soundsphere magazine"
+            },
+            {
+              "title": "Forget John Wick, the Best Assassin Action Thriller of the Year Shoots up the Streaming Charts",
+              "url": "https://www.imdb.com/news/ni66162742/?ref_=nmnw_art_perm",
+              "source": "IMDb"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTL04huteXF_yWbJQ2DaljnyQyeL4MqHbHKq4yQxiYwS31YFoQAd1eQk1t8ok4",
+          "imageSource": "Motion Picture Association"
+        },
+        {
+          "title": "sam altman",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Exclusive | Sam Altman’s Napa compound gets major upgrades as Silicon Valley elites buzz over doomsday bunkers",
+              "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+              "source": "New York Post"
+            },
+            {
+              "title": "Is Sam Altman Building a Doomsday Compound? Permits Reveal Off-Grid Upgrades to his Napa Valley Estate",
+              "url": "https://www.realtor.com/news/trends/sam-altman-doomsday-prep-napa-valley-compound/",
+              "source": "Realtor.com"
+            },
+            {
+              "title": "Inside Sam Altman’s massive Napa Valley compound and Silicon Valley’s tech titan bunker boom",
+              "url": "https://www.foxbusiness.com/technology/inside-sam-altmans-massive-napa-valley-compound-silicon-valleys-tech-titan-bunker-boom",
+              "source": "Fox Business"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5-yJ5_30wApE380zjNZQKVK1_qaNlLYvnGSOGj4PQkYeKf52G6h9ktiPZqvk",
+          "imageSource": "New York Post"
+        },
+        {
+          "title": "jorge jesus",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T13:20:00.000Z",
+          "news": [
+            {
+              "title": "Landim revela por que Jorge Jesus não voltou ao Flamengo e aprova retorno de Gabigol",
+              "url": "https://www.espn.com.br/futebol/flamengo/artigo/_/id/17669033/landim-jorge-jesus-flamengo-retorno-gabigol-justo",
+              "source": "ESPN Brasil"
+            },
+            {
+              "title": "Zico fala sobre volta de Gabigol ao Flamengo: 'Assino embaixo'",
+              "url": "https://esporte.ig.com.br/futebol/2026-12-21/zico-flamengo-gabigol-arrascaeta-everton-ribeiro-jogo-estrelas.html",
+              "source": "iG Esportes"
+            },
+            {
+              "title": "Diego Ribas torce por volta de Gabigol ao Flamengo e exalta legado",
+              "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/15/diego-prega-respeito-idolos-torce-volta-gabigol-flamengo.ghtm",
+              "source": "UOL"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd0QwVwal0fGx-d7V9x-PrB5lSwB-RJwtEHL7EgLRMZ23UPh3ghVHcrhlKzW4",
+          "imageSource": "ESPN Brasil"
+        }
+      ]
     }
   ]
 }
