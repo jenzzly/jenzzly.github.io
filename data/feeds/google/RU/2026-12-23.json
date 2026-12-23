@@ -761,6 +761,261 @@
           "imageSource": "URA.RU"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-23T20:06:51.561Z",
+      "items": [
+        {
+          "title": "новости ростова",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T19:40:00.000Z",
+          "news": [
+            {
+              "title": "В Ростове и Аксае завыли сирены и прогремела серия взрывов",
+              "url": "https://bloknot-rostov.ru/news/v-rostove-i-aksae-zavyli-sireny-i-progremela-seriya-2037435",
+              "source": "Блокнот Ростов"
+            },
+            {
+              "title": "Силы ПВО отражают атаку беспилотников на Ростов и Аксай",
+              "url": "https://www.interfax.ru/russia/1138584",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "В Ростове завыли сирены вечером 23 декабря",
+              "url": "https://donday.ru/proisshestviya/142204-v-rostove-zavyli-sireny-vecherom-23-dekabrja.html",
+              "source": "DonDay"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSmn6NEFHU4tn9yHDg6OUS8IM8JNvgWYjyIqRfQN4JmPSwtA_ABeet-CS3gJpw",
+          "imageSource": "Блокнот Ростов"
+        },
+        {
+          "title": "олег тактаров",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Тактаров — о бое с Азизяном: «Думаю, что Гор будет динамить. Хочу провести бой с ним, но он что-то сливается»",
+              "url": "https://sport24.ru/mma/news-907471-taktarov-o-boye-s-azizyanov-dumayu-chto-gor-budet-dinamit-khochu-provesti-boy-s-nim-no-on-chto-to-slivayetsya",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "«Хватит болтать». Азизян призвал Тактарова подписать контракт на бой",
+              "url": "https://mma.metaratings.ru/news/khvatit-boltat-azizyan-prizval-taktarova-podpisat-kontrakt-na-boi-683644/",
+              "source": "Meta MMA"
+            },
+            {
+              "title": "Тактаров о бое с Азизяном в Hype: гонорар меньше $100 тысяч",
+              "url": "https://vringe.com/mma/news/206077-taktarov-gonorar-boy-s-azizyanom-hype.htm",
+              "source": "vRINGe.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQpWODyePE39PkPaNWQb_oNNrQspmdBwOZecgqO-MPnwG0CnxqwV47tLtkXW6U",
+          "imageSource": "Sport24.ru"
+        },
+        {
+          "title": "марк рютте",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T19:30:00.000Z",
+          "news": [
+            {
+              "title": "Генсек Рютте предостерег страны НАТО от попадания в «ловушку Путина»",
+              "url": "https://ura.news/news/1053155731",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Зеленский сообщил подробности разговора с Папой Львом XIV",
+              "url": "https://korrespondent.net/ukraine/4939932-zelenskyi-soobschyl-podrobnosty-razghovora-s-papoi-lvom-XIV",
+              "source": "Korrespondent.net"
+            },
+            {
+              "title": "«Кто-то должен взять трубку»: Рютте ушел от прогноза о мире на Украине",
+              "url": "https://eadaily.com/ru/news/2026/12/23/kto-to-dolzhen-vzyat-trubku-ryutte-ushel-ot-prognoza-o-mire-na-ukraine",
+              "source": "EADaily"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5GqYQG5nnVgN_jwq1_UUVNy5ZJeIyUazN2dGzpUMFzbdO8iRexUfs8CTd3pE",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "о чём говорит смоленск",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T19:30:00.000Z",
+          "news": [
+            {
+              "title": "Минобороны РФ прокомментировало ночную атаку БПЛА на Смоленскую область",
+              "url": "https://smolensk-i.ru/accidents/minoborony-rf-prokommentirovalo-nochnuyu-ataku-bpla-na-smolenskuyu-oblast-14_671838",
+              "source": "О чём говорит Смоленск каждый день"
+            },
+            {
+              "title": "В Смоленской области объявили беспилотную опасность: работает ПВО",
+              "url": "https://smoldaily.ru/v-smolenskoj-oblasti-obyavili-bespilotnuyu-opasnost-rabotaet-pvo",
+              "source": "SmolDaily"
+            },
+            {
+              "title": "Глава региона призвал смолян сохранять спокойствие утром 23 декабря",
+              "url": "https://smolnarod.ru/news/gubernator-anoxin-soobshhil-o-bespilotnoj-opasnosti-v-smolenskoj-oblasti/",
+              "source": "SmolNarod.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSCPgNJg77xDth69QQIxXC0yHYhxbVTiBwBv__T90FM34SRnXAqvEDfp1tTJOs",
+          "imageSource": "О чём говорит Смоленск каждый день"
+        },
+        {
+          "title": "дмитрий губерниев",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T19:10:00.000Z",
+          "news": [
+            {
+              "title": "CAS отклонил иск о недопуске российских биатлонистов к международным турнирам",
+              "url": "https://newizv.ru/news/2026-12-23/cas-otklonil-isk-o-nedopuske-rossiyskih-biatlonistov-k-mezhdunarodnym-turniram-450862",
+              "source": "newizv.ru"
+            },
+            {
+              "title": "«Абсолютно русофобское, ублюдочное решение». Губерниев об отказе CAS рассмотреть иск против IBU",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Biatlon/spbnews_NI2399212_Absolutno_rusofobskoje_ubludochnoje_reshenije_Gubernijev_ob_otkaze_CAS_rassmotret_isk_protiv_IBU",
+              "source": "Sportbox"
+            },
+            {
+              "title": "СБР отреагировал на решение CAS по иску к IBU о недопуске российских биатлонистов",
+              "url": "https://www.championat.ru/biathlon/news-6752048-sbr-otreagiroval-na-reshenie-cas-po-isku-k-ibu-o-nedopuske-rossijskih-biatlonistov.html",
+              "source": "https://www.championat.ru/"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZo4_o8Rqt8_i55JTFsfTKwMRpqgPK9r0CNMKmiF4fZb84Xf9Zlowr92LHwcc",
+          "imageSource": "newizv.ru"
+        },
+        {
+          "title": "денис спицов",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T19:00:00.000Z",
+          "news": [
+            {
+              "title": "Денис Спицов и Евгений Семяшкин лишились нейтрального статуса FIS",
+              "url": "https://www.championat.ru/skiing/news-6752090-denis-spicov-i-evgenij-semyashkin-lishilis-nejtralnogo-statusa-fis.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Бородавко не поедет на «Тур де Ски», несмотря на получение нейтрального статуса",
+              "url": "https://news.sportbox.ru/Vidy_sporta/cross_country/spbnews_NI2399209_Borodavko_ne_pojedet_na_Tur_de_Ski_nesmotra_na_poluchenije_nejtralnogo_statusa",
+              "source": "Sportbox"
+            },
+            {
+              "title": "Олимпийский чемпион Денис Спицов исключен из списка нейтральных атлетов FIS",
+              "url": "https://bookmaker-ratings.ru/news/olimpiyskiy-chempion-denis-spicov-isklyuchen-iz-spiska-neytralnyh-atletov-fis/",
+              "source": "Рейтинг Букмекеров"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVkuEDB3frgwAjGUdxtL7-SUBfUt55pc3FnlfY2CH6He1N-926NrUbMSc3o_c",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "никола влашич",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T19:00:00.000Z",
+          "news": [
+            {
+              "title": "«Зенит» заинтересован в подписании бывшего футболиста ЦСКА Николы Влашича",
+              "url": "https://sportmail.ru/article/football-rus-premier/72999642/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "«Зенит» ведет переговоры по трансферу экс-игрока ЦСКА Влашича",
+              "url": "https://bookmaker-ratings.ru/news/zenit-vedet-peregovory-po-transferu-eks-igroka-cska-vlashicha/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "«Зенит» рассматривает возможность контракта с экс-игроком ЦСКА",
+              "url": "https://www.sportsdaily.ru/news/zenit-rassmatrivaet-vozmozhnost-kontrakta-s-eks-igrokom-cz-ska/",
+              "source": "Спорт день за днем"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTo1azYSAWo7IborBnmP1KIFQQN7NTQOPorxX9IQesCDrAQp2Zx4zLweMp1cIk",
+          "imageSource": "Спорт Mail"
+        },
+        {
+          "title": "galatasaray - muş 1984",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T18:50:00.000Z",
+          "news": [
+            {
+              "title": "Galatasaray Muş Spor MAÇ SONUCU - İşte GS Muş Spor maçı özeti ve golleri (Ziraat Türkiye Kupası)",
+              "url": "https://www.haberturk.com/spor/galatasaray-mus-spor-mac-sonucu-iste-gs-mus-spor-maci-ozeti-ve-golleri-ziraat-turkiye-kupasi-3937142",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Galatasaray’da yıldız oyuncu bir yıl sonra gol attı!",
+              "url": "https://ajansspor.com/haber/galatasarayda-yildiz-oyuncu-bir-yil-sonra-gol-atti-741810",
+              "source": "Ajansspor"
+            },
+            {
+              "title": "Jankat Yılmaz: \"Bütün kupalara talibiz\"",
+              "url": "https://www.galatasaray.org/haber/futbol/turkiye-kupasi/jankat-yilmaz-butun-kupalara-talibiz/61711",
+              "source": "GALATASARAY.ORG"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQurd-IamZ8hzw2KAUkz5Tq6gCE1glLLBjag-4XKsZqJSXVPTAO5ADOeJ0UOH4",
+          "imageSource": "Habertürk"
+        },
+        {
+          "title": "геймплей",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T18:20:00.000Z",
+          "news": [
+            {
+              "title": "Лара Крофт и акробатика: 9 минут геймплея Tomb Raider: Legacy of Atlantis",
+              "url": "https://vkplay.ru/media/news/lara-kroft-i-akrobatika-9-minut-geimpleya-tomb-raider-legacy-of-atlantis/",
+              "source": "VK Play"
+            },
+            {
+              "title": "Game Informer показал 9 минут «живого» геймплея Tomb Raider: Legacy of Atlantis",
+              "url": "https://club.dns-shop.ru/digest/t-64-videoigryi/192334-game-informer-pokazal-9-minut-jivogo-geimpleya-tomb-raider-leg/",
+              "source": "Клуб DNS"
+            },
+            {
+              "title": "Лара Крофт замедлила время в духе Max Payne: показали 9 минут геймплея ремейка первой Tomb Raider",
+              "url": "https://vgtimes.ru/gaming-news/178532-v-tomb-raider-legacy-of-atlantis-akrobatika-lary-zapolnyaet-shkalu-fokusa-kotoraya-pozvolyaet-zamedlyat-vremya.html",
+              "source": "VGTimes"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKKR02sPRpw8yofRQj2jz2hq29KHSjTNK9Ux1DJEg7FsntpGHxlnO1znY0FH8",
+          "imageSource": "VK Play"
+        },
+        {
+          "title": "перемирие 24 декабря",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-23T18:10:00.000Z",
+          "news": [
+            {
+              "title": "Режим прекращения огня начинается в 11 часов вечера по Киеву",
+              "url": "https://www.svoboda.org/a/rezhim-prekrascheniya-ognya-nachinaetsya-v-11-chasov-vechera-po-kievu/33926639.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Песков: Россия незамедлительно ответит в случае нарушения Украиной перемирия",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/23/1423432-rossiya-otvetit",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Песков: Рождественское перемирие с российской стороны наступит с 00:00 24 декабря",
+              "url": "https://www.interfax-russia.ru/main/peskov-rozhdestvenskoe-peremirie-s-rossiyskoy-storony-nastupit-s-00-00-24-dekabrya",
+              "source": "Интерфакс Россия"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTEXt07UoB2qOy6ZyWnmdrj_OjzJyeOqyPNVvvHK3aeAZFMerBbx4Z_FG_hXKQ",
+          "imageSource": "Радио Свобода"
+        }
+      ]
     }
   ]
 }

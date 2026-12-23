@@ -1,6 +1,6 @@
 {
   "country": "TR",
-  "updatedAt": "2026-12-23T14:30:15.449Z",
+  "updatedAt": "2026-12-23T20:06:51.561Z",
   "items": [
     {
       "id": "lHX80nGT4EM",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T21:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/lHX80nGT4EM/maxresdefault.jpg",
-      "views": 10646435,
+      "views": 11102206,
       "url": "https://www.youtube.com/watch?v=lHX80nGT4EM"
     },
     {
@@ -19,7 +19,7 @@
       "category": "Music",
       "publishedAt": "2026-12-22T15:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/m9c_FyYgxcQ/maxresdefault.jpg",
-      "views": 1601252,
+      "views": 1745003,
       "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ"
     },
     {
@@ -29,7 +29,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T14:08:50Z",
       "thumbnail": "https://i.ytimg.com/vi/bOHxHj14KW0/maxresdefault.jpg",
-      "views": 711380,
+      "views": 870633,
       "url": "https://www.youtube.com/watch?v=bOHxHj14KW0"
     },
     {
@@ -39,38 +39,8 @@
       "category": "Music",
       "publishedAt": "2026-12-20T21:00:18Z",
       "thumbnail": "https://i.ytimg.com/vi/tLX7kpBQp-4/maxresdefault.jpg",
-      "views": 730098,
+      "views": 815840,
       "url": "https://www.youtube.com/watch?v=tLX7kpBQp-4"
-    },
-    {
-      "id": "nij2SeF120M",
-      "title": "The Legend of Zelda – Official Trailer",
-      "channel": "Nintendo of America",
-      "category": "Movies",
-      "publishedAt": "2026-12-22T14:07:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg",
-      "views": 12426618,
-      "url": "https://www.youtube.com/watch?v=nij2SeF120M"
-    },
-    {
-      "id": "gJpOpYnxREI",
-      "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
-      "channel": "Hay Day",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T08:05:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/gJpOpYnxREI/maxresdefault.jpg",
-      "views": 1016580,
-      "url": "https://www.youtube.com/watch?v=gJpOpYnxREI"
-    },
-    {
-      "id": "R0hMFf9QOg0",
-      "title": "Yıkıldığım Doğru Gerisi Mübalağa",
-      "channel": "Still 24 - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T03:03:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/R0hMFf9QOg0/maxresdefault.jpg",
-      "views": 168936,
-      "url": "https://www.youtube.com/watch?v=R0hMFf9QOg0"
     },
     {
       "id": "CEJm5_Rj8VY",
@@ -79,18 +49,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T05:11:30Z",
       "thumbnail": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
-      "views": 2548082,
+      "views": 3529736,
       "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
     },
     {
-      "id": "HYcNH8ZPnLA",
-      "title": "EKİPLE KORKU OYUNU GELDİ! | THE CABIN GAME | BÖLÜM 1",
-      "channel": "Elraenn",
+      "id": "gJpOpYnxREI",
+      "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
+      "channel": "Hay Day",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T15:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/HYcNH8ZPnLA/maxresdefault.jpg",
-      "views": 2265172,
-      "url": "https://www.youtube.com/watch?v=HYcNH8ZPnLA"
+      "publishedAt": "2026-12-23T08:05:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/gJpOpYnxREI/maxresdefault.jpg",
+      "views": 1958088,
+      "url": "https://www.youtube.com/watch?v=gJpOpYnxREI"
     },
     {
       "id": "hQ_OfMzaxio",
@@ -99,18 +69,38 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-17T21:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/hQ_OfMzaxio/maxresdefault.jpg",
-      "views": 3229765,
+      "views": 3500826,
       "url": "https://www.youtube.com/watch?v=hQ_OfMzaxio"
     },
     {
-      "id": "Ton3AaCIqiQ",
-      "title": "The Legend of Zelda | Dublajlı Fragman - 30 Nisan 2027'de Sinemalarda",
-      "channel": "Box Office Türkiye",
+      "id": "nij2SeF120M",
+      "title": "The Legend of Zelda – Official Trailer",
+      "channel": "Nintendo of America",
       "category": "Movies",
-      "publishedAt": "2026-12-22T14:49:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ton3AaCIqiQ/maxresdefault.jpg",
-      "views": 31732,
-      "url": "https://www.youtube.com/watch?v=Ton3AaCIqiQ"
+      "publishedAt": "2026-12-22T14:07:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg",
+      "views": 13339768,
+      "url": "https://www.youtube.com/watch?v=nij2SeF120M"
+    },
+    {
+      "id": "rVMfVu-Xq0k",
+      "title": "BU OYUNU EKİPÇE BİTİRMELİYİZ! | PEAK | YENİDEN BÖLÜM 5",
+      "channel": "Elraenn",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T15:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/rVMfVu-Xq0k/maxresdefault.jpg",
+      "views": 885698,
+      "url": "https://www.youtube.com/watch?v=rVMfVu-Xq0k"
+    },
+    {
+      "id": "4VVlIrmBwOM",
+      "title": "Atladım Arabaya Yandı Cadde",
+      "channel": "Craixus - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T10:18:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/4VVlIrmBwOM/maxresdefault.jpg",
+      "views": 104082,
+      "url": "https://www.youtube.com/watch?v=4VVlIrmBwOM"
     },
     {
       "id": "3HyPBomxe3s",
@@ -119,7 +109,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T12:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/3HyPBomxe3s/maxresdefault.jpg",
-      "views": 361596,
+      "views": 431982,
       "url": "https://www.youtube.com/watch?v=3HyPBomxe3s"
     },
     {
@@ -129,38 +119,28 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/nzQMFolJwRg/maxresdefault.jpg",
-      "views": 1366628,
+      "views": 1440956,
       "url": "https://www.youtube.com/watch?v=nzQMFolJwRg"
     },
     {
-      "id": "hsLM5uUVLso",
-      "title": "Pera: Gör Beni | Teaser Fragman | Disney+",
-      "channel": "Disney+ Türkiye",
-      "category": "Movies",
-      "publishedAt": "2026-12-22T08:03:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/hsLM5uUVLso/maxresdefault.jpg",
-      "views": 72854,
-      "url": "https://www.youtube.com/watch?v=hsLM5uUVLso"
-    },
-    {
-      "id": "Qjh_Upq917c",
-      "title": "30 YILLIK EFSANE OYUN FİRMASI BATTI (SENİN YÜZÜNDEN EA FC!)",
-      "channel": "Enis Kirazoglu",
+      "id": "riubFMP4QYE",
+      "title": "FRANKLIN VE LUCIA SEVGİLİ Mİ OLDU - GTA 5 MODS",
+      "channel": "TÜRKPRO",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T14:55:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/Qjh_Upq917c/maxresdefault.jpg",
-      "views": 1116507,
-      "url": "https://www.youtube.com/watch?v=Qjh_Upq917c"
+      "publishedAt": "2026-12-23T12:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/riubFMP4QYE/maxresdefault.jpg",
+      "views": 201178,
+      "url": "https://www.youtube.com/watch?v=riubFMP4QYE"
     },
     {
-      "id": "4VVlIrmBwOM",
-      "title": "Atladım Arabaya Yandı Cadde",
-      "channel": "Craixus - Topic",
+      "id": "XeTkh80k-HI",
+      "title": "Dayı Sizi Bekliyor 2",
+      "channel": "ScarNox - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-22T10:18:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/4VVlIrmBwOM/maxresdefault.jpg",
-      "views": 74971,
-      "url": "https://www.youtube.com/watch?v=4VVlIrmBwOM"
+      "publishedAt": "2026-12-18T11:23:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/XeTkh80k-HI/maxresdefault.jpg",
+      "views": 76339,
+      "url": "https://www.youtube.com/watch?v=XeTkh80k-HI"
     },
     {
       "id": "XRMd6DlIkA4",
@@ -169,7 +149,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T12:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/XRMd6DlIkA4/maxresdefault.jpg",
-      "views": 267978,
+      "views": 324298,
       "url": "https://www.youtube.com/watch?v=XRMd6DlIkA4"
     },
     {
@@ -179,118 +159,18 @@
       "category": "Music",
       "publishedAt": "2026-12-18T18:32:58Z",
       "thumbnail": "https://i.ytimg.com/vi/uZjEdtz_cVg/maxresdefault.jpg",
-      "views": 394598,
+      "views": 461951,
       "url": "https://www.youtube.com/watch?v=uZjEdtz_cVg"
     },
     {
-      "id": "lZ9GAEV_EeI",
-      "title": "BU ORMANIN İÇİNDE SIKIŞTIM KALDIM! | CH13 REST STOP |",
-      "channel": "RRaenee",
+      "id": "Qjh_Upq917c",
+      "title": "30 YILLIK EFSANE OYUN FİRMASI BATTI (SENİN YÜZÜNDEN EA FC!)",
+      "channel": "Enis Kirazoglu",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T14:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/lZ9GAEV_EeI/maxresdefault.jpg",
-      "views": 575209,
-      "url": "https://www.youtube.com/watch?v=lZ9GAEV_EeI"
-    },
-    {
-      "id": "8N1jo8bpsFo",
-      "title": "Bende Kalmadı",
-      "channel": "DEMET ELLOO - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/8N1jo8bpsFo/maxresdefault.jpg",
-      "views": 369597,
-      "url": "https://www.youtube.com/watch?v=8N1jo8bpsFo"
-    },
-    {
-      "id": "aP8iwLKQx8g",
-      "title": "FAKİR UÇAK VS ZENGİN UÇAK! - Minecraft",
-      "channel": "Minecraft Parodileri",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T08:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/aP8iwLKQx8g/maxresdefault.jpg",
-      "views": 1434012,
-      "url": "https://www.youtube.com/watch?v=aP8iwLKQx8g"
-    },
-    {
-      "id": "zZx6HhTu9Ik",
-      "title": "Sevmemiş miydi Yoksa Sevilmemiş miydim? (alternatif)",
-      "channel": "İsmail Özbey - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T12:03:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/zZx6HhTu9Ik/maxresdefault.jpg",
-      "views": 403424,
-      "url": "https://www.youtube.com/watch?v=zZx6HhTu9Ik"
-    },
-    {
-      "id": "ctXveBhpV2s",
-      "title": "Bu Ragdoll'u Asla Öldürme..",
-      "channel": "EmirhanCTN Roblox",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T15:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/ctXveBhpV2s/maxresdefault.jpg",
-      "views": 167464,
-      "url": "https://www.youtube.com/watch?v=ctXveBhpV2s"
-    },
-    {
-      "id": "cml3uFEHp_4",
-      "title": "Ah Keşkem",
-      "channel": "Ferhat Güneş - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-18T10:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/cml3uFEHp_4/maxresdefault.jpg",
-      "views": 109806,
-      "url": "https://www.youtube.com/watch?v=cml3uFEHp_4"
-    },
-    {
-      "id": "ZeX8fVLyizs",
-      "title": "YAPAY ZEKA GTA 6 YAPAMAZ! @EnisKirazogluvideolar  ile #ORKCAST",
-      "channel": "Orkun v2",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T16:30:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZeX8fVLyizs/maxresdefault.jpg",
-      "views": 415576,
-      "url": "https://www.youtube.com/watch?v=ZeX8fVLyizs"
-    },
-    {
-      "id": "Gn1JVrvLHDw",
-      "title": "Tan Taşçı x Ceren Sagu x Esad Fidan  - Bazı Gerçekler V.2.0 (Resmi Müzik Videosu)",
-      "channel": "Tan Taşçı",
-      "category": "Music",
-      "publishedAt": "2026-12-18T12:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/Gn1JVrvLHDw/maxresdefault.jpg",
-      "views": 714022,
-      "url": "https://www.youtube.com/watch?v=Gn1JVrvLHDw"
-    },
-    {
-      "id": "ncd-dBFd7_g",
-      "title": "ZENGİN TELEFON VS FAKİR TELEFON - Minecraft",
-      "channel": "Gürol Çalışkan",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T15:42:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/ncd-dBFd7_g/maxresdefault.jpg",
-      "views": 195048,
-      "url": "https://www.youtube.com/watch?v=ncd-dBFd7_g"
-    },
-    {
-      "id": "O3rIQ6YBBps",
-      "title": "Yaktım Gemileri Dönemem Asla",
-      "channel": "Anatolian Psyc Style - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-16T10:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/O3rIQ6YBBps/maxresdefault.jpg",
-      "views": 151252,
-      "url": "https://www.youtube.com/watch?v=O3rIQ6YBBps"
-    },
-    {
-      "id": "EYrWg66Oc0o",
-      "title": "Minecraft'ta FELAKETLERİ Kontrol Ederek Arkadaşımı Trolledim!",
-      "channel": "Pembe Kedi",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/EYrWg66Oc0o/maxresdefault.jpg",
-      "views": 113604,
-      "url": "https://www.youtube.com/watch?v=EYrWg66Oc0o"
+      "publishedAt": "2026-12-21T14:55:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qjh_Upq917c/maxresdefault.jpg",
+      "views": 1172684,
+      "url": "https://www.youtube.com/watch?v=Qjh_Upq917c"
     },
     {
       "id": "ILRtWh3er0Q",
@@ -299,78 +179,18 @@
       "category": "Music",
       "publishedAt": "2026-12-17T09:15:20Z",
       "thumbnail": "https://i.ytimg.com/vi/ILRtWh3er0Q/maxresdefault.jpg",
-      "views": 45432,
+      "views": 66161,
       "url": "https://www.youtube.com/watch?v=ILRtWh3er0Q"
     },
     {
-      "id": "2SBKk8ZXcI0",
-      "title": "HER MAÇ KAOSUM GÜÇLENİYOR (EFSANEVİ KAOS)",
-      "channel": "SeeOk",
+      "id": "JzXcF4czroE",
+      "title": "sadece öğretmen olmak istemiştim!",
+      "channel": "Lia",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T14:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/2SBKk8ZXcI0/maxresdefault.jpg",
-      "views": 177393,
-      "url": "https://www.youtube.com/watch?v=2SBKk8ZXcI0"
-    },
-    {
-      "id": "uAmHnXgCi6M",
-      "title": "Sevince (45'lik)",
-      "channel": "Erkin Koray - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-20T10:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/uAmHnXgCi6M/maxresdefault.jpg",
-      "views": 64843,
-      "url": "https://www.youtube.com/watch?v=uAmHnXgCi6M"
-    },
-    {
-      "id": "i6iKLnR1lM8",
-      "title": "TAHMİN EDİN BUGÜN KİMİN DOĞUM GÜNÜ 🥳",
-      "channel": "GDGF-Mehmet",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T22:27:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/i6iKLnR1lM8/maxresdefault.jpg",
-      "views": 1448392,
-      "url": "https://www.youtube.com/watch?v=i6iKLnR1lM8"
-    },
-    {
-      "id": "O5MvcOjtIJo",
-      "title": "Halimi Bilen Yok",
-      "channel": "Hirai Zerdüş - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-18T12:08:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/O5MvcOjtIJo/maxresdefault.jpg",
-      "views": 287507,
-      "url": "https://www.youtube.com/watch?v=O5MvcOjtIJo"
-    },
-    {
-      "id": "8lgYwSTQ66w",
-      "title": "GTA 6 DA KANLI ARABAYI BULDUM! KURŞUN GEÇİRMİYOR! - GTA 6",
-      "channel": "TÜRKPRO",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T12:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/8lgYwSTQ66w/maxresdefault.jpg",
-      "views": 303447,
-      "url": "https://www.youtube.com/watch?v=8lgYwSTQ66w"
-    },
-    {
-      "id": "XeTkh80k-HI",
-      "title": "Dayı Sizi Bekliyor 2",
-      "channel": "ScarNox - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-18T11:23:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/XeTkh80k-HI/maxresdefault.jpg",
-      "views": 48475,
-      "url": "https://www.youtube.com/watch?v=XeTkh80k-HI"
-    },
-    {
-      "id": "yjjf3XWI67g",
-      "title": "PUBG MOBILE'I GERÇEKTEN BIRAKIYORUM! ARTIK YETER!",
-      "channel": "Barış G",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T16:02:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/yjjf3XWI67g/maxresdefault.jpg",
-      "views": 283680,
-      "url": "https://www.youtube.com/watch?v=yjjf3XWI67g"
+      "publishedAt": "2026-12-23T12:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/JzXcF4czroE/maxresdefault.jpg",
+      "views": 124494,
+      "url": "https://www.youtube.com/watch?v=JzXcF4czroE"
     },
     {
       "id": "mEoGJNLAwv0",
@@ -379,8 +199,148 @@
       "category": "Music",
       "publishedAt": "2026-12-22T12:45:01Z",
       "thumbnail": "https://i.ytimg.com/vi/mEoGJNLAwv0/maxresdefault.jpg",
-      "views": 58166,
+      "views": 98758,
       "url": "https://www.youtube.com/watch?v=mEoGJNLAwv0"
+    },
+    {
+      "id": "lZ9GAEV_EeI",
+      "title": "BU ORMANIN İÇİNDE SIKIŞTIM KALDIM! | CH13 REST STOP |",
+      "channel": "RRaenee",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/lZ9GAEV_EeI/maxresdefault.jpg",
+      "views": 629548,
+      "url": "https://www.youtube.com/watch?v=lZ9GAEV_EeI"
+    },
+    {
+      "id": "K2kre3WN7Zg",
+      "title": "DEMET ELLOO - Bende Kalmadı",
+      "channel": "DEMETELLOO",
+      "category": "Music",
+      "publishedAt": "2026-12-18T15:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/K2kre3WN7Zg/maxresdefault.jpg",
+      "views": 895870,
+      "url": "https://www.youtube.com/watch?v=K2kre3WN7Zg"
+    },
+    {
+      "id": "w-QLFMZ8Q-w",
+      "title": "HAPİSHANEDEN KAÇMAK İÇİN SADECE 13 GÜNÜM VAR! 🚨 | Roblox",
+      "channel": "EmirhanCTN Roblox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T15:10:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/w-QLFMZ8Q-w/maxresdefault.jpg",
+      "views": 107698,
+      "url": "https://www.youtube.com/watch?v=w-QLFMZ8Q-w"
+    },
+    {
+      "id": "cml3uFEHp_4",
+      "title": "Ah Keşkem",
+      "channel": "Ferhat Güneş - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-18T10:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/cml3uFEHp_4/maxresdefault.jpg",
+      "views": 124360,
+      "url": "https://www.youtube.com/watch?v=cml3uFEHp_4"
+    },
+    {
+      "id": "MPwonjfQYwI",
+      "title": "BARS BORALO AİLESİNİ YOK ETTİ (Minecraft)",
+      "channel": "BoraLo",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T14:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/MPwonjfQYwI/maxresdefault.jpg",
+      "views": 109625,
+      "url": "https://www.youtube.com/watch?v=MPwonjfQYwI"
+    },
+    {
+      "id": "zZx6HhTu9Ik",
+      "title": "Sevmemiş miydi Yoksa Sevilmemiş miydim? (alternatif)",
+      "channel": "İsmail Özbey - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T12:03:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/zZx6HhTu9Ik/maxresdefault.jpg",
+      "views": 428426,
+      "url": "https://www.youtube.com/watch?v=zZx6HhTu9Ik"
+    },
+    {
+      "id": "ZeX8fVLyizs",
+      "title": "YAPAY ZEKA GTA 6 YAPAMAZ! @EnisKirazogluvideolar  ile #ORKCAST",
+      "channel": "Orkun v2",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-22T16:30:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZeX8fVLyizs/maxresdefault.jpg",
+      "views": 548475,
+      "url": "https://www.youtube.com/watch?v=ZeX8fVLyizs"
+    },
+    {
+      "id": "O3rIQ6YBBps",
+      "title": "Yaktım Gemileri Dönemem Asla",
+      "channel": "Anatolian Psyc Style - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T10:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/O3rIQ6YBBps/maxresdefault.jpg",
+      "views": 175496,
+      "url": "https://www.youtube.com/watch?v=O3rIQ6YBBps"
+    },
+    {
+      "id": "6xxwi6HAC8k",
+      "title": "Minecraft'ta GERÇEKÇİ VÜCUTLA Büyüdüm!",
+      "channel": "Lia Minecraft",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:30:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/6xxwi6HAC8k/maxresdefault.jpg",
+      "views": 97214,
+      "url": "https://www.youtube.com/watch?v=6xxwi6HAC8k"
+    },
+    {
+      "id": "uAmHnXgCi6M",
+      "title": "Sevince (45'lik)",
+      "channel": "Erkin Koray - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-20T10:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/uAmHnXgCi6M/maxresdefault.jpg",
+      "views": 78361,
+      "url": "https://www.youtube.com/watch?v=uAmHnXgCi6M"
+    },
+    {
+      "id": "aP8iwLKQx8g",
+      "title": "FAKİR UÇAK VS ZENGİN UÇAK! - Minecraft",
+      "channel": "Minecraft Parodileri",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T08:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/aP8iwLKQx8g/maxresdefault.jpg",
+      "views": 1491570,
+      "url": "https://www.youtube.com/watch?v=aP8iwLKQx8g"
+    },
+    {
+      "id": "Gn1JVrvLHDw",
+      "title": "Tan Taşçı x Ceren Sagu x Esad Fidan  - Bazı Gerçekler V.2.0 (Resmi Müzik Videosu)",
+      "channel": "Tan Taşçı",
+      "category": "Music",
+      "publishedAt": "2026-12-18T12:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/Gn1JVrvLHDw/maxresdefault.jpg",
+      "views": 781963,
+      "url": "https://www.youtube.com/watch?v=Gn1JVrvLHDw"
+    },
+    {
+      "id": "EYrWg66Oc0o",
+      "title": "Minecraft'ta FELAKETLERİ Kontrol Ederek Arkadaşımı Trolledim!",
+      "channel": "Pembe Kedi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T14:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/EYrWg66Oc0o/maxresdefault.jpg",
+      "views": 145399,
+      "url": "https://www.youtube.com/watch?v=EYrWg66Oc0o"
+    },
+    {
+      "id": "XdVt46AhRPo",
+      "title": "HiraiZerdüş  |  Bahtıma dere kurur ",
+      "channel": "Hirai Zerdüş",
+      "category": "Music",
+      "publishedAt": "2026-12-23T09:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/XdVt46AhRPo/maxresdefault.jpg",
+      "views": 28234,
+      "url": "https://www.youtube.com/watch?v=XdVt46AhRPo"
     },
     {
       "id": "j2GEapzeXFA",
@@ -389,18 +349,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T15:19:02Z",
       "thumbnail": "https://i.ytimg.com/vi/j2GEapzeXFA/maxresdefault.jpg",
-      "views": 165882,
+      "views": 205876,
       "url": "https://www.youtube.com/watch?v=j2GEapzeXFA"
     },
     {
-      "id": "e1qcMW-EsUM",
-      "title": "Deliler Gibi",
-      "channel": "Aykut Aksöz - Topic",
+      "id": "-LX_WHQYdks",
+      "title": "Bir Ateşe Attın Beni 2.0",
+      "channel": "Release - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-17T10:02:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/e1qcMW-EsUM/maxresdefault.jpg",
-      "views": 387117,
-      "url": "https://www.youtube.com/watch?v=e1qcMW-EsUM"
+      "publishedAt": "2026-12-22T10:07:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/-LX_WHQYdks/maxresdefault.jpg",
+      "views": 25781,
+      "url": "https://www.youtube.com/watch?v=-LX_WHQYdks"
+    },
+    {
+      "id": "idvLOi9F9BA",
+      "title": "Kimse GÜROL'u EVLAT Edinmiyor - Minecraft",
+      "channel": "Gürol Çalışkan",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T15:47:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/idvLOi9F9BA/maxresdefault.jpg",
+      "views": 148490,
+      "url": "https://www.youtube.com/watch?v=idvLOi9F9BA"
+    },
+    {
+      "id": "Es7j71Bh80E",
+      "title": "Korkarım Allahtan Korkamam Ölümden",
+      "channel": "Evren Budak - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-18T04:36:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/Es7j71Bh80E/maxresdefault.jpg",
+      "views": 269781,
+      "url": "https://www.youtube.com/watch?v=Es7j71Bh80E"
     },
     {
       "id": "1cMuxIKaK_U",
@@ -409,28 +389,48 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T14:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/1cMuxIKaK_U/maxresdefault.jpg",
-      "views": 108675,
+      "views": 125862,
       "url": "https://www.youtube.com/watch?v=1cMuxIKaK_U"
     },
     {
-      "id": "XE-OMy50ifc",
-      "title": "Adı İntikamdı",
-      "channel": "Release - Topic",
+      "id": "wproK2pJhlw",
+      "title": "Kar düşti kirpiğume - musıc evreni | Duygusal Karadeniz Şarkısı ",
+      "channel": "musıc evreni",
       "category": "Music",
-      "publishedAt": "2026-11-25T16:57:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/XE-OMy50ifc/maxresdefault.jpg",
-      "views": 267288,
-      "url": "https://www.youtube.com/watch?v=XE-OMy50ifc"
+      "publishedAt": "2026-12-20T12:02:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/wproK2pJhlw/sddefault.jpg",
+      "views": 87792,
+      "url": "https://www.youtube.com/watch?v=wproK2pJhlw"
     },
     {
-      "id": "oKTAN0wFmKI",
-      "title": "109 İbrahimovic, Bombacı & Yer Füzeci D.Villa ve Owen! DÜNYA 161.si Geldi DENEME MAÇINDA! 🔥",
-      "channel": "Remzi Kamalak",
+      "id": "yjjf3XWI67g",
+      "title": "PUBG MOBILE'I GERÇEKTEN BIRAKIYORUM! ARTIK YETER!",
+      "channel": "Barış G",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T10:20:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/oKTAN0wFmKI/maxresdefault.jpg",
-      "views": 357037,
-      "url": "https://www.youtube.com/watch?v=oKTAN0wFmKI"
+      "publishedAt": "2026-12-22T16:02:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/yjjf3XWI67g/maxresdefault.jpg",
+      "views": 343535,
+      "url": "https://www.youtube.com/watch?v=yjjf3XWI67g"
+    },
+    {
+      "id": "_ND2XJQIN20",
+      "title": "Bundan Boyle Yolu Yok",
+      "channel": "Xecê Herdem - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T03:17:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/_ND2XJQIN20/maxresdefault.jpg",
+      "views": 32631,
+      "url": "https://www.youtube.com/watch?v=_ND2XJQIN20"
+    },
+    {
+      "id": "2SBKk8ZXcI0",
+      "title": "HER MAÇ KAOSUM GÜÇLENİYOR (EFSANEVİ KAOS)",
+      "channel": "SeeOk",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T14:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/2SBKk8ZXcI0/maxresdefault.jpg",
+      "views": 192248,
+      "url": "https://www.youtube.com/watch?v=2SBKk8ZXcI0"
     },
     {
       "id": "QlIO_6aejnE",
@@ -439,7 +439,7 @@
       "category": "Music",
       "publishedAt": "2026-12-16T14:32:16Z",
       "thumbnail": "https://i.ytimg.com/vi/QlIO_6aejnE/maxresdefault.jpg",
-      "views": 162093,
+      "views": 186783,
       "url": "https://www.youtube.com/watch?v=QlIO_6aejnE"
     },
     {
@@ -449,38 +449,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T12:45:37Z",
       "thumbnail": "https://i.ytimg.com/vi/CTHUyXa4ndc/maxresdefault.jpg",
-      "views": 380053,
+      "views": 421893,
       "url": "https://www.youtube.com/watch?v=CTHUyXa4ndc"
     },
     {
-      "id": "wproK2pJhlw",
-      "title": "Kar düşti kirpiğume - musıc evreni | Duygusal Karadeniz Şarkısı ",
-      "channel": "musıc evreni",
+      "id": "e1qcMW-EsUM",
+      "title": "Deliler Gibi",
+      "channel": "Aykut Aksöz - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-20T12:02:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/wproK2pJhlw/sddefault.jpg",
-      "views": 72144,
-      "url": "https://www.youtube.com/watch?v=wproK2pJhlw"
+      "publishedAt": "2026-12-17T10:02:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/e1qcMW-EsUM/maxresdefault.jpg",
+      "views": 429905,
+      "url": "https://www.youtube.com/watch?v=e1qcMW-EsUM"
     },
     {
-      "id": "ECVPgdLd-eM",
-      "title": "BU FRİKİK BENCE GOL! İNSİGNE EFSANE RÖVEŞATA GOL! SESEGEL VS ÜMİDİ",
-      "channel": "SeseGel",
+      "id": "RfWeAlCCcb0",
+      "title": "İLK GÜNÜN DEVAMI! 🐸🐯 *Part 2* TOCA BOCA WORLD TÜRKÇE | TOCA LIFE KING ",
+      "channel": "TOCA LIFE: KING",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T14:08:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/ECVPgdLd-eM/maxresdefault.jpg",
-      "views": 259924,
-      "url": "https://www.youtube.com/watch?v=ECVPgdLd-eM"
+      "publishedAt": "2026-12-23T14:08:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/RfWeAlCCcb0/maxresdefault.jpg",
+      "views": 64551,
+      "url": "https://www.youtube.com/watch?v=RfWeAlCCcb0"
     },
     {
-      "id": "O34e6D3zu4w",
-      "title": "Yüreğime Gizledim Seni",
-      "channel": "Xecê Herdem - Topic",
+      "id": "XE-OMy50ifc",
+      "title": "Adı İntikamdı",
+      "channel": "Release - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-18T15:46:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/O34e6D3zu4w/maxresdefault.jpg",
-      "views": 146117,
-      "url": "https://www.youtube.com/watch?v=O34e6D3zu4w"
+      "publishedAt": "2026-11-25T16:57:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/XE-OMy50ifc/maxresdefault.jpg",
+      "views": 290621,
+      "url": "https://www.youtube.com/watch?v=XE-OMy50ifc"
     },
     {
       "id": "-eUB72fJH0E",
@@ -489,28 +489,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T15:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/-eUB72fJH0E/maxresdefault.jpg",
-      "views": 84972,
+      "views": 101329,
       "url": "https://www.youtube.com/watch?v=-eUB72fJH0E"
-    },
-    {
-      "id": "-LX_WHQYdks",
-      "title": "Bir Ateşe Attın Beni 2.0",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T10:07:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/-LX_WHQYdks/maxresdefault.jpg",
-      "views": 19779,
-      "url": "https://www.youtube.com/watch?v=-LX_WHQYdks"
-    },
-    {
-      "id": "0hn8QsDIZS4",
-      "title": "GİZLİ SÜPER AYI YUMURTASINI ÇALDIM! - Minecraft",
-      "channel": "MINEGREEN",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T14:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/0hn8QsDIZS4/maxresdefault.jpg",
-      "views": 218689,
-      "url": "https://www.youtube.com/watch?v=0hn8QsDIZS4"
     },
     {
       "id": "TbheIlzEDrE",
@@ -519,38 +499,78 @@
       "category": "Music",
       "publishedAt": "2026-12-17T21:56:12Z",
       "thumbnail": "https://i.ytimg.com/vi/TbheIlzEDrE/maxresdefault.jpg",
-      "views": 425172,
+      "views": 471042,
       "url": "https://www.youtube.com/watch?v=TbheIlzEDrE"
     },
     {
-      "id": "LSKR1NUtAM4",
-      "title": "$100 Every Second You Survive 6 Stars",
-      "channel": "MrBeast Gaming",
+      "id": "i6iKLnR1lM8",
+      "title": "TAHMİN EDİN BUGÜN KİMİN DOĞUM GÜNÜ 🥳",
+      "channel": "GDGF-Mehmet",
       "category": "Gaming",
-      "publishedAt": "2026-12-19T17:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/maxresdefault.jpg",
-      "views": 35738168,
-      "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
+      "publishedAt": "2026-12-22T22:27:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/i6iKLnR1lM8/maxresdefault.jpg",
+      "views": 1444505,
+      "url": "https://www.youtube.com/watch?v=i6iKLnR1lM8"
     },
     {
-      "id": "Es7j71Bh80E",
-      "title": "Korkarım Allahtan Korkamam Ölümden",
-      "channel": "Evren Budak - Topic",
+      "id": "SKHBLGnAYtg",
+      "title": "LOCADA 4 MODEL 4 PERİ 2.0",
+      "channel": "Release - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-18T04:36:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/Es7j71Bh80E/maxresdefault.jpg",
-      "views": 203494,
-      "url": "https://www.youtube.com/watch?v=Es7j71Bh80E"
+      "publishedAt": "2026-12-17T09:16:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/SKHBLGnAYtg/maxresdefault.jpg",
+      "views": 46183,
+      "url": "https://www.youtube.com/watch?v=SKHBLGnAYtg"
     },
     {
-      "id": "r3UUx90ugaU",
-      "title": "AURA2’NIN ILK 61 SEVİYE BEDENSELİ ! 😱 SUNUCUDA TARİH YAZIYORUZ | Metin2 - Aura2 #9",
-      "channel": "Bonus Gamer",
+      "id": "oKTAN0wFmKI",
+      "title": "109 İbrahimovic, Bombacı & Yer Füzeci D.Villa ve Owen! DÜNYA 161.si Geldi DENEME MAÇINDA! 🔥",
+      "channel": "Remzi Kamalak",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T13:06:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/r3UUx90ugaU/maxresdefault.jpg",
-      "views": 64277,
-      "url": "https://www.youtube.com/watch?v=r3UUx90ugaU"
+      "publishedAt": "2026-12-21T10:20:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/oKTAN0wFmKI/maxresdefault.jpg",
+      "views": 366286,
+      "url": "https://www.youtube.com/watch?v=oKTAN0wFmKI"
+    },
+    {
+      "id": "tPFAcYAoQV4",
+      "title": "Silik Düşler (Akustik) | Zeynep Bastık & ​Can Güngör",
+      "channel": "Zeynep Bastık",
+      "category": "Music",
+      "publishedAt": "2026-12-22T15:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/tPFAcYAoQV4/maxresdefault.jpg",
+      "views": 95282,
+      "url": "https://www.youtube.com/watch?v=tPFAcYAoQV4"
+    },
+    {
+      "id": "f7yR9QAtL1c",
+      "title": "YENİ YILBAŞI EVİNDE SAKLAMBAÇ! 🎄 Roblox Brookhaven🏡",
+      "channel": "Ayşem Ece Arı",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T12:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/f7yR9QAtL1c/maxresdefault.jpg",
+      "views": 60942,
+      "url": "https://www.youtube.com/watch?v=f7yR9QAtL1c"
+    },
+    {
+      "id": "Jt0QlAL7604",
+      "title": "godbless x halbuki",
+      "channel": "lucesia - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T03:12:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/Jt0QlAL7604/maxresdefault.jpg",
+      "views": 34540,
+      "url": "https://www.youtube.com/watch?v=Jt0QlAL7604"
+    },
+    {
+      "id": "ECVPgdLd-eM",
+      "title": "BU FRİKİK BENCE GOL! İNSİGNE EFSANE RÖVEŞATA GOL! SESEGEL VS ÜMİDİ",
+      "channel": "SeseGel",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:08:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/ECVPgdLd-eM/maxresdefault.jpg",
+      "views": 278327,
+      "url": "https://www.youtube.com/watch?v=ECVPgdLd-eM"
     },
     {
       "id": "sFTMLALnGSA",
@@ -559,8 +579,48 @@
       "category": "Music",
       "publishedAt": "2026-12-16T07:58:19Z",
       "thumbnail": "https://i.ytimg.com/vi/sFTMLALnGSA/maxresdefault.jpg",
-      "views": 225251,
+      "views": 246616,
       "url": "https://www.youtube.com/watch?v=sFTMLALnGSA"
+    },
+    {
+      "id": "0hn8QsDIZS4",
+      "title": "GİZLİ SÜPER AYI YUMURTASINI ÇALDIM! - Minecraft",
+      "channel": "MINEGREEN",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T14:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/0hn8QsDIZS4/maxresdefault.jpg",
+      "views": 238977,
+      "url": "https://www.youtube.com/watch?v=0hn8QsDIZS4"
+    },
+    {
+      "id": "qLgwaMIsdHw",
+      "title": "ZYARA – Love Was a Lie, Lie, Lie (Original Mix)",
+      "channel": "ZYARA",
+      "category": "Music",
+      "publishedAt": "2026-12-18T12:40:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/qLgwaMIsdHw/maxresdefault.jpg",
+      "views": 280229,
+      "url": "https://www.youtube.com/watch?v=qLgwaMIsdHw"
+    },
+    {
+      "id": "V8gRabuiIa4",
+      "title": "Kardeşimin ZORBA Okul Sunucusunu YOK ETTİM",
+      "channel": "CortexW",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:30:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/V8gRabuiIa4/maxresdefault.jpg",
+      "views": 245252,
+      "url": "https://www.youtube.com/watch?v=V8gRabuiIa4"
+    },
+    {
+      "id": "m_I05WXzA0U",
+      "title": "Ben Hiç Ayrılmadım Senden",
+      "channel": "Halit Bilgiç - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-21T20:58:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/m_I05WXzA0U/maxresdefault.jpg",
+      "views": 35966,
+      "url": "https://www.youtube.com/watch?v=m_I05WXzA0U"
     },
     {
       "id": "s7l6kYJWDSI",
@@ -569,7 +629,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T08:00:21Z",
       "thumbnail": "https://i.ytimg.com/vi/s7l6kYJWDSI/maxresdefault.jpg",
-      "views": 44732,
+      "views": 53137,
       "url": "https://www.youtube.com/watch?v=s7l6kYJWDSI"
     },
     {
@@ -579,18 +639,18 @@
       "category": "Music",
       "publishedAt": "2026-12-17T21:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/meEAxdBb1fk/maxresdefault.jpg",
-      "views": 1283307,
+      "views": 1341215,
       "url": "https://www.youtube.com/watch?v=meEAxdBb1fk"
     },
     {
-      "id": "V8gRabuiIa4",
-      "title": "Kardeşimin ZORBA Okul Sunucusunu YOK ETTİM",
-      "channel": "CortexW",
+      "id": "U5DhGnWQpnY",
+      "title": "SEZERE GİZLİCE 60.000 UC BUZ ELDİVEN ALDIK! PUBG Mobile",
+      "channel": "Vural Üzül",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T14:30:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/V8gRabuiIa4/maxresdefault.jpg",
-      "views": 203206,
-      "url": "https://www.youtube.com/watch?v=V8gRabuiIa4"
+      "publishedAt": "2026-12-23T15:39:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/U5DhGnWQpnY/maxresdefault.jpg",
+      "views": 61137,
+      "url": "https://www.youtube.com/watch?v=U5DhGnWQpnY"
     },
     {
       "id": "pcofT5aoD0Y",
@@ -599,18 +659,18 @@
       "category": "Music",
       "publishedAt": "2026-12-20T15:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/pcofT5aoD0Y/maxresdefault.jpg",
-      "views": 70920,
+      "views": 78734,
       "url": "https://www.youtube.com/watch?v=pcofT5aoD0Y"
     },
     {
-      "id": "GtYu8LXLy3U",
-      "title": "FM 27 S2B4 - SIR ÜNVANI NE ZAMAN VERİLECEK?",
-      "channel": "Turancan",
+      "id": "nIkm0hmKqcA",
+      "title": "AURA2'NİN İLK +8 ASLAN AĞZI KALKANI BASTIM ! 😱 REKOR FİYAT TEKİLF?? | Metin2 - Aura2 #10",
+      "channel": "Bonus Gamer",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T23:36:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/GtYu8LXLy3U/maxresdefault.jpg",
-      "views": 217738,
-      "url": "https://www.youtube.com/watch?v=GtYu8LXLy3U"
+      "publishedAt": "2026-12-22T21:22:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/nIkm0hmKqcA/maxresdefault.jpg",
+      "views": 68273,
+      "url": "https://www.youtube.com/watch?v=nIkm0hmKqcA"
     },
     {
       "id": "QkmtwjNbu8E",
@@ -619,58 +679,18 @@
       "category": "Music",
       "publishedAt": "2026-12-20T08:00:16Z",
       "thumbnail": "https://i.ytimg.com/vi/QkmtwjNbu8E/maxresdefault.jpg",
-      "views": 65458,
+      "views": 72489,
       "url": "https://www.youtube.com/watch?v=QkmtwjNbu8E"
     },
     {
-      "id": "OhHigQNi04g",
-      "title": "OKULUN İLK GÜNÜ! 🍼🌈 (Dışlanacaklar mı? 🥺) *Part 1* TOCA BOCA WORLD TÜRKÇE | TOCA LIFE KING ",
-      "channel": "TOCA LIFE: KING",
+      "id": "oV5GRw_YvVY",
+      "title": "OYUN HER BİTTİĞİNDE KÜÇÜLÜYOSUN…",
+      "channel": "NUMACHER",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T14:01:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/OhHigQNi04g/maxresdefault.jpg",
-      "views": 148211,
-      "url": "https://www.youtube.com/watch?v=OhHigQNi04g"
-    },
-    {
-      "id": "b9nAGaSvcrk",
-      "title": "BENİ UNUTTUM",
-      "channel": "Bedo - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:05:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/b9nAGaSvcrk/maxresdefault.jpg",
-      "views": 246267,
-      "url": "https://www.youtube.com/watch?v=b9nAGaSvcrk"
-    },
-    {
-      "id": "McZXhW3gUOA",
-      "title": "Minecraft'ta FAKİR BEBEKTİM Ama ZENGİN OLDUM!",
-      "channel": "Lia Minecraft",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T13:30:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/McZXhW3gUOA/maxresdefault.jpg",
-      "views": 247227,
-      "url": "https://www.youtube.com/watch?v=McZXhW3gUOA"
-    },
-    {
-      "id": "tPFAcYAoQV4",
-      "title": "Silik Düşler (Akustik) | Zeynep Bastık & ​Can Güngör",
-      "channel": "Zeynep Bastık",
-      "category": "Music",
-      "publishedAt": "2026-12-22T15:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/tPFAcYAoQV4/maxresdefault.jpg",
-      "views": 81499,
-      "url": "https://www.youtube.com/watch?v=tPFAcYAoQV4"
-    },
-    {
-      "id": "R9b3HNESIT4",
-      "title": "Sen AĞAÇ KESEREK OP YUMURTA ALDIN! - Roblox",
-      "channel": "Lia",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T12:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/R9b3HNESIT4/maxresdefault.jpg",
-      "views": 105785,
-      "url": "https://www.youtube.com/watch?v=R9b3HNESIT4"
+      "publishedAt": "2026-12-23T13:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/oV5GRw_YvVY/maxresdefault.jpg",
+      "views": 60913,
+      "url": "https://www.youtube.com/watch?v=oV5GRw_YvVY"
     },
     {
       "id": "8cSvPDKEgiI",
@@ -679,18 +699,38 @@
       "category": "Music",
       "publishedAt": "2026-12-18T15:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/8cSvPDKEgiI/maxresdefault.jpg",
-      "views": 755672,
+      "views": 789230,
       "url": "https://www.youtube.com/watch?v=8cSvPDKEgiI"
     },
     {
-      "id": "2vXiT9UEGd0",
-      "title": "Küllerimden Doğuyorum! Hedef 2500!👑Canlı Satranç #challengeyourself",
-      "channel": "Satranç Dünyam",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T22:24:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/2vXiT9UEGd0/maxresdefault.jpg",
-      "views": 110096,
-      "url": "https://www.youtube.com/watch?v=2vXiT9UEGd0"
+      "id": "LSKR1NUtAM4",
+      "title": "$100 Every Second You Survive 6 Stars",
+      "channel": "MrBeast Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T17:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/maxresdefault.jpg",
+      "views": 36661195,
+      "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
+    },
+    {
+      "id": "b9nAGaSvcrk",
+      "title": "BENİ UNUTTUM",
+      "channel": "Bedo - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:05:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/b9nAGaSvcrk/maxresdefault.jpg",
+      "views": 264746,
+      "url": "https://www.youtube.com/watch?v=b9nAGaSvcrk"
+    },
+    {
+      "id": "URejBIRCyV4",
+      "title": "Minecraft'ta FAKİR CHUNK'tan MİLYONER CHUNK'a Yükseldim!😱",
+      "channel": "BAY DOKTOR",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T13:01:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/URejBIRCyV4/maxresdefault.jpg",
+      "views": 71356,
+      "url": "https://www.youtube.com/watch?v=URejBIRCyV4"
     },
     {
       "id": "gjdG8mIDMpc",
@@ -699,7 +739,7 @@
       "category": "Music",
       "publishedAt": "2026-12-19T10:04:17Z",
       "thumbnail": "https://i.ytimg.com/vi/gjdG8mIDMpc/maxresdefault.jpg",
-      "views": 45037,
+      "views": 49708,
       "url": "https://www.youtube.com/watch?v=gjdG8mIDMpc"
     },
     {
@@ -709,18 +749,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T15:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/T-0qt1ZVVOQ/maxresdefault.jpg",
-      "views": 102566,
+      "views": 126036,
       "url": "https://www.youtube.com/watch?v=T-0qt1ZVVOQ"
     },
     {
-      "id": "qLgwaMIsdHw",
-      "title": "ZYARA – Love Was a Lie, Lie, Lie (Original Mix)",
-      "channel": "ZYARA",
+      "id": "54cU9Y3TTv4",
+      "title": "Eskitilmiş (Biz Bize Live Session)",
+      "channel": "Release - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-18T12:40:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/qLgwaMIsdHw/maxresdefault.jpg",
-      "views": 222408,
-      "url": "https://www.youtube.com/watch?v=qLgwaMIsdHw"
+      "publishedAt": "2026-12-22T10:38:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/54cU9Y3TTv4/maxresdefault.jpg",
+      "views": 18144,
+      "url": "https://www.youtube.com/watch?v=54cU9Y3TTv4"
     },
     {
       "id": "WIg6kVBMzyQ",
@@ -729,48 +769,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-21T10:00:26Z",
       "thumbnail": "https://i.ytimg.com/vi/WIg6kVBMzyQ/maxresdefault.jpg",
-      "views": 216379,
+      "views": 262534,
       "url": "https://www.youtube.com/watch?v=WIg6kVBMzyQ"
-    },
-    {
-      "id": "Jt0QlAL7604",
-      "title": "godbless x halbuki",
-      "channel": "lucesia - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T03:12:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/Jt0QlAL7604/maxresdefault.jpg",
-      "views": 26221,
-      "url": "https://www.youtube.com/watch?v=Jt0QlAL7604"
-    },
-    {
-      "id": "LQ1rmnhMzow",
-      "title": "Minecraft’ta GÖKÇE GİZLİCE KARANLIK KRAL OLDU",
-      "channel": "GÖKÇE",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:47:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/LQ1rmnhMzow/maxresdefault.jpg",
-      "views": 61123,
-      "url": "https://www.youtube.com/watch?v=LQ1rmnhMzow"
-    },
-    {
-      "id": "NHSzEU0w-mE",
-      "title": "Elif Buse Doğan - Rica (Akustik Renkler Live 2026) | 8K",
-      "channel": "Elif Buse Doğan",
-      "category": "Music",
-      "publishedAt": "2026-12-18T09:02:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/NHSzEU0w-mE/maxresdefault.jpg",
-      "views": 284359,
-      "url": "https://www.youtube.com/watch?v=NHSzEU0w-mE"
-    },
-    {
-      "id": "URejBIRCyV4",
-      "title": "Minecraft'ta FAKİR CHUNK'tan MİLYONER CHUNK'a Yükseldim!😱",
-      "channel": "BAY DOKTOR",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T13:01:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/URejBIRCyV4/maxresdefault.jpg",
-      "views": 57064,
-      "url": "https://www.youtube.com/watch?v=URejBIRCyV4"
     },
     {
       "id": "fbRbs-sXIQI",
@@ -779,7 +779,7 @@
       "category": "Music",
       "publishedAt": "2026-12-14T18:25:53Z",
       "thumbnail": "https://i.ytimg.com/vi/fbRbs-sXIQI/maxresdefault.jpg",
-      "views": 407073,
+      "views": 459605,
       "url": "https://www.youtube.com/watch?v=fbRbs-sXIQI"
     },
     {
@@ -789,28 +789,68 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T14:00:03Z",
       "thumbnail": "https://i.ytimg.com/vi/mhPEEQgW47E/maxresdefault.jpg",
-      "views": 84114,
+      "views": 102901,
       "url": "https://www.youtube.com/watch?v=mhPEEQgW47E"
     },
     {
-      "id": "SKHBLGnAYtg",
-      "title": "LOCADA 4 MODEL 4 PERİ 2.0",
-      "channel": "Release - Topic",
+      "id": "NHSzEU0w-mE",
+      "title": "Elif Buse Doğan - Rica (Akustik Renkler Live 2026) | 8K",
+      "channel": "Elif Buse Doğan",
       "category": "Music",
-      "publishedAt": "2026-12-17T09:16:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/SKHBLGnAYtg/maxresdefault.jpg",
-      "views": 35225,
-      "url": "https://www.youtube.com/watch?v=SKHBLGnAYtg"
+      "publishedAt": "2026-12-18T09:02:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/NHSzEU0w-mE/maxresdefault.jpg",
+      "views": 305068,
+      "url": "https://www.youtube.com/watch?v=NHSzEU0w-mE"
     },
     {
-      "id": "_UAsuXaPHHg",
-      "title": "BEBEK OLUP POLİSTEN KAÇTIK -Minecraft",
-      "channel": "Berca",
+      "id": "GtYu8LXLy3U",
+      "title": "FM 27 S2B4 - SIR ÜNVANI NE ZAMAN VERİLECEK?",
+      "channel": "Turancan",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T14:10:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/_UAsuXaPHHg/maxresdefault.jpg",
-      "views": 64351,
-      "url": "https://www.youtube.com/watch?v=_UAsuXaPHHg"
+      "publishedAt": "2026-12-21T23:36:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/GtYu8LXLy3U/maxresdefault.jpg",
+      "views": 222933,
+      "url": "https://www.youtube.com/watch?v=GtYu8LXLy3U"
+    },
+    {
+      "id": "ZDb-E14t_ww",
+      "title": "AHMET ARSLAN – KAFAM BOZUK | Yeni Klip 2027 | Bor Prodüksiyon",
+      "channel": "Bor Prodüksiyon Müzik Film Yapım",
+      "category": "Music",
+      "publishedAt": "2026-12-18T16:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZDb-E14t_ww/maxresdefault.jpg",
+      "views": 38041,
+      "url": "https://www.youtube.com/watch?v=ZDb-E14t_ww"
+    },
+    {
+      "id": "2vXiT9UEGd0",
+      "title": "Küllerimden Doğuyorum! Hedef 2500!👑Canlı Satranç #challengeyourself",
+      "channel": "Satranç Dünyam",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-22T22:24:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/2vXiT9UEGd0/maxresdefault.jpg",
+      "views": 113765,
+      "url": "https://www.youtube.com/watch?v=2vXiT9UEGd0"
+    },
+    {
+      "id": "wN1xvDOnwok",
+      "title": "İntizar",
+      "channel": "Elmira Rəhimova - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-23T08:06:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/wN1xvDOnwok/maxresdefault.jpg",
+      "views": 11945,
+      "url": "https://www.youtube.com/watch?v=wN1xvDOnwok"
+    },
+    {
+      "id": "2OQ5euRb3ZY",
+      "title": "FAKİRDEN ZENGİNE HİKAYE 💸",
+      "channel": "Roblox Tayfa",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:45:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/2OQ5euRb3ZY/maxresdefault.jpg",
+      "views": 35806,
+      "url": "https://www.youtube.com/watch?v=2OQ5euRb3ZY"
     },
     {
       "id": "FIwTjSb253k",
@@ -819,7 +859,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T21:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/FIwTjSb253k/maxresdefault.jpg",
-      "views": 1220540,
+      "views": 1275353,
       "url": "https://www.youtube.com/watch?v=FIwTjSb253k"
     },
     {
@@ -829,28 +869,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T14:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/GtjYALxxKQQ/maxresdefault.jpg",
-      "views": 142848,
+      "views": 160424,
       "url": "https://www.youtube.com/watch?v=GtjYALxxKQQ"
-    },
-    {
-      "id": "KlAh0c0a4CI",
-      "title": "Ayçin Asan - Unutamam Seni",
-      "channel": "Ayçin Asan",
-      "category": "Music",
-      "publishedAt": "2026-12-14T21:37:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/KlAh0c0a4CI/maxresdefault.jpg",
-      "views": 2555136,
-      "url": "https://www.youtube.com/watch?v=KlAh0c0a4CI"
-    },
-    {
-      "id": "oXrW_dDRa1o",
-      "title": "GTA 6'nın İÇİNDE MİNECRAFT OYNADIM 😱 (%100 gerçek)",
-      "channel": "BoraLo",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:30:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/oXrW_dDRa1o/maxresdefault.jpg",
-      "views": 93800,
-      "url": "https://www.youtube.com/watch?v=oXrW_dDRa1o"
     },
     {
       "id": "zdek-95B4Vw",
@@ -859,78 +879,38 @@
       "category": "Music",
       "publishedAt": "2026-12-17T09:17:29Z",
       "thumbnail": "https://i.ytimg.com/vi/zdek-95B4Vw/maxresdefault.jpg",
-      "views": 307380,
+      "views": 341228,
       "url": "https://www.youtube.com/watch?v=zdek-95B4Vw"
     },
     {
-      "id": "9N7BiCxUH7g",
-      "title": "RENK EŞLEŞTİRME SİSTEMİNDE 9 BİN YUMURTA KATLADIK! REKOR! PUBG Mobile",
-      "channel": "Vural Üzül",
+      "id": "_UAsuXaPHHg",
+      "title": "BEBEK OLUP POLİSTEN KAÇTIK -Minecraft",
+      "channel": "Berca",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T15:07:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/9N7BiCxUH7g/maxresdefault.jpg",
-      "views": 131848,
-      "url": "https://www.youtube.com/watch?v=9N7BiCxUH7g"
+      "publishedAt": "2026-12-22T14:10:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/_UAsuXaPHHg/maxresdefault.jpg",
+      "views": 73532,
+      "url": "https://www.youtube.com/watch?v=_UAsuXaPHHg"
     },
     {
-      "id": "m_I05WXzA0U",
-      "title": "Ben Hiç Ayrılmadım Senden",
-      "channel": "Halit Bilgiç - Topic",
+      "id": "KlAh0c0a4CI",
+      "title": "Ayçin Asan - Unutamam Seni",
+      "channel": "Ayçin Asan",
       "category": "Music",
-      "publishedAt": "2026-12-21T20:58:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/m_I05WXzA0U/maxresdefault.jpg",
-      "views": 22384,
-      "url": "https://www.youtube.com/watch?v=m_I05WXzA0U"
+      "publishedAt": "2026-12-14T21:37:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/KlAh0c0a4CI/maxresdefault.jpg",
+      "views": 2661339,
+      "url": "https://www.youtube.com/watch?v=KlAh0c0a4CI"
     },
     {
-      "id": "P6B6wuU5WZc",
-      "title": "UNUTULMA DÜĞMESİ! 🔴 Roblox Brookhaven🏡",
-      "channel": "Ayşem Ece Arı",
+      "id": "LQ1rmnhMzow",
+      "title": "Minecraft’ta GÖKÇE GİZLİCE KARANLIK KRAL OLDU",
+      "channel": "GÖKÇE",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T12:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/P6B6wuU5WZc/maxresdefault.jpg",
-      "views": 69253,
-      "url": "https://www.youtube.com/watch?v=P6B6wuU5WZc"
-    },
-    {
-      "id": "AsNmRuqf1OA",
-      "title": "Aşka Yürek Gerek",
-      "channel": "Reynmen - Topic",
-      "category": "Music",
-      "publishedAt": "2026-11-25T16:57:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/AsNmRuqf1OA/maxresdefault.jpg",
-      "views": 113218,
-      "url": "https://www.youtube.com/watch?v=AsNmRuqf1OA"
-    },
-    {
-      "id": "PTa5Z8XTINU",
-      "title": "OHAAA!! Bu Taktikle Ibra Paketine 2 Kez TEK ATTIM!! 9K MC'ye 5 EPIC Birden Aldıkk!!",
-      "channel": "Remzi Kamalak Vol.2",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:01:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/PTa5Z8XTINU/maxresdefault.jpg",
-      "views": 144751,
-      "url": "https://www.youtube.com/watch?v=PTa5Z8XTINU"
-    },
-    {
-      "id": "ZDb-E14t_ww",
-      "title": "AHMET ARSLAN – KAFAM BOZUK | Yeni Klip 2027 | Bor Prodüksiyon",
-      "channel": "Bor Prodüksiyon Müzik Film Yapım",
-      "category": "Music",
-      "publishedAt": "2026-12-18T16:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZDb-E14t_ww/maxresdefault.jpg",
-      "views": 33512,
-      "url": "https://www.youtube.com/watch?v=ZDb-E14t_ww"
-    },
-    {
-      "id": "dvMUi_1TpQI",
-      "title": "GTA 6'NIN EN NADİR ARABASI!",
-      "channel": "Baturay Anar",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T15:58:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/dvMUi_1TpQI/maxresdefault.jpg",
-      "views": 163483,
-      "url": "https://www.youtube.com/watch?v=dvMUi_1TpQI"
+      "publishedAt": "2026-12-22T14:47:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/LQ1rmnhMzow/maxresdefault.jpg",
+      "views": 67847,
+      "url": "https://www.youtube.com/watch?v=LQ1rmnhMzow"
     },
     {
       "id": "r02NDfEeuok",
@@ -939,98 +919,78 @@
       "category": "Music",
       "publishedAt": "2026-12-20T18:08:20Z",
       "thumbnail": "https://i.ytimg.com/vi/r02NDfEeuok/maxresdefault.jpg",
-      "views": 40054,
+      "views": 47142,
       "url": "https://www.youtube.com/watch?v=r02NDfEeuok"
     },
     {
-      "id": "G6RajdyIl4Y",
-      "title": "TEK BİR KAŞIKLA TÜM MAĞARAYI KAZDIM!? ⛏️ | DIG UP",
-      "channel": "Barış Can",
+      "id": "caD2p21cwlE",
+      "title": "TOPUN ÜSTÜNDE KÖYÜN YANSIMASINI BULDUK! 😱⚽",
+      "channel": "Oyuncu Aile",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T14:36:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/G6RajdyIl4Y/maxresdefault.jpg",
-      "views": 143286,
-      "url": "https://www.youtube.com/watch?v=G6RajdyIl4Y"
+      "publishedAt": "2026-12-23T13:30:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/caD2p21cwlE/maxresdefault.jpg",
+      "views": 39757,
+      "url": "https://www.youtube.com/watch?v=caD2p21cwlE"
     },
     {
-      "id": "54cU9Y3TTv4",
-      "title": "Eskitilmiş (Biz Bize Live Session)",
-      "channel": "Release - Topic",
+      "id": "AsNmRuqf1OA",
+      "title": "Aşka Yürek Gerek",
+      "channel": "Reynmen - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-22T10:38:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/54cU9Y3TTv4/maxresdefault.jpg",
-      "views": 12813,
-      "url": "https://www.youtube.com/watch?v=54cU9Y3TTv4"
+      "publishedAt": "2026-11-25T16:57:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/AsNmRuqf1OA/maxresdefault.jpg",
+      "views": 122228,
+      "url": "https://www.youtube.com/watch?v=AsNmRuqf1OA"
     },
     {
-      "id": "I83gmsY8s3o",
-      "title": "BBL Esports vs Eternal Fire | Kaybedenler Finali | TESFED Türkiye Kupası 2026 VALORANT",
-      "channel": "Türkiye Espor Federasyonu",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T20:30:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/I83gmsY8s3o/maxresdefault.jpg",
-      "views": 176605,
-      "url": "https://www.youtube.com/watch?v=I83gmsY8s3o"
-    },
-    {
-      "id": "Z7iMGqVzp80",
-      "title": "İbrahim Kavurkacı  -Der Beni Der Beni Gülüm Senindir  2026 Akustik Audio ",
-      "channel": "İbrahim Kavurkacı",
-      "category": "Music",
-      "publishedAt": "2026-12-18T15:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/Z7iMGqVzp80/maxresdefault.jpg",
-      "views": 70738,
-      "url": "https://www.youtube.com/watch?v=Z7iMGqVzp80"
-    },
-    {
-      "id": "DmgLnxf2xTg",
-      "title": "TEK Bir Tavukla MİLYONER Olabilir miyim? | Farming Simulator 25",
-      "channel": "VXRTEX",
+      "id": "4EGz-HUly98",
+      "title": "GÜROL Bir Evcil CANAVAR - Minecraft",
+      "channel": "Gürol ve Tombiş",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T10:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/DmgLnxf2xTg/maxresdefault.jpg",
-      "views": 358558,
-      "url": "https://www.youtube.com/watch?v=DmgLnxf2xTg"
+      "publishedAt": "2026-12-23T11:40:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/4EGz-HUly98/maxresdefault.jpg",
+      "views": 25666,
+      "url": "https://www.youtube.com/watch?v=4EGz-HUly98"
     },
     {
-      "id": "uIaVc3IlvH4",
-      "title": "Rampapam 2.0",
-      "channel": "kaan.eu - Topic",
+      "id": "ZMDkxaYcvZ0",
+      "title": "Bendeniz & Harun Kolçak – Elimde Değil (Remix) | DJ CardinaLe",
+      "channel": "DJ CardinaLe",
       "category": "Music",
-      "publishedAt": "2026-12-15T10:02:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/uIaVc3IlvH4/maxresdefault.jpg",
-      "views": 70227,
-      "url": "https://www.youtube.com/watch?v=uIaVc3IlvH4"
+      "publishedAt": "2026-12-19T16:16:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZMDkxaYcvZ0/maxresdefault.jpg",
+      "views": 33783,
+      "url": "https://www.youtube.com/watch?v=ZMDkxaYcvZ0"
     },
     {
-      "id": "Zl2ZiDFmrwg",
-      "title": "RIOT CHO'GATH JUNGLE'I NERFLEMEYİ UNUTTU...",
-      "channel": "Archelaus",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T15:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/Zl2ZiDFmrwg/maxresdefault.jpg",
-      "views": 89730,
-      "url": "https://www.youtube.com/watch?v=Zl2ZiDFmrwg"
+      "id": "U8jVBjINRSo",
+      "title": "Ağaçlar Bizi Cidden Sevmiyor!",
+      "channel": "Kayzer",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-22T14:55:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/U8jVBjINRSo/maxresdefault.jpg",
+      "views": 82046,
+      "url": "https://www.youtube.com/watch?v=U8jVBjINRSo"
     },
     {
-      "id": "nLLPtgV3wkQ",
-      "title": "Şimdi Nerdesin (feat. Faruk Bozkurt)",
-      "channel": "İbrahim Kaya - Topic",
+      "id": "zkiHG5WlZzE",
+      "title": "Düşler Kurdum Gördün mü",
+      "channel": "Yvkup65 - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-10T16:30:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/nLLPtgV3wkQ/maxresdefault.jpg",
-      "views": 168981,
-      "url": "https://www.youtube.com/watch?v=nLLPtgV3wkQ"
+      "publishedAt": "2026-12-22T13:29:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/zkiHG5WlZzE/maxresdefault.jpg",
+      "views": 13659,
+      "url": "https://www.youtube.com/watch?v=zkiHG5WlZzE"
     },
     {
-      "id": "lFDOrpsA92Q",
-      "title": "Dan The Man'i %100 Bitirmek Beni ÇILDIRTTI!",
-      "channel": "Hasagen",
+      "id": "FrmNHbeRjzU",
+      "title": "Minecraft’ta VÜCUDUMU KAYBEDİYORUM!",
+      "channel": "Aphernix",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T18:58:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/lFDOrpsA92Q/maxresdefault.jpg",
-      "views": 232620,
-      "url": "https://www.youtube.com/watch?v=lFDOrpsA92Q"
+      "publishedAt": "2026-12-22T15:15:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/FrmNHbeRjzU/maxresdefault.jpg",
+      "views": 84318,
+      "url": "https://www.youtube.com/watch?v=FrmNHbeRjzU"
     },
     {
       "id": "4kg76rK-hSE",
@@ -1039,18 +999,238 @@
       "category": "Music",
       "publishedAt": "2026-12-16T10:47:41Z",
       "thumbnail": "https://i.ytimg.com/vi/4kg76rK-hSE/maxresdefault.jpg",
-      "views": 102414,
+      "views": 116076,
       "url": "https://www.youtube.com/watch?v=4kg76rK-hSE"
     },
     {
-      "id": "Bs_1v770yG8",
-      "title": "🔥GUINEVERE İLE TEK KOMBODA YOK ET! - Mobile Legends",
-      "channel": "Paranoid Youtube",
+      "id": "X9vwbiQOPhA",
+      "title": "SÜPER AYI KÜÇÜK KAPLUMBAĞAYI KURTARDI! 😱| Super Bear Adventure",
+      "channel": "Cici Ayı",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T15:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/Bs_1v770yG8/maxresdefault.jpg",
-      "views": 77063,
-      "url": "https://www.youtube.com/watch?v=Bs_1v770yG8"
+      "publishedAt": "2026-12-22T15:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/X9vwbiQOPhA/maxresdefault.jpg",
+      "views": 49174,
+      "url": "https://www.youtube.com/watch?v=X9vwbiQOPhA"
+    },
+    {
+      "id": "8pH6-f8-odg",
+      "title": "Ben Ne Yangınlar Gördüm 2.0",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T10:37:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/8pH6-f8-odg/maxresdefault.jpg",
+      "views": 10647,
+      "url": "https://www.youtube.com/watch?v=8pH6-f8-odg"
+    },
+    {
+      "id": "PTa5Z8XTINU",
+      "title": "OHAAA!! Bu Taktikle Ibra Paketine 2 Kez TEK ATTIM!! 9K MC'ye 5 EPIC Birden Aldıkk!!",
+      "channel": "Remzi Kamalak Vol.2",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T14:01:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/PTa5Z8XTINU/maxresdefault.jpg",
+      "views": 162552,
+      "url": "https://www.youtube.com/watch?v=PTa5Z8XTINU"
+    },
+    {
+      "id": "xLvx9JUcr-A",
+      "title": "FADIL AYDIN | SEYYAH (AKUSTİK)",
+      "channel": "FADIL AYDIN",
+      "category": "Music",
+      "publishedAt": "2026-12-22T16:50:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/xLvx9JUcr-A/maxresdefault.jpg",
+      "views": 26844,
+      "url": "https://www.youtube.com/watch?v=xLvx9JUcr-A"
+    },
+    {
+      "id": "oADGR9zke1c",
+      "title": "+6 GOL ! ROBERTO CARLOS 27 METRE FRİKİK GOL 😱 ÜMİDİ VS BATU KAPIŞMA LİGİ 2027 !",
+      "channel": "Ümidi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T06:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/oADGR9zke1c/maxresdefault.jpg",
+      "views": 106605,
+      "url": "https://www.youtube.com/watch?v=oADGR9zke1c"
+    },
+    {
+      "id": "q83iQgaYBBs",
+      "title": "Delirdim Geceleri ( Furkan Demir Remix ) Hadise - Ara Beni",
+      "channel": "Furkan Demir Music",
+      "category": "Music",
+      "publishedAt": "2026-12-18T16:01:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/q83iQgaYBBs/maxresdefault.jpg",
+      "views": 45455,
+      "url": "https://www.youtube.com/watch?v=q83iQgaYBBs"
+    },
+    {
+      "id": "MVck-9OnPis",
+      "title": "Aybüke'yi Trolleddim !! KIŞKIRTMAAAA 😂 Roblox Traps Hug Tower",
+      "channel": "Babi Oyunda",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T14:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/MVck-9OnPis/maxresdefault.jpg",
+      "views": 26496,
+      "url": "https://www.youtube.com/watch?v=MVck-9OnPis"
+    },
+    {
+      "id": "Z7iMGqVzp80",
+      "title": "İbrahim Kavurkacı  -Der Beni Der Beni Gülüm Senindir  2026 Akustik Audio ",
+      "channel": "İbrahim Kavurkacı",
+      "category": "Music",
+      "publishedAt": "2026-12-18T15:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z7iMGqVzp80/maxresdefault.jpg",
+      "views": 81620,
+      "url": "https://www.youtube.com/watch?v=Z7iMGqVzp80"
+    },
+    {
+      "id": "YSTvqhDU74Q",
+      "title": "MİNE BENDEN NE SAKLIYOR? - ROBLOX",
+      "channel": "Mine ile Green",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T13:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/YSTvqhDU74Q/maxresdefault.jpg",
+      "views": 45145,
+      "url": "https://www.youtube.com/watch?v=YSTvqhDU74Q"
+    },
+    {
+      "id": "uIaVc3IlvH4",
+      "title": "Rampapam 2.0",
+      "channel": "kaan.eu - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T10:02:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/uIaVc3IlvH4/maxresdefault.jpg",
+      "views": 79110,
+      "url": "https://www.youtube.com/watch?v=uIaVc3IlvH4"
+    },
+    {
+      "id": "CYhByFYW9Vs",
+      "title": "Roblox'ta ÖĞRETMEN OLDUM !!",
+      "channel": "Ceren",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-22T13:30:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/CYhByFYW9Vs/maxresdefault.jpg",
+      "views": 63435,
+      "url": "https://www.youtube.com/watch?v=CYhByFYW9Vs"
+    },
+    {
+      "id": "He-UoLr-TEk",
+      "title": "Clean Bandit - Rockabye (Lyrics) ft. Sean Paul & Anne-Marie (432Hz)",
+      "channel": "432Hz VIBEz",
+      "category": "Music",
+      "publishedAt": "2026-12-22T16:30:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/He-UoLr-TEk/maxresdefault.jpg",
+      "views": 182993,
+      "url": "https://www.youtube.com/watch?v=He-UoLr-TEk"
+    },
+    {
+      "id": "ZLTnkwKZA8o",
+      "title": "TÜM HAMBURGERLERİ YEDİM! ŞİŞMAN AYI OLDUM 😱 | Super Bear Adventure",
+      "channel": "MamiJOY",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T15:10:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZLTnkwKZA8o/maxresdefault.jpg",
+      "views": 45780,
+      "url": "https://www.youtube.com/watch?v=ZLTnkwKZA8o"
+    },
+    {
+      "id": "avztNHjPqLM",
+      "title": "Bilemezsin Sen (Arabesk Performans Cover)",
+      "channel": "Anatolian Arabesk Lab",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-20T12:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/avztNHjPqLM/maxresdefault.jpg",
+      "views": 36510,
+      "url": "https://www.youtube.com/watch?v=avztNHjPqLM"
+    },
+    {
+      "id": "ko7r9bvf3oQ",
+      "title": "Steal an Egg'de BUZUL TRAIL ile SIFIRDAN BAŞLIYORUM! (Divine Geldi..💀)",
+      "channel": "Harika Panda",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T16:30:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/ko7r9bvf3oQ/maxresdefault.jpg",
+      "views": 90410,
+      "url": "https://www.youtube.com/watch?v=ko7r9bvf3oQ"
+    },
+    {
+      "id": "DwTqmMhWMds",
+      "title": "Aura Wave Music - UYUMAZ (Resmî Klip)",
+      "channel": "Aura Wave Music",
+      "category": "Music",
+      "publishedAt": "2026-12-18T07:27:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/DwTqmMhWMds/maxresdefault.jpg",
+      "views": 19570,
+      "url": "https://www.youtube.com/watch?v=DwTqmMhWMds"
+    },
+    {
+      "id": "G6RajdyIl4Y",
+      "title": "TEK BİR KAŞIKLA TÜM MAĞARAYI KAZDIM!? ⛏️ | DIG UP",
+      "channel": "Barış Can",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T14:36:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/G6RajdyIl4Y/maxresdefault.jpg",
+      "views": 149888,
+      "url": "https://www.youtube.com/watch?v=G6RajdyIl4Y"
+    },
+    {
+      "id": "ty-Y4fUNW4I",
+      "title": "ayrı düştüm yarumdan",
+      "channel": "Vira Kemençe",
+      "category": "Music",
+      "publishedAt": "2026-12-18T16:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/ty-Y4fUNW4I/maxresdefault.jpg",
+      "views": 48063,
+      "url": "https://www.youtube.com/watch?v=ty-Y4fUNW4I"
+    },
+    {
+      "id": "dvMUi_1TpQI",
+      "title": "GTA 6'NIN EN NADİR ARABASI!",
+      "channel": "Baturay Anar",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T15:58:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/dvMUi_1TpQI/maxresdefault.jpg",
+      "views": 171885,
+      "url": "https://www.youtube.com/watch?v=dvMUi_1TpQI"
+    },
+    {
+      "id": "NuM32HaK01Y",
+      "title": "Keça Delal",
+      "channel": "Mehdi Mutlu - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-14T16:05:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/NuM32HaK01Y/maxresdefault.jpg",
+      "views": 42043,
+      "url": "https://www.youtube.com/watch?v=NuM32HaK01Y"
+    },
+    {
+      "id": "vdcto8aRoQw",
+      "title": "1 Milyar Limon Sıkma Oyununu %100 Bitirdim!",
+      "channel": "Hasagen",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T18:59:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/vdcto8aRoQw/maxresdefault.jpg",
+      "views": 93312,
+      "url": "https://www.youtube.com/watch?v=vdcto8aRoQw"
+    },
+    {
+      "id": "nLLPtgV3wkQ",
+      "title": "Şimdi Nerdesin (feat. Faruk Bozkurt)",
+      "channel": "İbrahim Kaya - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-10T16:30:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/nLLPtgV3wkQ/maxresdefault.jpg",
+      "views": 184943,
+      "url": "https://www.youtube.com/watch?v=nLLPtgV3wkQ"
+    },
+    {
+      "id": "QyJ7brpgCxo",
+      "title": "BEBEK SONIC İLE 3 FELAKETTEN KURTULDUK! 😱 MINECRAFT FİLMİ",
+      "channel": "Enes Arslan",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T14:11:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/QyJ7brpgCxo/maxresdefault.jpg",
+      "views": 47109,
+      "url": "https://www.youtube.com/watch?v=QyJ7brpgCxo"
     },
     {
       "id": "XgaBcRI4VSk",
@@ -1059,7 +1239,7 @@
       "category": "Music",
       "publishedAt": "2026-12-16T10:22:42Z",
       "thumbnail": "https://i.ytimg.com/vi/XgaBcRI4VSk/maxresdefault.jpg",
-      "views": 214318,
+      "views": 236196,
       "url": "https://www.youtube.com/watch?v=XgaBcRI4VSk"
     },
     {
@@ -1069,88 +1249,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T13:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/TKN9Jt_gM_s/maxresdefault.jpg",
-      "views": 76425,
+      "views": 83352,
       "url": "https://www.youtube.com/watch?v=TKN9Jt_gM_s"
-    },
-    {
-      "id": "ty-Y4fUNW4I",
-      "title": "ayrı düştüm yarumdan",
-      "channel": "Vira Kemençe",
-      "category": "Music",
-      "publishedAt": "2026-12-18T16:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/ty-Y4fUNW4I/maxresdefault.jpg",
-      "views": 42976,
-      "url": "https://www.youtube.com/watch?v=ty-Y4fUNW4I"
-    },
-    {
-      "id": "X9vwbiQOPhA",
-      "title": "SÜPER AYI KÜÇÜK KAPLUMBAĞAYI KURTARDI! 😱| Super Bear Adventure",
-      "channel": "Cici Ayı",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T15:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/X9vwbiQOPhA/maxresdefault.jpg",
-      "views": 38875,
-      "url": "https://www.youtube.com/watch?v=X9vwbiQOPhA"
-    },
-    {
-      "id": "ciUXJ_WODeg",
-      "title": "Bir Yudum Sevdaya Ömrümü Verdim",
-      "channel": "Anatolian Arabesk Lab - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-18T10:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/ciUXJ_WODeg/maxresdefault.jpg",
-      "views": 70813,
-      "url": "https://www.youtube.com/watch?v=ciUXJ_WODeg"
-    },
-    {
-      "id": "5WVBIB-DeMA",
-      "title": "4 KİŞİ TEK BİSİKLET SÜRDÜK! - GTA 5",
-      "channel": "Lia Plays",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T13:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/5WVBIB-DeMA/maxresdefault.jpg",
-      "views": 106239,
-      "url": "https://www.youtube.com/watch?v=5WVBIB-DeMA"
-    },
-    {
-      "id": "NuM32HaK01Y",
-      "title": "Keça Delal",
-      "channel": "Mehdi Mutlu - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-14T16:05:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/NuM32HaK01Y/maxresdefault.jpg",
-      "views": 37335,
-      "url": "https://www.youtube.com/watch?v=NuM32HaK01Y"
-    },
-    {
-      "id": "V6yFSBCVSqo",
-      "title": "YENİ 0.08 SENS ayarım ile 12 saat oynadım!",
-      "channel": "CombatRy",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T13:03:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/V6yFSBCVSqo/maxresdefault.jpg",
-      "views": 225227,
-      "url": "https://www.youtube.com/watch?v=V6yFSBCVSqo"
-    },
-    {
-      "id": "vlaY_Yi12JE",
-      "title": "Seni Unutmaya Ömrüm Yeter Mi",
-      "channel": "AlaTurka - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T10:45:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/vlaY_Yi12JE/maxresdefault.jpg",
-      "views": 90320,
-      "url": "https://www.youtube.com/watch?v=vlaY_Yi12JE"
-    },
-    {
-      "id": "YSTvqhDU74Q",
-      "title": "MİNE BENDEN NE SAKLIYOR? - ROBLOX",
-      "channel": "Mine ile Green",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T13:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/YSTvqhDU74Q/maxresdefault.jpg",
-      "views": 36967,
-      "url": "https://www.youtube.com/watch?v=YSTvqhDU74Q"
     },
     {
       "id": "FU4CP-wvRxc",
@@ -1159,138 +1259,78 @@
       "category": "Music",
       "publishedAt": "2026-11-25T16:57:30Z",
       "thumbnail": "https://i.ytimg.com/vi/FU4CP-wvRxc/maxresdefault.jpg",
-      "views": 57394,
+      "views": 65265,
       "url": "https://www.youtube.com/watch?v=FU4CP-wvRxc"
     },
     {
-      "id": "CYhByFYW9Vs",
-      "title": "Roblox'ta ÖĞRETMEN OLDUM !!",
-      "channel": "Ceren",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T13:30:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/CYhByFYW9Vs/maxresdefault.jpg",
-      "views": 52465,
-      "url": "https://www.youtube.com/watch?v=CYhByFYW9Vs"
-    },
-    {
-      "id": "TP6BfLm9izI",
-      "title": "Yağmur 2.0",
-      "channel": "Doçend - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/TP6BfLm9izI/maxresdefault.jpg",
-      "views": 315861,
-      "url": "https://www.youtube.com/watch?v=TP6BfLm9izI"
-    },
-    {
-      "id": "42Y5seqyN7U",
-      "title": "+2 RÖVAŞATA ! 2 BOMBA PLASE! ROBERTO CARLOS 26 METRE FRİKİK GOL 😱 ÜMİDİ VS SESEGEL KAPIŞMA LİGİ 2027",
-      "channel": "Ümidi",
+      "id": "Zl2ZiDFmrwg",
+      "title": "RIOT CHO'GATH JUNGLE'I NERFLEMEYİ UNUTTU...",
+      "channel": "Archelaus",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T06:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/42Y5seqyN7U/maxresdefault.jpg",
-      "views": 195280,
-      "url": "https://www.youtube.com/watch?v=42Y5seqyN7U"
+      "publishedAt": "2026-12-21T15:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/Zl2ZiDFmrwg/maxresdefault.jpg",
+      "views": 93930,
+      "url": "https://www.youtube.com/watch?v=Zl2ZiDFmrwg"
     },
     {
-      "id": "zkiHG5WlZzE",
-      "title": "Düşler Kurdum Gördün mü",
-      "channel": "Yvkup65 - Topic",
+      "id": "vlaY_Yi12JE",
+      "title": "Seni Unutmaya Ömrüm Yeter Mi",
+      "channel": "AlaTurka - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-22T13:29:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/zkiHG5WlZzE/maxresdefault.jpg",
-      "views": 8231,
-      "url": "https://www.youtube.com/watch?v=zkiHG5WlZzE"
+      "publishedAt": "2026-12-15T10:45:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/vlaY_Yi12JE/maxresdefault.jpg",
+      "views": 96835,
+      "url": "https://www.youtube.com/watch?v=vlaY_Yi12JE"
     },
     {
-      "id": "awX8hN7_HPw",
-      "title": "Minecraft ama ŞANS BLOĞU MEDENİYETİNDE İşler Karışıyor...",
-      "channel": "Wity",
+      "id": "DmgLnxf2xTg",
+      "title": "TEK Bir Tavukla MİLYONER Olabilir miyim? | Farming Simulator 25",
+      "channel": "VXRTEX",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T09:53:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/awX8hN7_HPw/maxresdefault.jpg",
-      "views": 203730,
-      "url": "https://www.youtube.com/watch?v=awX8hN7_HPw"
+      "publishedAt": "2026-12-20T10:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/DmgLnxf2xTg/maxresdefault.jpg",
+      "views": 388689,
+      "url": "https://www.youtube.com/watch?v=DmgLnxf2xTg"
     },
     {
-      "id": "xLvx9JUcr-A",
-      "title": "FADIL AYDIN | SEYYAH (AKUSTİK)",
-      "channel": "FADIL AYDIN",
+      "id": "vLJ03flpw48",
+      "title": "gönülden gönüle gezebilirsin",
+      "channel": "jinn - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-22T16:50:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/xLvx9JUcr-A/maxresdefault.jpg",
-      "views": 19308,
-      "url": "https://www.youtube.com/watch?v=xLvx9JUcr-A"
+      "publishedAt": "2026-12-22T11:19:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/vLJ03flpw48/maxresdefault.jpg",
+      "views": 14321,
+      "url": "https://www.youtube.com/watch?v=vLJ03flpw48"
     },
     {
-      "id": "ZLTnkwKZA8o",
-      "title": "TÜM HAMBURGERLERİ YEDİM! ŞİŞMAN AYI OLDUM 😱 | Super Bear Adventure",
-      "channel": "MamiJOY",
+      "id": "5WVBIB-DeMA",
+      "title": "4 KİŞİ TEK BİSİKLET SÜRDÜK! - GTA 5",
+      "channel": "Lia Plays",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T15:10:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZLTnkwKZA8o/maxresdefault.jpg",
-      "views": 38326,
-      "url": "https://www.youtube.com/watch?v=ZLTnkwKZA8o"
+      "publishedAt": "2026-12-21T13:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/5WVBIB-DeMA/maxresdefault.jpg",
+      "views": 114255,
+      "url": "https://www.youtube.com/watch?v=5WVBIB-DeMA"
     },
     {
-      "id": "ZMDkxaYcvZ0",
-      "title": "Bendeniz & Harun Kolçak – Elimde Değil (Remix) | DJ CardinaLe",
-      "channel": "DJ CardinaLe",
-      "category": "Music",
-      "publishedAt": "2026-12-19T16:16:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZMDkxaYcvZ0/maxresdefault.jpg",
-      "views": 27310,
-      "url": "https://www.youtube.com/watch?v=ZMDkxaYcvZ0"
+      "id": "dho3OclYRSM",
+      "title": "MegaBeatsZ - Yalla Yalla (Te Ma Etmaje Mix)",
+      "channel": "MegaBeatsZ",
+      "category": "News",
+      "publishedAt": "2026-12-07T06:50:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/dho3OclYRSM/maxresdefault.jpg",
+      "views": 715922,
+      "url": "https://www.youtube.com/watch?v=dho3OclYRSM"
     },
     {
-      "id": "vKhEwAI9WzY",
-      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-      "channel": "Gamer Robot",
+      "id": "Bs_1v770yG8",
+      "title": "🔥GUINEVERE İLE TEK KOMBODA YOK ET! - Mobile Legends",
+      "channel": "Paranoid Youtube",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T03:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
-      "views": 6086903,
-      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
-    },
-    {
-      "id": "GCV0Ygr1BRw",
-      "title": "Mahsun Kırmızıgül - Sende Kaldı Yüreğim",
-      "channel": "A1 Müzik Yapım",
-      "category": "Music",
-      "publishedAt": "2026-12-17T21:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/GCV0Ygr1BRw/maxresdefault.jpg",
-      "views": 840025,
-      "url": "https://www.youtube.com/watch?v=GCV0Ygr1BRw"
-    },
-    {
-      "id": "aDW2yevbVOc",
-      "title": "Minecraft SMP'nin En ZENGİN Oynucusu Oldum - TeSMP Bölüm 1",
-      "channel": "YusufTe Kesitleri",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/aDW2yevbVOc/maxresdefault.jpg",
-      "views": 444335,
-      "url": "https://www.youtube.com/watch?v=aDW2yevbVOc"
-    },
-    {
-      "id": "1ajq2SaA7Q0",
-      "title": "Az Bana Gönder 🥀 | Hazana Ermeden Bahara Ömrüm – Anatolia Sound",
-      "channel": "Anatolia Sound",
-      "category": "Music",
-      "publishedAt": "2026-12-17T17:33:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/1ajq2SaA7Q0/maxresdefault.jpg",
-      "views": 70742,
-      "url": "https://www.youtube.com/watch?v=1ajq2SaA7Q0"
-    },
-    {
-      "id": "U8jVBjINRSo",
-      "title": "Ağaçlar Bizi Cidden Sevmiyor!",
-      "channel": "Kayzer",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T14:55:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/U8jVBjINRSo/maxresdefault.jpg",
-      "views": 58396,
-      "url": "https://www.youtube.com/watch?v=U8jVBjINRSo"
+      "publishedAt": "2026-12-22T15:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/Bs_1v770yG8/maxresdefault.jpg",
+      "views": 83734,
+      "url": "https://www.youtube.com/watch?v=Bs_1v770yG8"
     },
     {
       "id": "YaxxQ6s9Ph4",
@@ -1299,37 +1339,97 @@
       "category": "Music",
       "publishedAt": "2026-12-14T13:14:08Z",
       "thumbnail": "https://i.ytimg.com/vi/YaxxQ6s9Ph4/maxresdefault.jpg",
-      "views": 72814,
+      "views": 79574,
       "url": "https://www.youtube.com/watch?v=YaxxQ6s9Ph4"
     },
     {
-      "id": "XVajPRPENS0",
-      "title": "Beamng Ama Motor Akrobatıyım!",
-      "channel": "Hawk Pawk",
-      "category": "Music",
-      "publishedAt": "2026-12-21T13:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/XVajPRPENS0/maxresdefault.jpg",
-      "views": 98998,
-      "url": "https://www.youtube.com/watch?v=XVajPRPENS0"
+      "id": "V6yFSBCVSqo",
+      "title": "YENİ 0.08 SENS ayarım ile 12 saat oynadım!",
+      "channel": "CombatRy",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T13:03:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/V6yFSBCVSqo/maxresdefault.jpg",
+      "views": 244080,
+      "url": "https://www.youtube.com/watch?v=V6yFSBCVSqo"
     },
     {
-      "id": "k6rROAATopo",
-      "title": "Onay ŞAHİN - Erzurum Treni",
-      "channel": "Onay Şahin",
+      "id": "ggBuwoI0ln8",
+      "title": "Houssem Najai feat. Imael Angel – Da Da Da (Bad Times Remix) | Jamaican Arabic Afro House",
+      "channel": "Houssem Najai",
       "category": "Music",
-      "publishedAt": "2026-12-18T14:54:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/k6rROAATopo/maxresdefault.jpg",
-      "views": 146676,
-      "url": "https://www.youtube.com/watch?v=k6rROAATopo"
+      "publishedAt": "2026-12-13T12:53:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/ggBuwoI0ln8/maxresdefault.jpg",
+      "views": 383279,
+      "url": "https://www.youtube.com/watch?v=ggBuwoI0ln8"
+    },
+    {
+      "id": "arGpVbhDj14",
+      "title": "SADECE HIZLI OYUNCULARLA ŞAMPİYONLAR LİGİ KAZANMAK? FC 27",
+      "channel": "Arden Papazyan",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T15:11:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/arGpVbhDj14/maxresdefault.jpg",
+      "views": 85335,
+      "url": "https://www.youtube.com/watch?v=arGpVbhDj14"
+    },
+    {
+      "id": "TP6BfLm9izI",
+      "title": "Yağmur 2.0",
+      "channel": "Doçend - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/TP6BfLm9izI/maxresdefault.jpg",
+      "views": 342793,
+      "url": "https://www.youtube.com/watch?v=TP6BfLm9izI"
+    },
+    {
+      "id": "3qxteTK4zXo",
+      "title": "SPORCU AİLE SENİ EVLAT EDİNDİ! - Roblox Brookhaven",
+      "channel": "Dufi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T14:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/3qxteTK4zXo/maxresdefault.jpg",
+      "views": 23618,
+      "url": "https://www.youtube.com/watch?v=3qxteTK4zXo"
+    },
+    {
+      "id": "GCV0Ygr1BRw",
+      "title": "Mahsun Kırmızıgül - Sende Kaldı Yüreğim",
+      "channel": "A1 Müzik Yapım",
+      "category": "Music",
+      "publishedAt": "2026-12-17T21:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/GCV0Ygr1BRw/maxresdefault.jpg",
+      "views": 966183,
+      "url": "https://www.youtube.com/watch?v=GCV0Ygr1BRw"
+    },
+    {
+      "id": "0FVZp4G_cbA",
+      "title": "ONLAR SENİ HATIRLIYOR! - Roblox",
+      "channel": "EAMR Roblox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/0FVZp4G_cbA/maxresdefault.jpg",
+      "views": 36718,
+      "url": "https://www.youtube.com/watch?v=0FVZp4G_cbA"
+    },
+    {
+      "id": "9BJ6PAGfHPA",
+      "title": "Havva Öğüt - Aşk Mı Sandın",
+      "channel": "Havva Öğüt",
+      "category": "Music",
+      "publishedAt": "2026-12-19T16:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/9BJ6PAGfHPA/maxresdefault.jpg",
+      "views": 65188,
+      "url": "https://www.youtube.com/watch?v=9BJ6PAGfHPA"
     },
     {
       "id": "_81cbbEoL1E",
-      "title": "GELSİN PARALAR! GTA 6 TÜRKÇE 31. Bölüm",
+      "title": "GELSİN PARALAR! GTA 6 TÜRKÇE DUBLAJ 31. Bölüm",
       "channel": "TAMER",
       "category": "Gaming",
       "publishedAt": "2026-12-22T14:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/_81cbbEoL1E/maxresdefault.jpg",
-      "views": 59040,
+      "views": 65605,
       "url": "https://www.youtube.com/watch?v=_81cbbEoL1E"
     },
     {
@@ -1339,68 +1439,28 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:03:56Z",
       "thumbnail": "https://i.ytimg.com/vi/6pI3OsX7uK4/maxresdefault.jpg",
-      "views": 127322,
+      "views": 138348,
       "url": "https://www.youtube.com/watch?v=6pI3OsX7uK4"
     },
     {
-      "id": "y3sV_m2jyzs",
-      "title": "HAVUZDA SAKIN SUYA DÜŞME!! - Who's Your Daddy",
-      "channel": "Gaffurun Patileri",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T12:28:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/y3sV_m2jyzs/maxresdefault.jpg",
-      "views": 36777,
-      "url": "https://www.youtube.com/watch?v=y3sV_m2jyzs"
+      "id": "I83gmsY8s3o",
+      "title": "BBL Esports vs Eternal Fire | Kaybedenler Finali | TESFED Türkiye Kupası 2026 VALORANT",
+      "channel": "Türkiye Espor Federasyonu",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-22T20:30:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/I83gmsY8s3o/maxresdefault.jpg",
+      "views": 177291,
+      "url": "https://www.youtube.com/watch?v=I83gmsY8s3o"
     },
     {
-      "id": "rnHkxRRGc5E",
-      "title": "Neredeysen Gel Birtanem Yanıma 💔 | Efo & Gökhan Doğanay",
-      "channel": "Arabesk Design ",
+      "id": "1ajq2SaA7Q0",
+      "title": "Az Bana Gönder 🥀 | Hazana Ermeden Bahara Ömrüm – Anatolia Sound",
+      "channel": "Anatolia Sound",
       "category": "Music",
-      "publishedAt": "2026-12-15T20:45:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/rnHkxRRGc5E/maxresdefault.jpg",
-      "views": 643633,
-      "url": "https://www.youtube.com/watch?v=rnHkxRRGc5E"
-    },
-    {
-      "id": "QyJ7brpgCxo",
-      "title": "BEBEK SONIC İLE 3 FELAKETTEN KURTULDUK! 😱 MINECRAFT FİLMİ",
-      "channel": "Enes Arslan",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:11:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/QyJ7brpgCxo/maxresdefault.jpg",
-      "views": 36678,
-      "url": "https://www.youtube.com/watch?v=QyJ7brpgCxo"
-    },
-    {
-      "id": "3D-0RMvls4o",
-      "title": "Bahar Ateş -Bahar Ateş Şarkıları Mashup Vol. 4 | Official Video",
-      "channel": "BAHAR ATEŞ",
-      "category": "Music",
-      "publishedAt": "2026-12-17T21:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/3D-0RMvls4o/maxresdefault.jpg",
-      "views": 173370,
-      "url": "https://www.youtube.com/watch?v=3D-0RMvls4o"
-    },
-    {
-      "id": "LDbfUUv66hM",
-      "title": "BU OYUNDA HERKES SIRALAMADA!",
-      "channel": "NUMACHER",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T13:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/LDbfUUv66hM/maxresdefault.jpg",
-      "views": 97382,
-      "url": "https://www.youtube.com/watch?v=LDbfUUv66hM"
-    },
-    {
-      "id": "8pH6-f8-odg",
-      "title": "Ben Ne Yangınlar Gördüm 2.0",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T10:37:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/8pH6-f8-odg/maxresdefault.jpg",
-      "views": 7077,
-      "url": "https://www.youtube.com/watch?v=8pH6-f8-odg"
+      "publishedAt": "2026-12-17T17:33:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/1ajq2SaA7Q0/maxresdefault.jpg",
+      "views": 76731,
+      "url": "https://www.youtube.com/watch?v=1ajq2SaA7Q0"
     },
     {
       "id": "JPPYZj38vuc",
@@ -1409,28 +1469,148 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T15:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/JPPYZj38vuc/maxresdefault.jpg",
-      "views": 55492,
+      "views": 70099,
       "url": "https://www.youtube.com/watch?v=JPPYZj38vuc"
     },
     {
-      "id": "9BJ6PAGfHPA",
-      "title": "Havva Öğüt - Aşk Mı Sandın",
-      "channel": "Havva Öğüt",
+      "id": "oNVFakp4oyw",
+      "title": "Eyvallahım Olmaz Sana | Bu Şarkı Çok Şey Anlatıyor | Hamfrekans",
+      "channel": "Hamfrekans",
       "category": "Music",
-      "publishedAt": "2026-12-19T16:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/9BJ6PAGfHPA/maxresdefault.jpg",
-      "views": 59439,
-      "url": "https://www.youtube.com/watch?v=9BJ6PAGfHPA"
+      "publishedAt": "2026-12-19T12:46:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/oNVFakp4oyw/maxresdefault.jpg",
+      "views": 25588,
+      "url": "https://www.youtube.com/watch?v=oNVFakp4oyw"
     },
     {
-      "id": "FrmNHbeRjzU",
-      "title": "Minecraft’ta VÜCUDUMU KAYBEDİYORUM!",
-      "channel": "Aphernix",
+      "id": "awX8hN7_HPw",
+      "title": "Minecraft ama ŞANS BLOĞU MEDENİYETİNDE İşler Karışıyor...",
+      "channel": "Wity",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T15:15:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/FrmNHbeRjzU/maxresdefault.jpg",
-      "views": 57579,
-      "url": "https://www.youtube.com/watch?v=FrmNHbeRjzU"
+      "publishedAt": "2026-12-20T09:53:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/awX8hN7_HPw/maxresdefault.jpg",
+      "views": 212003,
+      "url": "https://www.youtube.com/watch?v=awX8hN7_HPw"
+    },
+    {
+      "id": "k6rROAATopo",
+      "title": "Onay ŞAHİN - Erzurum Treni",
+      "channel": "Onay Şahin",
+      "category": "Music",
+      "publishedAt": "2026-12-18T14:54:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/k6rROAATopo/maxresdefault.jpg",
+      "views": 153340,
+      "url": "https://www.youtube.com/watch?v=k6rROAATopo"
+    },
+    {
+      "id": "aiN4KFb8s84",
+      "title": "SIĞINAK YAPIP ÖRÜMCEK İSTİLASINDAN SAKLANDIK! - Minecraft",
+      "channel": "EAMR",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T18:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/aiN4KFb8s84/maxresdefault.jpg",
+      "views": 12364,
+      "url": "https://www.youtube.com/watch?v=aiN4KFb8s84"
+    },
+    {
+      "id": "g9UlX40d7Tk",
+      "title": "Seni Unutmaya Ömrüm Yetermi",
+      "channel": "kennedyxld - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T10:04:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/g9UlX40d7Tk/maxresdefault.jpg",
+      "views": 5965,
+      "url": "https://www.youtube.com/watch?v=g9UlX40d7Tk"
+    },
+    {
+      "id": "ce-EcTboXpM",
+      "title": "Minecraft Sunucusunda TOPRAK = BOY",
+      "channel": "Erdemoon",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T14:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/ce-EcTboXpM/maxresdefault.jpg",
+      "views": 70362,
+      "url": "https://www.youtube.com/watch?v=ce-EcTboXpM"
+    },
+    {
+      "id": "CgKoITz_iOg",
+      "title": "Hans Kazan 2.0",
+      "channel": "Dopebwoy - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/CgKoITz_iOg/maxresdefault.jpg",
+      "views": 136906,
+      "url": "https://www.youtube.com/watch?v=CgKoITz_iOg"
+    },
+    {
+      "id": "XVajPRPENS0",
+      "title": "Beamng Ama Motor Akrobatıyım!",
+      "channel": "Hawk Pawk",
+      "category": "Music",
+      "publishedAt": "2026-12-21T13:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/XVajPRPENS0/maxresdefault.jpg",
+      "views": 106999,
+      "url": "https://www.youtube.com/watch?v=XVajPRPENS0"
+    },
+    {
+      "id": "3D-0RMvls4o",
+      "title": "Bahar Ateş -Bahar Ateş Şarkıları Mashup Vol. 4 | Official Video",
+      "channel": "BAHAR ATEŞ",
+      "category": "Music",
+      "publishedAt": "2026-12-17T21:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/3D-0RMvls4o/maxresdefault.jpg",
+      "views": 182063,
+      "url": "https://www.youtube.com/watch?v=3D-0RMvls4o"
+    },
+    {
+      "id": "aDW2yevbVOc",
+      "title": "Minecraft SMP'nin En ZENGİN Oynucusu Oldum - TeSMP Bölüm 1",
+      "channel": "YusufTe Kesitleri",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T10:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/aDW2yevbVOc/maxresdefault.jpg",
+      "views": 459173,
+      "url": "https://www.youtube.com/watch?v=aDW2yevbVOc"
+    },
+    {
+      "id": "aSMdyQQmh9I",
+      "title": "SYML - \"Where's My Love\" [Live from the Maxton Hall Premiere]",
+      "channel": "SYML",
+      "category": "Music",
+      "publishedAt": "2026-12-16T19:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/aSMdyQQmh9I/maxresdefault.jpg",
+      "views": 1499180,
+      "url": "https://www.youtube.com/watch?v=aSMdyQQmh9I"
+    },
+    {
+      "id": "vKhEwAI9WzY",
+      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+      "channel": "Gamer Robot",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T03:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
+      "views": 6338585,
+      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
+    },
+    {
+      "id": "rnHkxRRGc5E",
+      "title": "Neredeysen Gel Birtanem Yanıma 💔 | Efo & Gökhan Doğanay",
+      "channel": "Arabesk Design ",
+      "category": "Music",
+      "publishedAt": "2026-12-15T20:45:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/rnHkxRRGc5E/maxresdefault.jpg",
+      "views": 672901,
+      "url": "https://www.youtube.com/watch?v=rnHkxRRGc5E"
+    },
+    {
+      "id": "au465izNXZU",
+      "title": "SÜLEYMAN BMW'SİNE M5  F90 DÖNÜŞÜMÜ YAPIYOR!(EFSANE OLDU!) - GTA 5",
+      "channel": "Oyun Rotası",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T12:30:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/au465izNXZU/maxresdefault.jpg",
+      "views": 47012,
+      "url": "https://www.youtube.com/watch?v=au465izNXZU"
     },
     {
       "id": "GFcNp9H2rLo",
@@ -1439,68 +1619,28 @@
       "category": "Music",
       "publishedAt": "2026-12-02T16:47:32Z",
       "thumbnail": "https://i.ytimg.com/vi/GFcNp9H2rLo/maxresdefault.jpg",
-      "views": 195895,
+      "views": 211718,
       "url": "https://www.youtube.com/watch?v=GFcNp9H2rLo"
     },
     {
-      "id": "Xpp_vOWdhP0",
-      "title": "O KADAR SUSAMIŞTIM Kİ OKYANUSTAKİ TÜM SUYU İÇTİM... HEM DE PİPETLE!",
-      "channel": "Sempatuco",
-      "category": "Comedy",
-      "publishedAt": "2026-12-18T14:53:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/Xpp_vOWdhP0/maxresdefault.jpg",
-      "views": 532064,
-      "url": "https://www.youtube.com/watch?v=Xpp_vOWdhP0"
-    },
-    {
-      "id": "clo8E51AS0o",
-      "title": "CUKKA CUKKA 2.0",
-      "channel": "canbounce - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T09:15:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/clo8E51AS0o/maxresdefault.jpg",
-      "views": 90796,
-      "url": "https://www.youtube.com/watch?v=clo8E51AS0o"
-    },
-    {
-      "id": "arGpVbhDj14",
-      "title": "SADECE HIZLI OYUNCULARLA ŞAMPİYONLAR LİGİ KAZANMAK? FC 27",
-      "channel": "Arden Papazyan",
+      "id": "y3sV_m2jyzs",
+      "title": "HAVUZDA SAKIN SUYA DÜŞME!! - Who's Your Daddy",
+      "channel": "Gaffurun Patileri",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T15:11:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/arGpVbhDj14/maxresdefault.jpg",
-      "views": 62081,
-      "url": "https://www.youtube.com/watch?v=arGpVbhDj14"
+      "publishedAt": "2026-12-22T12:28:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/y3sV_m2jyzs/maxresdefault.jpg",
+      "views": 41272,
+      "url": "https://www.youtube.com/watch?v=y3sV_m2jyzs"
     },
     {
-      "id": "_qWUQQ_9QgQ",
-      "title": "Bir Derdi Var | Dans Pratik Videosu",
-      "channel": "VIBE ",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-21T18:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/_qWUQQ_9QgQ/maxresdefault.jpg",
-      "views": 61355,
-      "url": "https://www.youtube.com/watch?v=_qWUQQ_9QgQ"
-    },
-    {
-      "id": "jYIZU4BQke4",
-      "title": "BUZZ GROZA BUZZ BATUR ! MÜTHİŞ MAÇ  BATUR GAME SOLO SQUAD PUBG MOBİLE",
-      "channel": "Batur Game",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T09:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/jYIZU4BQke4/maxresdefault.jpg",
-      "views": 77769,
-      "url": "https://www.youtube.com/watch?v=jYIZU4BQke4"
-    },
-    {
-      "id": "q83iQgaYBBs",
-      "title": "Delirdim Geceleri ( Furkan Demir Remix ) Hadise - Ara Beni",
-      "channel": "Furkan Demir Music",
+      "id": "v1nlNPORPA4",
+      "title": "En Kötü İhtimalle",
+      "channel": "Ziynet Sali - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-18T16:01:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/q83iQgaYBBs/maxresdefault.jpg",
-      "views": 38106,
-      "url": "https://www.youtube.com/watch?v=q83iQgaYBBs"
+      "publishedAt": "2026-11-25T16:57:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/v1nlNPORPA4/maxresdefault.jpg",
+      "views": 30758,
+      "url": "https://www.youtube.com/watch?v=v1nlNPORPA4"
     },
     {
       "id": "H2CjZcR1gnI",
@@ -1509,8 +1649,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T17:32:57Z",
       "thumbnail": "https://i.ytimg.com/vi/H2CjZcR1gnI/maxresdefault.jpg",
-      "views": 35842,
+      "views": 43845,
       "url": "https://www.youtube.com/watch?v=H2CjZcR1gnI"
+    },
+    {
+      "id": "clo8E51AS0o",
+      "title": "CUKKA CUKKA 2.0",
+      "channel": "canbounce - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T09:15:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/clo8E51AS0o/maxresdefault.jpg",
+      "views": 96379,
+      "url": "https://www.youtube.com/watch?v=clo8E51AS0o"
+    },
+    {
+      "id": "Gnw58EUaUFA",
+      "title": "BU İKİLİYİ TEKRARDAN BU İŞE SOKMAMALIYDILAR... | World Of Tanks @bathantaha31",
+      "channel": "Baldiback",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T14:30:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/Gnw58EUaUFA/maxresdefault.jpg",
+      "views": 50854,
+      "url": "https://www.youtube.com/watch?v=Gnw58EUaUFA"
     },
     {
       "id": "xg0SfkU424w",
@@ -1519,38 +1679,18 @@
       "category": "Music",
       "publishedAt": "2026-12-11T10:03:54Z",
       "thumbnail": "https://i.ytimg.com/vi/xg0SfkU424w/maxresdefault.jpg",
-      "views": 309518,
+      "views": 335597,
       "url": "https://www.youtube.com/watch?v=xg0SfkU424w"
     },
     {
-      "id": "iGRJiAN463Q",
-      "title": "SÜTLAÇ VE KARAMEL'İN YAVRULARI!🐱🥹 / Toca Boca World Türkçe / Justin Toca ",
-      "channel": "Justin Toca",
+      "id": "IsNhyJhiVQw",
+      "title": "We Want a Real Brawlidays! (Brawl Stars Animation)",
+      "channel": "Brawl Stars",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T08:58:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/iGRJiAN463Q/maxresdefault.jpg",
-      "views": 175527,
-      "url": "https://www.youtube.com/watch?v=iGRJiAN463Q"
-    },
-    {
-      "id": "ggBuwoI0ln8",
-      "title": "Houssem Najai feat. Imael Angel – Da Da Da (Bad Times Remix) | Jamaican Arabic Afro House",
-      "channel": "Houssem Najai",
-      "category": "Music",
-      "publishedAt": "2026-12-13T12:53:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/ggBuwoI0ln8/maxresdefault.jpg",
-      "views": 324504,
-      "url": "https://www.youtube.com/watch?v=ggBuwoI0ln8"
-    },
-    {
-      "id": "ko7r9bvf3oQ",
-      "title": "Steal an Egg'de BUZUL TRAIL ile SIFIRDAN BAŞLIYORUM! (Divine Geldi..💀)",
-      "channel": "Harika Panda",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T16:30:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/ko7r9bvf3oQ/maxresdefault.jpg",
-      "views": 65437,
-      "url": "https://www.youtube.com/watch?v=ko7r9bvf3oQ"
+      "publishedAt": "2026-12-22T08:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/IsNhyJhiVQw/maxresdefault.jpg",
+      "views": 963049,
+      "url": "https://www.youtube.com/watch?v=IsNhyJhiVQw"
     },
     {
       "id": "kGskJim_jsM",
@@ -1559,7 +1699,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:04:51Z",
       "thumbnail": "https://i.ytimg.com/vi/kGskJim_jsM/maxresdefault.jpg",
-      "views": 97112,
+      "views": 106585,
       "url": "https://www.youtube.com/watch?v=kGskJim_jsM"
     },
     {
@@ -1569,8 +1709,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T15:31:05Z",
       "thumbnail": "https://i.ytimg.com/vi/8CY95bHwGI0/maxresdefault.jpg",
-      "views": 95002,
+      "views": 101322,
       "url": "https://www.youtube.com/watch?v=8CY95bHwGI0"
+    },
+    {
+      "id": "_qWUQQ_9QgQ",
+      "title": "Bir Derdi Var | Dans Pratik Videosu",
+      "channel": "VIBE ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-21T18:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/_qWUQQ_9QgQ/maxresdefault.jpg",
+      "views": 67138,
+      "url": "https://www.youtube.com/watch?v=_qWUQQ_9QgQ"
+    },
+    {
+      "id": "Vyh5beoAmg4",
+      "title": "2000 TANE P90 MERMİSİ ! HAYATIMIN EN BEREKETLİ MAÇI ! BATUR GAME SOLO SQUAD PUBG MOBİLE",
+      "channel": "Batur Game",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T09:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/Vyh5beoAmg4/maxresdefault.jpg",
+      "views": 48421,
+      "url": "https://www.youtube.com/watch?v=Vyh5beoAmg4"
     },
     {
       "id": "VuMhzRUSfMs",
@@ -1579,198 +1739,18 @@
       "category": "Music",
       "publishedAt": "2026-12-19T11:58:01Z",
       "thumbnail": "https://i.ytimg.com/vi/VuMhzRUSfMs/maxresdefault.jpg",
-      "views": 18937,
+      "views": 21082,
       "url": "https://www.youtube.com/watch?v=VuMhzRUSfMs"
     },
     {
-      "id": "RTbA-HGEnuQ",
-      "title": "BÜTÜN OKYANUSU PİPETLE İÇMEK ! DRINK THE OCEAN",
-      "channel": "Bakirkertenkele31",
+      "id": "ji2t3RuGfUU",
+      "title": "Annem Gelmeden Bütün Bu Post-it’leri Nasıl Sökeceğim? 😱 Roblox",
+      "channel": "EceBlox",
       "category": "Gaming",
-      "publishedAt": "2026-12-16T14:30:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/RTbA-HGEnuQ/maxresdefault.jpg",
-      "views": 2766474,
-      "url": "https://www.youtube.com/watch?v=RTbA-HGEnuQ"
-    },
-    {
-      "id": "CgKoITz_iOg",
-      "title": "Hans Kazan 2.0",
-      "channel": "Dopebwoy - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/CgKoITz_iOg/maxresdefault.jpg",
-      "views": 120939,
-      "url": "https://www.youtube.com/watch?v=CgKoITz_iOg"
-    },
-    {
-      "id": "U1JKgspNNVw",
-      "title": "YILLARDIR OYNUYORUM, BÖYLE TAKIM GÖRMEDİM! | PUBG MOBILE",
-      "channel": "ROHAN ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T13:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/U1JKgspNNVw/maxresdefault.jpg",
-      "views": 67795,
-      "url": "https://www.youtube.com/watch?v=U1JKgspNNVw"
-    },
-    {
-      "id": "5Z8xZ9XIj_Q",
-      "title": "Ağlar Oldum",
-      "channel": "Aysel Yakupoğlu - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/5Z8xZ9XIj_Q/maxresdefault.jpg",
-      "views": 108266,
-      "url": "https://www.youtube.com/watch?v=5Z8xZ9XIj_Q"
-    },
-    {
-      "id": "IsNhyJhiVQw",
-      "title": "We Want a Real Brawlidays! (Brawl Stars Animation)",
-      "channel": "Brawl Stars",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/IsNhyJhiVQw/maxresdefault.jpg",
-      "views": 891286,
-      "url": "https://www.youtube.com/watch?v=IsNhyJhiVQw"
-    },
-    {
-      "id": "v1nlNPORPA4",
-      "title": "En Kötü İhtimalle",
-      "channel": "Ziynet Sali - Topic",
-      "category": "Music",
-      "publishedAt": "2026-11-25T16:57:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/v1nlNPORPA4/maxresdefault.jpg",
-      "views": 27539,
-      "url": "https://www.youtube.com/watch?v=v1nlNPORPA4"
-    },
-    {
-      "id": "h7QCrRDSnIc",
-      "title": "Darius ve Sett'ten Daha Fazla İlk Kan Alan Bu Şampiyonu Neden Kimse Oynamıyor?",
-      "channel": "Elayja LoL",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T18:45:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/h7QCrRDSnIc/maxresdefault.jpg",
-      "views": 90271,
-      "url": "https://www.youtube.com/watch?v=h7QCrRDSnIc"
-    },
-    {
-      "id": "dho3OclYRSM",
-      "title": "MegaBeatsZ - Yalla Yalla (Te Ma Etmaje Mix)",
-      "channel": "MegaBeatsZ",
-      "category": "News",
-      "publishedAt": "2026-12-07T06:50:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/dho3OclYRSM/maxresdefault.jpg",
-      "views": 675477,
-      "url": "https://www.youtube.com/watch?v=dho3OclYRSM"
-    },
-    {
-      "id": "tfmXmoBY3RY",
-      "title": "Roblox'ta En iyi Gemiyi Aldım Aybüke Arkamdan Ağladı 😂",
-      "channel": "Babi Oyunda",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/tfmXmoBY3RY/maxresdefault.jpg",
-      "views": 31948,
-      "url": "https://www.youtube.com/watch?v=tfmXmoBY3RY"
-    },
-    {
-      "id": "XWGOKRilrQI",
-      "title": "Seksendört & Anıl Erdem Cevizci (Madrigal) | Şimdi Hayat | 20. Yıl Özel Konseri",
-      "channel": "Seksendört",
-      "category": "Music",
-      "publishedAt": "2026-12-20T09:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/XWGOKRilrQI/maxresdefault.jpg",
-      "views": 57453,
-      "url": "https://www.youtube.com/watch?v=XWGOKRilrQI"
-    },
-    {
-      "id": "ce-EcTboXpM",
-      "title": "Minecraft Sunucusunda TOPRAK = BOY",
-      "channel": "Erdemoon",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/ce-EcTboXpM/maxresdefault.jpg",
-      "views": 51735,
-      "url": "https://www.youtube.com/watch?v=ce-EcTboXpM"
-    },
-    {
-      "id": "CL8woeKV72I",
-      "title": "ZİYAN",
-      "channel": "Oxciyan - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-16T00:05:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/CL8woeKV72I/maxresdefault.jpg",
-      "views": 42152,
-      "url": "https://www.youtube.com/watch?v=CL8woeKV72I"
-    },
-    {
-      "id": "QOCx2J0tNcI",
-      "title": "Bu TATLI BLOKLAR Puzzle Oyunu Aslında Çok RAHATSIZ EDİCİ!!",
-      "channel": "Gaffur",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T13:24:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/QOCx2J0tNcI/maxresdefault.jpg",
-      "views": 53614,
-      "url": "https://www.youtube.com/watch?v=QOCx2J0tNcI"
-    },
-    {
-      "id": "h4fukQh6TRs",
-      "title": "Açma Yaram Derin - Damaristan - Elektro Bağlama",
-      "channel": "Damaristan",
-      "category": "Music",
-      "publishedAt": "2026-11-23T07:10:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/h4fukQh6TRs/maxresdefault.jpg",
-      "views": 59209,
-      "url": "https://www.youtube.com/watch?v=h4fukQh6TRs"
-    },
-    {
-      "id": "2i5pP-1Dx5g",
-      "title": "Sanırım Bir Bebeğim Olabilir....",
-      "channel": "Cerendirella",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T14:30:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/2i5pP-1Dx5g/maxresdefault.jpg",
-      "views": 116760,
-      "url": "https://www.youtube.com/watch?v=2i5pP-1Dx5g"
-    },
-    {
-      "id": "BZUWKXs5Zow",
-      "title": "Ozbi - Aklı Duman (Official Video)",
-      "channel": "Ozbi Music",
-      "category": "Music",
-      "publishedAt": "2026-12-18T19:45:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/BZUWKXs5Zow/maxresdefault.jpg",
-      "views": 166735,
-      "url": "https://www.youtube.com/watch?v=BZUWKXs5Zow"
-    },
-    {
-      "id": "T66F_QhED60",
-      "title": "😱Yeni Büyük TSB Güncellemesi Süper! (HER ŞEYİ DENEDİM!) | The Strongest Battlegrounds Türkçe 😱",
-      "channel": "GabLes",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T13:54:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/T66F_QhED60/maxresdefault.jpg",
-      "views": 46190,
-      "url": "https://www.youtube.com/watch?v=T66F_QhED60"
-    },
-    {
-      "id": "9zR6M1wcuDk",
-      "title": "İlker Gürsan-Vay benim halıma",
-      "channel": "İlker Gürsan",
-      "category": "Music",
-      "publishedAt": "2026-12-18T14:57:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/9zR6M1wcuDk/maxresdefault.jpg",
-      "views": 77027,
-      "url": "https://www.youtube.com/watch?v=9zR6M1wcuDk"
-    },
-    {
-      "id": "h-BouofK5pQ",
-      "title": "Minecraft'ta KONUŞARAK BÜYÜ Yapmayı Öğrendik?! @Aphernix",
-      "channel": "Crownlex",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T11:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/h-BouofK5pQ/maxresdefault.jpg",
-      "views": 229268,
-      "url": "https://www.youtube.com/watch?v=h-BouofK5pQ"
+      "publishedAt": "2026-12-23T13:30:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/ji2t3RuGfUU/maxresdefault.jpg",
+      "views": 20020,
+      "url": "https://www.youtube.com/watch?v=ji2t3RuGfUU"
     },
     {
       "id": "Zq483iXSH0A",
@@ -1779,8 +1759,48 @@
       "category": "Music",
       "publishedAt": "2026-12-18T20:10:41Z",
       "thumbnail": "https://i.ytimg.com/vi/Zq483iXSH0A/maxresdefault.jpg",
-      "views": 17779,
+      "views": 20650,
       "url": "https://www.youtube.com/watch?v=Zq483iXSH0A"
+    },
+    {
+      "id": "Xpp_vOWdhP0",
+      "title": "O KADAR SUSAMIŞTIM Kİ OKYANUSTAKİ TÜM SUYU İÇTİM... HEM DE PİPETLE!",
+      "channel": "Sempatuco",
+      "category": "Comedy",
+      "publishedAt": "2026-12-18T14:53:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/Xpp_vOWdhP0/maxresdefault.jpg",
+      "views": 540202,
+      "url": "https://www.youtube.com/watch?v=Xpp_vOWdhP0"
+    },
+    {
+      "id": "5Z8xZ9XIj_Q",
+      "title": "Ağlar Oldum",
+      "channel": "Aysel Yakupoğlu - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/5Z8xZ9XIj_Q/maxresdefault.jpg",
+      "views": 115511,
+      "url": "https://www.youtube.com/watch?v=5Z8xZ9XIj_Q"
+    },
+    {
+      "id": "T66F_QhED60",
+      "title": "😱Yeni Büyük TSB Güncellemesi Süper! (HER ŞEYİ DENEDİM!) | The Strongest Battlegrounds Türkçe 😱",
+      "channel": "GabLes",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T13:54:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/T66F_QhED60/maxresdefault.jpg",
+      "views": 55060,
+      "url": "https://www.youtube.com/watch?v=T66F_QhED60"
+    },
+    {
+      "id": "CL8woeKV72I",
+      "title": "ZİYAN",
+      "channel": "Oxciyan - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T00:05:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/CL8woeKV72I/maxresdefault.jpg",
+      "views": 45790,
+      "url": "https://www.youtube.com/watch?v=CL8woeKV72I"
     },
     {
       "id": "ChPy9yMFtl4",
@@ -1789,7 +1809,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T21:05:34Z",
       "thumbnail": "https://i.ytimg.com/vi/ChPy9yMFtl4/maxresdefault.jpg",
-      "views": 44764,
+      "views": 53126,
       "url": "https://www.youtube.com/watch?v=ChPy9yMFtl4"
     },
     {
@@ -1799,38 +1819,138 @@
       "category": "Music",
       "publishedAt": "2026-11-25T16:57:30Z",
       "thumbnail": "https://i.ytimg.com/vi/uOmQxvS4VNI/maxresdefault.jpg",
-      "views": 47249,
+      "views": 53050,
       "url": "https://www.youtube.com/watch?v=uOmQxvS4VNI"
     },
     {
-      "id": "okSzQRZKjNw",
-      "title": "GTA 6'YA BİR YASAK DAHA! (ortalık karıştı)",
-      "channel": "Beyaz Kurt",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-21T13:46:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/okSzQRZKjNw/maxresdefault.jpg",
-      "views": 140607,
-      "url": "https://www.youtube.com/watch?v=okSzQRZKjNw"
-    },
-    {
-      "id": "PJkklbpJTKc",
-      "title": "vasiyet",
-      "channel": "wayb - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:01:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/PJkklbpJTKc/maxresdefault.jpg",
-      "views": 110135,
-      "url": "https://www.youtube.com/watch?v=PJkklbpJTKc"
-    },
-    {
-      "id": "4RsJDvi9Ff0",
-      "title": "MOHAMED LIGHT İSYAN ETTİ [dünya 24.sü oldum]",
-      "channel": "FurkanArabacı CR",
+      "id": "QOCx2J0tNcI",
+      "title": "Bu TATLI BLOKLAR Puzzle Oyunu Aslında Çok RAHATSIZ EDİCİ!!",
+      "channel": "Gaffur",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T17:32:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/4RsJDvi9Ff0/maxresdefault.jpg",
-      "views": 59329,
-      "url": "https://www.youtube.com/watch?v=4RsJDvi9Ff0"
+      "publishedAt": "2026-12-21T13:24:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/QOCx2J0tNcI/maxresdefault.jpg",
+      "views": 60720,
+      "url": "https://www.youtube.com/watch?v=QOCx2J0tNcI"
+    },
+    {
+      "id": "siPvIPsI_nw",
+      "title": "MODUS DEEP - Still In My Heart",
+      "channel": "MODUS DEEP",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-16T09:35:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/siPvIPsI_nw/maxresdefault.jpg",
+      "views": 380275,
+      "url": "https://www.youtube.com/watch?v=siPvIPsI_nw"
+    },
+    {
+      "id": "iGRJiAN463Q",
+      "title": "SÜTLAÇ VE KARAMEL'İN YAVRULARI!🐱🥹 / Toca Boca World Türkçe / Justin Toca ",
+      "channel": "Justin Toca",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T08:58:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/iGRJiAN463Q/maxresdefault.jpg",
+      "views": 184148,
+      "url": "https://www.youtube.com/watch?v=iGRJiAN463Q"
+    },
+    {
+      "id": "9zR6M1wcuDk",
+      "title": "İlker Gürsan-Vay benim halıma",
+      "channel": "İlker Gürsan",
+      "category": "Music",
+      "publishedAt": "2026-12-18T14:57:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/9zR6M1wcuDk/maxresdefault.jpg",
+      "views": 84586,
+      "url": "https://www.youtube.com/watch?v=9zR6M1wcuDk"
+    },
+    {
+      "id": "U1JKgspNNVw",
+      "title": "YILLARDIR OYNUYORUM, BÖYLE TAKIM GÖRMEDİM! | PUBG MOBILE",
+      "channel": "ROHAN ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T13:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/U1JKgspNNVw/maxresdefault.jpg",
+      "views": 74078,
+      "url": "https://www.youtube.com/watch?v=U1JKgspNNVw"
+    },
+    {
+      "id": "BZUWKXs5Zow",
+      "title": "Ozbi - Aklı Duman (Official Video)",
+      "channel": "Ozbi Music",
+      "category": "Music",
+      "publishedAt": "2026-12-18T19:45:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/BZUWKXs5Zow/maxresdefault.jpg",
+      "views": 180853,
+      "url": "https://www.youtube.com/watch?v=BZUWKXs5Zow"
+    },
+    {
+      "id": "2i5pP-1Dx5g",
+      "title": "Sanırım Bir Bebeğim Olabilir....",
+      "channel": "Cerendirella",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T14:30:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/2i5pP-1Dx5g/maxresdefault.jpg",
+      "views": 130364,
+      "url": "https://www.youtube.com/watch?v=2i5pP-1Dx5g"
+    },
+    {
+      "id": "H7QqqLBKVlY",
+      "title": "Huysuz",
+      "channel": "Erdem Ulutaş - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:01:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/H7QqqLBKVlY/maxresdefault.jpg",
+      "views": 37789,
+      "url": "https://www.youtube.com/watch?v=H7QqqLBKVlY"
+    },
+    {
+      "id": "U0Qbp4SZUTw",
+      "title": "KONTROL EDİLEBİLEN KAHRAMANLAR: KIŞ AVI ETKİNLİĞİ !! - Clash Of Clans",
+      "channel": "CLASH TUBER",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T08:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/U0Qbp4SZUTw/maxresdefault.jpg",
+      "views": 25858,
+      "url": "https://www.youtube.com/watch?v=U0Qbp4SZUTw"
+    },
+    {
+      "id": "XWGOKRilrQI",
+      "title": "Seksendört & Anıl Erdem Cevizci (Madrigal) | Şimdi Hayat | 20. Yıl Özel Konseri",
+      "channel": "Seksendört",
+      "category": "Music",
+      "publishedAt": "2026-12-20T09:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/XWGOKRilrQI/maxresdefault.jpg",
+      "views": 60290,
+      "url": "https://www.youtube.com/watch?v=XWGOKRilrQI"
+    },
+    {
+      "id": "Hl14xWzUeAo",
+      "title": "ÖYLE BİR ARABA ALDIM Kİ 18 ADET TOSUNUN PARASI BİLE YETMEDİ🔸HERKES ONU KONUŞUYOR🔸FS25 GERÇEK HAYAT",
+      "channel": "55 ragnar",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T07:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/Hl14xWzUeAo/maxresdefault.jpg",
+      "views": 34197,
+      "url": "https://www.youtube.com/watch?v=Hl14xWzUeAo"
+    },
+    {
+      "id": "KCjXC_x_a38",
+      "title": "Lvbel C5, Summer Cem, Onur Cross - CUKKA CUKKA & M0vyn",
+      "channel": "Onur Cross",
+      "category": "Music",
+      "publishedAt": "2026-12-10T09:24:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/KCjXC_x_a38/maxresdefault.jpg",
+      "views": 89460,
+      "url": "https://www.youtube.com/watch?v=KCjXC_x_a38"
+    },
+    {
+      "id": "h7QCrRDSnIc",
+      "title": "Darius ve Sett'ten Daha Fazla İlk Kan Alan Bu Şampiyonu Neden Kimse Oynamıyor?",
+      "channel": "Elayja LoL",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T18:45:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/h7QCrRDSnIc/maxresdefault.jpg",
+      "views": 96000,
+      "url": "https://www.youtube.com/watch?v=h7QCrRDSnIc"
     },
     {
       "id": "NCbO8BW9Ups",
@@ -1839,7 +1959,7 @@
       "category": "Music",
       "publishedAt": "2026-12-15T09:12:04Z",
       "thumbnail": "https://i.ytimg.com/vi/NCbO8BW9Ups/maxresdefault.jpg",
-      "views": 235469,
+      "views": 247218,
       "url": "https://www.youtube.com/watch?v=NCbO8BW9Ups"
     },
     {
@@ -1849,158 +1969,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T12:45:26Z",
       "thumbnail": "https://i.ytimg.com/vi/A-OQSpnLPqI/maxresdefault.jpg",
-      "views": 62006,
+      "views": 72642,
       "url": "https://www.youtube.com/watch?v=A-OQSpnLPqI"
     },
     {
-      "id": "EP7s_vIeAp4",
-      "title": "Kötü Kalpler",
-      "channel": "Kozmos - Topic",
+      "id": "CdusiUcAByI",
+      "title": "Murat Dalkılıç x Zeynep Bastık - Lüzumsuz Savaş | Official Music Video",
+      "channel": "Murat Dalkılıç",
       "category": "Music",
-      "publishedAt": "2026-12-17T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/EP7s_vIeAp4/maxresdefault.jpg",
-      "views": 124511,
-      "url": "https://www.youtube.com/watch?v=EP7s_vIeAp4"
+      "publishedAt": "2026-12-18T15:10:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/CdusiUcAByI/maxresdefault.jpg",
+      "views": 25087,
+      "url": "https://www.youtube.com/watch?v=CdusiUcAByI"
     },
     {
-      "id": "0agM6qynPks",
-      "title": "ABONELERLE ÖDÜLLÜ 1V1",
-      "channel": "Closer",
+      "id": "dWidEc2Rmbs",
+      "title": "EN İYİ İKİLİLERİ OYNADIK! KARŞIYA HİLE GELDİ! 😮 | Brawl Stars",
+      "channel": "imparator - Brawl Stars",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T17:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/0agM6qynPks/maxresdefault.jpg",
-      "views": 94788,
-      "url": "https://www.youtube.com/watch?v=0agM6qynPks"
+      "publishedAt": "2026-12-23T08:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/dWidEc2Rmbs/maxresdefault.jpg",
+      "views": 47192,
+      "url": "https://www.youtube.com/watch?v=dWidEc2Rmbs"
     },
     {
-      "id": "aSMdyQQmh9I",
-      "title": "SYML - \"Where's My Love\" [Live from the Maxton Hall Premiere]",
-      "channel": "SYML",
+      "id": "PJkklbpJTKc",
+      "title": "vasiyet",
+      "channel": "wayb - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-16T19:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/aSMdyQQmh9I/maxresdefault.jpg",
-      "views": 1362942,
-      "url": "https://www.youtube.com/watch?v=aSMdyQQmh9I"
-    },
-    {
-      "id": "f8rxbZjeSzo",
-      "title": "KATİL BİLE BU POLİSTEN DAHA GÜVENİLİR!! | GMOD MURDER SEZON 2",
-      "channel": "CyberRulz Tv",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/f8rxbZjeSzo/maxresdefault.jpg",
-      "views": 35760,
-      "url": "https://www.youtube.com/watch?v=f8rxbZjeSzo"
-    },
-    {
-      "id": "ulNq8na3UGM",
-      "title": "Geçer Sanmıştım",
-      "channel": "Sokrat St - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/ulNq8na3UGM/maxresdefault.jpg",
-      "views": 123872,
-      "url": "https://www.youtube.com/watch?v=ulNq8na3UGM"
-    },
-    {
-      "id": "sOlPKfxHv8E",
-      "title": "KÜFÜR EDEN TAKIMDAN İNTİKAM ALDIM!! - PUBG MOBİLE",
-      "channel": "Sasuke Pubg Mobile",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T14:44:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/sOlPKfxHv8E/maxresdefault.jpg",
-      "views": 77659,
-      "url": "https://www.youtube.com/watch?v=sOlPKfxHv8E"
-    },
-    {
-      "id": "GaL9kEELhh8",
-      "title": "Bellolmaz",
-      "channel": "Dil Tengi - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T13:41:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/GaL9kEELhh8/maxresdefault.jpg",
-      "views": 23276,
-      "url": "https://www.youtube.com/watch?v=GaL9kEELhh8"
-    },
-    {
-      "id": "Ny4c8jvdMhE",
-      "title": "Avatar Kulesinde En Tatlı Bambi Avatarını Kim Yaptı? 🦌 Roblox",
-      "channel": "EceBlox",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ny4c8jvdMhE/maxresdefault.jpg",
-      "views": 31320,
-      "url": "https://www.youtube.com/watch?v=Ny4c8jvdMhE"
-    },
-    {
-      "id": "GSQGaGhKIes",
-      "title": "SENLE ZOR",
-      "channel": "Enes Güneş - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T21:05:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/GSQGaGhKIes/maxresdefault.jpg",
-      "views": 111484,
-      "url": "https://www.youtube.com/watch?v=GSQGaGhKIes"
-    },
-    {
-      "id": "q17H-ZC6pQI",
-      "title": "TR SUNUCUSU GOLD ELOYA 24 SAATLİĞİNE MAHKUM EDİLDİM.",
-      "channel": "Schewesa",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T13:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/q17H-ZC6pQI/maxresdefault.jpg",
-      "views": 146037,
-      "url": "https://www.youtube.com/watch?v=q17H-ZC6pQI"
-    },
-    {
-      "id": "siPvIPsI_nw",
-      "title": "MODUS DEEP - Still In My Heart",
-      "channel": "MODUS DEEP",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-16T09:35:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/siPvIPsI_nw/maxresdefault.jpg",
-      "views": 341415,
-      "url": "https://www.youtube.com/watch?v=siPvIPsI_nw"
-    },
-    {
-      "id": "_3rR5TDaeYg",
-      "title": "Adoptado por FAMILIA TRANSFORMER en Minecraft!",
-      "channel": "Dagar",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T21:03:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/_3rR5TDaeYg/maxresdefault.jpg",
-      "views": 2341496,
-      "url": "https://www.youtube.com/watch?v=_3rR5TDaeYg"
-    },
-    {
-      "id": "0Q_u9APnL_8",
-      "title": "bi gece bi barda idi saat 2",
-      "channel": "Yvkup65 - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-16T05:10:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/0Q_u9APnL_8/maxresdefault.jpg",
-      "views": 396820,
-      "url": "https://www.youtube.com/watch?v=0Q_u9APnL_8"
-    },
-    {
-      "id": "1QgpYqYZi_Q",
-      "title": "KLAN SUNUCUSUNDA  RAİD ATARAK HIZLI BİR ŞEKİLDE GELİŞTİK! (RAİD SAVUNMASI) I Rust Türkçe",
-      "channel": "Sensei Rust",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T15:10:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/1QgpYqYZi_Q/maxresdefault.jpg",
-      "views": 177058,
-      "url": "https://www.youtube.com/watch?v=1QgpYqYZi_Q"
-    },
-    {
-      "id": "fMH2nqIC9q4",
-      "title": "ateşim ikimizide yakarmı",
-      "channel": "jinn - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-11T10:09:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/fMH2nqIC9q4/maxresdefault.jpg",
-      "views": 107005,
-      "url": "https://www.youtube.com/watch?v=fMH2nqIC9q4"
+      "publishedAt": "2026-12-17T10:01:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/PJkklbpJTKc/maxresdefault.jpg",
+      "views": 115491,
+      "url": "https://www.youtube.com/watch?v=PJkklbpJTKc"
     }
   ],
   "error": ""

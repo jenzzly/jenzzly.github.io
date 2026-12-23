@@ -1,6 +1,6 @@
 {
   "country": "KR",
-  "updatedAt": "2026-12-23T14:30:15.449Z",
+  "updatedAt": "2026-12-23T20:06:51.561Z",
   "items": [
     {
       "id": "mSPIP5DAUzw",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2026-12-21T09:04:59Z",
       "thumbnail": "https://i.ytimg.com/vi/mSPIP5DAUzw/maxresdefault.jpg",
-      "views": 244220,
+      "views": 255653,
       "url": "https://www.youtube.com/watch?v=mSPIP5DAUzw"
     },
     {
@@ -19,7 +19,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-22T14:25:54Z",
       "thumbnail": "https://i.ytimg.com/vi/SQiwn2MGL-w/maxresdefault.jpg",
-      "views": 996630,
+      "views": 1293836,
       "url": "https://www.youtube.com/watch?v=SQiwn2MGL-w"
     },
     {
@@ -29,7 +29,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T06:03:56Z",
       "thumbnail": "https://i.ytimg.com/vi/gUmk37EoqFM/maxresdefault.jpg",
-      "views": 453659,
+      "views": 644036,
       "url": "https://www.youtube.com/watch?v=gUmk37EoqFM"
     },
     {
@@ -39,7 +39,7 @@
       "category": "Music",
       "publishedAt": "2026-12-20T03:03:16Z",
       "thumbnail": "https://i.ytimg.com/vi/f57u0TtDYgY/maxresdefault.jpg",
-      "views": 556995,
+      "views": 570724,
       "url": "https://www.youtube.com/watch?v=f57u0TtDYgY"
     },
     {
@@ -49,38 +49,8 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-21T00:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/Tq9fzp-Xf0o/maxresdefault.jpg",
-      "views": 797779,
+      "views": 826444,
       "url": "https://www.youtube.com/watch?v=Tq9fzp-Xf0o"
-    },
-    {
-      "id": "sBsbYjfiyFg",
-      "title": "또 돌아온 리썰컴퍼니",
-      "channel": "이도원",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/sBsbYjfiyFg/sddefault.jpg",
-      "views": 622301,
-      "url": "https://www.youtube.com/watch?v=sBsbYjfiyFg"
-    },
-    {
-      "id": "I0OJc7eKY3E",
-      "title": "Love Options",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T03:16:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/I0OJc7eKY3E/maxresdefault.jpg",
-      "views": 105072,
-      "url": "https://www.youtube.com/watch?v=I0OJc7eKY3E"
-    },
-    {
-      "id": "CEJm5_Rj8VY",
-      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-      "channel": "Team Cherry",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T05:11:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
-      "views": 2548082,
-      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
     },
     {
       "id": "y-86yVtgoWo",
@@ -89,7 +59,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T07:02:59Z",
       "thumbnail": "https://i.ytimg.com/vi/y-86yVtgoWo/maxresdefault.jpg",
-      "views": 494251,
+      "views": 666629,
       "url": "https://www.youtube.com/watch?v=y-86yVtgoWo"
     },
     {
@@ -99,8 +69,38 @@
       "category": "Music",
       "publishedAt": "2026-12-21T11:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/Ins4TkjnjHo/maxresdefault.jpg",
-      "views": 703535,
+      "views": 790671,
       "url": "https://www.youtube.com/watch?v=Ins4TkjnjHo"
+    },
+    {
+      "id": "CEJm5_Rj8VY",
+      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+      "channel": "Team Cherry",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T05:11:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
+      "views": 3529736,
+      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
+    },
+    {
+      "id": "sBsbYjfiyFg",
+      "title": "또 돌아온 리썰컴퍼니",
+      "channel": "이도원",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T08:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/sBsbYjfiyFg/sddefault.jpg",
+      "views": 679107,
+      "url": "https://www.youtube.com/watch?v=sBsbYjfiyFg"
+    },
+    {
+      "id": "I0OJc7eKY3E",
+      "title": "Love Options",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T03:16:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/I0OJc7eKY3E/maxresdefault.jpg",
+      "views": 119537,
+      "url": "https://www.youtube.com/watch?v=I0OJc7eKY3E"
     },
     {
       "id": "m9c_FyYgxcQ",
@@ -109,18 +109,18 @@
       "category": "Music",
       "publishedAt": "2026-12-22T15:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/m9c_FyYgxcQ/maxresdefault.jpg",
-      "views": 1601252,
+      "views": 1745003,
       "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ"
     },
     {
-      "id": "0XVTnixMvnw",
-      "title": "20시간 노방종 슈퍼 챌린저 멸망전 [팡이요,  메이플스토리]",
-      "channel": "팡이요",
+      "id": "389Q-4nOEMo",
+      "title": "안 돼!!!!!!!!!! [치지직 제작지원]",
+      "channel": "괴물쥐 유튜브",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T22:13:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/0XVTnixMvnw/maxresdefault.jpg",
-      "views": 422929,
-      "url": "https://www.youtube.com/watch?v=0XVTnixMvnw"
+      "publishedAt": "2026-12-23T13:07:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/389Q-4nOEMo/maxresdefault.jpg",
+      "views": 276207,
+      "url": "https://www.youtube.com/watch?v=389Q-4nOEMo"
     },
     {
       "id": "pFoWG2lKtqA",
@@ -129,7 +129,7 @@
       "category": "Music",
       "publishedAt": "2026-12-18T09:04:47Z",
       "thumbnail": "https://i.ytimg.com/vi/pFoWG2lKtqA/maxresdefault.jpg",
-      "views": 194022,
+      "views": 199817,
       "url": "https://www.youtube.com/watch?v=pFoWG2lKtqA"
     },
     {
@@ -139,7 +139,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-22T03:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/50s7ugmBK_Q/maxresdefault.jpg",
-      "views": 371218,
+      "views": 385140,
       "url": "https://www.youtube.com/watch?v=50s7ugmBK_Q"
     },
     {
@@ -149,7 +149,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T05:48:19Z",
       "thumbnail": "https://i.ytimg.com/vi/1F4pt3uaNjs/maxresdefault.jpg",
-      "views": 232967,
+      "views": 316407,
       "url": "https://www.youtube.com/watch?v=1F4pt3uaNjs"
     },
     {
@@ -159,28 +159,28 @@
       "category": "Music",
       "publishedAt": "2026-12-21T09:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/MLYRryjrFjk/maxresdefault.jpg",
-      "views": 129672,
+      "views": 139477,
       "url": "https://www.youtube.com/watch?v=MLYRryjrFjk"
     },
     {
-      "id": "4dSnwp8xnGs",
-      "title": "≪어벤져스: 둠스데이≫ 스포일러 리뷰 & 떡밥 총정리",
-      "channel": "무비띵크_Movie Think",
-      "category": "Movies",
-      "publishedAt": "2026-12-16T12:23:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/4dSnwp8xnGs/maxresdefault.jpg",
-      "views": 2409904,
-      "url": "https://www.youtube.com/watch?v=4dSnwp8xnGs"
+      "id": "qywDoUa5asY",
+      "title": "젤다의 전설 영화 트레일러 후기 (분석 아님)",
+      "channel": "젤다바라",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T08:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/qywDoUa5asY/maxresdefault.jpg",
+      "views": 33580,
+      "url": "https://www.youtube.com/watch?v=qywDoUa5asY"
     },
     {
-      "id": "cGi5-tgx9aA",
-      "title": "거대 유성",
-      "channel": "PAKA",
+      "id": "0XVTnixMvnw",
+      "title": "20시간 노방종 슈퍼 챌린저 멸망전 [팡이요,  메이플스토리]",
+      "channel": "팡이요",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T08:30:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/cGi5-tgx9aA/maxresdefault.jpg",
-      "views": 512741,
-      "url": "https://www.youtube.com/watch?v=cGi5-tgx9aA"
+      "publishedAt": "2026-12-22T22:13:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/0XVTnixMvnw/maxresdefault.jpg",
+      "views": 467067,
+      "url": "https://www.youtube.com/watch?v=0XVTnixMvnw"
     },
     {
       "id": "asfq1THOlas",
@@ -189,18 +189,28 @@
       "category": "Music",
       "publishedAt": "2026-12-21T09:03:41Z",
       "thumbnail": "https://i.ytimg.com/vi/asfq1THOlas/maxresdefault.jpg",
-      "views": 153733,
+      "views": 163430,
       "url": "https://www.youtube.com/watch?v=asfq1THOlas"
     },
     {
-      "id": "_lKC1oJ35Go",
-      "title": "[고딩형사] 2차 예고편",
-      "channel": "잇츠뉴 It'sNEW",
-      "category": "Movies",
-      "publishedAt": "2026-12-21T22:30:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/_lKC1oJ35Go/maxresdefault.jpg",
-      "views": 350743,
-      "url": "https://www.youtube.com/watch?v=_lKC1oJ35Go"
+      "id": "cGi5-tgx9aA",
+      "title": "거대 유성",
+      "channel": "PAKA",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T08:30:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/cGi5-tgx9aA/maxresdefault.jpg",
+      "views": 543434,
+      "url": "https://www.youtube.com/watch?v=cGi5-tgx9aA"
+    },
+    {
+      "id": "Hi-wrNLMHgM",
+      "title": "이승환 + 박정현  '천 일 동안'",
+      "channel": "이승환 LEE SEUNG HWAN",
+      "category": "Music",
+      "publishedAt": "2026-12-21T23:15:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/Hi-wrNLMHgM/maxresdefault.jpg",
+      "views": 468375,
+      "url": "https://www.youtube.com/watch?v=Hi-wrNLMHgM"
     },
     {
       "id": "0UH4jLI3BPo",
@@ -209,7 +219,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T09:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/0UH4jLI3BPo/maxresdefault.jpg",
-      "views": 370986,
+      "views": 399108,
       "url": "https://www.youtube.com/watch?v=0UH4jLI3BPo"
     },
     {
@@ -219,268 +229,8 @@
       "category": "Music",
       "publishedAt": "2026-12-22T10:00:39Z",
       "thumbnail": "https://i.ytimg.com/vi/Jko5FhZbxvE/maxresdefault.jpg",
-      "views": 385076,
+      "views": 461787,
       "url": "https://www.youtube.com/watch?v=Jko5FhZbxvE"
-    },
-    {
-      "id": "FN42T38Ok4k",
-      "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
-      "channel": "MAPPA CHANNEL",
-      "category": "Movies",
-      "publishedAt": "2026-12-20T03:29:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/FN42T38Ok4k/maxresdefault.jpg",
-      "views": 11115606,
-      "url": "https://www.youtube.com/watch?v=FN42T38Ok4k"
-    },
-    {
-      "id": "8Vpj8dFlXUg",
-      "title": "꼭자후와 톰의 대노를 유발하는 김민교 | SLL 2026 4강 교톰사고 vs 팀운고트정글",
-      "channel": "톰튜브",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T23:49:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/8Vpj8dFlXUg/maxresdefault.jpg",
-      "views": 194789,
-      "url": "https://www.youtube.com/watch?v=8Vpj8dFlXUg"
-    },
-    {
-      "id": "Hi-wrNLMHgM",
-      "title": "이승환 + 박정현  '천 일 동안'",
-      "channel": "이승환 LEE SEUNG HWAN",
-      "category": "Music",
-      "publishedAt": "2026-12-21T23:15:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/Hi-wrNLMHgM/maxresdefault.jpg",
-      "views": 416701,
-      "url": "https://www.youtube.com/watch?v=Hi-wrNLMHgM"
-    },
-    {
-      "id": "qywDoUa5asY",
-      "title": "젤다의 전설 영화 트레일러 후기 (분석 아님)",
-      "channel": "젤다바라",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T08:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/qywDoUa5asY/maxresdefault.jpg",
-      "views": 20088,
-      "url": "https://www.youtube.com/watch?v=qywDoUa5asY"
-    },
-    {
-      "id": "KqyH5osjOw4",
-      "title": "자존심 강한 두 팀장의 싸움 | [교톰사고 vs 팀운고트 정글] 4강 1경기 | Whiff 2026 SLL WINTER 하이라이트",
-      "channel": "SOOP 게임&e스포츠",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:16:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/KqyH5osjOw4/maxresdefault.jpg",
-      "views": 238638,
-      "url": "https://www.youtube.com/watch?v=KqyH5osjOw4"
-    },
-    {
-      "id": "HnZs0M2B4ZU",
-      "title": "Our Winter",
-      "channel": "Moon Byul - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T09:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/HnZs0M2B4ZU/maxresdefault.jpg",
-      "views": 47092,
-      "url": "https://www.youtube.com/watch?v=HnZs0M2B4ZU"
-    },
-    {
-      "id": "zvwIogwXD8I",
-      "title": "너구리 맛보고 극락가는 저라뎃ㅋㅋㅋ 저구리방범대 출격!",
-      "channel": "저라뎃 JUSTLIKETHAT",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:12:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/zvwIogwXD8I/maxresdefault.jpg",
-      "views": 215647,
-      "url": "https://www.youtube.com/watch?v=zvwIogwXD8I"
-    },
-    {
-      "id": "9JDNRo4SbFg",
-      "title": "Farewall For Myself",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-19T09:02:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/9JDNRo4SbFg/maxresdefault.jpg",
-      "views": 280916,
-      "url": "https://www.youtube.com/watch?v=9JDNRo4SbFg"
-    },
-    {
-      "id": "oGNdjew4A1o",
-      "title": "자고 일어났더니 아파트가 바다 한가운데 떨어진 세계",
-      "channel": "팬케이크",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T07:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/oGNdjew4A1o/maxresdefault.jpg",
-      "views": 82584,
-      "url": "https://www.youtube.com/watch?v=oGNdjew4A1o"
-    },
-    {
-      "id": "iOVG_YUNvU4",
-      "title": "long for you",
-      "channel": "Stray Kids - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T05:05:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/iOVG_YUNvU4/maxresdefault.jpg",
-      "views": 258769,
-      "url": "https://www.youtube.com/watch?v=iOVG_YUNvU4"
-    },
-    {
-      "id": "ub1cuMgKZJI",
-      "title": "싹 다 직득하고 돈복사쇼 시작한 두발장전",
-      "channel": "레고77",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T01:30:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/ub1cuMgKZJI/maxresdefault.jpg",
-      "views": 175890,
-      "url": "https://www.youtube.com/watch?v=ub1cuMgKZJI"
-    },
-    {
-      "id": "jPmc-OH3K1o",
-      "title": "Forget Me Not",
-      "channel": "Jang Beom June - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-20T09:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/jPmc-OH3K1o/maxresdefault.jpg",
-      "views": 175022,
-      "url": "https://www.youtube.com/watch?v=jPmc-OH3K1o"
-    },
-    {
-      "id": "isNf_fP28Ok",
-      "title": "\"야 쟤네랑 하지마!\", 상종도 하기싫은 짬통밴픽에 화난 상대팀들ㅋㅋㅋ | 2026 SLL WINTER EP.20",
-      "channel": "스맵",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T05:10:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/isNf_fP28Ok/maxresdefault.jpg",
-      "views": 342472,
-      "url": "https://www.youtube.com/watch?v=isNf_fP28Ok"
-    },
-    {
-      "id": "kmqrGWoJifM",
-      "title": "Don't call it love",
-      "channel": "WIZ - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-16T03:03:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/kmqrGWoJifM/maxresdefault.jpg",
-      "views": 319163,
-      "url": "https://www.youtube.com/watch?v=kmqrGWoJifM"
-    },
-    {
-      "id": "2ckICLJtqvo",
-      "title": "【 롤재판 134화 】 레전드 1등 영상 가져왔습니다",
-      "channel": "Destiny (데스티니)",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T02:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/2ckICLJtqvo/maxresdefault.jpg",
-      "views": 139241,
-      "url": "https://www.youtube.com/watch?v=2ckICLJtqvo"
-    },
-    {
-      "id": "H5eI1bXn7Ag",
-      "title": "송소희 Song Sohee - 스즈메 すずめ (Live From WONDERLIVET 2026)",
-      "channel": "송소희 Song Sohee",
-      "category": "Music",
-      "publishedAt": "2026-12-16T08:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/H5eI1bXn7Ag/maxresdefault.jpg",
-      "views": 231153,
-      "url": "https://www.youtube.com/watch?v=H5eI1bXn7Ag"
-    },
-    {
-      "id": "dMhnR_SkVyM",
-      "title": "41년 인생 메이플 첫 현질 시작합니다",
-      "channel": "두치와뿌꾸",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T03:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/dMhnR_SkVyM/maxresdefault.jpg",
-      "views": 141485,
-      "url": "https://www.youtube.com/watch?v=dMhnR_SkVyM"
-    },
-    {
-      "id": "cCpBqHKPh-E",
-      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
-      "channel": "AnythingBecomeMoe",
-      "category": "Music",
-      "publishedAt": "2026-12-18T09:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/maxresdefault.jpg",
-      "views": 6378975,
-      "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E"
-    },
-    {
-      "id": "PGYr0yWBoXo",
-      "title": "\"허수야 그립다!\" 돌아온 김민교의 저질 플레이 연발 | SLL EP.15",
-      "channel": "클리드",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T16:31:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/PGYr0yWBoXo/maxresdefault.jpg",
-      "views": 474339,
-      "url": "https://www.youtube.com/watch?v=PGYr0yWBoXo"
-    },
-    {
-      "id": "ETiCMeuJs04",
-      "title": "[Stage Clip] 정동환의 Acoustic Room🎹 - 너의 모든 순간 (w. 성시경)",
-      "channel": "멜로망스 MeloMance",
-      "category": "Music",
-      "publishedAt": "2026-12-21T11:01:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/ETiCMeuJs04/maxresdefault.jpg",
-      "views": 128635,
-      "url": "https://www.youtube.com/watch?v=ETiCMeuJs04"
-    },
-    {
-      "id": "EM_IM4XL_Zc",
-      "title": "손에 땀을 쥐는…..아니 진짜 땀이 나는 찜질방 술래잡기",
-      "channel": "잠뜰 TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T07:36:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/EM_IM4XL_Zc/maxresdefault.jpg",
-      "views": 231556,
-      "url": "https://www.youtube.com/watch?v=EM_IM4XL_Zc"
-    },
-    {
-      "id": "FG_TNe4gesY",
-      "title": "Roy Kim (로이킴) - 月亮代表我的心 (월량대표아적심) (Cover)",
-      "channel": "로이킴 Roy Kim",
-      "category": "Music",
-      "publishedAt": "2026-12-22T09:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/FG_TNe4gesY/maxresdefault.jpg",
-      "views": 123689,
-      "url": "https://www.youtube.com/watch?v=FG_TNe4gesY"
-    },
-    {
-      "id": "W8WjyFc5X6U",
-      "title": "폭풍 전사 오리아나",
-      "channel": "Official dopa",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T11:24:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/W8WjyFc5X6U/maxresdefault.jpg",
-      "views": 271583,
-      "url": "https://www.youtube.com/watch?v=W8WjyFc5X6U"
-    },
-    {
-      "id": "SjGYOYBaiIU",
-      "title": "솔비❤️규한 커플이 드리는 크리스마스 캐럴 선물 '손모아 장갑'🎄🎁🎅 #솔비 #이규한 #예비부부",
-      "channel": "솔비이즈백",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T09:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/SjGYOYBaiIU/maxresdefault.jpg",
-      "views": 133938,
-      "url": "https://www.youtube.com/watch?v=SjGYOYBaiIU"
-    },
-    {
-      "id": "zmdShzhBpbI",
-      "title": "알파고의 주종 테란 플레이를 보자마자 초보티가 난다며 대놓고 X밥취급하는 상대ㄷㄷ;;",
-      "channel": "[ALTUBE] 김성현TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T03:36:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/zmdShzhBpbI/maxresdefault.jpg",
-      "views": 130196,
-      "url": "https://www.youtube.com/watch?v=zmdShzhBpbI"
-    },
-    {
-      "id": "9kWvsMCzyCU",
-      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
-      "channel": "HYBE LABELS",
-      "category": "Music",
-      "publishedAt": "2026-12-22T13:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/9kWvsMCzyCU/maxresdefault.jpg",
-      "views": 3744780,
-      "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU"
     },
     {
       "id": "g02I_pf1IUo",
@@ -489,78 +239,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T09:00:21Z",
       "thumbnail": "https://i.ytimg.com/vi/g02I_pf1IUo/maxresdefault.jpg",
-      "views": 90732,
+      "views": 182331,
       "url": "https://www.youtube.com/watch?v=g02I_pf1IUo"
     },
     {
-      "id": "mGXM3LKrUQk",
-      "title": "FANFARE!",
-      "channel": "StelLive - Topic",
+      "id": "9JDNRo4SbFg",
+      "title": "Farewall For Myself",
+      "channel": "Release - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-20T15:04:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/mGXM3LKrUQk/maxresdefault.jpg",
-      "views": 131560,
-      "url": "https://www.youtube.com/watch?v=mGXM3LKrUQk"
+      "publishedAt": "2026-12-19T09:02:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/9JDNRo4SbFg/maxresdefault.jpg",
+      "views": 301691,
+      "url": "https://www.youtube.com/watch?v=9JDNRo4SbFg"
     },
     {
-      "id": "WGJ0Mio6umw",
-      "title": "신창섭에게 상 받을 자격",
-      "channel": "타튜브 TATUBE",
+      "id": "8Vpj8dFlXUg",
+      "title": "꼭자후와 톰의 대노를 유발하는 김민교 | SLL 2026 4강 교톰사고 vs 팀운고트정글",
+      "channel": "톰튜브",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/WGJ0Mio6umw/maxresdefault.jpg",
-      "views": 259234,
-      "url": "https://www.youtube.com/watch?v=WGJ0Mio6umw"
+      "publishedAt": "2026-12-22T23:49:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/8Vpj8dFlXUg/maxresdefault.jpg",
+      "views": 210673,
+      "url": "https://www.youtube.com/watch?v=8Vpj8dFlXUg"
     },
     {
-      "id": "7t9sareD5T8",
-      "title": "AI LOVE YOU",
-      "channel": "noahjooda - Topic",
+      "id": "HnZs0M2B4ZU",
+      "title": "Our Winter",
+      "channel": "Moon Byul - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-19T03:03:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/7t9sareD5T8/maxresdefault.jpg",
-      "views": 60021,
-      "url": "https://www.youtube.com/watch?v=7t9sareD5T8"
-    },
-    {
-      "id": "nrUGQJQiHGc",
-      "title": "\"경기결과보다 경기력이 논란인 남자\"    【2026 SLL Winter Ep.09】",
-      "channel": "이상호",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T12:58:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/nrUGQJQiHGc/maxresdefault.jpg",
-      "views": 532869,
-      "url": "https://www.youtube.com/watch?v=nrUGQJQiHGc"
-    },
-    {
-      "id": "fvh4XLN1XWw",
-      "title": "Happy Together(Christmas)",
-      "channel": "SOONSOONHEE - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-20T09:02:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/fvh4XLN1XWw/maxresdefault.jpg",
-      "views": 60394,
-      "url": "https://www.youtube.com/watch?v=fvh4XLN1XWw"
-    },
-    {
-      "id": "oUcuYUvaWLk",
-      "title": "6시간 걸리는 감자 6만개 깎는게임 1시간만에 깨버리는 감자깎기 고인물ㅋㅋㅋㅋㅋㅋ 인크리멘탈 게임 스피드런 고인물 푸린",
-      "channel": "쫀득TV",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T03:28:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/oUcuYUvaWLk/maxresdefault.jpg",
-      "views": 92410,
-      "url": "https://www.youtube.com/watch?v=oUcuYUvaWLk"
-    },
-    {
-      "id": "H42iGjz3W4Y",
-      "title": "Trying to say goodbye",
-      "channel": "Jeon Sang Keun - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-23T09:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/H42iGjz3W4Y/maxresdefault.jpg",
-      "views": 3671,
-      "url": "https://www.youtube.com/watch?v=H42iGjz3W4Y"
+      "publishedAt": "2026-12-22T09:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/HnZs0M2B4ZU/maxresdefault.jpg",
+      "views": 51171,
+      "url": "https://www.youtube.com/watch?v=HnZs0M2B4ZU"
     },
     {
       "id": "uXPLPpIQYO0",
@@ -569,18 +279,78 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T09:15:17Z",
       "thumbnail": "https://i.ytimg.com/vi/uXPLPpIQYO0/maxresdefault.jpg",
-      "views": 109168,
+      "views": 217882,
       "url": "https://www.youtube.com/watch?v=uXPLPpIQYO0"
     },
     {
-      "id": "wL5UXryWg4Q",
-      "title": "White Wishes",
-      "channel": "MY:RAKL - Topic",
+      "id": "H5eI1bXn7Ag",
+      "title": "송소희 Song Sohee - 스즈메 すずめ (Live From WONDERLIVET 2026)",
+      "channel": "송소희 Song Sohee",
       "category": "Music",
-      "publishedAt": "2026-12-19T09:03:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/wL5UXryWg4Q/maxresdefault.jpg",
-      "views": 199403,
-      "url": "https://www.youtube.com/watch?v=wL5UXryWg4Q"
+      "publishedAt": "2026-12-16T08:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/H5eI1bXn7Ag/maxresdefault.jpg",
+      "views": 248870,
+      "url": "https://www.youtube.com/watch?v=H5eI1bXn7Ag"
+    },
+    {
+      "id": "HNpDSjEVspI",
+      "title": "단 하나의 자리, 결승으로 가는 승부 [낙구리방범대 vs 불밧따연타] 4강 2경기 | Whiff 2026 SLL WINTER 하이라이트",
+      "channel": "SOOP 게임&e스포츠",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:17:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/HNpDSjEVspI/maxresdefault.jpg",
+      "views": 125230,
+      "url": "https://www.youtube.com/watch?v=HNpDSjEVspI"
+    },
+    {
+      "id": "iOVG_YUNvU4",
+      "title": "long for you",
+      "channel": "Stray Kids - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T05:05:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/iOVG_YUNvU4/maxresdefault.jpg",
+      "views": 269762,
+      "url": "https://www.youtube.com/watch?v=iOVG_YUNvU4"
+    },
+    {
+      "id": "4fu7U0LKPjk",
+      "title": "난 부캐한테 광휘를 박아. 리마스터 메카닉 챌섭 육성기 2화ㅋㅋㅋㅋㅋ",
+      "channel": "채널 명예훈장",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T10:35:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/4fu7U0LKPjk/maxresdefault.jpg",
+      "views": 164143,
+      "url": "https://www.youtube.com/watch?v=4fu7U0LKPjk"
+    },
+    {
+      "id": "jPmc-OH3K1o",
+      "title": "Forget Me Not",
+      "channel": "Jang Beom June - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-20T09:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/jPmc-OH3K1o/maxresdefault.jpg",
+      "views": 180497,
+      "url": "https://www.youtube.com/watch?v=jPmc-OH3K1o"
+    },
+    {
+      "id": "zmdShzhBpbI",
+      "title": "알파고의 주종 테란 플레이를 보자마자 초보티가 난다며 대놓고 X밥취급하는 상대ㄷㄷ;;",
+      "channel": "[ALTUBE] 김성현TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T03:36:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/zmdShzhBpbI/maxresdefault.jpg",
+      "views": 174974,
+      "url": "https://www.youtube.com/watch?v=zmdShzhBpbI"
+    },
+    {
+      "id": "kmqrGWoJifM",
+      "title": "Don't call it love",
+      "channel": "WIZ - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T03:03:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/kmqrGWoJifM/maxresdefault.jpg",
+      "views": 325517,
+      "url": "https://www.youtube.com/watch?v=kmqrGWoJifM"
     },
     {
       "id": "TvAB6XlwRZo",
@@ -589,168 +359,148 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T09:02:11Z",
       "thumbnail": "https://i.ytimg.com/vi/TvAB6XlwRZo/maxresdefault.jpg",
-      "views": 69245,
+      "views": 116780,
       "url": "https://www.youtube.com/watch?v=TvAB6XlwRZo"
     },
     {
-      "id": "M3ubvEQqq-o",
-      "title": "영원을 너와 함께",
-      "channel": "정 점 - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T03:05:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/M3ubvEQqq-o/maxresdefault.jpg",
-      "views": 304694,
-      "url": "https://www.youtube.com/watch?v=M3ubvEQqq-o"
+      "id": "SjGYOYBaiIU",
+      "title": "솔비❤️규한 커플이 드리는 크리스마스 캐럴 선물 '손모아 장갑'🎄🎁🎅 #솔비 #이규한 #예비부부",
+      "channel": "솔비이즈백",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T09:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/SjGYOYBaiIU/maxresdefault.jpg",
+      "views": 232460,
+      "url": "https://www.youtube.com/watch?v=SjGYOYBaiIU"
     },
     {
-      "id": "tpJZJcOiA4A",
-      "title": "챌섭 2일차부터 역대급 템세팅 해버린 스트리머ㅋㅋㅋㅋ",
-      "channel": "청묘",
+      "id": "ub1cuMgKZJI",
+      "title": "싹 다 직득하고 돈복사쇼 시작한 두발장전",
+      "channel": "레고77",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T04:03:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/tpJZJcOiA4A/maxresdefault.jpg",
-      "views": 102818,
-      "url": "https://www.youtube.com/watch?v=tpJZJcOiA4A"
+      "publishedAt": "2026-12-23T01:30:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/ub1cuMgKZJI/maxresdefault.jpg",
+      "views": 208745,
+      "url": "https://www.youtube.com/watch?v=ub1cuMgKZJI"
     },
     {
-      "id": "tTCK78W_Rp4",
-      "title": "Snowflake",
-      "channel": "Choi Chunghyeon - Topic",
+      "id": "FG_TNe4gesY",
+      "title": "Roy Kim (로이킴) - 月亮代表我的心 (월량대표아적심) (Cover)",
+      "channel": "로이킴 Roy Kim",
       "category": "Music",
-      "publishedAt": "2026-12-16T09:02:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/tTCK78W_Rp4/maxresdefault.jpg",
-      "views": 71878,
-      "url": "https://www.youtube.com/watch?v=tTCK78W_Rp4"
+      "publishedAt": "2026-12-22T09:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/FG_TNe4gesY/maxresdefault.jpg",
+      "views": 143094,
+      "url": "https://www.youtube.com/watch?v=FG_TNe4gesY"
     },
     {
-      "id": "BkZT9dLFx60",
-      "title": "리뷰 200개중 199개가 극찬입니다ㄷㄷ ≪통장잔고를 0원으로 만드는 게임≫",
-      "channel": "혜안",
+      "id": "zvwIogwXD8I",
+      "title": "너구리 맛보고 극락가는 저라뎃ㅋㅋㅋ 저구리방범대 출격!",
+      "channel": "저라뎃 JUSTLIKETHAT",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T10:27:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/BkZT9dLFx60/maxresdefault.jpg",
-      "views": 689519,
-      "url": "https://www.youtube.com/watch?v=BkZT9dLFx60"
+      "publishedAt": "2026-12-22T09:12:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/zvwIogwXD8I/maxresdefault.jpg",
+      "views": 222265,
+      "url": "https://www.youtube.com/watch?v=zvwIogwXD8I"
     },
     {
-      "id": "7woTfjegWIs",
-      "title": "잘 지내자, 우리 (with 로이킴) (Live from 최유리 콘서트 2026 : 머무름 ENCORE)...",
-      "channel": "최유리 (Choi Yu Ree) - Topic",
+      "id": "H42iGjz3W4Y",
+      "title": "Trying to say goodbye",
+      "channel": "Jeon Sang Keun - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-21T06:50:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/7woTfjegWIs/maxresdefault.jpg",
-      "views": 41741,
-      "url": "https://www.youtube.com/watch?v=7woTfjegWIs"
+      "publishedAt": "2026-12-23T09:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/H42iGjz3W4Y/maxresdefault.jpg",
+      "views": 8594,
+      "url": "https://www.youtube.com/watch?v=H42iGjz3W4Y"
     },
     {
-      "id": "eO23ALLODUM",
-      "title": "리니지M / 전섭 지존템 다 찼더니 3대1도 이긴다고..? 이게 맞아?",
-      "channel": "빅보스",
+      "id": "2ckICLJtqvo",
+      "title": "【 롤재판 134화 】 레전드 1등 영상 가져왔습니다",
+      "channel": "Destiny (데스티니)",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T23:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/eO23ALLODUM/maxresdefault.jpg",
-      "views": 176938,
-      "url": "https://www.youtube.com/watch?v=eO23ALLODUM"
+      "publishedAt": "2026-12-23T02:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/2ckICLJtqvo/maxresdefault.jpg",
+      "views": 175194,
+      "url": "https://www.youtube.com/watch?v=2ckICLJtqvo"
     },
     {
-      "id": "_PBEvtGy7uo",
-      "title": "Flaws",
-      "channel": "Solène - Topic",
+      "id": "cCpBqHKPh-E",
+      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
+      "channel": "AnythingBecomeMoe",
       "category": "Music",
-      "publishedAt": "2026-12-15T10:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/_PBEvtGy7uo/maxresdefault.jpg",
-      "views": 234372,
-      "url": "https://www.youtube.com/watch?v=_PBEvtGy7uo"
+      "publishedAt": "2026-12-18T09:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/maxresdefault.jpg",
+      "views": 6665998,
+      "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E"
     },
     {
-      "id": "TyvJLC6mMso",
-      "title": "증바람 역겨움 1순위 '튕기는벌 이즈'",
-      "channel": "웅플",
+      "id": "dMhnR_SkVyM",
+      "title": "41년 인생 메이플 첫 현질 시작합니다",
+      "channel": "두치와뿌꾸",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T12:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/TyvJLC6mMso/maxresdefault.jpg",
-      "views": 243395,
-      "url": "https://www.youtube.com/watch?v=TyvJLC6mMso"
+      "publishedAt": "2026-12-23T03:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/dMhnR_SkVyM/maxresdefault.jpg",
+      "views": 165195,
+      "url": "https://www.youtube.com/watch?v=dMhnR_SkVyM"
     },
     {
-      "id": "wUoW1tUk7MI",
-      "title": "DARE TO DREAM",
-      "channel": "OSUN - Topic",
+      "id": "ETiCMeuJs04",
+      "title": "[Stage Clip] 정동환의 Acoustic Room🎹 - 너의 모든 순간 (w. 성시경)",
+      "channel": "멜로망스 MeloMance",
       "category": "Music",
-      "publishedAt": "2026-12-18T09:04:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/wUoW1tUk7MI/maxresdefault.jpg",
-      "views": 96497,
-      "url": "https://www.youtube.com/watch?v=wUoW1tUk7MI"
+      "publishedAt": "2026-12-21T11:01:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/ETiCMeuJs04/maxresdefault.jpg",
+      "views": 138312,
+      "url": "https://www.youtube.com/watch?v=ETiCMeuJs04"
     },
     {
-      "id": "daq8zOmH5I4",
-      "title": "【 탬탬버린 】 - 증강 윷놀이 이거 취소기능 진짜에요?ㅋㅋㅋㅋㅋ",
-      "channel": "탬탬버린",
+      "id": "oGNdjew4A1o",
+      "title": "자고 일어났더니 아파트가 바다 한가운데 떨어진 세계",
+      "channel": "팬케이크",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/daq8zOmH5I4/maxresdefault.jpg",
-      "views": 238947,
-      "url": "https://www.youtube.com/watch?v=daq8zOmH5I4"
+      "publishedAt": "2026-12-23T07:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/oGNdjew4A1o/maxresdefault.jpg",
+      "views": 96326,
+      "url": "https://www.youtube.com/watch?v=oGNdjew4A1o"
     },
     {
-      "id": "GUMIDwaUVX4",
-      "title": "가슴을 울리는 한국 발라드 명곡 40곡 💓일할때 듣기좋은 발라드 추천 광고없는 노래모음 💓 듣기만 해도 설레는 사랑 발라드 추천",
-      "channel": "Memory Songs",
+      "id": "rZux_UZC9RI",
+      "title": "STELLIVE - Christmas just makes me happy 【Special Performance Video】",
+      "channel": "스텔라이브 STELLIVE OFFICIAL",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T15:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/rZux_UZC9RI/maxresdefault.jpg",
+      "views": 85796,
+      "url": "https://www.youtube.com/watch?v=rZux_UZC9RI"
+    },
+    {
+      "id": "oUcuYUvaWLk",
+      "title": "6시간 걸리는 감자 6만개 깎는게임 1시간만에 깨버리는 감자깎기 고인물ㅋㅋㅋㅋㅋㅋ 인크리멘탈 게임 스피드런 고인물 푸린",
+      "channel": "쫀득TV",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T03:28:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/oUcuYUvaWLk/maxresdefault.jpg",
+      "views": 138737,
+      "url": "https://www.youtube.com/watch?v=oUcuYUvaWLk"
+    },
+    {
+      "id": "9kWvsMCzyCU",
+      "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
+      "channel": "HYBE LABELS",
       "category": "Music",
-      "publishedAt": "2026-12-19T22:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/GUMIDwaUVX4/maxresdefault.jpg",
-      "views": 47336,
-      "url": "https://www.youtube.com/watch?v=GUMIDwaUVX4"
+      "publishedAt": "2026-12-22T13:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/9kWvsMCzyCU/maxresdefault.jpg",
+      "views": 4464538,
+      "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU"
     },
     {
-      "id": "arz16-gKQtI",
-      "title": "이력서를 보고 '인간'만 채용해야 하는 공포게임 (인간이 아니라면..)",
-      "channel": "수탉",
+      "id": "K5M4_J5eXQ0",
+      "title": "찬피바로 좀비가 돼버린 레전드 크산테 등장",
+      "channel": "잡상싱",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T12:33:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/arz16-gKQtI/maxresdefault.jpg",
-      "views": 562814,
-      "url": "https://www.youtube.com/watch?v=arz16-gKQtI"
-    },
-    {
-      "id": "z52S7R5a40U",
-      "title": "Right Now",
-      "channel": "Paul Blanco - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-20T09:04:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/z52S7R5a40U/maxresdefault.jpg",
-      "views": 52813,
-      "url": "https://www.youtube.com/watch?v=z52S7R5a40U"
-    },
-    {
-      "id": "mxhDRUyz5qM",
-      "title": "퍼클 이벤트 없는 퍼클런이 시작되었습니다....",
-      "channel": "진격캐넌",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T10:29:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/mxhDRUyz5qM/maxresdefault.jpg",
-      "views": 207489,
-      "url": "https://www.youtube.com/watch?v=mxhDRUyz5qM"
-    },
-    {
-      "id": "YWtsMWYu5bA",
-      "title": "Dear Sleepless Me",
-      "channel": "Jin Min Ho - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T09:01:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/YWtsMWYu5bA/maxresdefault.jpg",
-      "views": 1056050,
-      "url": "https://www.youtube.com/watch?v=YWtsMWYu5bA"
-    },
-    {
-      "id": "t6yXWThV9cI",
-      "title": "배그에서 가장 강력한 권총",
-      "channel": "주키니TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T10:30:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/t6yXWThV9cI/maxresdefault.jpg",
-      "views": 178176,
-      "url": "https://www.youtube.com/watch?v=t6yXWThV9cI"
+      "publishedAt": "2026-12-23T11:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/K5M4_J5eXQ0/maxresdefault.jpg",
+      "views": 174078,
+      "url": "https://www.youtube.com/watch?v=K5M4_J5eXQ0"
     },
     {
       "id": "h5ukKvd-Id8",
@@ -759,18 +509,278 @@
       "category": "Music",
       "publishedAt": "2026-12-23T11:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/h5ukKvd-Id8/maxresdefault.jpg",
-      "views": 41516,
+      "views": 109923,
       "url": "https://www.youtube.com/watch?v=h5ukKvd-Id8"
     },
     {
-      "id": "_3aikCBo6Pc",
-      "title": "음성채팅의 순기능",
-      "channel": "뜨뜨뜨뜨",
+      "id": "Mz9HpwP8Pvc",
+      "title": "이 사람 퍼즐맵은 그냥 설계가 소름 돋음 ㄷㄷ(마인크래프트)",
+      "channel": "마플 마인크래프트 채널",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T13:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/_3aikCBo6Pc/maxresdefault.jpg",
-      "views": 204327,
-      "url": "https://www.youtube.com/watch?v=_3aikCBo6Pc"
+      "publishedAt": "2026-12-23T13:43:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/Mz9HpwP8Pvc/maxresdefault.jpg",
+      "views": 93715,
+      "url": "https://www.youtube.com/watch?v=Mz9HpwP8Pvc"
+    },
+    {
+      "id": "7t9sareD5T8",
+      "title": "AI LOVE YOU",
+      "channel": "noahjooda - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-19T03:03:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/7t9sareD5T8/maxresdefault.jpg",
+      "views": 61631,
+      "url": "https://www.youtube.com/watch?v=7t9sareD5T8"
+    },
+    {
+      "id": "qubAeSH_O0E",
+      "title": "26.12.23(수) 【 인피쉰 생방송 다시보기 】 스타 빨무 스타크래프트 Starcraft",
+      "channel": "인피쉰",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T16:19:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/qubAeSH_O0E/maxresdefault.jpg",
+      "views": 172874,
+      "url": "https://www.youtube.com/watch?v=qubAeSH_O0E"
+    },
+    {
+      "id": "fvh4XLN1XWw",
+      "title": "Happy Together(Christmas)",
+      "channel": "SOONSOONHEE - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-20T09:02:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/fvh4XLN1XWw/maxresdefault.jpg",
+      "views": 62084,
+      "url": "https://www.youtube.com/watch?v=fvh4XLN1XWw"
+    },
+    {
+      "id": "W8WjyFc5X6U",
+      "title": "폭풍 전사 오리아나",
+      "channel": "Official dopa",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T11:24:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/W8WjyFc5X6U/maxresdefault.jpg",
+      "views": 288063,
+      "url": "https://www.youtube.com/watch?v=W8WjyFc5X6U"
+    },
+    {
+      "id": "yL5hEvwCikE",
+      "title": "[M/V] 엠씨더맥스(M.C the MAX) - 겨울나기",
+      "channel": "325 E&C",
+      "category": "Music",
+      "publishedAt": "2026-12-21T08:55:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/yL5hEvwCikE/maxresdefault.jpg",
+      "views": 179828,
+      "url": "https://www.youtube.com/watch?v=yL5hEvwCikE"
+    },
+    {
+      "id": "isNf_fP28Ok",
+      "title": "\"야 쟤네랑 하지마!\", 상종도 하기싫은 짬통밴픽에 화난 상대팀들ㅋㅋㅋ | 2026 SLL WINTER EP.20",
+      "channel": "스맵",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T05:10:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/isNf_fP28Ok/maxresdefault.jpg",
+      "views": 351914,
+      "url": "https://www.youtube.com/watch?v=isNf_fP28Ok"
+    },
+    {
+      "id": "wL5UXryWg4Q",
+      "title": "White Wishes",
+      "channel": "MY:RAKL - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-19T09:03:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/wL5UXryWg4Q/maxresdefault.jpg",
+      "views": 208618,
+      "url": "https://www.youtube.com/watch?v=wL5UXryWg4Q"
+    },
+    {
+      "id": "l22KjJvAJq8",
+      "title": "노령진 원딜 데뷔에 할 말을 잃은 상대팀",
+      "channel": "샤코타임 Shacotime",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/l22KjJvAJq8/maxresdefault.jpg",
+      "views": 118104,
+      "url": "https://www.youtube.com/watch?v=l22KjJvAJq8"
+    },
+    {
+      "id": "M3ubvEQqq-o",
+      "title": "영원을 너와 함께",
+      "channel": "정 점 - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T03:05:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/M3ubvEQqq-o/maxresdefault.jpg",
+      "views": 308423,
+      "url": "https://www.youtube.com/watch?v=M3ubvEQqq-o"
+    },
+    {
+      "id": "EM_IM4XL_Zc",
+      "title": "손에 땀을 쥐는…..아니 진짜 땀이 나는 찜질방 술래잡기",
+      "channel": "잠뜰 TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T07:36:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/EM_IM4XL_Zc/maxresdefault.jpg",
+      "views": 243513,
+      "url": "https://www.youtube.com/watch?v=EM_IM4XL_Zc"
+    },
+    {
+      "id": "tTCK78W_Rp4",
+      "title": "Snowflake",
+      "channel": "Choi Chunghyeon - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T09:02:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/tTCK78W_Rp4/maxresdefault.jpg",
+      "views": 74122,
+      "url": "https://www.youtube.com/watch?v=tTCK78W_Rp4"
+    },
+    {
+      "id": "UWjOpNS-ph4",
+      "title": "누나 보이스에 아랫도리가 반응했습니다…",
+      "channel": "갓주일",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T09:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/UWjOpNS-ph4/maxresdefault.jpg",
+      "views": 177405,
+      "url": "https://www.youtube.com/watch?v=UWjOpNS-ph4"
+    },
+    {
+      "id": "QP8Uyj1DRoE",
+      "title": "[사옥라이브] 하이라이트(HIGHLIGHT) - It's Beginning To Look A Lot Like Christmas (원곡: Michael Bublé) | COVER",
+      "channel": "OFFICIAL HIGHLIGHT",
+      "category": "Music",
+      "publishedAt": "2026-12-23T15:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/QP8Uyj1DRoE/maxresdefault.jpg",
+      "views": 12268,
+      "url": "https://www.youtube.com/watch?v=QP8Uyj1DRoE"
+    },
+    {
+      "id": "PGYr0yWBoXo",
+      "title": "\"허수야 그립다!\" 돌아온 김민교의 저질 플레이 연발 | SLL EP.15",
+      "channel": "클리드",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T16:31:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/PGYr0yWBoXo/maxresdefault.jpg",
+      "views": 481351,
+      "url": "https://www.youtube.com/watch?v=PGYr0yWBoXo"
+    },
+    {
+      "id": "7woTfjegWIs",
+      "title": "잘 지내자, 우리 (with 로이킴) (Live from 최유리 콘서트 2026 : 머무름 ENCORE)...",
+      "channel": "최유리 (Choi Yu Ree) - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-21T06:50:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/7woTfjegWIs/maxresdefault.jpg",
+      "views": 42347,
+      "url": "https://www.youtube.com/watch?v=7woTfjegWIs"
+    },
+    {
+      "id": "tpJZJcOiA4A",
+      "title": "챌섭 2일차부터 역대급 템세팅 해버린 스트리머ㅋㅋㅋㅋ",
+      "channel": "청묘",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T04:03:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/tpJZJcOiA4A/maxresdefault.jpg",
+      "views": 124722,
+      "url": "https://www.youtube.com/watch?v=tpJZJcOiA4A"
+    },
+    {
+      "id": "_PBEvtGy7uo",
+      "title": "Flaws",
+      "channel": "Solène - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T10:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/_PBEvtGy7uo/maxresdefault.jpg",
+      "views": 244125,
+      "url": "https://www.youtube.com/watch?v=_PBEvtGy7uo"
+    },
+    {
+      "id": "TmDPqFAFdz4",
+      "title": "그 시절 고자본 템셋, 이젠 무자본으로 맞춥니다",
+      "channel": "김데데",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T10:01:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/TmDPqFAFdz4/maxresdefault.jpg",
+      "views": 96790,
+      "url": "https://www.youtube.com/watch?v=TmDPqFAFdz4"
+    },
+    {
+      "id": "wUoW1tUk7MI",
+      "title": "DARE TO DREAM",
+      "channel": "OSUN - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-18T09:04:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/wUoW1tUk7MI/maxresdefault.jpg",
+      "views": 99790,
+      "url": "https://www.youtube.com/watch?v=wUoW1tUk7MI"
+    },
+    {
+      "id": "K6ZYmedlDYw",
+      "title": "얼굴만 봐도 웃긴 그 녀석 데리고 왔습니다 ㅋㅋㅋㅋ",
+      "channel": "정준홍",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T09:08:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/K6ZYmedlDYw/sddefault.jpg",
+      "views": 160150,
+      "url": "https://www.youtube.com/watch?v=K6ZYmedlDYw"
+    },
+    {
+      "id": "GUMIDwaUVX4",
+      "title": "가슴을 울리는 한국 발라드 명곡 40곡 💓일할때 듣기좋은 발라드 추천 광고없는 노래모음 💓 듣기만 해도 설레는 사랑 발라드 추천",
+      "channel": "Memory Songs",
+      "category": "Music",
+      "publishedAt": "2026-12-19T22:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/GUMIDwaUVX4/maxresdefault.jpg",
+      "views": 51652,
+      "url": "https://www.youtube.com/watch?v=GUMIDwaUVX4"
+    },
+    {
+      "id": "1dtBP39f9dE",
+      "title": "\"사이온 정글은 더이상 약팔이가 아닙니다\" 결국 북미 정글 1등이 되어버린 정글 사이온 전략, 이젠 진짜 하셔야 합니다💀",
+      "channel": "전략적죽음",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T09:15:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/1dtBP39f9dE/maxresdefault.jpg",
+      "views": 150236,
+      "url": "https://www.youtube.com/watch?v=1dtBP39f9dE"
+    },
+    {
+      "id": "z52S7R5a40U",
+      "title": "Right Now",
+      "channel": "Paul Blanco - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-20T09:04:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/z52S7R5a40U/maxresdefault.jpg",
+      "views": 57450,
+      "url": "https://www.youtube.com/watch?v=z52S7R5a40U"
+    },
+    {
+      "id": "1Y4AWARSybc",
+      "title": "제가 직접 만든 메이플 리메이크 관련, 중대발표 하겠습니다.. | 메이플리메이크 OBT [테스터훈]",
+      "channel": "테스터훈 TesterHoon",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T09:22:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/1Y4AWARSybc/maxresdefault.jpg",
+      "views": 201853,
+      "url": "https://www.youtube.com/watch?v=1Y4AWARSybc"
+    },
+    {
+      "id": "YWtsMWYu5bA",
+      "title": "Dear Sleepless Me",
+      "channel": "Jin Min Ho - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T09:01:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/YWtsMWYu5bA/maxresdefault.jpg",
+      "views": 1060259,
+      "url": "https://www.youtube.com/watch?v=YWtsMWYu5bA"
+    },
+    {
+      "id": "eO23ALLODUM",
+      "title": "리니지M / 전섭 지존템 다 찼더니 3대1도 이긴다고..? 이게 맞아?",
+      "channel": "빅보스",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T23:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/eO23ALLODUM/maxresdefault.jpg",
+      "views": 197583,
+      "url": "https://www.youtube.com/watch?v=eO23ALLODUM"
     },
     {
       "id": "vzs2oZKzUAQ",
@@ -779,18 +789,18 @@
       "category": "Music",
       "publishedAt": "2026-12-18T03:01:36Z",
       "thumbnail": "https://i.ytimg.com/vi/vzs2oZKzUAQ/maxresdefault.jpg",
-      "views": 240022,
+      "views": 246351,
       "url": "https://www.youtube.com/watch?v=vzs2oZKzUAQ"
     },
     {
-      "id": "ADUDGL8Hjfo",
-      "title": "피크 고인물인척 하고 스트리머 몰카 해봤습니다ㅋㅋㅋ",
-      "channel": "푸린",
+      "id": "IuZHZzONGCQ",
+      "title": "이관 재료 뭘 교환해야 하나? & 아쉬운 이관 처리 - 포셔의 로스트아크 설명회",
+      "channel": "포피셜",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T12:03:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/ADUDGL8Hjfo/maxresdefault.jpg",
-      "views": 157361,
-      "url": "https://www.youtube.com/watch?v=ADUDGL8Hjfo"
+      "publishedAt": "2026-12-23T09:35:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/IuZHZzONGCQ/maxresdefault.jpg",
+      "views": 90876,
+      "url": "https://www.youtube.com/watch?v=IuZHZzONGCQ"
     },
     {
       "id": "GloRdus61bw",
@@ -799,28 +809,28 @@
       "category": "Music",
       "publishedAt": "2026-12-15T09:03:04Z",
       "thumbnail": "https://i.ytimg.com/vi/GloRdus61bw/maxresdefault.jpg",
-      "views": 812272,
+      "views": 821135,
       "url": "https://www.youtube.com/watch?v=GloRdus61bw"
     },
     {
-      "id": "EsmfJqTJy20",
-      "title": "드디어 시작된 알팡서버, 첫날부터 소신발언하겠습니다.",
-      "channel": "찬해",
+      "id": "WGJ0Mio6umw",
+      "title": "신창섭에게 상 받을 자격",
+      "channel": "타튜브 TATUBE",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T04:25:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/EsmfJqTJy20/maxresdefault.jpg",
-      "views": 72619,
-      "url": "https://www.youtube.com/watch?v=EsmfJqTJy20"
+      "publishedAt": "2026-12-22T09:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/WGJ0Mio6umw/maxresdefault.jpg",
+      "views": 262525,
+      "url": "https://www.youtube.com/watch?v=WGJ0Mio6umw"
     },
     {
-      "id": "v-1BMOzMklE",
-      "title": "Through the Night",
-      "channel": "Band Nah - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T09:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/v-1BMOzMklE/maxresdefault.jpg",
-      "views": 12204,
-      "url": "https://www.youtube.com/watch?v=v-1BMOzMklE"
+      "id": "nrUGQJQiHGc",
+      "title": "\"경기결과보다 경기력이 논란인 남자\"    【2026 SLL Winter Ep.09】",
+      "channel": "이상호",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T12:58:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/nrUGQJQiHGc/maxresdefault.jpg",
+      "views": 539035,
+      "url": "https://www.youtube.com/watch?v=nrUGQJQiHGc"
     },
     {
       "id": "hJGn2ZcdoQU",
@@ -829,28 +839,68 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T07:00:29Z",
       "thumbnail": "https://i.ytimg.com/vi/hJGn2ZcdoQU/maxresdefault.jpg",
-      "views": 144899,
+      "views": 202303,
       "url": "https://www.youtube.com/watch?v=hJGn2ZcdoQU"
     },
     {
-      "id": "UkR15hFphi8",
-      "title": "산골소년의 사랑이야기",
-      "channel": "JOHA - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-04T03:04:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/UkR15hFphi8/maxresdefault.jpg",
-      "views": 114496,
-      "url": "https://www.youtube.com/watch?v=UkR15hFphi8"
+      "id": "BkZT9dLFx60",
+      "title": "리뷰 200개중 199개가 극찬입니다ㄷㄷ ≪통장잔고를 0원으로 만드는 게임≫",
+      "channel": "혜안",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T10:27:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/BkZT9dLFx60/maxresdefault.jpg",
+      "views": 712458,
+      "url": "https://www.youtube.com/watch?v=BkZT9dLFx60"
     },
     {
-      "id": "rJi2lUxZ4fw",
-      "title": "산악회가 로스트아크에 돌아왔습니다",
-      "channel": "삼식",
+      "id": "EsmfJqTJy20",
+      "title": "드디어 시작된 알팡서버, 첫날부터 소신발언하겠습니다.",
+      "channel": "찬해",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T23:30:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/rJi2lUxZ4fw/maxresdefault.jpg",
-      "views": 841818,
-      "url": "https://www.youtube.com/watch?v=rJi2lUxZ4fw"
+      "publishedAt": "2026-12-23T04:25:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/EsmfJqTJy20/maxresdefault.jpg",
+      "views": 90002,
+      "url": "https://www.youtube.com/watch?v=EsmfJqTJy20"
+    },
+    {
+      "id": "TyvJLC6mMso",
+      "title": "증바람 역겨움 1순위 '튕기는벌 이즈'",
+      "channel": "웅플",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T12:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/TyvJLC6mMso/maxresdefault.jpg",
+      "views": 254193,
+      "url": "https://www.youtube.com/watch?v=TyvJLC6mMso"
+    },
+    {
+      "id": "kur5NGScR6U",
+      "title": "전세계가 충격받은 AI의 게임하는 장면 (결국.. 올 것이 왔습니다;; 미쳤다)",
+      "channel": "김블루",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T12:16:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/kur5NGScR6U/maxresdefault.jpg",
+      "views": 212777,
+      "url": "https://www.youtube.com/watch?v=kur5NGScR6U"
+    },
+    {
+      "id": "MqxbApjNntI",
+      "title": "이게 요새 유행이라고? 5단 평타강화로 갉아먹는 E선마+죽손 \"탑 베인\"",
+      "channel": "캐인유튜브",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:23:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/MqxbApjNntI/maxresdefault.jpg",
+      "views": 92864,
+      "url": "https://www.youtube.com/watch?v=MqxbApjNntI"
+    },
+    {
+      "id": "daq8zOmH5I4",
+      "title": "【 탬탬버린 】 - 증강 윷놀이 이거 취소기능 진짜에요?ㅋㅋㅋㅋㅋ",
+      "channel": "탬탬버린",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T09:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/daq8zOmH5I4/maxresdefault.jpg",
+      "views": 250484,
+      "url": "https://www.youtube.com/watch?v=daq8zOmH5I4"
     },
     {
       "id": "wZKlgImNXOU",
@@ -859,8 +909,188 @@
       "category": "Comedy",
       "publishedAt": "2026-12-23T09:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/wZKlgImNXOU/maxresdefault.jpg",
-      "views": 109218,
+      "views": 136032,
       "url": "https://www.youtube.com/watch?v=wZKlgImNXOU"
+    },
+    {
+      "id": "arz16-gKQtI",
+      "title": "이력서를 보고 '인간'만 채용해야 하는 공포게임 (인간이 아니라면..)",
+      "channel": "수탉",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T12:33:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/arz16-gKQtI/maxresdefault.jpg",
+      "views": 605257,
+      "url": "https://www.youtube.com/watch?v=arz16-gKQtI"
+    },
+    {
+      "id": "PMWPtGZFedM",
+      "title": "입털면서 게임하자더니 ... 하필 '키보드워리어 GOAT' 홍구를 소환한 상대의 최후!?",
+      "channel": "발스타홍구",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T02:30:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/PMWPtGZFedM/maxresdefault.jpg",
+      "views": 111400,
+      "url": "https://www.youtube.com/watch?v=PMWPtGZFedM"
+    },
+    {
+      "id": "_3aikCBo6Pc",
+      "title": "음성채팅의 순기능",
+      "channel": "뜨뜨뜨뜨",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T13:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/_3aikCBo6Pc/maxresdefault.jpg",
+      "views": 218539,
+      "url": "https://www.youtube.com/watch?v=_3aikCBo6Pc"
+    },
+    {
+      "id": "t6yXWThV9cI",
+      "title": "배그에서 가장 강력한 권총",
+      "channel": "주키니TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T10:30:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/t6yXWThV9cI/maxresdefault.jpg",
+      "views": 189747,
+      "url": "https://www.youtube.com/watch?v=t6yXWThV9cI"
+    },
+    {
+      "id": "qkKIDHyhT_w",
+      "title": "자동사냥#16 | 액션 게임 사랑단 두 번째 모임 (with 김주용, 이준호, 이종범)",
+      "channel": "중년게이머 김실장",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T09:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/qkKIDHyhT_w/maxresdefault.jpg",
+      "views": 80672,
+      "url": "https://www.youtube.com/watch?v=qkKIDHyhT_w"
+    },
+    {
+      "id": "W3MRXETh3gs",
+      "title": "프리즘 10아이오닉이 아예 다른 시너지가 됐습니다 ㄷㄷㄷㄷ 역대급 난이도로 5배 어려워진 대신 난이도에 맞게 겁나 세진 리메이크 10프리즘 아이오닉 스파크!",
+      "channel": "전쓰트의 게임 채널 Junsst",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T03:15:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/W3MRXETh3gs/maxresdefault.jpg",
+      "views": 122119,
+      "url": "https://www.youtube.com/watch?v=W3MRXETh3gs"
+    },
+    {
+      "id": "4HdfUeAXtfo",
+      "title": "엄마 몰래 나쁜 거 가르쳐주는 이모",
+      "channel": "아카네 리제 AKANE LIZE",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T06:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/4HdfUeAXtfo/maxresdefault.jpg",
+      "views": 185438,
+      "url": "https://www.youtube.com/watch?v=4HdfUeAXtfo"
+    },
+    {
+      "id": "paawLyKWsvE",
+      "title": "템빨:오버기어드 업데이트! 투력좀 올려볼가?                           #템빨:오버기어드 #리니지클래식",
+      "channel": "똘끼100%",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T17:52:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/paawLyKWsvE/maxresdefault.jpg",
+      "views": 144636,
+      "url": "https://www.youtube.com/watch?v=paawLyKWsvE"
+    },
+    {
+      "id": "1SeZwHMH6EA",
+      "title": "공포부터 힐링까지 풀세트로 즐기는 로블록스",
+      "channel": "예랑가랑",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T07:13:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/1SeZwHMH6EA/maxresdefault.jpg",
+      "views": 58604,
+      "url": "https://www.youtube.com/watch?v=1SeZwHMH6EA"
+    },
+    {
+      "id": "EKQs_tr_XQc",
+      "title": "[ 12. 23 live ] 1부 리니지M / 2부 다크에덴R : 신규 컨텐츠 및 성서전 갑니다",
+      "channel": "수삼티비",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:05:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/EKQs_tr_XQc/sddefault.jpg",
+      "views": 152764,
+      "url": "https://www.youtube.com/watch?v=EKQs_tr_XQc"
+    },
+    {
+      "id": "mxhDRUyz5qM",
+      "title": "퍼클 이벤트 없는 퍼클런이 시작되었습니다....",
+      "channel": "진격캐넌",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T10:29:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/mxhDRUyz5qM/maxresdefault.jpg",
+      "views": 209391,
+      "url": "https://www.youtube.com/watch?v=mxhDRUyz5qM"
+    },
+    {
+      "id": "MZTnq-ZbHiA",
+      "title": "레벨60찍었습니다 여보 나 엘릭서3개 먹는다 #리니지클래식 ",
+      "channel": "랑쯔",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T08:00:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/MZTnq-ZbHiA/maxresdefault.jpg",
+      "views": 78590,
+      "url": "https://www.youtube.com/watch?v=MZTnq-ZbHiA"
+    },
+    {
+      "id": "ADUDGL8Hjfo",
+      "title": "피크 고인물인척 하고 스트리머 몰카 해봤습니다ㅋㅋㅋ",
+      "channel": "푸린",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T12:03:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/ADUDGL8Hjfo/maxresdefault.jpg",
+      "views": 169159,
+      "url": "https://www.youtube.com/watch?v=ADUDGL8Hjfo"
+    },
+    {
+      "id": "mg-1mRryrXE",
+      "title": "[LOL] 프레이 원딜 베인 : 뜨뜨야 롤이 어렵니?",
+      "channel": "프레이 TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T10:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/mg-1mRryrXE/maxresdefault.jpg",
+      "views": 83846,
+      "url": "https://www.youtube.com/watch?v=mg-1mRryrXE"
+    },
+    {
+      "id": "4GAAJ-zMdts",
+      "title": "벌이 5번 날라가는 양봉업자 스몰더",
+      "channel": "텔론",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T11:17:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/4GAAJ-zMdts/maxresdefault.jpg",
+      "views": 81819,
+      "url": "https://www.youtube.com/watch?v=4GAAJ-zMdts"
+    },
+    {
+      "id": "-Rk8Zd5paPI",
+      "title": "종스데이 [봉누도2 15화]",
+      "channel": "달콤레나",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T07:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/-Rk8Zd5paPI/maxresdefault.jpg",
+      "views": 62130,
+      "url": "https://www.youtube.com/watch?v=-Rk8Zd5paPI"
+    },
+    {
+      "id": "oh3KRPoGuhk",
+      "title": "전설의 레전드 궁 한방 징크스",
+      "channel": "만기퇴소",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T03:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/oh3KRPoGuhk/maxresdefault.jpg",
+      "views": 143593,
+      "url": "https://www.youtube.com/watch?v=oh3KRPoGuhk"
+    },
+    {
+      "id": "rJi2lUxZ4fw",
+      "title": "산악회가 로스트아크에 돌아왔습니다",
+      "channel": "삼식",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T23:30:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/rJi2lUxZ4fw/maxresdefault.jpg",
+      "views": 847462,
+      "url": "https://www.youtube.com/watch?v=rJi2lUxZ4fw"
     },
     {
       "id": "Bknq31FoUsk",
@@ -869,7 +1099,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T23:09:50Z",
       "thumbnail": "https://i.ytimg.com/vi/Bknq31FoUsk/maxresdefault.jpg",
-      "views": 200634,
+      "views": 207172,
       "url": "https://www.youtube.com/watch?v=Bknq31FoUsk"
     },
     {
@@ -879,58 +1109,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T13:26:05Z",
       "thumbnail": "https://i.ytimg.com/vi/SQfwOkf82Ck/maxresdefault.jpg",
-      "views": 177868,
+      "views": 183621,
       "url": "https://www.youtube.com/watch?v=SQfwOkf82Ck"
     },
     {
-      "id": "PMWPtGZFedM",
-      "title": "입털면서 게임하자더니 ... 하필 '키보드워리어 GOAT' 홍구를 소환한 상대의 최후!?",
-      "channel": "발스타홍구",
+      "id": "-WSKg0fDrXw",
+      "title": "【서든어택 랭크전】 천재림 좋은아침입니다유~",
+      "channel": "천재림",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T02:30:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/PMWPtGZFedM/maxresdefault.jpg",
-      "views": 92650,
-      "url": "https://www.youtube.com/watch?v=PMWPtGZFedM"
-    },
-    {
-      "id": "mFvelnt5hmE",
-      "title": "시작부터 뜬 초패스트 2성 비에고로 스택을 무한대로 쌓으면 생기는일 ㄷㄷㄷㄷ (feat. 초극악 확률의 로얄 수수께끼 상자 등장!)",
-      "channel": "전쓰트의 게임 채널 Junsst",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T03:15:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/mFvelnt5hmE/maxresdefault.jpg",
-      "views": 178026,
-      "url": "https://www.youtube.com/watch?v=mFvelnt5hmE"
-    },
-    {
-      "id": "5T44nOCji4c",
-      "title": "민교vs상호 둘 중 하나는 첫 결승 갑니다 SLL 4강전 2026.12.22 풀영상",
-      "channel": "튜브김민교 풀영상",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T17:11:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/5T44nOCji4c/maxresdefault.jpg",
-      "views": 68293,
-      "url": "https://www.youtube.com/watch?v=5T44nOCji4c"
-    },
-    {
-      "id": "4fu7U0LKPjk",
-      "title": "난 부캐한테 광휘를 박아. 리마스터 메카닉 챌섭 육성기 2화ㅋㅋㅋㅋㅋ",
-      "channel": "채널 명예훈장",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T10:35:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/4fu7U0LKPjk/maxresdefault.jpg",
-      "views": 67365,
-      "url": "https://www.youtube.com/watch?v=4fu7U0LKPjk"
-    },
-    {
-      "id": "UWjOpNS-ph4",
-      "title": "누나 보이스에 아랫도리가 반응했습니다…",
-      "channel": "갓주일",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T09:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/UWjOpNS-ph4/maxresdefault.jpg",
-      "views": 80973,
-      "url": "https://www.youtube.com/watch?v=UWjOpNS-ph4"
+      "publishedAt": "2026-12-23T03:05:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/-WSKg0fDrXw/maxresdefault.jpg?v=79",
+      "views": 205252,
+      "url": "https://www.youtube.com/watch?v=-WSKg0fDrXw"
     },
     {
       "id": "wHVfgb_bMVU",
@@ -939,398 +1129,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T13:30:19Z",
       "thumbnail": "https://i.ytimg.com/vi/wHVfgb_bMVU/maxresdefault.jpg",
-      "views": 103234,
+      "views": 108140,
       "url": "https://www.youtube.com/watch?v=wHVfgb_bMVU"
-    },
-    {
-      "id": "cL4v4CO_EdQ",
-      "title": "[LOL] 프레이 탑 베인 : 나서스 담당 일진",
-      "channel": "프레이 TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/cL4v4CO_EdQ/maxresdefault.jpg",
-      "views": 136709,
-      "url": "https://www.youtube.com/watch?v=cL4v4CO_EdQ"
-    },
-    {
-      "id": "K6ZYmedlDYw",
-      "title": "얼굴만 봐도 웃긴 그 녀석 데리고 왔습니다 ㅋㅋㅋㅋ",
-      "channel": "정준홍",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T09:08:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/K6ZYmedlDYw/sddefault.jpg",
-      "views": 83622,
-      "url": "https://www.youtube.com/watch?v=K6ZYmedlDYw"
-    },
-    {
-      "id": "4HdfUeAXtfo",
-      "title": "엄마 몰래 나쁜 거 가르쳐주는 이모",
-      "channel": "아카네 리제 AKANE LIZE",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T06:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/4HdfUeAXtfo/maxresdefault.jpg",
-      "views": 138149,
-      "url": "https://www.youtube.com/watch?v=4HdfUeAXtfo"
-    },
-    {
-      "id": "KmeYGo6PhEM",
-      "title": "시비 걸고 욕하더니 자기 박제해달라는 사람ㅋㅋㅋㅋ 너 대체 뭐야? [발로란트]",
-      "channel": "콕끼리",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:30:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/KmeYGo6PhEM/maxresdefault.jpg",
-      "views": 99905,
-      "url": "https://www.youtube.com/watch?v=KmeYGo6PhEM"
-    },
-    {
-      "id": "ptJfReRk6ac",
-      "title": "21연승 중 만난 최강 종족 3토스ㄷㄷ 인피쉰은 과연 3토스를 상대로 연승을 이어갈 수 있을까?!",
-      "channel": "인피쉰",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:59:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/ptJfReRk6ac/maxresdefault.jpg",
-      "views": 160518,
-      "url": "https://www.youtube.com/watch?v=ptJfReRk6ac"
-    },
-    {
-      "id": "D6RKTmQerZE",
-      "title": "550포인트 미드라이너 (치지직 제작 지원)",
-      "channel": "피닉스박",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:28:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/D6RKTmQerZE/maxresdefault.jpg",
-      "views": 157277,
-      "url": "https://www.youtube.com/watch?v=D6RKTmQerZE"
-    },
-    {
-      "id": "TmDPqFAFdz4",
-      "title": "그 시절 고자본 템셋, 이젠 무자본으로 맞춥니다",
-      "channel": "김데데",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T10:01:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/TmDPqFAFdz4/maxresdefault.jpg",
-      "views": 47199,
-      "url": "https://www.youtube.com/watch?v=TmDPqFAFdz4"
-    },
-    {
-      "id": "DigHFTuGnAY",
-      "title": "[아이온2]🧊서리바람 협곡 2단계 보스 패턴 완벽 정리! 신규 초월 핵심 공략 (feat.치유성 시점)",
-      "channel": "강코딩",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T05:24:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/DigHFTuGnAY/maxresdefault.jpg",
-      "views": 45697,
-      "url": "https://www.youtube.com/watch?v=DigHFTuGnAY"
-    },
-    {
-      "id": "q5xXb2IKefo",
-      "title": "눈물겨운 희생",
-      "channel": "괴물쥐 유튜브",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T14:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/q5xXb2IKefo/maxresdefault.jpg",
-      "views": 625959,
-      "url": "https://www.youtube.com/watch?v=q5xXb2IKefo"
-    },
-    {
-      "id": "9NdvK3yKKL0",
-      "title": "증스데이",
-      "channel": "랄로",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T11:07:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/9NdvK3yKKL0/maxresdefault.jpg",
-      "views": 1416611,
-      "url": "https://www.youtube.com/watch?v=9NdvK3yKKL0"
-    },
-    {
-      "id": "4i6ncezOdkE",
-      "title": "아름이의 방 최초공개!? 쵸코야 왜 그래!? 달라진 점을 찾아야해!",
-      "channel": "백앤아",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/4i6ncezOdkE/maxresdefault.jpg",
-      "views": 106831,
-      "url": "https://www.youtube.com/watch?v=4i6ncezOdkE"
-    },
-    {
-      "id": "1Y4AWARSybc",
-      "title": "제가 직접 만든 메이플 리메이크 관련, 중대발표 하겠습니다.. | 메이플리메이크 OBT [테스터훈]",
-      "channel": "테스터훈 TesterHoon",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T09:22:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/1Y4AWARSybc/maxresdefault.jpg",
-      "views": 111161,
-      "url": "https://www.youtube.com/watch?v=1Y4AWARSybc"
-    },
-    {
-      "id": "H4iT20N3P1k",
-      "title": "즐거운 클래시 로얄 ㅋㅋㅋ [클래시로얄] [June]",
-      "channel": "JUNE",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:18:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/H4iT20N3P1k/maxresdefault.jpg",
-      "views": 98815,
-      "url": "https://www.youtube.com/watch?v=H4iT20N3P1k"
-    },
-    {
-      "id": "1SeZwHMH6EA",
-      "title": "공포부터 힐링까지 풀세트로 즐기는 로블록스",
-      "channel": "예랑가랑",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T07:13:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/1SeZwHMH6EA/maxresdefault.jpg",
-      "views": 36775,
-      "url": "https://www.youtube.com/watch?v=1SeZwHMH6EA"
-    },
-    {
-      "id": "QGEMSSyMMY8",
-      "title": "[케인] 염병할 내수용 탈출 게임",
-      "channel": "케인 TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T10:30:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/QGEMSSyMMY8/maxresdefault.jpg",
-      "views": 165587,
-      "url": "https://www.youtube.com/watch?v=QGEMSSyMMY8"
-    },
-    {
-      "id": "bTBp8DGzxXY",
-      "title": "220만원 현질해서 잠수함 키웠습니다 랭커달성",
-      "channel": "썩쏘TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/bTBp8DGzxXY/maxresdefault.jpg",
-      "views": 215544,
-      "url": "https://www.youtube.com/watch?v=bTBp8DGzxXY"
-    },
-    {
-      "id": "IuZHZzONGCQ",
-      "title": "이관 재료 뭘 교환해야 하나? & 아쉬운 이관 처리 - 포셔의 로스트아크 설명회",
-      "channel": "포피셜",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T09:35:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/IuZHZzONGCQ/maxresdefault.jpg",
-      "views": 50720,
-      "url": "https://www.youtube.com/watch?v=IuZHZzONGCQ"
-    },
-    {
-      "id": "lzyHHibsz2w",
-      "title": "고귀한 딸래미 킷타ㅏㅏㅏㅏ",
-      "channel": "잡상싱",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T11:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/lzyHHibsz2w/maxresdefault.jpg",
-      "views": 170540,
-      "url": "https://www.youtube.com/watch?v=lzyHHibsz2w"
-    },
-    {
-      "id": "Dq7x2TvZnv0",
-      "title": "[리니지클래식]🔴트리아 \"메 리 전 라 도\"의 메 리 수 단 ㅋㅋㅋㅋㅋㅋㅋ",
-      "channel": "차래현",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T07:23:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/Dq7x2TvZnv0/maxresdefault.jpg",
-      "views": 53493,
-      "url": "https://www.youtube.com/watch?v=Dq7x2TvZnv0"
-    },
-    {
-      "id": "q03qq7Ts-SE",
-      "title": "카트라이더가 부활하면 '뉴 코튼' 전성기를 느낄 수 있을까??",
-      "channel": "형독방송",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/q03qq7Ts-SE/maxresdefault.jpg",
-      "views": 189059,
-      "url": "https://www.youtube.com/watch?v=q03qq7Ts-SE"
-    },
-    {
-      "id": "Bd74O2gEteM",
-      "title": "신규시즌에 감스트님 출시?! 트릭스터 지단부터 가성비 카드까지 역대급 라인업 ㄷㄷ | FC모바일",
-      "channel": "영미터",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T06:56:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/Bd74O2gEteM/maxresdefault.jpg",
-      "views": 56963,
-      "url": "https://www.youtube.com/watch?v=Bd74O2gEteM"
-    },
-    {
-      "id": "DYW1qIUyfJY",
-      "title": "키보드와 마우스 없이 AI로 배그를 해봤는데.. 이게 된다고?",
-      "channel": "군림보",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T10:21:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/DYW1qIUyfJY/maxresdefault.jpg",
-      "views": 362160,
-      "url": "https://www.youtube.com/watch?v=DYW1qIUyfJY"
-    },
-    {
-      "id": "-Rk8Zd5paPI",
-      "title": "종스데이 [봉누도2 15화]",
-      "channel": "달콤레나",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T07:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/-Rk8Zd5paPI/maxresdefault.jpg",
-      "views": 43147,
-      "url": "https://www.youtube.com/watch?v=-Rk8Zd5paPI"
-    },
-    {
-      "id": "1dtBP39f9dE",
-      "title": "\"사이온 정글은 더이상 약팔이가 아닙니다\" 결국 북미 정글 1등이 되어버린 정글 사이온 전략, 이젠 진짜 하셔야 합니다💀",
-      "channel": "전략적죽음",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T09:15:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/1dtBP39f9dE/maxresdefault.jpg",
-      "views": 72504,
-      "url": "https://www.youtube.com/watch?v=1dtBP39f9dE"
-    },
-    {
-      "id": "rB55uRSdY_c",
-      "title": "로스트아크 산악회 주다영입니다",
-      "channel": "다주",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T09:05:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/rB55uRSdY_c/maxresdefault.jpg",
-      "views": 459316,
-      "url": "https://www.youtube.com/watch?v=rB55uRSdY_c"
-    },
-    {
-      "id": "oh3KRPoGuhk",
-      "title": "전설의 레전드 궁 한방 징크스",
-      "channel": "만기퇴소",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T03:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/oh3KRPoGuhk/maxresdefault.jpg",
-      "views": 112205,
-      "url": "https://www.youtube.com/watch?v=oh3KRPoGuhk"
-    },
-    {
-      "id": "8djffegEtxA",
-      "title": "억울하게 세상에서 가장 위험한 게임이 되어버린 게임",
-      "channel": "청원이",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/8djffegEtxA/maxresdefault.jpg",
-      "views": 231218,
-      "url": "https://www.youtube.com/watch?v=8djffegEtxA"
-    },
-    {
-      "id": "Y_5OsS88kyw",
-      "title": "트레이서 에스더 갑니다! [로스트아크]",
-      "channel": "이다의게임방송",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T19:46:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/Y_5OsS88kyw/maxresdefault.jpg",
-      "views": 223308,
-      "url": "https://www.youtube.com/watch?v=Y_5OsS88kyw"
-    },
-    {
-      "id": "8PwlbCk-lLo",
-      "title": "결국 핵과의 전쟁을 선포한 브롤스타즈.. 최소 몇백명은 영구 정지 당할 예정입니다;; [브롤스타즈]",
-      "channel": "홀릿 Youtube Holit",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T22:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/8PwlbCk-lLo/maxresdefault.jpg",
-      "views": 93315,
-      "url": "https://www.youtube.com/watch?v=8PwlbCk-lLo"
-    },
-    {
-      "id": "qkKIDHyhT_w",
-      "title": "자동사냥#16 | 액션 게임 사랑단 두 번째 모임 (with 김주용, 이준호, 이종범)",
-      "channel": "중년게이머 김실장",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T09:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/qkKIDHyhT_w/maxresdefault.jpg",
-      "views": 46872,
-      "url": "https://www.youtube.com/watch?v=qkKIDHyhT_w"
-    },
-    {
-      "id": "MZTnq-ZbHiA",
-      "title": "레벨60찍었습니다 여보 나 엘릭서3개 먹는다 #리니지클래식 ",
-      "channel": "랑쯔",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T08:00:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/MZTnq-ZbHiA/maxresdefault.jpg",
-      "views": 45741,
-      "url": "https://www.youtube.com/watch?v=MZTnq-ZbHiA"
-    },
-    {
-      "id": "v1B1ZQAilCs",
-      "title": "5대 1인데 왜 우리가 불리한 걸까?? ㅋㅋ",
-      "channel": "집사TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/v1B1ZQAilCs/maxresdefault.jpg",
-      "views": 105396,
-      "url": "https://www.youtube.com/watch?v=v1B1ZQAilCs"
-    },
-    {
-      "id": "Rj2Y3R820T4",
-      "title": "그마를 광물로 만들어버리는 은퇴한 전프로게이머",
-      "channel": "쪼낙 JJONAK",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/Rj2Y3R820T4/maxresdefault.jpg",
-      "views": 110148,
-      "url": "https://www.youtube.com/watch?v=Rj2Y3R820T4"
-    },
-    {
-      "id": "PL2gdgQBZp0",
-      "title": "[메이플스토리 맑음] 할 게 많아서 모르면 깜빡 놓칠 수 있습니다! / 목요일 초기화 전 확인해야 할 이벤트 중요 리스트 / 힐데 NPC 이펙트 줄이는법 / 뉴비용 보스 공략 꿀팁",
-      "channel": "메이플스토리맑음",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:05:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/PL2gdgQBZp0/maxresdefault.jpg",
-      "views": 245876,
-      "url": "https://www.youtube.com/watch?v=PL2gdgQBZp0"
-    },
-    {
-      "id": "JzU46U2FAF8",
-      "title": "궁 쓰고 달려가면 다 죽어버리는 방사능 문도 증강ㅋㅋㅋㅋㅋㅋㅋ",
-      "channel": "포베",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T03:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/JzU46U2FAF8/maxresdefault.jpg",
-      "views": 109593,
-      "url": "https://www.youtube.com/watch?v=JzU46U2FAF8"
-    },
-    {
-      "id": "AMf76JKE384",
-      "title": "신규 정복던전 아르카니스 1분공략 #아이온2",
-      "channel": "김다크",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T04:27:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/AMf76JKE384/maxresdefault.jpg",
-      "views": 14400,
-      "url": "https://www.youtube.com/watch?v=AMf76JKE384"
-    },
-    {
-      "id": "vBKR0BhIDeY",
-      "title": "잡히면 5초 후에 죽이는 \"이상한 미키 마우스\"",
-      "channel": "김왼팔",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T08:50:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/vBKR0BhIDeY/maxresdefault.jpg",
-      "views": 45004,
-      "url": "https://www.youtube.com/watch?v=vBKR0BhIDeY"
-    },
-    {
-      "id": "9uui3IaGBDE",
-      "title": "내수형 국가대표 vs 15년 설거지 【킴성태CK EP.01】",
-      "channel": "킥튜브",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:18:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/9uui3IaGBDE/maxresdefault.jpg",
-      "views": 81849,
-      "url": "https://www.youtube.com/watch?v=9uui3IaGBDE"
-    },
-    {
-      "id": "B0d3axQfGBM",
-      "title": "\"님이 뭔데 핵을 잡으세요?\" 로자르에게 화가 단단히 난듯한 제보.. [로사관 EP.25]",
-      "channel": "로자르",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T02:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/B0d3axQfGBM/maxresdefault.jpg",
-      "views": 111273,
-      "url": "https://www.youtube.com/watch?v=B0d3axQfGBM"
     },
     {
       "id": "__mEQ8rVj10",
@@ -1339,228 +1139,148 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T09:27:05Z",
       "thumbnail": "https://i.ytimg.com/vi/__mEQ8rVj10/maxresdefault.jpg",
-      "views": 64184,
+      "views": 102180,
       "url": "https://www.youtube.com/watch?v=__mEQ8rVj10"
     },
     {
-      "id": "79HzfDeN9qs",
-      "title": "이런 적은 처음이네.. 47%가 핵이라고요..? [위 판사]",
-      "channel": "위티TV",
+      "id": "5T44nOCji4c",
+      "title": "민교vs상호 둘 중 하나는 첫 결승 갑니다 SLL 4강전 2026.12.22 풀영상",
+      "channel": "튜브김민교 풀영상",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/79HzfDeN9qs/maxresdefault.jpg",
-      "views": 83813,
-      "url": "https://www.youtube.com/watch?v=79HzfDeN9qs"
+      "publishedAt": "2026-12-22T17:11:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/5T44nOCji4c/maxresdefault.jpg",
+      "views": 69976,
+      "url": "https://www.youtube.com/watch?v=5T44nOCji4c"
     },
     {
-      "id": "ztRdqwj--sY",
-      "title": "한 판에 2번 당해주는 개사기 월샷 자리 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
-      "channel": "행돌",
+      "id": "DigHFTuGnAY",
+      "title": "[아이온2]🧊서리바람 협곡 2단계 보스 패턴 완벽 정리! 신규 초월 핵심 공략 (feat.치유성 시점)",
+      "channel": "강코딩",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T00:15:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/ztRdqwj--sY/maxresdefault.jpg",
-      "views": 65859,
-      "url": "https://www.youtube.com/watch?v=ztRdqwj--sY"
+      "publishedAt": "2026-12-23T05:24:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/DigHFTuGnAY/maxresdefault.jpg",
+      "views": 53753,
+      "url": "https://www.youtube.com/watch?v=DigHFTuGnAY"
     },
     {
-      "id": "_RgowfSTcgs",
-      "title": "20분에 16렙 달성?? 초패스트 왕귀로 혼자서 무쌍찍는 극딜 \"탑 카사딘\"",
-      "channel": "캐인유튜브",
+      "id": "w3l6tSgjt80",
+      "title": "본캐 100만원 신규팩 까봤는데 구매대기 엄청난 신규시즌 아이콘이?! 1.5억+ 플스 3개 공짜로 얻는법까지!! | FC모바일",
+      "channel": "영미터",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T13:04:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/_RgowfSTcgs/maxresdefault.jpg",
-      "views": 195444,
-      "url": "https://www.youtube.com/watch?v=_RgowfSTcgs"
+      "publishedAt": "2026-12-23T10:08:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/w3l6tSgjt80/maxresdefault.jpg",
+      "views": 34835,
+      "url": "https://www.youtube.com/watch?v=w3l6tSgjt80"
     },
     {
-      "id": "VLI8WUq9Ylw",
-      "title": "[로스트아크] 4K | 신규 클래스 '트레이서' 미리보기 | LOST ARK - New Class, Tracer",
-      "channel": "로스트아크 LOST ARK",
+      "id": "vBKR0BhIDeY",
+      "title": "잡히면 5초 후에 죽이는 \"이상한 미키 마우스\"",
+      "channel": "김왼팔",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T08:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/VLI8WUq9Ylw/maxresdefault.jpg",
-      "views": 334590,
-      "url": "https://www.youtube.com/watch?v=VLI8WUq9Ylw"
+      "publishedAt": "2026-12-23T08:50:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/vBKR0BhIDeY/maxresdefault.jpg",
+      "views": 62301,
+      "url": "https://www.youtube.com/watch?v=vBKR0BhIDeY"
     },
     {
-      "id": "RkYS0BtZu0s",
-      "title": "입장권 가져왔습니다[메이플스토리]",
-      "channel": "쫀지",
+      "id": "KmeYGo6PhEM",
+      "title": "시비 걸고 욕하더니 자기 박제해달라는 사람ㅋㅋㅋㅋ 너 대체 뭐야? [발로란트]",
+      "channel": "콕끼리",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T00:14:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/RkYS0BtZu0s/maxresdefault.jpg",
-      "views": 144134,
-      "url": "https://www.youtube.com/watch?v=RkYS0BtZu0s"
+      "publishedAt": "2026-12-22T08:30:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/KmeYGo6PhEM/maxresdefault.jpg",
+      "views": 104765,
+      "url": "https://www.youtube.com/watch?v=KmeYGo6PhEM"
     },
     {
-      "id": "RFHcTIj-hcY",
-      "title": "실버팰리스 최종 리뷰",
-      "channel": "샘웨",
+      "id": "D6RKTmQerZE",
+      "title": "550포인트 미드라이너 (치지직 제작 지원)",
+      "channel": "피닉스박",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T07:05:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/RFHcTIj-hcY/maxresdefault.jpg",
-      "views": 405796,
-      "url": "https://www.youtube.com/watch?v=RFHcTIj-hcY"
+      "publishedAt": "2026-12-22T08:28:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/D6RKTmQerZE/maxresdefault.jpg",
+      "views": 160245,
+      "url": "https://www.youtube.com/watch?v=D6RKTmQerZE"
     },
     {
-      "id": "EcRrpJ3bI_w",
-      "title": "깜짝 상향을 받은 역대 최약의 준전설 포켓몬 비리디온 사용법을 알아보자! [포켓몬 챔피언스]",
-      "channel": "눈파티",
+      "id": "9NdvK3yKKL0",
+      "title": "증스데이",
+      "channel": "랄로",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T12:15:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/EcRrpJ3bI_w/maxresdefault.jpg",
-      "views": 96487,
-      "url": "https://www.youtube.com/watch?v=EcRrpJ3bI_w"
+      "publishedAt": "2026-12-19T11:07:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/9NdvK3yKKL0/maxresdefault.jpg",
+      "views": 1434528,
+      "url": "https://www.youtube.com/watch?v=9NdvK3yKKL0"
     },
     {
-      "id": "5PEL_0HRn1g",
-      "title": "[도깨비의세계] 전설가호 획득의 기회 - 업뎃후 꼭 해야할일 / 이벤트던전 도술, 보물상자 위치등",
-      "channel": "쵸튜브[쵸피]",
+      "id": "bTBp8DGzxXY",
+      "title": "220만원 현질해서 잠수함 키웠습니다 랭커달성",
+      "channel": "썩쏘TV",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T02:03:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/5PEL_0HRn1g/maxresdefault.jpg",
-      "views": 39547,
-      "url": "https://www.youtube.com/watch?v=5PEL_0HRn1g"
+      "publishedAt": "2026-12-22T08:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/bTBp8DGzxXY/maxresdefault.jpg",
+      "views": 235469,
+      "url": "https://www.youtube.com/watch?v=bTBp8DGzxXY"
     },
     {
-      "id": "-Rp55d44_2k",
-      "title": "용의 피를 마시는 아이 | 로블록스 영화",
-      "channel": "진짜만약에",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T04:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/-Rp55d44_2k/maxresdefault.jpg",
-      "views": 22521,
-      "url": "https://www.youtube.com/watch?v=-Rp55d44_2k"
-    },
-    {
-      "id": "_fqfy3z7iq4",
-      "title": "세계 최강의 대장장이가 되어보겠습니다",
-      "channel": "SUNBA선바",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T07:08:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/_fqfy3z7iq4/maxresdefault.jpg",
-      "views": 67175,
-      "url": "https://www.youtube.com/watch?v=_fqfy3z7iq4"
-    },
-    {
-      "id": "C1AkPq295qg",
-      "title": "시작이 남다른 10일차 삼성 유저",
-      "channel": "산디_SanD",
+      "id": "QGEMSSyMMY8",
+      "title": "[케인] 염병할 내수용 탈출 게임",
+      "channel": "케인 TV",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T07:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/C1AkPq295qg/maxresdefault.jpg",
-      "views": 39977,
-      "url": "https://www.youtube.com/watch?v=C1AkPq295qg"
+      "publishedAt": "2026-12-22T10:30:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/QGEMSSyMMY8/maxresdefault.jpg",
+      "views": 176736,
+      "url": "https://www.youtube.com/watch?v=QGEMSSyMMY8"
     },
     {
-      "id": "bQEGxTNfqaA",
-      "title": "[리니지M] 눈꽃 결정 코인 뽑기❄️ 뱀파이어는 무조건 빨리 잡으시고 홈페이지 이벤트까지 꼭 확인하세요!🚨(12월 23일 업데이트 후기)",
-      "channel": "조마루JOMARU",
+      "id": "DYW1qIUyfJY",
+      "title": "키보드와 마우스 없이 AI로 배그를 해봤는데.. 이게 된다고?",
+      "channel": "군림보",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T00:16:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/bQEGxTNfqaA/maxresdefault.jpg",
-      "views": 57338,
-      "url": "https://www.youtube.com/watch?v=bQEGxTNfqaA"
+      "publishedAt": "2026-12-22T10:21:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/DYW1qIUyfJY/maxresdefault.jpg",
+      "views": 406334,
+      "url": "https://www.youtube.com/watch?v=DYW1qIUyfJY"
     },
     {
-      "id": "QcCR0d6bvt4",
-      "title": "[아이온2] 신규 던전 패치내용 ㄱㄱ 오픈런에 빠지지않는 남자",
-      "channel": "전하TV",
+      "id": "-xDXO365knw",
+      "title": "2주차엔 뭐해야하죠? 카레잠은 어디에 쓰나요? 챌섭 2주차에 알아두면 좋은 꿀팁 및 유의사항 총정리",
+      "channel": "물다이아",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T08:06:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/QcCR0d6bvt4/maxresdefault.jpg",
-      "views": 53404,
-      "url": "https://www.youtube.com/watch?v=QcCR0d6bvt4"
+      "publishedAt": "2026-12-23T10:06:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/-xDXO365knw/maxresdefault.jpg",
+      "views": 106986,
+      "url": "https://www.youtube.com/watch?v=-xDXO365knw"
     },
     {
-      "id": "5PsCCoCVzJI",
-      "title": "【롤토체스 공략】진짜 미친 운영법 가져왔습니다!! 기억하세요 822!!! 장인의 재즈 트뎀은 아직 끝이 아니다.. 822 연패 True Damage 완벽 공략 (롤토체스 시즌19)",
-      "channel": "입만산_김루윈",
+      "id": "4i6ncezOdkE",
+      "title": "아름이의 방 최초공개!? 쵸코야 왜 그래!? 달라진 점을 찾아야해!",
+      "channel": "백앤아",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T00:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/5PsCCoCVzJI/maxresdefault.jpg",
-      "views": 64451,
-      "url": "https://www.youtube.com/watch?v=5PsCCoCVzJI"
+      "publishedAt": "2026-12-22T09:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/4i6ncezOdkE/maxresdefault.jpg",
+      "views": 109547,
+      "url": "https://www.youtube.com/watch?v=4i6ncezOdkE"
     },
     {
-      "id": "IvIrivx8HaY",
-      "title": "발로란트 출시 이후 6년 동안 절대 구매하고 싶지 않았던 이 스킨...",
-      "channel": "버니버니",
+      "id": "H4iT20N3P1k",
+      "title": "즐거운 클래시 로얄 ㅋㅋㅋ [클래시로얄] [June]",
+      "channel": "JUNE",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T03:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/IvIrivx8HaY/maxresdefault.jpg",
-      "views": 77595,
-      "url": "https://www.youtube.com/watch?v=IvIrivx8HaY"
+      "publishedAt": "2026-12-22T08:18:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/H4iT20N3P1k/maxresdefault.jpg",
+      "views": 102685,
+      "url": "https://www.youtube.com/watch?v=H4iT20N3P1k"
     },
     {
-      "id": "0KbNvtsvuBU",
-      "title": "리니지M - 저 가오나시티 \"낮은 확률의 사나이\" 연금에서 \"한번\"은 터질 줄 알았습니다!",
-      "channel": "BJ가오나시티",
+      "id": "eGofdMLM8xY",
+      "title": "검은켄TV 실시간 *26. 12.23(수) 검은켄의 스트리트파이터2. 2대2 단체전",
+      "channel": "검은켄TV",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T22:30:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/0KbNvtsvuBU/maxresdefault.jpg",
-      "views": 57705,
-      "url": "https://www.youtube.com/watch?v=0KbNvtsvuBU"
-    },
-    {
-      "id": "JbLdwU6m7eY",
-      "title": "챌섭 첫날부터 자신감 없어지는 직업",
-      "channel": "모아재",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:37:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/JbLdwU6m7eY/maxresdefault.jpg",
-      "views": 116546,
-      "url": "https://www.youtube.com/watch?v=JbLdwU6m7eY"
-    },
-    {
-      "id": "-b4E5GJTZHs",
-      "title": "【공식】[세븐나이츠 리버스] 무극의 패왕 태오 - 영웅 PV",
-      "channel": "세븐나이츠 리버스",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T06:02:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/-b4E5GJTZHs/maxresdefault.jpg",
-      "views": 14946,
-      "url": "https://www.youtube.com/watch?v=-b4E5GJTZHs"
-    },
-    {
-      "id": "V51M7TKHISM",
-      "title": "'이번 주는 무슨 보스 잡아요?' 로드 투 그랜드마스터 2주차 가이드",
-      "channel": "지명",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T06:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/V51M7TKHISM/maxresdefault.jpg",
-      "views": 158012,
-      "url": "https://www.youtube.com/watch?v=V51M7TKHISM"
-    },
-    {
-      "id": "wd-vzWjZvKg",
-      "title": "수학 시간이 싫어서 학교에 불을 질렀어요",
-      "channel": "민또 경또",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T08:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/wd-vzWjZvKg/maxresdefault.jpg",
-      "views": 60929,
-      "url": "https://www.youtube.com/watch?v=wd-vzWjZvKg"
-    },
-    {
-      "id": "7-ux0tvtNwQ",
-      "title": "1킬 할때마다 AP 100씩 올라가는 탱커 트린다미어",
-      "channel": "텔론",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T10:54:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/7-ux0tvtNwQ/maxresdefault.jpg",
-      "views": 87033,
-      "url": "https://www.youtube.com/watch?v=7-ux0tvtNwQ"
-    },
-    {
-      "id": "djFn7ihdXis",
-      "title": "선생님들... 20년 전엔 도대체 어떤 와우를 하신 겁니까?",
-      "channel": "귀마개",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T23:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/djFn7ihdXis/maxresdefault.jpg",
-      "views": 110337,
-      "url": "https://www.youtube.com/watch?v=djFn7ihdXis"
+      "publishedAt": "2026-12-23T16:14:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/eGofdMLM8xY/maxresdefault.jpg",
+      "views": 103865,
+      "url": "https://www.youtube.com/watch?v=eGofdMLM8xY"
     },
     {
       "id": "eENGvEr7InI",
@@ -1569,118 +1289,68 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T08:30:27Z",
       "thumbnail": "https://i.ytimg.com/vi/eENGvEr7InI/maxresdefault.jpg",
-      "views": 50537,
+      "views": 82485,
       "url": "https://www.youtube.com/watch?v=eENGvEr7InI"
     },
     {
-      "id": "ElGwlYCq55c",
-      "title": "아무것도 할 수 없습니다 ㄷㄷ 로빈 서버를 해킹하는 멤버들ㅋㅋㅋ",
-      "channel": "로빈",
+      "id": "q03qq7Ts-SE",
+      "title": "카트라이더가 부활하면 '뉴 코튼' 전성기를 느낄 수 있을까??",
+      "channel": "형독방송",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/ElGwlYCq55c/maxresdefault.jpg",
-      "views": 69140,
-      "url": "https://www.youtube.com/watch?v=ElGwlYCq55c"
+      "publishedAt": "2026-12-22T09:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/q03qq7Ts-SE/maxresdefault.jpg",
+      "views": 196875,
+      "url": "https://www.youtube.com/watch?v=q03qq7Ts-SE"
     },
     {
-      "id": "NTKQfvQ8DpY",
-      "title": "도파민 미쳐버린 돈 갈아버리는 게임 [슈레드 어 빌리언/SHRED A BILLION]",
-      "channel": "풍월량",
+      "id": "8djffegEtxA",
+      "title": "억울하게 세상에서 가장 위험한 게임이 되어버린 게임",
+      "channel": "청원이",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T08:02:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/NTKQfvQ8DpY/maxresdefault.jpg",
-      "views": 88867,
-      "url": "https://www.youtube.com/watch?v=NTKQfvQ8DpY"
+      "publishedAt": "2026-12-22T09:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/8djffegEtxA/maxresdefault.jpg",
+      "views": 250487,
+      "url": "https://www.youtube.com/watch?v=8djffegEtxA"
     },
     {
-      "id": "PWQR9uAU4w4",
-      "title": "분노한 천상계 롤 유튜버랑 대판 싸웠습니다",
-      "channel": "요플래",
+      "id": "Dq7x2TvZnv0",
+      "title": "[리니지클래식]🔴트리아 \"메 리 전 라 도\"의 메 리 수 단 ㅋㅋㅋㅋㅋㅋㅋ",
+      "channel": "차래현",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T15:01:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/PWQR9uAU4w4/maxresdefault.jpg",
-      "views": 92405,
-      "url": "https://www.youtube.com/watch?v=PWQR9uAU4w4"
+      "publishedAt": "2026-12-23T07:23:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/Dq7x2TvZnv0/maxresdefault.jpg",
+      "views": 60599,
+      "url": "https://www.youtube.com/watch?v=Dq7x2TvZnv0"
     },
     {
-      "id": "CtI-pu3dMjg",
-      "title": "데벤져의 억울함. 연대합니다. 지지합니다. [메이플스토리]",
-      "channel": "숫여우",
+      "id": "jB3HXzFCKuk",
+      "title": "이게 배그의 감각인가?ㅋㅋ 【킴성태CK EP.02】",
+      "channel": "킥튜브",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T13:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/CtI-pu3dMjg/maxresdefault.jpg",
-      "views": 68492,
-      "url": "https://www.youtube.com/watch?v=CtI-pu3dMjg"
+      "publishedAt": "2026-12-23T09:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/jB3HXzFCKuk/maxresdefault.jpg",
+      "views": 43792,
+      "url": "https://www.youtube.com/watch?v=jB3HXzFCKuk"
     },
     {
-      "id": "AV6AQfQZpVI",
-      "title": "선 증바람 후 인사｜연습실 입주하는 날",
-      "channel": "키움 DRX",
+      "id": "8PwlbCk-lLo",
+      "title": "결국 핵과의 전쟁을 선포한 브롤스타즈.. 최소 몇백명은 영구 정지 당할 예정입니다;; [브롤스타즈]",
+      "channel": "홀릿 Youtube Holit",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/AV6AQfQZpVI/maxresdefault.jpg",
-      "views": 351795,
-      "url": "https://www.youtube.com/watch?v=AV6AQfQZpVI"
+      "publishedAt": "2026-12-22T22:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/8PwlbCk-lLo/maxresdefault.jpg",
+      "views": 101418,
+      "url": "https://www.youtube.com/watch?v=8PwlbCk-lLo"
     },
     {
-      "id": "y3M5zvrSnsI",
-      "title": "[리니지 클래식] 리니지 역사에 기록될 가장 쪽팔린 빤스런..",
-      "channel": "스트리머 사또 live-streamer satto",
+      "id": "rB55uRSdY_c",
+      "title": "로스트아크 산악회 주다영입니다",
+      "channel": "다주",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T11:49:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/y3M5zvrSnsI/maxresdefault.jpg",
-      "views": 124485,
-      "url": "https://www.youtube.com/watch?v=y3M5zvrSnsI"
-    },
-    {
-      "id": "EHdkhVDcZmM",
-      "title": "끝나지 않는 제 7회 후열의 밤",
-      "channel": "왈도쿤",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T11:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/EHdkhVDcZmM/maxresdefault.jpg",
-      "views": 522440,
-      "url": "https://www.youtube.com/watch?v=EHdkhVDcZmM"
-    },
-    {
-      "id": "3jsD5Vx96uA",
-      "title": "미안한데 잘라야 돼… 울면서 전기톱 들었습니다",
-      "channel": "아려랑",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T22:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/3jsD5Vx96uA/maxresdefault.jpg",
-      "views": 31762,
-      "url": "https://www.youtube.com/watch?v=3jsD5Vx96uA"
-    },
-    {
-      "id": "CXcmXIAvdPs",
-      "title": "민주유튜버 스타크래프트 대결 중계방송. 장인수, 황희두, 김디디, 정재우 출전!",
-      "channel": "시사건건",
-      "category": "News",
-      "publishedAt": "2026-12-22T15:15:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/CXcmXIAvdPs/maxresdefault.jpg",
-      "views": 106240,
-      "url": "https://www.youtube.com/watch?v=CXcmXIAvdPs"
-    },
-    {
-      "id": "xkIav70W49k",
-      "title": "【롤토체스 강의】오픈 베인",
-      "channel": "발명 [롤토체스]",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T23:09:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/xkIav70W49k/maxresdefault.jpg",
-      "views": 44493,
-      "url": "https://www.youtube.com/watch?v=xkIav70W49k"
-    },
-    {
-      "id": "bCVrQZGAe8c",
-      "title": "1년 만에 돌아온 익명의 후원자!! 총 상금 800만 원이 걸린 공포의 룰렛과 충격적인 정체까지..",
-      "channel": "하창봉",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T11:12:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/bCVrQZGAe8c/maxresdefault.jpg",
-      "views": 110716,
-      "url": "https://www.youtube.com/watch?v=bCVrQZGAe8c"
+      "publishedAt": "2026-12-21T09:05:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/rB55uRSdY_c/maxresdefault.jpg",
+      "views": 463400,
+      "url": "https://www.youtube.com/watch?v=rB55uRSdY_c"
     },
     {
       "id": "FMFszrXgdwA",
@@ -1689,178 +1359,158 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T09:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/FMFszrXgdwA/maxresdefault.jpg",
-      "views": 46975,
+      "views": 82998,
       "url": "https://www.youtube.com/watch?v=FMFszrXgdwA"
     },
     {
-      "id": "O4LhozOrB88",
-      "title": "촉촉하게 만들어주지",
-      "channel": "플러리 Flurry",
+      "id": "Rj2Y3R820T4",
+      "title": "그마를 광물로 만들어버리는 은퇴한 전프로게이머",
+      "channel": "쪼낙 JJONAK",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T08:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/O4LhozOrB88/maxresdefault.jpg",
-      "views": 70117,
-      "url": "https://www.youtube.com/watch?v=O4LhozOrB88"
+      "publishedAt": "2026-12-22T09:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rj2Y3R820T4/maxresdefault.jpg",
+      "views": 116629,
+      "url": "https://www.youtube.com/watch?v=Rj2Y3R820T4"
     },
     {
-      "id": "jFpnZrE2pJo",
-      "title": "와 스쿠비 두 [데바데]",
-      "channel": "묵병철",
+      "id": "b6e8OxR9UXE",
+      "title": "장비 이관 이후 접속 하면 해야하는 것 + 많이 받는 질문 정리 [로스트아크]",
+      "channel": "게임하는인기",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T10:21:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/jFpnZrE2pJo/maxresdefault.jpg",
-      "views": 63154,
-      "url": "https://www.youtube.com/watch?v=jFpnZrE2pJo"
+      "publishedAt": "2026-12-23T15:10:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/b6e8OxR9UXE/maxresdefault.jpg",
+      "views": 28956,
+      "url": "https://www.youtube.com/watch?v=b6e8OxR9UXE"
     },
     {
-      "id": "0sPWMIiWBDU",
-      "title": "의심을 멈출 수 없는 카이사 플레이",
-      "channel": "이석현",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T08:10:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/0sPWMIiWBDU/maxresdefault.jpg",
-      "views": 129768,
-      "url": "https://www.youtube.com/watch?v=0sPWMIiWBDU"
-    },
-    {
-      "id": "q95fRRyhvBk",
-      "title": "피파4 이 날 시세 폭락합니다 ㄷㄷㄷ",
-      "channel": "나현우",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T07:35:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/q95fRRyhvBk/maxresdefault.jpg",
-      "views": 56161,
-      "url": "https://www.youtube.com/watch?v=q95fRRyhvBk"
-    },
-    {
-      "id": "tomxHtgrzmM",
-      "title": "밀었어? 콱~씨 안때려~",
-      "channel": "이라333 유튜브",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T09:00:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/tomxHtgrzmM/maxresdefault.jpg",
-      "views": 251512,
-      "url": "https://www.youtube.com/watch?v=tomxHtgrzmM"
-    },
-    {
-      "id": "zpncs4G5y-M",
-      "title": "이 병원에서 우리가 살아남을 수 있을까? (나빠 종합병원 마지막화 + 통합본)",
-      "channel": "멜로우TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T02:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/zpncs4G5y-M/maxresdefault.jpg",
-      "views": 338415,
-      "url": "https://www.youtube.com/watch?v=zpncs4G5y-M"
-    },
-    {
-      "id": "Yf476Am2vLE",
-      "title": "내 살면서 게임 추천을 이렇게 받는 사람은 처음본다",
-      "channel": "고뇨",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T08:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/Yf476Am2vLE/maxresdefault.jpg",
-      "views": 37350,
-      "url": "https://www.youtube.com/watch?v=Yf476Am2vLE"
-    },
-    {
-      "id": "silVXCWDa1k",
-      "title": "철권태그 조사파 방송 - 26.12.22 l TEKKEN TAG l",
-      "channel": "철권 조사파 tekken chosapa",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T20:10:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/silVXCWDa1k/maxresdefault.jpg",
-      "views": 138480,
-      "url": "https://www.youtube.com/watch?v=silVXCWDa1k"
-    },
-    {
-      "id": "_k1v4Az6v5U",
-      "title": "장기좋아｜라볶이 먹고왔습니다",
-      "channel": "장기좋아",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T04:28:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/_k1v4Az6v5U/maxresdefault.jpg",
-      "views": 51647,
-      "url": "https://www.youtube.com/watch?v=_k1v4Az6v5U"
-    },
-    {
-      "id": "FaEMAu0RBXQ",
-      "title": "타락한 여캠.. 비매너 종합세트 전수했습니다",
-      "channel": "퍼터키컨충",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:04:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/FaEMAu0RBXQ/maxresdefault.jpg",
-      "views": 96217,
-      "url": "https://www.youtube.com/watch?v=FaEMAu0RBXQ"
-    },
-    {
-      "id": "T-TB4UAJqpE",
-      "title": "270찍고 해야할 일.보스세팅과 각종내실 챙기기[메이플스토리]",
-      "channel": "메이플 대장메린이",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T15:39:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/T-TB4UAJqpE/maxresdefault.jpg",
-      "views": 112330,
-      "url": "https://www.youtube.com/watch?v=T-TB4UAJqpE"
-    },
-    {
-      "id": "tFzZ-vU0f4M",
-      "title": "GTA6 갱들 압수품들 보관 중인 장소를 털었습니다",
+      "id": "XV-dV7NMnCU",
+      "title": "GTA6 ATM기 한 대로 대형은행 전체를 쉽게 털어버리는 방법",
       "channel": "유키 YOUKI",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T23:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/tFzZ-vU0f4M/maxresdefault.jpg",
-      "views": 109579,
-      "url": "https://www.youtube.com/watch?v=tFzZ-vU0f4M"
+      "publishedAt": "2026-12-23T11:08:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/XV-dV7NMnCU/maxresdefault.jpg",
+      "views": 72291,
+      "url": "https://www.youtube.com/watch?v=XV-dV7NMnCU"
     },
     {
-      "id": "IKYulcd7s1k",
-      "title": "[마비노기 영웅전] 2026 윈터 라이브 in 로체스트: 크리스마스 선물",
-      "channel": "마비노기 영웅전",
+      "id": "Y_5OsS88kyw",
+      "title": "트레이서 에스더 갑니다! [로스트아크]",
+      "channel": "이다의게임방송",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T12:16:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/IKYulcd7s1k/maxresdefault.jpg",
-      "views": 19807,
-      "url": "https://www.youtube.com/watch?v=IKYulcd7s1k"
+      "publishedAt": "2026-12-21T19:46:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/Y_5OsS88kyw/maxresdefault.jpg",
+      "views": 228064,
+      "url": "https://www.youtube.com/watch?v=Y_5OsS88kyw"
     },
     {
-      "id": "FpQY8kUU0aE",
-      "title": "네메시스까지 단 한 걸음.. [로블록스 라이벌]",
-      "channel": "싸모스",
+      "id": "C1AkPq295qg",
+      "title": "시작이 남다른 10일차 삼성 유저",
+      "channel": "산디_SanD",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T06:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/FpQY8kUU0aE/maxresdefault.jpg",
-      "views": 32290,
-      "url": "https://www.youtube.com/watch?v=FpQY8kUU0aE"
+      "publishedAt": "2026-12-23T07:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/C1AkPq295qg/maxresdefault.jpg",
+      "views": 51258,
+      "url": "https://www.youtube.com/watch?v=C1AkPq295qg"
     },
     {
-      "id": "JcnyxVH9hfg",
-      "title": "힘들게 이기면 예상, 허무하게 지면 반전..무한 경쟁전 지옥",
-      "channel": "류제홍 RYUJEHONG",
+      "id": "PMZ_M8D-Pxs",
+      "title": "\"아직 안늦었어. 빠르게 시작해\" - 메이플 챌린저스 서버 가이드 2주차",
+      "channel": "도루",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/JcnyxVH9hfg/maxresdefault.jpg",
-      "views": 89697,
-      "url": "https://www.youtube.com/watch?v=JcnyxVH9hfg"
+      "publishedAt": "2026-12-23T12:38:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/PMZ_M8D-Pxs/maxresdefault.jpg",
+      "views": 72927,
+      "url": "https://www.youtube.com/watch?v=PMZ_M8D-Pxs"
     },
     {
-      "id": "Gzae8xlQPv4",
-      "title": "상자를 열면 버프가 쏟아지는 역대급 시즌 등장 ㄷㄷㄷㄷ 쿠키런 랜덤챌린지 산타 학교 시즌 리뷰",
-      "channel": "와쁠",
+      "id": "v1B1ZQAilCs",
+      "title": "5대 1인데 왜 우리가 불리한 걸까?? ㅋㅋ",
+      "channel": "집사TV",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T07:30:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/Gzae8xlQPv4/maxresdefault.jpg",
-      "views": 25999,
-      "url": "https://www.youtube.com/watch?v=Gzae8xlQPv4"
+      "publishedAt": "2026-12-22T08:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/v1B1ZQAilCs/maxresdefault.jpg",
+      "views": 109774,
+      "url": "https://www.youtube.com/watch?v=v1B1ZQAilCs"
     },
     {
-      "id": "Ap6eLODUdbg",
-      "title": "정혁과 강현",
-      "channel": "조강현 ",
+      "id": "ztRdqwj--sY",
+      "title": "한 판에 2번 당해주는 개사기 월샷 자리 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+      "channel": "행돌",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T03:17:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ap6eLODUdbg/maxresdefault.jpg",
-      "views": 132865,
-      "url": "https://www.youtube.com/watch?v=Ap6eLODUdbg"
+      "publishedAt": "2026-12-23T00:15:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/ztRdqwj--sY/maxresdefault.jpg",
+      "views": 75902,
+      "url": "https://www.youtube.com/watch?v=ztRdqwj--sY"
+    },
+    {
+      "id": "S0Aj3QoeC4U",
+      "title": "킴성태 개판난 배그 복귀 근황 ㅋㅋㅋㅋㅋ",
+      "channel": "킴성태TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T14:43:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/S0Aj3QoeC4U/maxresdefault.jpg",
+      "views": 49287,
+      "url": "https://www.youtube.com/watch?v=S0Aj3QoeC4U"
+    },
+    {
+      "id": "B0d3axQfGBM",
+      "title": "\"님이 뭔데 핵을 잡으세요?\" 로자르에게 화가 단단히 난듯한 제보.. [로사관 EP.25]",
+      "channel": "로자르",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T02:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/B0d3axQfGBM/maxresdefault.jpg",
+      "views": 129408,
+      "url": "https://www.youtube.com/watch?v=B0d3axQfGBM"
+    },
+    {
+      "id": "AR8UhvB3DIY",
+      "title": "개미 1마리를 30000마리의 개미 군체로 만드는 신작 딸깍 게임 (Ant Mill Inc)",
+      "channel": "김더미",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T09:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/AR8UhvB3DIY/maxresdefault.jpg",
+      "views": 42713,
+      "url": "https://www.youtube.com/watch?v=AR8UhvB3DIY"
+    },
+    {
+      "id": "5SKl19q7Hlk",
+      "title": "진짜 아란 떡밥에 술렁이는 메랜 경제 ㅋㅋㅋ",
+      "channel": "따모",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T11:59:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/5SKl19q7Hlk/maxresdefault.jpg",
+      "views": 43775,
+      "url": "https://www.youtube.com/watch?v=5SKl19q7Hlk"
+    },
+    {
+      "id": "RZw5RSV_wCg",
+      "title": "천적을 만난 망아지",
+      "channel": "아야츠노 유니 AYATSUNO YUNI",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T09:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/RZw5RSV_wCg/maxresdefault.jpg",
+      "views": 54358,
+      "url": "https://www.youtube.com/watch?v=RZw5RSV_wCg"
+    },
+    {
+      "id": "uW1mpWr62Sk",
+      "title": "트루 소나덱 장인 '더데프트' 초대석",
+      "channel": "정동글",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T12:52:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/uW1mpWr62Sk/maxresdefault.jpg",
+      "views": 29353,
+      "url": "https://www.youtube.com/watch?v=uW1mpWr62Sk"
+    },
+    {
+      "id": "e26q7QSrfx4",
+      "title": "전용 도구와 함께 떡상한 가장 아름다운 포켓몬 밀로틱 사용법을 알아보자! [포켓몬 챔피언스]",
+      "channel": "눈파티",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T12:36:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/e26q7QSrfx4/maxresdefault.jpg",
+      "views": 58094,
+      "url": "https://www.youtube.com/watch?v=e26q7QSrfx4"
     },
     {
       "id": "hWkFISmA2Dg",
@@ -1869,28 +1519,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T09:00:16Z",
       "thumbnail": "https://i.ytimg.com/vi/hWkFISmA2Dg/maxresdefault.jpg",
-      "views": 35014,
+      "views": 59221,
       "url": "https://www.youtube.com/watch?v=hWkFISmA2Dg"
     },
     {
-      "id": "E8EAvIoHuhY",
-      "title": "대기업 마쌤들이 침줄줄 흘리면서 볼 영상",
-      "channel": "오리고기 ORIGOGI",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T11:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/E8EAvIoHuhY/maxresdefault.jpg",
-      "views": 165150,
-      "url": "https://www.youtube.com/watch?v=E8EAvIoHuhY"
+      "id": "IvIrivx8HaY",
+      "title": "발로란트 출시 이후 6년 동안 절대 구매하고 싶지 않았던 이 스킨...",
+      "channel": "버니버니",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T03:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/IvIrivx8HaY/maxresdefault.jpg",
+      "views": 91918,
+      "url": "https://www.youtube.com/watch?v=IvIrivx8HaY"
     },
     {
-      "id": "SbDIe6WHqXM",
-      "title": "맵 꼬라지 이거 맞아요 진짜?",
-      "channel": "손유진",
+      "id": "JzU46U2FAF8",
+      "title": "궁 쓰고 달려가면 다 죽어버리는 방사능 문도 증강ㅋㅋㅋㅋㅋㅋㅋ",
+      "channel": "포베",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T13:56:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/SbDIe6WHqXM/maxresdefault.jpg",
-      "views": 82673,
-      "url": "https://www.youtube.com/watch?v=SbDIe6WHqXM"
+      "publishedAt": "2026-12-22T03:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/JzU46U2FAF8/maxresdefault.jpg",
+      "views": 113498,
+      "url": "https://www.youtube.com/watch?v=JzU46U2FAF8"
     },
     {
       "id": "vEsOg--EYxU",
@@ -1899,88 +1549,278 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T08:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/vEsOg--EYxU/maxresdefault.jpg",
-      "views": 67392,
+      "views": 113439,
       "url": "https://www.youtube.com/watch?v=vEsOg--EYxU"
     },
     {
-      "id": "TXewKna6Jf4",
-      "title": "[리니지M] 크리스마스 필수 이벤트! 총 3개나 있습니다! 고정댓글까지 확인하세요 (12월 23일 실제 업데이트)",
-      "channel": "렌",
+      "id": "Yf476Am2vLE",
+      "title": "내 살면서 게임 추천을 이렇게 받는 사람은 처음본다",
+      "channel": "고뇨",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T02:53:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/TXewKna6Jf4/maxresdefault.jpg",
-      "views": 36711,
-      "url": "https://www.youtube.com/watch?v=TXewKna6Jf4"
+      "publishedAt": "2026-12-23T08:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/Yf476Am2vLE/maxresdefault.jpg",
+      "views": 61750,
+      "url": "https://www.youtube.com/watch?v=Yf476Am2vLE"
     },
     {
-      "id": "qSiob0MYQmE",
-      "title": "물리법칙이 적용된 스카이블럭",
-      "channel": "이루의 마인크래프트",
+      "id": "PL2gdgQBZp0",
+      "title": "[메이플스토리 맑음] 할 게 많아서 모르면 깜빡 놓칠 수 있습니다! / 목요일 초기화 전 확인해야 할 이벤트 중요 리스트 / 힐데 NPC 이펙트 줄이는법 / 뉴비용 보스 공략 꿀팁",
+      "channel": "메이플스토리맑음",
       "category": "Gaming",
-      "publishedAt": "2026-12-19T08:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/qSiob0MYQmE/maxresdefault.jpg",
-      "views": 528649,
-      "url": "https://www.youtube.com/watch?v=qSiob0MYQmE"
+      "publishedAt": "2026-12-22T08:05:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/PL2gdgQBZp0/maxresdefault.jpg",
+      "views": 249577,
+      "url": "https://www.youtube.com/watch?v=PL2gdgQBZp0"
     },
     {
-      "id": "KvvcvE1D5hY",
-      "title": "현실에서 소리를 내면 게임 속 괴물이 찾아옵니다..",
-      "channel": "지류의 삶",
+      "id": "79HzfDeN9qs",
+      "title": "이런 적은 처음이네.. 47%가 핵이라고요..? [위 판사]",
+      "channel": "위티TV",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T13:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/KvvcvE1D5hY/maxresdefault.jpg",
-      "views": 136117,
-      "url": "https://www.youtube.com/watch?v=KvvcvE1D5hY"
+      "publishedAt": "2026-12-22T10:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/79HzfDeN9qs/maxresdefault.jpg",
+      "views": 90040,
+      "url": "https://www.youtube.com/watch?v=79HzfDeN9qs"
     },
     {
-      "id": "f5z_Kn1cCcY",
-      "title": "기사에 대해 알아보자",
-      "channel": "써니",
+      "id": "NEE205zlI0c",
+      "title": "이건 진심 석궁덱 중에 최강일 수도..",
+      "channel": "하창봉",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T11:55:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/f5z_Kn1cCcY/maxresdefault.jpg",
-      "views": 311239,
-      "url": "https://www.youtube.com/watch?v=f5z_Kn1cCcY"
+      "publishedAt": "2026-12-23T07:57:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/NEE205zlI0c/maxresdefault.jpg",
+      "views": 42430,
+      "url": "https://www.youtube.com/watch?v=NEE205zlI0c"
     },
     {
-      "id": "wsqfBx83dg4",
-      "title": "이런 신특 쓸래 말래? | Make Your 신특 EP.1",
-      "channel": "EA SPORTS FC 온라인",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/wsqfBx83dg4/maxresdefault.jpg",
-      "views": 93402,
-      "url": "https://www.youtube.com/watch?v=wsqfBx83dg4"
+      "id": "_fqfy3z7iq4",
+      "title": "세계 최강의 대장장이가 되어보겠습니다",
+      "channel": "SUNBA선바",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-22T07:08:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/_fqfy3z7iq4/maxresdefault.jpg",
+      "views": 71481,
+      "url": "https://www.youtube.com/watch?v=_fqfy3z7iq4"
     },
     {
-      "id": "F3jNXnBXgqE",
-      "title": "마인크래프트, 모든 아이템과 블럭이 광물로 변하는 150인 PVP",
-      "channel": "꼬예유 & 한예찬의 게임저장소",
+      "id": "AMf76JKE384",
+      "title": "신규 정복던전 아르카니스 1분공략 #아이온2",
+      "channel": "김다크",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T05:30:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/F3jNXnBXgqE/maxresdefault.jpg",
-      "views": 60863,
-      "url": "https://www.youtube.com/watch?v=F3jNXnBXgqE"
+      "publishedAt": "2026-12-23T04:27:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/AMf76JKE384/maxresdefault.jpg",
+      "views": 16436,
+      "url": "https://www.youtube.com/watch?v=AMf76JKE384"
     },
     {
-      "id": "YcmsBmed3dc",
-      "title": "POE2 패치노트 떴다? 덫&싸클 상향! 주요 변경점 정리 요약해옴 [패스오브엑자일2]",
-      "channel": "냥현이",
+      "id": "5PsCCoCVzJI",
+      "title": "【롤토체스 공략】진짜 미친 운영법 가져왔습니다!! 기억하세요 822!!! 장인의 재즈 트뎀은 아직 끝이 아니다.. 822 연패 True Damage 완벽 공략 (롤토체스 시즌19)",
+      "channel": "입만산_김루윈",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T05:37:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/YcmsBmed3dc/maxresdefault.jpg",
-      "views": 51765,
-      "url": "https://www.youtube.com/watch?v=YcmsBmed3dc"
+      "publishedAt": "2026-12-23T00:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/5PsCCoCVzJI/maxresdefault.jpg",
+      "views": 74487,
+      "url": "https://www.youtube.com/watch?v=5PsCCoCVzJI"
     },
     {
-      "id": "TRIq5YkCyMw",
-      "title": "구독자 0명으로 다시 시작합니다. [꿈의악마 개인채널 프로젝트]",
-      "channel": "꿈의 악마 DREAMDEVILS",
+      "id": "1uSBmdGVu0o",
+      "title": "거상 늬우스 l 운영자가 운영하는 상단이름이 로스트아크 ㅋㅋㅋㅋㅋ",
+      "channel": "광말구",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T08:42:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/TRIq5YkCyMw/maxresdefault.jpg",
-      "views": 20804,
-      "url": "https://www.youtube.com/watch?v=TRIq5YkCyMw"
+      "publishedAt": "2026-12-23T10:31:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/1uSBmdGVu0o/maxresdefault.jpg",
+      "views": 35024,
+      "url": "https://www.youtube.com/watch?v=1uSBmdGVu0o"
+    },
+    {
+      "id": "HOfgkuzkiog",
+      "title": "[로스트아크] 12/23 업데이트 핵심 총정리",
+      "channel": "정인99",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T10:01:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/HOfgkuzkiog/maxresdefault.jpg",
+      "views": 36033,
+      "url": "https://www.youtube.com/watch?v=HOfgkuzkiog"
+    },
+    {
+      "id": "Gzae8xlQPv4",
+      "title": "상자를 열면 버프가 쏟아지는 역대급 시즌 등장 ㄷㄷㄷㄷ 쿠키런 랜덤챌린지 산타 학교 시즌 리뷰",
+      "channel": "와쁠",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T07:30:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/Gzae8xlQPv4/maxresdefault.jpg",
+      "views": 38935,
+      "url": "https://www.youtube.com/watch?v=Gzae8xlQPv4"
+    },
+    {
+      "id": "0KbNvtsvuBU",
+      "title": "리니지M - 저 가오나시티 \"낮은 확률의 사나이\" 연금에서 \"한번\"은 터질 줄 알았습니다!",
+      "channel": "BJ가오나시티",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T22:30:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/0KbNvtsvuBU/maxresdefault.jpg",
+      "views": 67287,
+      "url": "https://www.youtube.com/watch?v=0KbNvtsvuBU"
+    },
+    {
+      "id": "W-1KTnPapI4",
+      "title": "여호크 트레이서 & 동료 레이드 후기[로스트아크]",
+      "channel": "쫀지",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T15:43:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/W-1KTnPapI4/maxresdefault.jpg",
+      "views": 26697,
+      "url": "https://www.youtube.com/watch?v=W-1KTnPapI4"
+    },
+    {
+      "id": "V51M7TKHISM",
+      "title": "'이번 주는 무슨 보스 잡아요?' 로드 투 그랜드마스터 2주차 가이드",
+      "channel": "지명",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T06:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/V51M7TKHISM/maxresdefault.jpg",
+      "views": 165211,
+      "url": "https://www.youtube.com/watch?v=V51M7TKHISM"
+    },
+    {
+      "id": "5PEL_0HRn1g",
+      "title": "[도깨비의세계] 전설가호 획득의 기회 - 업뎃후 꼭 해야할일 / 이벤트던전 도술, 보물상자 위치등",
+      "channel": "쵸튜브[쵸피]",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T02:03:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/5PEL_0HRn1g/maxresdefault.jpg",
+      "views": 47489,
+      "url": "https://www.youtube.com/watch?v=5PEL_0HRn1g"
+    },
+    {
+      "id": "VLI8WUq9Ylw",
+      "title": "[로스트아크] 4K | 신규 클래스 '트레이서' 미리보기 | LOST ARK - New Class, Tracer",
+      "channel": "로스트아크 LOST ARK",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T08:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/VLI8WUq9Ylw/maxresdefault.jpg",
+      "views": 339346,
+      "url": "https://www.youtube.com/watch?v=VLI8WUq9Ylw"
+    },
+    {
+      "id": "RFHcTIj-hcY",
+      "title": "실버팰리스 최종 리뷰",
+      "channel": "샘웨",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T07:05:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/RFHcTIj-hcY/maxresdefault.jpg",
+      "views": 412494,
+      "url": "https://www.youtube.com/watch?v=RFHcTIj-hcY"
+    },
+    {
+      "id": "gy50WahT6Vs",
+      "title": "[아이온2] \"진짜 빠르다\" 공허의 아르카니스 2분 공략 💎 (feat. 빠르게 깨는 방법!!)",
+      "channel": "바보온돌",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T10:50:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/gy50WahT6Vs/maxresdefault.jpg",
+      "views": 15104,
+      "url": "https://www.youtube.com/watch?v=gy50WahT6Vs"
+    },
+    {
+      "id": "bQEGxTNfqaA",
+      "title": "[리니지M] 눈꽃 결정 코인 뽑기❄️ 뱀파이어는 무조건 빨리 잡으시고 홈페이지 이벤트까지 꼭 확인하세요!🚨(12월 23일 업데이트 후기)",
+      "channel": "조마루JOMARU",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T00:16:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/bQEGxTNfqaA/maxresdefault.jpg",
+      "views": 64657,
+      "url": "https://www.youtube.com/watch?v=bQEGxTNfqaA"
+    },
+    {
+      "id": "PWQR9uAU4w4",
+      "title": "분노한 천상계 롤 유튜버랑 대판 싸웠습니다",
+      "channel": "요플래",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T15:01:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/PWQR9uAU4w4/maxresdefault.jpg",
+      "views": 103225,
+      "url": "https://www.youtube.com/watch?v=PWQR9uAU4w4"
+    },
+    {
+      "id": "-Rp55d44_2k",
+      "title": "용의 피를 마시는 아이 | 로블록스 영화",
+      "channel": "진짜만약에",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T04:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/-Rp55d44_2k/maxresdefault.jpg",
+      "views": 25627,
+      "url": "https://www.youtube.com/watch?v=-Rp55d44_2k"
+    },
+    {
+      "id": "djFn7ihdXis",
+      "title": "선생님들... 20년 전엔 도대체 어떤 와우를 하신 겁니까?",
+      "channel": "귀마개",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T23:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/djFn7ihdXis/maxresdefault.jpg",
+      "views": 125737,
+      "url": "https://www.youtube.com/watch?v=djFn7ihdXis"
+    },
+    {
+      "id": "QcCR0d6bvt4",
+      "title": "[아이온2] 신규 던전 패치내용 ㄱㄱ 오픈런에 빠지지않는 남자",
+      "channel": "전하TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T08:06:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/QcCR0d6bvt4/maxresdefault.jpg",
+      "views": 52865,
+      "url": "https://www.youtube.com/watch?v=QcCR0d6bvt4"
+    },
+    {
+      "id": "JbLdwU6m7eY",
+      "title": "챌섭 첫날부터 자신감 없어지는 직업",
+      "channel": "모아재",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T09:37:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/JbLdwU6m7eY/maxresdefault.jpg",
+      "views": 121056,
+      "url": "https://www.youtube.com/watch?v=JbLdwU6m7eY"
+    },
+    {
+      "id": "NTKQfvQ8DpY",
+      "title": "도파민 미쳐버린 돈 갈아버리는 게임 [슈레드 어 빌리언/SHRED A BILLION]",
+      "channel": "풍월량",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T08:02:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/NTKQfvQ8DpY/maxresdefault.jpg",
+      "views": 96243,
+      "url": "https://www.youtube.com/watch?v=NTKQfvQ8DpY"
+    },
+    {
+      "id": "aT848Zm8c4I",
+      "title": "결국 굴복하고 말았습니다...",
+      "channel": "시라유키 히나 SHIRAYUKI HINA",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T09:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/aT848Zm8c4I/maxresdefault.jpg",
+      "views": 43930,
+      "url": "https://www.youtube.com/watch?v=aT848Zm8c4I"
+    },
+    {
+      "id": "hovEuEm9lxk",
+      "title": "5명의 갤주용사 룩밥굽따탬【치지직 제작지원】",
+      "channel": "앰비션 유튜브 [AMTUBE]",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T13:13:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/hovEuEm9lxk/maxresdefault.jpg",
+      "views": 49542,
+      "url": "https://www.youtube.com/watch?v=hovEuEm9lxk"
+    },
+    {
+      "id": "-b4E5GJTZHs",
+      "title": "【공식】[세븐나이츠 리버스] 무극의 패왕 태오 - 영웅 PV",
+      "channel": "세븐나이츠 리버스",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T06:02:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/-b4E5GJTZHs/maxresdefault.jpg",
+      "views": 17329,
+      "url": "https://www.youtube.com/watch?v=-b4E5GJTZHs"
     },
     {
       "id": "XAyrjLHWwlo",
@@ -1989,18 +1829,178 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T04:11:36Z",
       "thumbnail": "https://i.ytimg.com/vi/XAyrjLHWwlo/maxresdefault.jpg",
-      "views": 38075,
+      "views": 46770,
       "url": "https://www.youtube.com/watch?v=XAyrjLHWwlo"
     },
     {
-      "id": "hAxFhXxVNn4",
-      "title": "내가 뭘 잘못했는데?",
-      "channel": "박사장",
+      "id": "7X046pLUcyU",
+      "title": "【 12월 23일 】오늘은 몇 치킨을 먹을 수 있을까?",
+      "channel": "안내메시지",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T08:19:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/hAxFhXxVNn4/maxresdefault.jpg",
-      "views": 87361,
-      "url": "https://www.youtube.com/watch?v=hAxFhXxVNn4"
+      "publishedAt": "2026-12-23T16:35:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/7X046pLUcyU/maxresdefault.jpg",
+      "views": 0,
+      "url": "https://www.youtube.com/watch?v=7X046pLUcyU"
+    },
+    {
+      "id": "-Mvo5uvm65M",
+      "title": "당근 겁내 많음 ㅋㅋㅋㅋㅋㅋㅋ [ 쿼드릴리언 캐럿츠 ] 2부",
+      "channel": "마플의 잡다한채널",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T14:01:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/-Mvo5uvm65M/maxresdefault.jpg",
+      "views": 20156,
+      "url": "https://www.youtube.com/watch?v=-Mvo5uvm65M"
+    },
+    {
+      "id": "xkIav70W49k",
+      "title": "【롤토체스 강의】오픈 베인",
+      "channel": "발명 [롤토체스]",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T23:09:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/xkIav70W49k/maxresdefault.jpg",
+      "views": 52912,
+      "url": "https://www.youtube.com/watch?v=xkIav70W49k"
+    },
+    {
+      "id": "wd-vzWjZvKg",
+      "title": "수학 시간이 싫어서 학교에 불을 질렀어요",
+      "channel": "민또 경또",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T08:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/wd-vzWjZvKg/maxresdefault.jpg",
+      "views": 62420,
+      "url": "https://www.youtube.com/watch?v=wd-vzWjZvKg"
+    },
+    {
+      "id": "QCdTTqzgZbQ",
+      "title": "[리니지M] 아 왜 또 월드에 오는거야 ㅠ",
+      "channel": "살려",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T17:21:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/QCdTTqzgZbQ/maxresdefault.jpg",
+      "views": 42935,
+      "url": "https://www.youtube.com/watch?v=QCdTTqzgZbQ"
+    },
+    {
+      "id": "AV6AQfQZpVI",
+      "title": "선 증바람 후 인사｜연습실 입주하는 날",
+      "channel": "키움 DRX",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T09:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/AV6AQfQZpVI/maxresdefault.jpg",
+      "views": 384981,
+      "url": "https://www.youtube.com/watch?v=AV6AQfQZpVI"
+    },
+    {
+      "id": "ElGwlYCq55c",
+      "title": "아무것도 할 수 없습니다 ㄷㄷ 로빈 서버를 해킹하는 멤버들ㅋㅋㅋ",
+      "channel": "로빈",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T09:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/ElGwlYCq55c/maxresdefault.jpg",
+      "views": 70857,
+      "url": "https://www.youtube.com/watch?v=ElGwlYCq55c"
+    },
+    {
+      "id": "6tPXOUN9jAo",
+      "title": "망해가던 로아, 진짜로 부활한 거 맞죠?",
+      "channel": "영래기",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T09:30:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/6tPXOUN9jAo/maxresdefault.jpg",
+      "views": 58430,
+      "url": "https://www.youtube.com/watch?v=6tPXOUN9jAo"
+    },
+    {
+      "id": "-_mjI7IG7gE",
+      "title": "로아 일일 숙제 어떻게 하면 될까요 [로스트아크]",
+      "channel": "이피",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T10:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/-_mjI7IG7gE/maxresdefault.jpg",
+      "views": 38372,
+      "url": "https://www.youtube.com/watch?v=-_mjI7IG7gE"
+    },
+    {
+      "id": "uz8GLItRG1w",
+      "title": "🔥미쳤다! 현금 2만원 \"크리스마스 신규 변신\" | 리니지클래식 天堂 經典版 lineage",
+      "channel": "태산군주 TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T08:28:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/uz8GLItRG1w/maxresdefault.jpg",
+      "views": 60334,
+      "url": "https://www.youtube.com/watch?v=uz8GLItRG1w"
+    },
+    {
+      "id": "3jsD5Vx96uA",
+      "title": "미안한데 잘라야 돼… 울면서 전기톱 들었습니다",
+      "channel": "아려랑",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T22:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/3jsD5Vx96uA/maxresdefault.jpg",
+      "views": 35353,
+      "url": "https://www.youtube.com/watch?v=3jsD5Vx96uA"
+    },
+    {
+      "id": "CtI-pu3dMjg",
+      "title": "데벤져의 억울함. 연대합니다. 지지합니다. [메이플스토리]",
+      "channel": "숫여우",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T13:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/CtI-pu3dMjg/maxresdefault.jpg",
+      "views": 69878,
+      "url": "https://www.youtube.com/watch?v=CtI-pu3dMjg"
+    },
+    {
+      "id": "WtDF9AZ802Q",
+      "title": "사일런트 계단; | 리퀘스트 하이라이트 모음집!#43",
+      "channel": "랑께님",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T12:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/WtDF9AZ802Q/maxresdefault.jpg",
+      "views": 23034,
+      "url": "https://www.youtube.com/watch?v=WtDF9AZ802Q"
+    },
+    {
+      "id": "EHdkhVDcZmM",
+      "title": "끝나지 않는 제 7회 후열의 밤",
+      "channel": "왈도쿤",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T11:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/EHdkhVDcZmM/maxresdefault.jpg",
+      "views": 529131,
+      "url": "https://www.youtube.com/watch?v=EHdkhVDcZmM"
+    },
+    {
+      "id": "SvdrwvrF8tk",
+      "title": "개 얇은 길 ㅋㅋㅋㅋㅋㅋ",
+      "channel": "카운터",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T11:45:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/SvdrwvrF8tk/maxresdefault.jpg",
+      "views": 38596,
+      "url": "https://www.youtube.com/watch?v=SvdrwvrF8tk"
+    },
+    {
+      "id": "y3M5zvrSnsI",
+      "title": "[리니지 클래식] 리니지 역사에 기록될 가장 쪽팔린 빤스런..",
+      "channel": "스트리머 사또 live-streamer satto",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T11:49:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/y3M5zvrSnsI/maxresdefault.jpg",
+      "views": 127250,
+      "url": "https://www.youtube.com/watch?v=y3M5zvrSnsI"
+    },
+    {
+      "id": "Qc9DNn_Diq4",
+      "title": "아오니님과 스타듀밸리에서 50일동안 건축하기",
+      "channel": "휘용의 취미생활",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T15:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qc9DNn_Diq4/maxresdefault.jpg",
+      "views": 25195,
+      "url": "https://www.youtube.com/watch?v=Qc9DNn_Diq4"
     }
   ],
   "error": ""
