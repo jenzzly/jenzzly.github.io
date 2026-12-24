@@ -511,6 +511,261 @@
           "imageSource": "CTV News"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T14:30:39.524Z",
+      "items": [
+        {
+          "title": "sylvester stallone",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T14:20:00.000Z",
+          "news": [
+            {
+              "title": "'I Play Rocky': A safe tribute to Sylvester Stallone, the underdog of American cinema",
+              "url": "https://www.lemonde.fr/en/culture/article/2026/12/22/i-play-rocky-a-safe-tribute-to-sylvester-stallone-the-underdog-of-american-cinema_6810784_30.html",
+              "source": "Le Monde.fr"
+            },
+            {
+              "title": "Review: I Play Rocky – Rocky road",
+              "url": "https://xpressmag.com.au/review-i-play-rocky-rocky-road/",
+              "source": "X-Press Magazine"
+            },
+            {
+              "title": "How the heavyweights behind I Play Rocky’ re-created a classic film | Los Angeles Times - newspaper",
+              "url": "https://www.magzter.com/stories/newspaper/Los-Angeles-Times/HOW-THE-HEAVYWEIGHTS-BEHIND-I-PLAY-ROCKY-RECREATED-A-CLASSIC-FILM",
+              "source": "Magzter"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyajkwZ05mTLnOj69NkY8RkBZ3hNmZ7Qm_ErQiTQWuePRgnBgMZtL1ZnQ0exY",
+          "imageSource": "Le Monde.fr"
+        },
+        {
+          "title": "india vs sri lanka t20",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T14:20:00.000Z",
+          "news": [
+            {
+              "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+              "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108",
+              "source": "Cricinfo"
+            },
+            {
+              "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+              "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Patel’s 4-26 takes spotlight from Sooryavanshi as India wins 1st T20 from Sri Lanka easily",
+              "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/22/patels-4-26-takes-spotlight-from-sooryavanshi-as-india-wins-1st-t20-from-sri-lanka-easily",
+              "source": "Winnipeg Free Press"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI6Y7ohm2Orm1NechFUJxnNHUsKWzxfuVNMZ85B0WSDD28bhLF4cDfpoKgLIA",
+          "imageSource": "Cricinfo"
+        },
+        {
+          "title": "superintelligence",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+              "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
+              "source": "The Washington Post"
+            },
+            {
+              "title": "Anthropic Adds Trump’s “Super Intelligence” to Its IPO Filing After an SEC Letter",
+              "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9426332/anthropic-adds-trumps-super-intelligence-to-its-ipo-filing-after-an-sec-letter/",
+              "source": "The Globe and Mail"
+            },
+            {
+              "title": "SEC Tells Anthropic to Change Its Prospectus: Use Trump's \"Superintelligence\" Instead of AI",
+              "url": "https://finance.biggo.com/news/691d3aca-f65d-4d11-91ab-418e2b0bc24f",
+              "source": "BigGo Finance"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRD9gYeJ3RPJe-yf3okEHy8Q_DjO6E34wkz-q8KbFKOwIra1Pw6w50ASEI-WPc",
+          "imageSource": "The Washington Post"
+        },
+        {
+          "title": "موت",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "\"دوران سنديون\".. مصيدة للموت على الطريق الزراعي بالقليوبية| صور",
+              "url": "https://daralmaref.com/News/2622852.aspx",
+              "source": "بوابة دار المعارف"
+            },
+            {
+              "title": "مصرع شخص وإصابة اثنين في تصادم أتوبيس وسيارة نقل على الطريق الزراعي بالقليوبية",
+              "url": "https://www.cairo24.com/2549885",
+              "source": "القاهرة 24"
+            },
+            {
+              "title": "مصرع شخص وإصابة 2 آخرين في انقلاب أتوبيس بطريق مصر الإسكندرية الزراعي",
+              "url": "https://www.elbalad.news/7221702",
+              "source": "صدى البلد"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0xegPXxfEQaP3XS50xXgKeBxB9FpkD9fQlTt-0L2b_zGyviVEndNUhJBt8c4",
+          "imageSource": "بوابة دار المعارف"
+        },
+        {
+          "title": "meta glasses",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Sale of Meta smart glasses banned in Netherlands",
+              "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+              "source": "BBC"
+            },
+            {
+              "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+              "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+              "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
+              "source": "AP News"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWvJgtkS72KWbC1zOlT0z2PNbAUVbYUHArOuC6Kp5SKu8OtrMj1Pm7rxrUdH0",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "hydro",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Carnival's Jumpin' Frog ride had been inspected the day before accident",
+              "url": "https://www.bbc.com/news/articles/cjdxx9xny9zeo",
+              "source": "BBC"
+            },
+            {
+              "title": "3 Are Injured on a Ride at Scottish Winter Carnival",
+              "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Girl and two women hospitalised after Irn-Bru Carnival ride incident",
+              "url": "https://www.the-independent.com/news/uk/home-news/irn-bru-carnival-2026-glasgow-ride-injuries-b3105496.html",
+              "source": "The Independent"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQS47FPwvDjDjT2Qd45cdDRuncjNhVLcStRsf1kiLy8MuKnu7bCvTYQyTM7Q0I",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "amanda bynes nitrous oxide canister",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Amanda Bynes speaks out after pics of her with apparent gas canister",
+              "url": "https://www.dailymail.com/tvshowbiz/article-16389485/amanda-bynes-nitrous-gas-canister-bruises.html",
+              "source": "Daily Mail"
+            },
+            {
+              "title": "Amanda Bynes Denies Inhaling Nitrous Oxide, Says She Was Drinking Diet Coke",
+              "url": "https://www.yahoo.com/entertainment/celebrity/articles/amanda-bynes-denies-inhaling-nitrous-124020896.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Amanda Bynes speaks out amid photos of actress with canister",
+              "url": "https://ew.com/amanda-bynes-speaks-out-amid-photos-with-canister-12410375",
+              "source": "Entertainment Weekly"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwt0jnSj8sEEfZHDIxsyc6vi5uOUNJ-YJL86Mug3KhuLpVKUKcMVens3ScYXo",
+          "imageSource": "Daily Mail"
+        },
+        {
+          "title": "boxing day 2026",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Christmas Day and Boxing Day 2026: What's open and closed on P.E.I.?",
+              "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-open-closed-christmas-boxing-day-2026-9.7468495",
+              "source": "CBC"
+            },
+            {
+              "title": "P.E.I. Businesses and Services Set Holiday Closures for 2026",
+              "url": "https://cwibc.co.id/en/pei-christmas-boxing-day-closures",
+              "source": "cwibc.co.id"
+            },
+            {
+              "title": "Toronto events, transit and road closures: Dec. 24-27",
+              "url": "https://toronto.citynews.ca/2026/12/23/toronto-events-transit-road-closures-dec-24-27/",
+              "source": "CityNews Toronto"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUKy89tslBczNbfLuGiiZ4Or15ZRugvMS5LrcuMQHzmoLa3gXxuWZH1U_B3Z4",
+          "imageSource": "CBC"
+        },
+        {
+          "title": "ajax",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T13:30:00.000Z",
+          "news": [
+            {
+              "title": "'Napoli spot beoogde opvolger van Noa Lang, vraagprijs van 25 miljoen euro'",
+              "url": "https://www.voetbalprimeur.nl/nieuws/2173669/napoli-ziet-in-nicolo-cambiaghi-de-beoogde-opvolger-van-noa-lang.html",
+              "source": "VoetbalPrimeur"
+            },
+            {
+              "title": "Ronald de Boer raadt Ajax dure transfer af: ‘Hij is een hoofdpijndossier’",
+              "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ronald-de-boer-raadt-ajax-transfer-af",
+              "source": "FCUpdate.nl"
+            },
+            {
+              "title": "Ajax-move Noa Lang afgeraden: 'Niet mijn voetballer''",
+              "url": "https://www.psvinside.nl/nieuws/ajax-move-noa-lang-afgeraden-dat-vind-ik-gewoon-zo",
+              "source": "PSV Inside"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSJHH9oT9fwjVHPX2zxwHGbHZqqVnpcC__jzR_ccLP2fHZ3PAa66QzGJY3J7U",
+          "imageSource": "VoetbalPrimeur"
+        },
+        {
+          "title": "toronto district school board",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T13:30:00.000Z",
+          "news": [
+            {
+              "title": "‘Closing by stealth’: Is the TDSB planning to shutter special-ed schools?",
+              "url": "https://www.torontotoday.ca/local/education/closing-by-stealth-is-the-tdsb-planning-shutter-special-ed-schools-13157731",
+              "source": "TorontoToday.ca"
+            },
+            {
+              "title": "Did the Ministry of Education influence an external audit to justify its TDSB takeover?",
+              "url": "https://torontolife.com/city/did-the-province-shape-an-audit-tdsb-takeover/",
+              "source": "Toronto Life"
+            },
+            {
+              "title": "‘They had their marching orders’: FOI raises questions about independence of investigation that led to school board takeover",
+              "url": "https://www.guelphtoday.com/the-trillium/they-had-their-marching-orders-foi-raises-questions-about-independence-of-investigation-that-led-to-school-board-takeover-13149449",
+              "source": "Guelph News"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-3U9w-caAjS5kBePJyjEet-vvCz5ThZ8jvw7DYAkm68hnuSViVGv9l6ayqRs",
+          "imageSource": "TorontoToday.ca"
+        }
+      ]
     }
   ]
 }

@@ -506,6 +506,256 @@
           "imageSource": "Ars Technica"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T14:30:39.524Z",
+      "items": [
+        {
+          "title": "robert fico",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Rüstungsfinanzierungsinstrument SAFE: Slowakei mit drei Milliarden Euro größter Nutzer der zweiten Tranche",
+              "url": "https://www.hartpunkt.de/ruestungsfinanzierungsinstrument-safe-slowakei-mit-drei-milliarden-euro-groesster-nutzer-der-zweiten-tranche/",
+              "source": "hartpunkt"
+            },
+            {
+              "title": "\"Kriegskabinett\": EU-Skeptiker rüstet Armee auf – mit Geldern der EU",
+              "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101591702/veto-gegen-ukraine-kredit-eu-skeptiker-fico-ruestet-mit-eu-geldern-auf.html",
+              "source": "T-Online"
+            },
+            {
+              "title": "Slowakei: Ende der Briefwahl aus dem Ausland",
+              "url": "https://www.zdfheute.de/video/heute-in-europa/slowakei-parlament-briefwahl-abgeschafft-100.html",
+              "source": "ZDFheute"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjy94AekjEUbQSteanQqDd20f5wkfk4fCoeMJIfMCZLPpLy250m0Va_B0rB6c",
+          "imageSource": "hartpunkt"
+        },
+        {
+          "title": "thomas gottschalk",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Thomas Gottschalk: „Ich blicke mit großem Optimismus auf 2027“",
+              "url": "https://www.bild.de/unterhaltung/stars-und-leute/thomas-gottschalk-ich-blicke-mit-grossem-optimismus-auf-2027-6b2bfc29e7bd7cb32aadf751",
+              "source": "BILD"
+            },
+            {
+              "title": "Thomas Gottschalk überrascht seine Fans mit Weihnachts-Botschaft",
+              "url": "https://www.stern.de/lifestyle/leute/thomas-gottschalk-ueberrascht-seine-fans-mit-weihnachts-botschaft-38742354.html",
+              "source": "STERN.de"
+            },
+            {
+              "title": "Thomas Gottschalk nennt 2026 »Jahr der Arzttermine und Physiotherapien«",
+              "url": "https://www.spiegel.de/panorama/leute/thomas-gottschalk-nennt-2026-jahr-der-arzttermine-und-physiotherapien-a-ae57f85a-0b1b-43f5-ac4a-20d3a1020438",
+              "source": "Spiegel"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQtkso0FzvwgAa0shOZ45gpZ8ae-xp6R3_XhxFb7rBMedCJpfDvw1Ec_QR7o0k",
+          "imageSource": "BILD"
+        },
+        {
+          "title": "unfallflucht",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Unfallflucht im Stadtgebiet Memmingen - Zeugen gesucht",
+              "url": "https://www.schwaebische.de/regional/allgaeu/memmingen/unfallflucht-im-stadtgebiet-memmingen-zeugen-gesucht-5109481",
+              "source": "Schwäbische"
+            },
+            {
+              "title": "Unfallflucht in Memmingen: Opel Corsa in der Lupinstraße beschädigt",
+              "url": "https://bsaktuell.de/regionalnachrichten/landkreis-unterallgaeu-memmingen/unfallflucht-in-memmingen-opel-corsa-in-der-lupinstrasse-beschaedigt/379587/",
+              "source": "BSAktuell"
+            },
+            {
+              "title": "Unfallflucht in Memmingen: Außenspiegel an geparktem Opel beschädigt",
+              "url": "https://bsaktuell.de/regionalnachrichten/landkreis-unterallgaeu-memmingen/unfallflucht-in-memmingen-aussenspiegel-an-geparktem-opel-beschaedigt/379297/",
+              "source": "BSAktuell"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCSjAILCyJamMrA-bXggVssZ_y4aBrtW784adCBuiJfDs-mqinVQmDhqWsimE",
+          "imageSource": "Schwäbische"
+        },
+        {
+          "title": "inkasso",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Wie Inkasso-Fintechs mit kleinen Schulden Millionen verdienen",
+              "url": "https://www.n-tv.de/wirtschaft/Online-Schulden-mischen-den-Inkasso-Markt-auf-id31661747.html",
+              "source": "n-tv.de"
+            },
+            {
+              "title": "„Euro Invest Inkasso“: Nürnberger Inkassobüro treibt Geld für dubiose Firma „Margot Brands“ ein",
+              "url": "https://www.nn.de/wirtschaft/abzocke-mit-abonnements-nurnberger-inkassoburo-treibt-geld-fur-dubiose-firma-ein-1.15397930",
+              "source": "NN.de"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRWTaL9MJtpcmdijHDqMHMeFZ9kuxtuRBWRgbsE4iw8S6bqunHGyi-XlkTdDv0",
+          "imageSource": "n-tv.de"
+        },
+        {
+          "title": "göztepe – çorum fk",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Göztepe - Çorum FK maçı ne zaman, saat kaçta, hangi kanalda?",
+              "url": "https://www.hurriyet.com.tr/sporarena/goztepe-corum-fk-maci-ne-zaman-saat-kacta-hangi-kanalda-43425048",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Goztepe - Corum FK Maçı Muhtemel 11’leri ve Detayları",
+              "url": "https://www.ensondakika.com.tr/goztepe-corum-fk-maci-muhtemel-11leri-ve-detaylari/769264/",
+              "source": "https://www.ensondakika.com.tr/"
+            },
+            {
+              "title": "Göztepe - Arca Çorum FK CANLI İZLE | Ziraat Türkiye Kupası A SPOR CANLI YAYIN",
+              "url": "https://www.aspor.com.tr/turkiye-kupasi/2026/12/24/goztepe-arca-corum-fk-canli-izle-ziraat-turkiye-kupasi-a-spor-canli-yayin",
+              "source": "A Spor"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQv-yrIp-RNRQSW_dqrXZ3y-DfWbKH7QyJBAVtkvWs80vuWaMLwwLVRYPfha5s",
+          "imageSource": "Hürriyet"
+        },
+        {
+          "title": "darts-wm",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-24T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Darts-WM: Max Hopp schmeißt Favorit Wessel Nijman sensationell raus",
+              "url": "https://www.bild.de/sport/mehr-sport/darts-wm-max-hopp-schmeisst-favorit-wessel-nijman-sensationell-raus-6b2c14775a25007e0a369982",
+              "source": "BILD"
+            },
+            {
+              "title": "Darts-WM: Dann spielen Schindler, Springer und Hopp in der dritten Runde",
+              "url": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-2027-spielplan-der-dritten-runde-mit-schindler-springer-hopp-steht-fest",
+              "source": "SPORT1"
+            },
+            {
+              "title": "»Dann gibt’s Vollgas« – Niko Springer und Max Hopp sind auch in der dritten Runde der Darts-WM",
+              "url": "https://www.spiegel.de/sport/darts-wm-niko-springer-und-max-hopp-erreichen-dritte-runde-a-9034d6a6-accf-49aa-af7b-98b1abd3ae95",
+              "source": "Spiegel"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrmo375FdP63hTCbBin-vQNnN_5bRxGtF_yRJ5TZlNEq3Kd-k23XGZcHvBruU",
+          "imageSource": "BILD"
+        },
+        {
+          "title": "fritz",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T14:00:00.000Z",
+          "news": [
+            {
+              "title": "FRITZ!OS 8.55 patches CVE-2026-98432 on 8 FRITZ!Box routers, the 4690 follows in January",
+              "url": "https://meteoraweb.com/pl/news/fritzos-8-55-patches-cve-2026-98432-on-8-fritzbox-routers",
+              "source": "Meteora Web"
+            },
+            {
+              "title": "FritzOS 8.55 fixes critical Linux kernel vulnerability",
+              "url": "https://karlobag.eu/en/technology/fritzos-8-55-patches-critical-linux-kernel-flaw-across-nine-fritzbox-router-mode-owbmk/",
+              "source": "KarloBag.eu"
+            },
+            {
+              "title": "FRITZ!OS 8.55 and CVE-2026-98432, which routers to update",
+              "url": "https://meteoraweb.com/en/news/fritzos-855-fixes-cve-2026-98432-on-8-fritzbox-routers",
+              "source": "Meteora Web"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTTM6i28Y-r3gLfubMKhs_tpkRPkEVkC_STmSb-JH62MIpQWhOpDQJEMW87KU",
+          "imageSource": "Meteora Web"
+        },
+        {
+          "title": "lovis bierschenk",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:00:00.000Z",
+          "news": [
+            {
+              "title": "SV Waldhof Mannheim: Bierschenk vor Abschied im Winter?",
+              "url": "https://www.liga3-online.de/sv-waldhof-mannheim-bierschenk-vor-abschied-im-winter/",
+              "source": "liga3-online.de"
+            },
+            {
+              "title": "SV Waldhof Mannheim: So geht Fußball unter Kai Herdling - Sport aus der Region - Nachrichten und Aktuelles",
+              "url": "https://www.rnz.de/sport/sportregional_artikel,-SV-Waldhof-Mannheim-So-geht-Fussball-unter-Kai-Herdling-_arid,2519188.html",
+              "source": "Rhein-Neckar-Zeitung"
+            },
+            {
+              "title": "SV Waldhof: Fahrplan mit Herdling, Bierschenk vor Abschied?",
+              "url": "https://www.mannheimer-morgen.de/sport/vereine_artikel,-sv-waldhof-wie-der-fahrplan-des-sv-waldhof-mit-dem-kuenftigen-trainer-kai-herdling-aussieht-_arid,2420210.html",
+              "source": "Mannheimer Morgen"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQdd6SslqkG5hMRGJbuo6tRJxVZDs58d4t-yrpTalhQXrNSma2LSEviScvx204",
+          "imageSource": "liga3-online.de"
+        },
+        {
+          "title": "o du fröhliche",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T14:00:00.000Z",
+          "news": [
+            {
+              "title": "\"O du fröhliche\": So entstand vor 210 Jahren das beliebte Weihnachtslied in Weimar",
+              "url": "https://www.mdr.de/nachrichten/thueringen/mitte-thueringen/weimar/weihnachten-musik-lied-tradition-klassiker-,oh-du-froehliche-kultur-news-100.html",
+              "source": "MDR.de"
+            },
+            {
+              "title": "\"O du fröhliche\": Vom Fischerlied zum Weihnachtsklassiker",
+              "url": "https://www1.wdr.de/mediathek/audio/zeitzeichen/audio-o-du-froehliche-vom-fischerlied-zum-weihnachtsklassiker-100.html",
+              "source": "WDR"
+            },
+            {
+              "title": "Weihnachtslied: So hat „O du fröhliche“ die Welt erobert",
+              "url": "https://www.frankenpost.de/inhalt.weihnachtslied-so-hat-o-du-froehliche-die-welt-erobert.3d181d17-0f08-434e-8f8a-debf0b42ccaa.html",
+              "source": "Frankenpost"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTo4VxtqmpZkMwfVfaVJXVlxrDdOLCpT5pE5YwxXlVMxNOq1wUK9NZkp1Le0vc",
+          "imageSource": "MDR.de"
+        },
+        {
+          "title": "aachen",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Nordrhein-Westfalen: Wieder mehrere Brände in Aachener Innenstadt",
+              "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-verdacht-auf-brandstiftung-wieder-mehrere-braende-in-aachener-innenstadt-100.html",
+              "source": "tagesschau.de"
+            },
+            {
+              "title": "Kriminalität - Polizei ermittelt nach weiteren Bränden in Aachen - Panorama - SZ.de",
+              "url": "https://www.sueddeutsche.de/panorama/kriminalitaet-polizei-ermittelt-nach-weiteren-braenden-in-aachen-dpa.urn-newsml-dpa-com-20090101-261224-930-197223",
+              "source": "SZ.de"
+            },
+            {
+              "title": "Nach dem Feuer auf dem Aachener Weihnachtsmarkt: Das sagt die betroffene Händlerin",
+              "url": "https://www.aachener-zeitung.de/lokales/region-aachen/aachen/nach-dem-feuer-auf-dem-aachener-weihnachtsmarkt-das-sagt-die-betroffene-haendlerin/166588882.html",
+              "source": "Aachener Zeitung"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQl-kvcZ1zrTEFeufkuZbDxecVDdjiinjz4tWr6BW4fmscjG2SaOvugnZdPgw",
+          "imageSource": "tagesschau.de"
+        }
+      ]
     }
   ]
 }
