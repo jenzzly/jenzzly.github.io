@@ -238,6 +238,243 @@
           "news": []
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T06:54:02.960Z",
+      "items": [
+        {
+          "title": "номер один",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "«Ростелеком» в Улан-Удэ поддержал социальный конкурс «Мой добрый бизнес»",
+              "url": "https://gazeta-n1.ru/news/business/170410/",
+              "source": "Номер Один - Новости Бурятии и Улан-Удэ сегодня"
+            },
+            {
+              "title": "В Оренбурге подвели итоги регионального этапа конкурса «Мой добрый бизнес: архитектура будущего»",
+              "url": "https://ria56.ru/posts/v-orenburge-podveli-itogi-regionalnogo-etapa-konkursa-moj-dobryj-biznes-arhitektura-budushhego/",
+              "source": "RIA56"
+            },
+            {
+              "title": "В Волгограде определили лучших социальных предпринимателей",
+              "url": "https://vpravda.ru/ekonomika/v-volgograde-opredelili-luchshih-socialnyh-predprinimateley-241959/",
+              "source": "Волгоградская Правда"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwH6vnzfWAELLePbhNFg29ebPXVr9nFN4eireOfzejBTkNJ7LZXtK-WJSOMB4",
+          "imageSource": "Номер Один - Новости Бурятии и Улан-Удэ сегодня"
+        },
+        {
+          "title": "политика",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": [
+            {
+              "title": "В 2026 году в Афганистан из соседних государств вернулись почти 1,5 млн человек",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/24/1423512-afganistan-vernulis",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Миллионы вернувшихся в Афганистан сталкиваются с бедностью и безработицей",
+              "url": "https://operativmm.az/ru/post/milliony-vernuvshikhsya-v-afganistan-stalkivayutsya-s-bednostyu-i-bezrabotitsey/93112",
+              "source": "Operativ Məlumat Mərkəzi"
+            },
+            {
+              "title": "WSJ: инвесторы из ОАЭ вышли из криптопроекта семьи Трампа",
+              "url": "https://forklog.com/wsj-investory-iz-oae-vyshli-iz-kriptoproekta-semi-trampa",
+              "source": "ForkLog"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTVsW4Cd3Mc6UcIrYKLCPLcpY3FtrhE0jOlKdwvMYMR0IXFaOP06-0n1bKND1A",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "верховный совет приднестровской молдавской республики",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Александр Розенберг сохранил должность главы правительства Приднестровья",
+              "url": "https://www.interfax.ru/world/1138437",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Коротко о важном",
+              "url": "https://pridnestrovie.gospmr.org/korotko-o-vazhnom-145/",
+              "source": "Газета Приднестровье"
+            },
+            {
+              "title": "Александр Розенберг назвал приоритеты в предстоящей работе Правительства",
+              "url": "https://novostipmr.com/ru/news/26-12-23/aleksandr-rozenberg-nazval-prioritety-v-predstoyashchey-rabote",
+              "source": "Новости Приднестровья"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLyMCi1txfbaFyevP9nIrD403log6gufUjhXNTcEOdfGg5QajUoOzT3xC-HYc",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "праздничные дни в январе 2027",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Россиян предупредили об особенностях выплаты зарплаты в декабре и январе",
+              "url": "https://nsn.fm/society/rossiyan-predupredili-ob-osobennostyah-vyplaty-zarplaty-v-dekabre-i-yanvare",
+              "source": "Национальная Служба Новостей"
+            },
+            {
+              "title": "Почему аванс в январе 2027 года окажется меньше обычного - расчет по окладу и ТК РФ",
+              "url": "https://penzavzglyad.ru/novosti-rossii/214464/pochemu-avans-v-yanvare-2027-goda-okazhetsya-menshe-obychnogo---raschet-po-okladu-i-tk-rf",
+              "source": "Пенза-Взгляд: новости Пензы и области сегодня"
+            },
+            {
+              "title": "Россиянам дали совет заранее скорректировать бюджет из-за январского аванса",
+              "url": "https://bank.yuga.ru/newsfeed/13686/",
+              "source": "Банки Юга.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAgr9yuOiR6_kvY7btfDwTh2vyIvdGxM2027PsE-nspBCKr5KnA3UQ4srKhbQ",
+          "imageSource": "Национальная Служба Новостей"
+        },
+        {
+          "title": "международный союз конькобежцев",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Кондратюк — о ЧР-2027: спорт — это игра вдолгую, нужно продолжать, независимо от ситуаций",
+              "url": "https://www.championat.ru/figureskating/news-6751378-kondratyuk-o-chr-2027-sport-eto-igra-vdolguyu-nuzhno-prodolzhat-nezavisimo-ot-situacij.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Новости фигурного катания в России и мире — 22 декабря",
+              "url": "https://rusbiathlon.ru/news/figure-skating/id248992/",
+              "source": "Rusbiathlon.ru"
+            },
+            {
+              "title": "Навка поддержала Кондратюка и оценила его талант",
+              "url": "https://1istochnik.ru/sport/200552-navka-podderzhala-kondratyuka-i-otsenila-ego-talant",
+              "source": "Первоисточник"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSvXHaD9oCIwOXB0UzJMWwHo_uEUf6GasCzB6xE1LybrKXlK1DwWGYWN7iLLpg",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "поздравление с новым годом",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Поздравления коллегам с Новым 2027 годом: шуточные, официальные, дружеские пожелания",
+              "url": "https://t-j.ru/dear-colleagues/",
+              "source": "Т—Ж"
+            },
+            {
+              "title": "Что сказать под бой курантов: 20 необычных тостов для встречи Нового года",
+              "url": "https://newizv.ru/news/2026-12-22/chto-skazat-pod-boy-kurantov-20-neobychnyh-tostov-dlya-vstrechi-novogo-goda-450726",
+              "source": "newizv.ru"
+            },
+            {
+              "title": "Центр Банкротства Граждан Сергея Гончарова поздравляет с наступающим Новым 2027 годом!",
+              "url": "https://bloknot-volgograd.ru/news/tsentr-bankrotstva-grazhdan-sergeya-goncharova-poz-2036749",
+              "source": "Блокнот Волгоград"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdn1-WvwXK9K6T_Y9SWlgKNIW-SirSCRj5l3SVDHDozQAMu99lGU4tt2XEkxg",
+          "imageSource": "Т—Ж"
+        },
+        {
+          "title": "сакраменто – маверикс",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Mavericks 117-111 Kings (Dec 23, 2026) Game Recap",
+              "url": "https://www.espn.com/nba/recap/_/gameId/401910185",
+              "source": "ESPN"
+            },
+            {
+              "title": "Mavericks vs Kings Final Score: Dallas wins in Sacramento, 117-111",
+              "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64862/mavericks-vs-kings-final-score-117-111-recap-cooper-flagg-darius-acuff-caleb-martin",
+              "source": "Mavs Moneyball"
+            },
+            {
+              "title": "Caleb Martin drops season-high 26 points vs. SAC",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/caleb-martin-drops-season-high-26-points-vs-sac",
+              "source": "NBC Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV7xpID9eQxwonKJ8uLfb1V9dZdsUSianOzsuwx-lUvcophIZPJR8Wm8PDk4I",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "путепровод",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Строительство путепровода в Мичуринске приблизилось к 30% готовности",
+              "url": "https://bloknottambov.ru/news/stroitelstvo-puteprovoda-v-michurinske-priblizilos-2037192",
+              "source": "Блокнот Тамбов"
+            },
+            {
+              "title": "Натуральную ёлку в Мичуринске можно купить в пределах тысячи рублей",
+              "url": "https://michpravda.ru/news/economy/2026-12-18/naturalnuyu-yolku-v-michurinske-mozhno-kupit-v-predelah-tysyachi-rubley-356130",
+              "source": "Мичуринская правда"
+            },
+            {
+              "title": "На мичуринском путепроводе смонтировали два пролета",
+              "url": "https://www.michurinsk.ru/news/society/54793.html",
+              "source": "Мичуринский городской портал"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXrH0S2neihe6mWZ_LtvrPG19hO_V1IAfYpsFRqPxaCgcMzKDeHntOv96F2C8",
+          "imageSource": "Блокнот Тамбов"
+        },
+        {
+          "title": "всероссийская хоккейная лига",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Кузнецов назвал «Трактор» борделем, а ведь клуб помогал его семье. Вместо НХЛ готов уехать в Европу",
+              "url": "https://sport24.ru/hockey/article-907258-kuznetsov-nazval-traktor-bordelem-a-ved-klub-pomogal-yego-semye-vmesto-nkhl-gotov-uyekhat-v-yevropu",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "Евгению Кузнецову готовы дать контракт в «Челмете»",
+              "url": "https://sportmail.ru/news/hockey/72999792/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "Слуцкий о Кузнецове: если бы я был президентом «Трактора» — уже подписал бы с ним контракт",
+              "url": "https://www.championat.ru/hockey/news-6750740-sluckij-o-kuznecove-esli-by-ya-byl-prezidentom-traktora-uzhe-podpisal-by-s-nim-kontrakt.html",
+              "source": "https://www.championat.ru/"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSn4vzrBV7NJDYZTPNW5Pm1Q2E-RXAjuO0qKdkAG5JWyguOmh5XqBe1b_LNq4o",
+          "imageSource": "Sport24.ru"
+        },
+        {
+          "title": "дми́трий але́ничев",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T05:10:00.000Z",
+          "news": []
+        }
+      ]
     }
   ]
 }

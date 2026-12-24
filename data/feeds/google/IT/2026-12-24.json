@@ -256,6 +256,243 @@
           "imageSource": "la Repubblica"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T06:54:02.960Z",
+      "items": [
+        {
+          "title": "giulio ciccone",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Ciccone, ieri i funerali della mamma: in chiesa anche l'amico Sinner. La battaglia di Giulio per la ricerca",
+              "url": "https://www.gazzetta.it/Ciclismo/23-12-2026/ciccone-addio-alla-mamma-continuero-la-tua-battaglia.shtml",
+              "source": "La Gazzetta dello Sport"
+            },
+            {
+              "title": "Fissato l'ultimo saluto a Silvana Ruggieri, la mamma del campione delle due ruote Ciccone",
+              "url": "https://www.chietitoday.it/attualita/funerale-silvana-ruggieri-mamma-giulio-ciccone-ciclista.html",
+              "source": "ChietiToday"
+            },
+            {
+              "title": "Sinner a Città Sant'Angelo per il funerale della mamma di Ciccone",
+              "url": "https://www.abruzzopopolare.com/2026/12/23/sinner-a-citta-santangelo-per-il-funerale-della-mamma-di-ciccone/",
+              "source": "Abruzzo Popolare"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-ikTWeQlrD1cDalR6g0K2dgGzrS2GDp3CQfrwQKT375lHH1uXue3cuYT4y2c",
+          "imageSource": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "ristorante la cantinella",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Chiude la Cantinella. Mezzo secolo di storia enogastronomica di Napoli. Negli anni di maggior successo aprì anche a Capri",
+              "url": "https://napoli.corriere.it/notizie/cronaca/26_dicembre_23/chiude-la-cantinella-mezzo-secolo-di-storia-enogastronomica-di-napoli-negli-anni-di-maggior-successo-apri-anche-a-capri-e44d09ef-536b-48f7-8356-31aaac680xlk.shtml",
+              "source": "Corriere Del Mezzogiorno"
+            },
+            {
+              "title": "Dopo cinquant'anni chiude \"La Cantinella\": lo storico ristorante della famiglia Rosolino",
+              "url": "https://www.napolitoday.it/attualita/chiuso-ristorante-cantinella-rosolino.html",
+              "source": "NapoliToday"
+            },
+            {
+              "title": "Napoli: chiude La Cantinella, 50 anni di storia golosa (ma non fu il primo stellato)",
+              "url": "https://www.identitagolose.it/sito/it/112/47622/news/napoli-chiude-la-cantinella-50-anni-di-storia-golosa-ma-non-fu-il-primo-stellato.html",
+              "source": "Identità Golose Web"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT2hVWynyv_4BlbvwhWKE0idu6Uw8dhn5Z0HT8TPONL67s8vuc70ZHRTNEF_Dk",
+          "imageSource": "Corriere Del Mezzogiorno"
+        },
+        {
+          "title": "piazza degli affari",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Brillano i mercati europei con focus sui dati macro",
+              "url": "https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/brillano-i-mercati-europei-con-focus-sui-dati-macro-7_2026-12-23_TLB-BIT.html?lang=it",
+              "source": "Borsa Italiana"
+            },
+            {
+              "title": "Chiusura in denaro per Milano e il resto dell’Europa",
+              "url": "https://teleborsa.ansa.it/notiziario/finanza/chiusura-in-denaro-per-milano-e-il-resto-delleuropa/",
+              "source": "ANSA"
+            },
+            {
+              "title": "Mercato americano positivo dopo macro ma resta incertezza su restrizioni chip",
+              "url": "https://finanza.repubblica.it/News/2026/12/23/mercato_americano_positivo_dopo_macro_ma_resta_incertezza_su_restrizioni_chip-209/",
+              "source": "la Repubblica"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyzYafQRVdmYMa2S5yNZzilOiJ49OmHaXwHP6elJc22a2GdMoRxRlG5-F2URo",
+          "imageSource": "Borsa Italiana"
+        },
+        {
+          "title": "cucciolo",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Anche il cucciolo di Natale si compra a rate. \"Accesi finanziamenti per 5 milioni. Intanto 150mila cani aspettano l'adozione\"",
+              "url": "https://www.ildolomiti.it/cronaca/2026/cuccioli-natale-finanziamenti-acquisto-cani-aidaa",
+              "source": "il Dolomiti"
+            },
+            {
+              "title": "Natale in Veneto, è boom di cuccioli comprate a rate e che si possono restituire",
+              "url": "https://www.ecovicentino.it/veneto/natale-in-veneto-e-boom-di-cuccioli-comprate-a-rate-e-che-si-possono-restituire/",
+              "source": "L'Eco Vicentino"
+            },
+            {
+              "title": "Cuccioli acquistati a rate per Natale, Puglia tra le regioni con più finanziamenti",
+              "url": "https://www.borderline24.com/2026/12/22/cuccioli-acquistati-a-rate-per-natale-puglia-tra-le-regioni-con-piu-finanziamenti/",
+              "source": "Borderline24.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRm1BLL96dxRq5stjByolOSPi55tTt3Ha1L_MqosVxLtmG6yUpzs5Jy035MBX0",
+          "imageSource": "il Dolomiti"
+        },
+        {
+          "title": "luftwaffe",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:30:00.000Z",
+          "news": [
+            {
+              "title": "US airpower losing altitude as readiness rates nosedive",
+              "url": "https://asiatimes.com/2026/12/us-airpower-losing-altitude-as-readiness-rates-nosedive/",
+              "source": "Asia Times"
+            },
+            {
+              "title": "MQ-9 Reaper Tops F-22 & F-35 Jets for 10 Straight Years, Emerges Winner in U.S. Aircraft Readiness Crisis",
+              "url": "https://www.eurasiantimes.com/mq-9-reaper-tops-f-22-and-f-35/",
+              "source": "EurAsian Times"
+            },
+            {
+              "title": "In Europe, the US Air Force could well carry less weight than the Luftwaffe against Russia",
+              "url": "https://meta-defense.fr/en/2026/12/23/us-air-force-europe-luftwaffe-russia/",
+              "source": "Meta-Defense"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDzGel6sTjbMfp6AG7ki3nAjGB_yOftOSMlh3-mTTx6bu6a73ARmsrIDJtkMY",
+          "imageSource": "Asia Times"
+        },
+        {
+          "title": "guardia di finanza",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Tangente da 30mila euro al ristorante, video incastra due militari della Gdf",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/tangente-da-30mila-euro-al-ristorante-video-incastra-due-militari-della-gdf_d0767605-ffdb-407e-ae07-0ee878ae7410.html",
+              "source": "ANSA"
+            },
+            {
+              "title": "Tangente da 30mila euro al ristorante di Gallarate, video incastra due militari della Finanza",
+              "url": "https://www.lastampa.it/cronaca/2026/12/23/news/tangente_30mila_euro_gallarate_video_incastra_militari_gdf-15835400/",
+              "source": "La Stampa"
+            },
+            {
+              "title": "Tangente da 30mila euro, due finanzieri incastrati dalle telecamere di un ristorante",
+              "url": "https://www.rainews.it/articoli/2026/12/tangente-da-30mila-euro-due-finanzieri-incastrati-dalle-telecamere-di-un-ristorante-dfb547cd-8f06-478f-8d39-0cf886656144.html",
+              "source": "RaiNews"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTN57uS2UMGr75oSKM--PmE4HbRy3AcfztVSLrqORBnihiBCu2xr5wV87-OEN4",
+          "imageSource": "ANSA"
+        },
+        {
+          "title": "conad",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Tragedia mentre fa la spesa di Natale al supermercato: si accascia a terra e muore",
+              "url": "https://www.napolitoday.it/cronaca/tragedia-mentre-fa-la-spesa-di-natale-al-supermercato-si-accascia-a-terra-e-muore.html",
+              "source": "NapoliToday"
+            },
+            {
+              "title": "Giugliano, malore mentre fa la spesa al Conad: uomo di circa sessant'anni muore davanti ai clienti",
+              "url": "https://www.ilmattino.it/napoli/area_metropolitana/giugliano_malore_spesa_conad_muore_davanti_clienti-9968546.html",
+              "source": "Il Mattino"
+            },
+            {
+              "title": "Giugliano, dramma al Conad: cliente si sente male durante la spesa e muore",
+              "url": "https://www.ilmeridianonews.it/2026/12/giugliano-dramma-al-conad-cliente-si-sente-male-durante-la-spesa-e-muore/",
+              "source": "Il Meridiano News"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRs2BhPJHMqv_vwtDJmDATvrBzk3-gzKQtR6ty3PquLs8_a9AX0Nl9Zj0A2Cc4",
+          "imageSource": "NapoliToday"
+        },
+        {
+          "title": "cronache maceratesi",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Malore in casa, poi il ricovero: papà muore a 51 anni",
+              "url": "https://www.cronachemaceratesi.it/2026/12/23/malore-in-casa-poi-il-ricovero-papa-muore-a-51-anni/2141162/",
+              "source": "Cronache Maceratesi"
+            },
+            {
+              "title": "Malore in casa, la corsa in ospedale: dopo tre giorni di agonia Massimiliano Pelosi non ce l'ha fatta. Stroncato da un aneurisma...",
+              "url": "https://www.corriereadriatico.it/macerata/belforte_chienti_malore_ospedale_agonia_muore_massimiliano_pelosi-9969383.html",
+              "source": "Corriere Adriatico"
+            },
+            {
+              "title": "Oltre 42 anni di servizio: meritato pensionamento per Antonella Ciccarelli",
+              "url": "https://www.cronachefermane.it/2026/12/22/oltre-42-anni-di-servizio-meritato-pensionamento-per-antonella-ciccarelli/806533/",
+              "source": "Cronache Fermane"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7_o_PW6ak61t1JYQ3sarc67OyaxSZKHFara4vPQvokdxq6VaBaF2Uipm5mBk",
+          "imageSource": "Cronache Maceratesi"
+        },
+        {
+          "title": "massimo marianella",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Marianella sicuro: \"L'Inter sul mercato deve andare a prendere questi due giocatori\"",
+              "url": "https://www.fcinter1908.it/ultimora/marianella-sicuro-linter-sul-mercato-deve-andare-a-prendere-questi-due-giocatori/",
+              "source": "FC Inter 1908"
+            },
+            {
+              "title": "Marianella: «Martinez ha deluso, l’Inter aspetta un portiere di livello. Stones una scommessa fallita»",
+              "url": "https://www.passioneinter.com/inter-news/marianella-martinez-deluso-inter-portiere-stones/",
+              "source": "Passione Inter"
+            },
+            {
+              "title": "Marianella: \"L'Inter prenderà un difensore. In estate un portiere, ne sono certo. Stones? Mi dicono che...\"",
+              "url": "https://www.fcinter1908.it/ultimora/marianella-inter-stones/",
+              "source": "FC Inter 1908"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQk_WBLpqh7jfHEV9idhyLGrSOK5SqEZuPoAVli7AsO51c7F5ZAQVhapoV--A",
+          "imageSource": "FC Inter 1908"
+        },
+        {
+          "title": "messaggero",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": []
+        }
+      ]
     }
   ]
 }

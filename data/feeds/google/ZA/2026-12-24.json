@@ -256,6 +256,261 @@
           "imageSource": "Goal.com"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T06:54:02.960Z",
+      "items": [
+        {
+          "title": "absa",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Absa fraud warning",
+              "url": "https://businesstech.co.za/news/finance/886373/dec-absa-fraud-warning/",
+              "source": "BusinessTech"
+            },
+            {
+              "title": "Scammers use AI and safe accounts to steal R2.41 billion from South Africans using banking apps",
+              "url": "https://newsday.co.za/south-africa/50783/scammers-use-ai-and-safe-accounts-to-steal-r2-41-billion-from-south-africans-using-banking-apps/",
+              "source": "newsday.co.za"
+            },
+            {
+              "title": "Warning for South Africans who use banking apps",
+              "url": "https://iol.co.za/business/2026-12-22-warning-for-south-africans-who-use-banking-apps/",
+              "source": "IOL"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR968fCQPaE1I1veO5P8zfsB3uHyd5deLN92L11MWto5AUjkqM3C9rDnRkmRY",
+          "imageSource": "BusinessTech"
+        },
+        {
+          "title": "zohran mamdani",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Exclusive | Mamdani launches ‘Anti-Hate’ campaign in wake of Jacky Liang killing, surge in antisemitic incidents",
+              "url": "https://nypost.com/2026/12/22/us-news/mamdani-launches-anti-hate-campaign-in-nyc/",
+              "source": "New York Post"
+            },
+            {
+              "title": "New pledge to help New York City residents ‘get home safe’ on trains, sidewalks",
+              "url": "https://www.nbcnews.com/news/us-news/new-pledge-help-new-york-city-residents-get-home-safe-trains-sidewalks-rcna616138",
+              "source": "NBC News"
+            },
+            {
+              "title": "New ‘Get Home Safe' plan to address subway violence and safety concerns",
+              "url": "https://www.nbcnewyork.com/video/on-air/as-seen-on/new-get-home-safe-plan-to-address-subway-violence-and-safety-concerns/6588205/",
+              "source": "NBC New York"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSF0-E29o3_OhsSL06cRuh0MdXP0DF9GNo_Bajo6FPTRs0Z81PLljPbN0ffmh8",
+          "imageSource": "New York Post"
+        },
+        {
+          "title": "soccer",
+          "traffic": "100+",
+          "category": "Sports",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Japan’s reported AFC exit plans revive debate over Qatar favoritism and new alliance",
+              "url": "https://biz.chosun.com/en/en-sports/2026/12/24/5MP57ONOZRGAHLQSC3NIHVUF3E/",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "Japan reportedly considering AFC withdrawal amid calls to split Asian soccer",
+              "url": "https://www.koreaherald.com/article/10979808",
+              "source": "The Korea Herald"
+            },
+            {
+              "title": "Japan Reviews AFC Withdrawal Over Qatar Favoritism Allegations",
+              "url": "https://www.chosun.com/english/sports-en/2026/12/24/BH54Z26DMZHUFEVDPZ75CFWLXY/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTsLmuAvL9OPd1kpUv4ghgrTGaSODCxpajuyHRUHUTWIV9qHCyzPlczB5DEJrA",
+          "imageSource": "Chosunbiz"
+        },
+        {
+          "title": "house",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": [
+            {
+              "title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
+              "url": "https://www.bbc.com/news/articles/c50mm0gknjn0o",
+              "source": "BBC"
+            },
+            {
+              "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
+              "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
+              "source": "The Hill"
+            },
+            {
+              "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
+              "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
+              "source": "ABC News - Breaking News, Latest News and Videos"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTsnxaJEIVU4ZKHOW3Wu_B6MStsE11ALrYofVCcGen5jQsf7eLTPjgPzMsWtrA",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "david beckham",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T06:00:00.000Z",
+          "news": [
+            {
+              "title": "David Beckham and Sir Alex Ferguson in agreement after Man Utd takeover 'approved'",
+              "url": "https://www.express.co.uk/sport/football/2276630/david-beckham-alex-ferguson-man-utd-takeover",
+              "source": "Daily Express"
+            },
+            {
+              "title": "NI actor James Nesbitt joins former Manchester United stars for Christmas dinner with Harry Redknapp",
+              "url": "https://www.belfasttelegraph.co.uk/news/northern-ireland/ni-actor-james-nesbitt-joins-former-manchester-united-stars-for-christmas-dinner-with-harry-redknapp/a/166649878.html",
+              "source": "Belfast Telegraph"
+            },
+            {
+              "title": "Ferguson and Beckham attend Harry Redknapp’s Christmas lunch",
+              "url": "https://www.telegraph.co.uk/football/2026/12/22/sir-alex-and-beckham-attend-harry-redknapps-christmas-lunch/",
+              "source": "The Telegraph"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQevAZiqfFsDkkrGPCZKY--GWKExqVqUOCE-Mwy2M4PYpNqbKYJ881zJoehacw",
+          "imageSource": "Daily Express"
+        },
+        {
+          "title": "manchester united f.c.",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Man United through the eyes of fans aged 12 to 72: ‘My friends are used to them being a bit rubbish’",
+              "url": "https://www.nytimes.com/athletic/7870610/2026/12/24/manchester-united-fans-generations/",
+              "source": "The New York Times"
+            },
+            {
+              "title": "January transfer needs for all 20 Premier League teams",
+              "url": "https://africa.espn.com/football/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+              "source": "ESPN"
+            },
+            {
+              "title": "One Stat to Show Where Each Premier League Club Needs to Strengthen in January",
+              "url": "https://theanalyst.com/articles/premier-league-one-stat-each-club-january-transfer-window",
+              "source": "Opta Analyst"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1URTnc-wT-zLAjUVuaryVdBitlALlSgRo6dAvgccd8haiCVSlHorpDa-Pqq8",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "is christmas eve a public holiday",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Christmas Eve is a federal holiday in 2026, but will the post office be open?",
+              "url": "https://www.cleveland.com/news/2026/12/christmas-eve-is-a-federal-holiday-in-2026-but-will-the-post-office-be-open.html",
+              "source": "Cleveland.com"
+            },
+            {
+              "title": "Confirmed | Banks are closing for 24 hours in the U.S.: there will be no in-person service and branch transactions are suspended",
+              "url": "https://www.cronista.com/en/today/confirmed-banks-are-closing-for-24-hours-in-the-us-there-will-be-no-in-person-service-and-branch-transactions-are-suspended/",
+              "source": "El Cronista"
+            },
+            {
+              "title": "Is Christmas Eve a federal holiday? Full schedule of US holidays around the festive period",
+              "url": "https://www.the-sun.com/money/17487448/is-christmas-eve-federal-holiday-us-schedule/",
+              "source": "The Sun"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ3YU6BUw0Pd253N3g6CaaygGqnoknPWB1zAnKbBMx0E0mZdjnA70zb_FkKg4Y",
+          "imageSource": "Cleveland.com"
+        },
+        {
+          "title": "aliko dangote",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T05:30:00.000Z",
+          "news": [
+            {
+              "title": "From billionaire Aliko Dangote to Johann Rupert: 10 exclusive private clubs where Africa’s wealthy and powerful pay nearly $70,000 for membership",
+              "url": "https://africa.businessinsider.com/local/lifestyle/from-billionaire-aliko-dangote-to-johann-rupert-10-exclusive-private-clubs-where/xd03z7t",
+              "source": "Business Insider Africa"
+            },
+            {
+              "title": "Why Dangote should run Nigeria for 6 years, by Pastor Femi Takuro",
+              "url": "https://consumerconnectng.com/?p=8152",
+              "source": "ConsumerConnect"
+            },
+            {
+              "title": "Dangote exports 1.6bn litres fuel, sustains 107% capacity",
+              "url": "https://punchng.com/dangote-exports-1-6bn-litres-fuel-sustains-107-capacity/",
+              "source": "Punch Newspapers"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQvZmBATGm1GXHzejtdcr_81dbi9C9WlmmSEXSKO0eHmjYPLuqu55_csr98SsE",
+          "imageSource": "Business Insider Africa"
+        },
+        {
+          "title": "christmas",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Cape Town homes go all out with Christmas lights, inflatables and festive cheer",
+              "url": "https://iol.co.za/capetimes/news/2026-12-22-cape-town-homes-go-all-out-with-christmas-lights-inflatables-and-festive-cheer/",
+              "source": "IOL"
+            },
+            {
+              "title": "From a mother’s Christmas decorations to an African first — Brixton lights up",
+              "url": "https://www.dailymaverick.co.za/article/2026-12-20-from-a-mothers-christmas-decorations-to-an-african-first-brixton-lights-up/",
+              "source": "Daily Maverick"
+            },
+            {
+              "title": "Brixton community lights up 24 windows for festive walk",
+              "url": "https://www.citizen.co.za/northcliff-melville-times/news-headlines/local-news/2026/12/21/brixton-community-lights-up-24-windows-for-festive-walk/",
+              "source": "The Citizen"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPu-OHZEsOzv8kTiIMH6hfKxuztIkSwpXIZ6zj_M4FhKCXFdVC9uBCrPMLoZ0",
+          "imageSource": "IOL"
+        },
+        {
+          "title": "christian horner",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T05:20:00.000Z",
+          "news": [
+            {
+              "title": "Ferrari revive talks with Christian Horner on becoming new team principal",
+              "url": "https://racingnews365.com/ferrari-revives-talks-with-christian-horner-on-becoming-new-team-principal",
+              "source": "RacingNews365"
+            },
+            {
+              "title": "Christian Horner makes decision on taking Ferrari job after Lewis Hamilton stepped in",
+              "url": "https://www.express.co.uk/sport/f1-autosport/2276492/christian-horner-ferrari-lewis-hamilton",
+              "source": "Daily Express"
+            },
+            {
+              "title": "Why Christian Horner should be Ferrari's first choice to replace Frederic Vasseur",
+              "url": "https://www.motorsport.com/f1/news/f1-ferrari-and-the-horner-option-why-he-should-be-first-choice/10884374/",
+              "source": "Motorsport.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVXaWXe7CAjEKuAlIIZyLhGIRkwf1VRkmhBgQhX8Mzkk4wQ69x54JszvBKmrw",
+          "imageSource": "RacingNews365"
+        }
+      ]
     }
   ]
 }

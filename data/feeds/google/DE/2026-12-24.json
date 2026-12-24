@@ -256,6 +256,256 @@
           "imageSource": "BR"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T06:54:02.960Z",
+      "items": [
+        {
+          "title": "wwe raw",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "WWE Raw In Perth Ratings & Viewership Report: 12/14/2026",
+              "url": "https://www.wrestlinginc.com/2355008/wwe-raw-perth-ratings-viewership-report-december-14-2026/",
+              "source": "Wrestling Inc."
+            },
+            {
+              "title": "WWE Raw in Perth records 1.8 million viewers on Netflix, John Cena Classic not in global top 10",
+              "url": "https://www.postwrestling.com/2026/12/22/wwe-raw-in-perth-records-1-8-million-viewers-on-netflix-john-cena-classic-not-in-global-top-10/",
+              "source": "POST Wrestling"
+            },
+            {
+              "title": "WWE Raw John Cena Classic Ratings & Viewership Report",
+              "url": "https://sports.yahoo.com/wrestling/articles/wwe-raw-john-cena-classic-163023842.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcsckwopCGjN6BAz1jTWq9IpChC9aGqbB29Q0QMPeVoOPsjtdePw4xT3EEQ10",
+          "imageSource": "Wrestling Inc."
+        },
+        {
+          "title": "erdbeben",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Erdbeben vor Teneriffa: Stärke 2,1 am Donnerstagmorgen, meist nicht spürbar",
+              "url": "https://www.teneriffa-news.com/news/teneriffa/erdbeben-der-staerke-21-vor-teneriffa-registriert_1510198.html",
+              "source": "Teneriffa News"
+            },
+            {
+              "title": "Erdbeben auf Teneriffa: Was müssen Urlauber im Ernstfall tun?",
+              "url": "https://www.augsburger-allgemeine.de/reise/erdbeben-auf-teneriffa-was-muessen-urlauber-im-ernstfall-tun-28-115457130",
+              "source": "Augsburger Allgemeine"
+            },
+            {
+              "title": "Schwaches Erdbeben Stärke 2.2 - 33 km südlich von Teneriffa, Spanien, am Tuesday, 22. December 2026, um 13:16 (Weltzeit)",
+              "url": "https://www.volcanodiscovery.com/de/erdbeben/erdbeben-info/23876010/mag2quake-Dec-22-2026-Canary-Islands-Spain-Region.html",
+              "source": "Volcano Discovery"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRurqsdj0EtyEPzl1cCxawE9IpKXnTE7R3sj1K8RTitzTqtMVnlRxjoApTSkIE",
+          "imageSource": "Teneriffa News"
+        },
+        {
+          "title": "stephen dürr",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Stephen Dürr und Ehefrau Katharina getrennt nach 25 Jahren",
+              "url": "https://www.bild.de/unterhaltung/stars-und-leute/stephen-duerr-und-ehefrau-katharina-getrennt-nach-25-jahren-6b2a8f3f5d22e006c25df2a8",
+              "source": "BILD"
+            },
+            {
+              "title": "Prominent getrennt 2027: Stephen und Katharina Dürr verkünden Trennung – und Teilnahme bei RTL+-Format",
+              "url": "https://www.rtl.de/sendungen/prominent-getrennt/videos/prominent-getrennt-2027-stephen-und-katharina-duerr-verkuenden-trennung-und-teilnahme-bei-rtl-format-6b2a8691133cc6a0a502bf3f.html?video.autoplay=true",
+              "source": "RTL.de"
+            },
+            {
+              "title": "Nach 25 Jahren: Trennung bei RTL-Dschungelcamp-Star Stephen Dürr und seiner Frau",
+              "url": "https://www.t-online.de/unterhaltung/stars/id_101590078/stephen-duerr-rtl-dschungelcamp-star-und-frau-trennen-sich-nach-25-jahren.html",
+              "source": "T-Online"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRv9zSwpeSiqD0Re21YEVRVIlDdBwBfcwQ5aueFjGVimrTUUDxovRgLNbvgHtQ",
+          "imageSource": "BILD"
+        },
+        {
+          "title": "hanseatic b a n k",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
+              "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html",
+              "source": "heise online"
+            },
+            {
+              "title": "Cyberbedrohung: Mehrere Finanzfirmen schränken vor Weihnachten ihre Online-Dienste ein",
+              "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
+              "source": "Handelsblatt"
+            },
+            {
+              "title": "Sorge vor Hackern: IT-Dienste gehen über Feiertage vom Netz",
+              "url": "https://www.zdfheute.de/panorama/it-sicherheit-angriff-weihnachten-offline-100.html",
+              "source": "ZDFheute"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRPdtM4c42NwUnMt-IlKqtX_YjTf_mqYsn6novTKlNb1ByLNeb3K0ew7YkQXzI",
+          "imageSource": "heise online"
+        },
+        {
+          "title": "zug",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T06:20:00.000Z",
+          "news": [
+            {
+              "title": "An diesem Zug lässt sich ablesen, wie es der Ukraine im fünften Kriegswinter wirklich geht",
+              "url": "https://www.spiegel.de/ausland/ukraine-an-diesem-zug-laesst-sich-ablesen-wie-es-dem-land-wirklich-geht-a-eb91ef61-fd6e-4e62-b29f-a97c95abbf30",
+              "source": "Spiegel"
+            },
+            {
+              "title": "Folge 7: Katarina erzählt von ihrer Flucht aus der Ukraine",
+              "url": "https://plus.rtl.de/fluchtgeschichten-ein-integratives-projekt-mit-gefluchteten-menschen-aus-der-ganzen-welt-p_295791/audio/katarina-erzahlt-von-ihrer-flucht-aus-der-ukraine-c_2275467",
+              "source": "RTL+"
+            },
+            {
+              "title": "„Wer will eine Mandarine? Sitze in Wagen 4.“",
+              "url": "https://taz.de/Vernetzen-im-Zug-Wer-will-eine-Mandarine-Sitze-in-Wagen-4/!6236300/",
+              "source": "taz.de"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0d-1ldvkUJU6Y7UgJI86DfifhA2HQlrljHZoThadjb0zVzJTTk5MU93KSItQ",
+          "imageSource": "Spiegel"
+        },
+        {
+          "title": "photovoltaik",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Agri-PV im Praxistest: Warum senkrechte Photovoltaik-Module mehr Strom erzeugen",
+              "url": "https://www.landundforst.de/energie/photovoltaik/agri-pv-praxistest-senkrechte-photovoltaik-module-mehr-strom-erzeugen-576749",
+              "source": "land & forst"
+            },
+            {
+              "title": "Solarstrom von der Rinderweide",
+              "url": "https://www.ovb-heimatzeitungen.de/rosenheim-region/2026/12/21/solarstrom-von-der-rinderweide.ovb",
+              "source": "OVB Heimatzeitungen |"
+            },
+            {
+              "title": "Landwirt Moritz Münch setzt auf seinem Erdbeerhof auf eine Agri-PV-Anlage.",
+              "url": "https://www.echo-online.de/lokales/kreis-darmstadt-dieburg/gross-umstadt/agri-pv-fuer-erdbeerhof-landwirt-muench-setzt-auf-solarstrom-7388705",
+              "source": "Echo Online"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbAu-aItwbQN0_hgmrAnS-LyKNG-tZizn6pXz0NgcowqKoi0ZqLYBhMZQZg8U",
+          "imageSource": "land & forst"
+        },
+        {
+          "title": "alisha wainwright",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Jessica Biel Breaks Silence on Justin Timberlake’s 2019 Alleged Cheating Scandal, Reveals Part That ‘Broke My Heart’",
+              "url": "https://people.com/jessica-biel-breaks-silence-justin-timberlake-2019-alleged-cheating-scandal-12390384",
+              "source": "People.com"
+            },
+            {
+              "title": "Justin Timberlake denies 'romantic' moment with co-star as Jessica Biel admits what 'broke' her heart",
+              "url": "https://www.foxnews.com/entertainment/justin-timberlake-denies-romantic-moment-co-star-jessica-biel-admits-broke-heart",
+              "source": "Fox News"
+            },
+            {
+              "title": "Justin Timberlake opens up about Palmer controversy, speculation he cheated with costar in docuseries",
+              "url": "https://ew.com/justin-timberlake-jessica-biel-alisha-wainwright-cheating-palmer-12393919",
+              "source": "Entertainment Weekly"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTuRNDHxIRYvox8gcKTah1sAdGsLVibEQmOHNAKI2__E7ceHDvj0jrPmK38lUU",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "dingolfing",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Neuer 7er und 3er: So stellt das BMW-Werk Dingolfing die Weichen für Wachstum",
+              "url": "https://www.pnp.de/lokales/landkreis-dingolfing-landau/werk-dingolfing-stellt-weichen-fuer-wachstum-mit-rueckenwind-ins-jahr-2027-22690178",
+              "source": "Pnp.de"
+            },
+            {
+              "title": "BMW Werk Dingolfing 2026: 250.000 Autos gebaut, Wachstum im Visier",
+              "url": "https://www.bimmertoday.de/2026/12/22/bmw-werk-dingolfing-2026-250-000-autos-gebaut-wachstum-im-visier/",
+              "source": "BimmerToday"
+            },
+            {
+              "title": "BMW-Werk Dingolfing zieht Jahresbilanz: Weniger Produktion, aber Rückenwind",
+              "url": "https://www.idowa.de/regionen/dingolfing-landau/dingolfing/bmw-werk-dingolfing-zieht-jahresbilanz-weniger-produktion-aber-rueckenwind-art-432382",
+              "source": "Idowa.de"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTL0Xvt3bw88oQlV3L-gnIgEXbMkNyHPVxWmBGNznEF4-TyVf7YA1X2BAlH4ok",
+          "imageSource": "Pnp.de"
+        },
+        {
+          "title": "alex murphy",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Newcastle United agree 2027 transfer for 6ft 2in star after 'done deal' claims",
+              "url": "https://www.chroniclelive.co.uk/sport/football/football-news/newcastle-united-agree-2027-transfer-35095686",
+              "source": "Chronicle Live"
+            },
+            {
+              "title": "Bei Aufstieg: Festverpflichtung von Murphy?",
+              "url": "https://onefootball.com/de/news/bei-aufstieg-festverpflichtung-von-murphy-44014587",
+              "source": "OneFootball"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgLZS4YeWgBXNQvRtXTpAO1ilBHe1wtm9d_xNqveMyDR5vG6DTMDTM1jboLek",
+          "imageSource": "Chronicle Live"
+        },
+        {
+          "title": "the legend of zelda",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Live-action Legend of Zelda gets first trailer",
+              "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+              "source": "Ars Technica"
+            },
+            {
+              "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+              "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/",
+              "source": "Nintendo"
+            },
+            {
+              "title": "‘The Legend of Zelda’ Movie Trailer: Link, Zelda and That Mermaid Seek the Triforce",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/the-legend-of-zelda-movie-trailer-link-zelda-1236782183/",
+              "source": "The Hollywood Reporter"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhRYZMIwj-VYmC5VDbltfNC-vUuRzkpRwT3149haXWTePmIJg5yeI21tS_4oc",
+          "imageSource": "Ars Technica"
+        }
+      ]
     }
   ]
 }
