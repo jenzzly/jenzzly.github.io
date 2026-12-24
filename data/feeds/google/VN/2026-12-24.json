@@ -1,0 +1,261 @@
+{
+  "country": "VN",
+  "date": "2026-12-24",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-24T00:33:44.423Z",
+      "items": [
+        {
+          "title": "nga",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-24T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Cầu trọng yếu ở Kiev tê liệt vì tên lửa đạn đạo Nga",
+              "url": "https://vnexpress.net/cau-trong-yeu-o-kiev-te-liet-vi-ten-lua-dan-dao-nga-5159379.html",
+              "source": "VnExpress"
+            },
+            {
+              "title": "Loạt cơ sở sản xuất tên lửa Ukraina dính đòn không kích nặng nề",
+              "url": "https://laodong.vn/the-gioi/loat-co-so-san-xuat-ten-lua-ukraina-dinh-don-khong-kich-nang-ne-1821721.ldo",
+              "source": "Laodong.vn"
+            },
+            {
+              "title": "Nga tập kích hai cây cầu ở Kiev, nhắm vào tuyến vận chuyển vũ khí của Ukraine",
+              "url": "http://vov.vn/the-gioi/nga-tap-kich-hai-cay-cau-o-kiev-nham-vao-tuyen-van-chuyen-vu-khi-cua-ukraine-post1800657.vov",
+              "source": "VOV.VN"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMSekR2u4VFjXlK6rc3m1bLktPVv1OxIBb_cVnBGuSOfaRNBrLD8zSivZafuI",
+          "imageSource": "VnExpress"
+        },
+        {
+          "title": "giá xăng hôm nay",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-24T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Giá xăng dầu bán lẻ hôm nay 23.12",
+              "url": "https://laodong.vn/thi-truong/gia-xang-dau-ban-le-hom-nay-2312-1821501.ldo",
+              "source": "Laodong.vn"
+            },
+            {
+              "title": "Giá dầu hôm nay (24/12): Quay đầu giảm gần 3%",
+              "url": "https://nangluongquocte.petrotimes.vn/gia-dau-hom-nay-24-12-quay-dau-giam-gan-3-749795.html",
+              "source": "PetroTimes"
+            },
+            {
+              "title": "Trước ngày điều chỉnh giá, giá xăng dầu tại Petrolimex, PV Oil, Saigon Petro ra sao?",
+              "url": "https://tuoitre.vn/truoc-ngay-dieu-chinh-gia-gia-xang-dau-tai-petrolimex-pv-oil-saigon-petro-ra-sao-100261223121011942.htm",
+              "source": "Báo Tuổi Trẻ"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSi1rS504a4O__qGcMI-P94geolE-nTgnqKO3tTYXf1YgiNaf2ExWMif-0y6mo",
+          "imageSource": "Laodong.vn"
+        },
+        {
+          "title": "sinh viên",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Từ học bổng Sinh viên tài năng đến dấu ấn trong công tác Đoàn của nữ sinh Nông nghiệp",
+              "url": "https://giaoduc.net.vn/tu-hoc-bong-sinh-vien-tai-nang-den-dau-an-trong-cong-tac-doan-cua-nu-sinh-nong-nghiep-post264901.gd",
+              "source": "Giáo dục Việt Nam"
+            },
+            {
+              "title": "Nữ sinh Học viện Nông nghiệp Việt Nam chinh phục 5 huy chương Olympic Toán học",
+              "url": "https://giaoducthudo.giaoducthoidai.vn/nu-sinh-hoc-vien-nong-nghiep-viet-nam-chinh-phuc-5-huy-chuong-olympic-toan-hoc-228697.html",
+              "source": "Giáo dục Thủ đô"
+            },
+            {
+              "title": "Mourinho làm được điều Xabi Alonso bất lực",
+              "url": "https://znews.vn/mourinho-lam-duoc-dieu-xabi-alonso-bat-luc-post1705247.html",
+              "source": "Znews"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFapIJieLqLFZ8gZrNIrjtWr6HvTUgDf755tIOoX4qxyB4zx3Gif0Z_af4AAI",
+          "imageSource": "Giáo dục Việt Nam"
+        },
+        {
+          "title": "chúc mừng giáng sinh",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T23:50:00.000Z",
+          "news": [
+            {
+              "title": "Lãnh đạo TP. Cần Thơ thăm, chúc mừng giáng sinh các cơ sở Công giáo",
+              "url": "https://dantocphattrien.vietnamnet.vn/lanh-dao-tp-can-tho-tham-chuc-mung-giang-sinh-cac-co-so-cong-giao-81629.html",
+              "source": "Dân tộc và Phát triển"
+            },
+            {
+              "title": "Đồng bào có đạo góp phần lan tỏa các giá trị tốt đẹp trong cộng đồng",
+              "url": "https://vietnammedia.vnanet.vn/video/dong-bao-co-dao-gop-phan-lan-toa-cac-gia-tri-tot-dp-trong-cong-dong-214162.htm",
+              "source": "Trung tâm Nội dung số và Truyền thông"
+            },
+            {
+              "title": "Công an thành phố Bắc Ninh thăm hỏi, chúc mừng các chức sắc, chức việc, giáo dân và phối hợp đảm bảo an ninh, trật tự",
+              "url": "https://bocongan.gov.vn/bai-viet/bac-ninh-vi-mot-mua-giang-sinh-an-lanh-binh-yen-1798017118",
+              "source": "Cổng Thông tin điện tử Bộ Công an"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4aojqOzGMicYAsBSzXvwd3TBY9ZArV63qpZu_bUTbgpdqFAfcnXpt4S7SE5k",
+          "imageSource": "Dân tộc và Phát triển"
+        },
+        {
+          "title": "merry christmas song",
+          "traffic": "200+",
+          "category": "Music",
+          "started": "2026-12-23T23:50:00.000Z",
+          "news": [
+            {
+              "title": "How the Carpenters Turned Their Choir Teacher’s Decades-Old Lyrics into the Holiday Classic ‘Merry Christmas, Darling’",
+              "url": "https://people.com/the-carpenters-merry-christmas-darling-choir-teacher-12385855",
+              "source": "People.com"
+            },
+            {
+              "title": "Nearly 50 Years After Its Release, The Carpenters’ 1978 Christmas Album Is Climbing the Charts Again",
+              "url": "https://parade.com/news/nearly-50-years-after-its-release-the-carpenters-1978-christmas-album-is-climbing-the-charts-again",
+              "source": "Parade Magazine"
+            },
+            {
+              "title": "Who Originally Sang “Merry Christmas, Darling” Before NIKI?",
+              "url": "https://routenote.com/radar/who-originally-sang-merry-christmas-darling-before-niki/",
+              "source": "RouteNote"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzxhTfDFU0LxD086j-hVeSSMuxiuqphbqGx-72UASdPfbP1EUAUHEkHAuiaNc",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "tên lửa",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Hành trình gần một thập kỷ SpaceX chinh phục cú bắt kép Starship",
+              "url": "https://vnexpress.net/hanh-trinh-gan-mot-thap-ky-spacex-chinh-phuc-cu-bat-kep-starship-5159295.html",
+              "source": "VnExpress"
+            },
+            {
+              "title": "Elon Musk gây chấn động: SpaceX thu hồi thành công cả 2 tầng Starship",
+              "url": "https://vietnamnet.vn/elon-musk-gay-chan-dong-spacex-thu-hoi-thanh-cong-ca-ten-lua-day-va-starship-2587876.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Khoảnh khắc gây kinh ngạc khi siêu tên lửa của tỷ phú Elon Musk lập kỳ tích",
+              "url": "https://tienphong.vn/khoanh-khac-gay-kinh-ngac-khi-sieu-ten-lua-cua-ty-phu-elon-musk-lap-ky-tich-post1905483.tpo",
+              "source": "Báo Tiền Phong"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVlO1EcAWzjjA3Vbk3PFC2dikFoxjhsledGvrxoYXwgGIOv2D1W6iRcJrILho",
+          "imageSource": "VnExpress"
+        },
+        {
+          "title": "câu lạc bộ bóng đá real madrid",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Real Madrid doanh thu cao nhất thế giới 3 năm liên tiếp dù trắng tay",
+              "url": "https://www.24h.com.vn/bong-da/real-madrid-doanh-thu-cao-nhat-the-gioi-3-nam-lien-tiep-du-trang-tay-c48a1821617.html",
+              "source": "Tin tức 24h"
+            },
+            {
+              "title": "Real Madrid thu bạc tỷ, nhưng lợi nhuận... chỉ đủ sống",
+              "url": "https://bongdaplus.vn/la-liga/real-madrid-thu-bac-ty-nhung-loi-nhuan-chi-du-song-5335312612.html",
+              "source": "Tạp chí Bóng đá"
+            },
+            {
+              "title": "Hai năm trắng tay, doanh thu Real Madrid vẫn đứng đầu thế giới",
+              "url": "https://znews.vn/hai-nam-trang-tay-doanh-thu-real-madrid-van-dung-dau-the-gioi-post1705294.html",
+              "source": "Znews"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQR-0h8UFhneom8uIbWO3gr72sdFlXD6fLZH4H2TMoBNp9bI0eTSofTfK0nHI4",
+          "imageSource": "Tin tức 24h"
+        },
+        {
+          "title": "việt nam",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T23:20:00.000Z",
+          "news": [
+            {
+              "title": "Việt Nam đón thành công \"quái vật biển\" dài gần 400m, lớn bậc nhất thế giới",
+              "url": "https://cafef.vn/viet-nam-don-thanh-cong-quai-vat-bien-dai-gan-400m-lon-bac-nhat-the-gioi-188261223134029097.chn",
+              "source": "CafeF"
+            },
+            {
+              "title": "Việt Nam đón thành công 'quái vật biển' dài gần 400m, lớn bậc nhất thế giới",
+              "url": "https://tin.skydoor.net/news/viet-nam/viet-nam-don-thanh-cong-quai-vat-bien-dai-gan-400m-lon-bac-8497231",
+              "source": "tin.skydoor.net"
+            },
+            {
+              "title": "Doanh nghiệp Việt sở hữu cảng đón tàu 200.000 tấn, đưa \"siêu tàu\" chở quặng từ Úc, châu Mỹ về: Vừa đặt đóng tàu hàng dài 199 m, thuộc dòng lớn nhất Việt Nam",
+              "url": "https://kenh14.vn/doanh-nghiep-viet-so-huu-cang-don-tau-200000-tan-dua-sieu-tau-cho-quang-tu-uc-chau-my-ve-vua-dat-dong-tau-hang-dai-199-m-thuoc-dong-lon-nhat-viet-nam-215261216234639122.chn",
+              "source": "Kenh14.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRGEFlNQwTb699NyGteRd_yAWJter4PNJTuUanUiOQ685hyeAYgfUZhF9EXCEE",
+          "imageSource": "CafeF"
+        },
+        {
+          "title": "24 tháng 12",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T23:20:00.000Z",
+          "news": [
+            {
+              "title": "Tử vi 12 con giáp hôm nay 24/12: Tý thuận hòa, Dậu ít biến động",
+              "url": "https://www.24h.com.vn/ban-tre-cuoc-song/tu-vi-12-con-giap-hom-nay-24-12-ty-thuan-hoa-dau-it-bien-dong-c64a1821661.html",
+              "source": "Tin tức 24h"
+            },
+            {
+              "title": "Con số may mắn hôm nay 24/12 - số cát lành - số tài lộc 12 con giáp ngày mới",
+              "url": "https://suckhoedoisong.vn/con-so-may-man-hom-nay-24-12-so-cat-lanh-so-tai-loc-12-con-giap-ngay-moi-169261223172544686.htm",
+              "source": "Báo Sức khỏe & Đời sống"
+            },
+            {
+              "title": "Tử vi ngày 23 tháng 12: Tuổi Hợi dễ có lộc, tuổi Sửu đừng nôn nóng",
+              "url": "https://thanhnien.vn/tu-vi-ngay-23-thang-12-tuoi-hoi-de-co-loc-tuoi-suu-dung-non-nong-185261222220015431.htm",
+              "source": "Thanh Niên"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMRj95qn01rWz6gDf76AtgGAsEbmNS3Ua0gr_Xe3vhuIed71lMWUk7rdHt-as",
+          "imageSource": "Tin tức 24h"
+        },
+        {
+          "title": "lời chúc giáng sinh",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Lời chúc mừng Giáng sinh 2026 ngắn gọn, ý nghĩa dành cho cả chính mình",
+              "url": "https://thanhnien.vn/loi-chuc-mung-giang-sinh-2026-ngan-gon-y-nghia-cho-moi-nguoi-va-chinh-minh-185261223131708294.htm",
+              "source": "Thanh Niên"
+            },
+            {
+              "title": "100 lời chúc Giáng sinh 2026 cho người yêu ấm áp, chân thành giúp tình cảm thêm gắn kết",
+              "url": "https://fptshop.com.vn/tin-tuc/for-gamers/loi-chuc-giang-sinh-2026-cho-nguoi-yeu-218264",
+              "source": "FPT Shop"
+            },
+            {
+              "title": "Phó Thủ tướng Hồ Quốc Dũng thăm, chúc mừng Giáng sinh Tổng giáo phận Huế",
+              "url": "https://dantocphattrien.vietnamnet.vn/pho-thu-tuong-ho-quoc-dung-tham-chuc-mung-giang-sinh-tong-giao-phan-hue-81611.html",
+              "source": "Dân tộc và Phát triển"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRv-imH0cPsIn3e9J1UQ6yOL3aaZA7kAG5M8r0b9X5xq7nnJrfxmISAzimfv0",
+          "imageSource": "Thanh Niên"
+        }
+      ]
+    }
+  ]
+}

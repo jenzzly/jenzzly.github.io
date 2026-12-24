@@ -1,0 +1,261 @@
+{
+  "country": "ES",
+  "date": "2026-12-24",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-24T00:33:44.423Z",
+      "items": [
+        {
+          "title": "alana s portero",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-23T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Los libros más leídos de 2026",
+              "url": "https://www.eldiario.es/cultura/libros/libros-leidos-2026_1_13757057.html",
+              "source": "elDiario.es"
+            },
+            {
+              "title": "Libros para llenar estanterías y almas",
+              "url": "https://www.diariovasco.com/culturas/libros/mejores-llibros-llenar-estanterias-2026-20261222182501-nt.html",
+              "source": "El Diario Vasco"
+            },
+            {
+              "title": "De Alana S. Portero a Luis Landero: los 15 libros que elige Artículo 14 entre los mejores de 2026",
+              "url": "https://elplacerdelalectura.com/2026/12/de-alana-s-portero-a-luis-landero-los-15-libros-que-elige-articulo-14-entre-los-mejores-de-2026.html",
+              "source": "El Placer de la Lectura"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT7t4z7RYx_aj-8JvP9Wt8ANmGv8-EdjMWn_8qU9regWnBsSfXcnPL3G2xTCE",
+          "imageSource": "elDiario.es"
+        },
+        {
+          "title": "nasdaq-100",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Anthropic Stock Can Gain Another 30%, According to Citi",
+              "url": "https://www.barrons.com/articles/anthropic-stock-price-citi-buy-rating-b54a32e4",
+              "source": "Barron's"
+            },
+            {
+              "title": "Anthropic’s Record IPO Was The Easy Part. 2027 Is The Real Test.",
+              "url": "https://www.benzinga.com/opinion/26/12/64402447/anthropic-record-ipo-was-the-easy-part-2027-is-the-real-test",
+              "source": "Benzinga"
+            },
+            {
+              "title": "Anthropic shares suffer worst two days since IPO after joining the Nasdaq 100",
+              "url": "https://www.arageek.com/en/anthropic-shares-suffer-worst-two-days-since-ipo-after-joining-the-nasdaq-100",
+              "source": "Arageek"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnWXb9uoyVBPnEAEKwbeMTcjy-2Xcd7IMv_DbSbTKdeHlsf3xSydzJeHQa5ow",
+          "imageSource": "Barron's"
+        },
+        {
+          "title": "sabrina carpenter",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Sabrina Carpenter Upgrades Micro Minidress & Fur-Trimmed Coat With Louboutins",
+              "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/sabrina-carpenter-upgrades-micro-minidress-081048135.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Who Is Sabrina Carpenter Dating in December 2026? Barry Keoghan Split, Joe Keery Rumour and Why There Is Still No Confirmed Boyfriend",
+              "url": "https://www.mcgoo.com.au/who-is-sabrina-carpenter-dating-in-december-2026-barry-keoghan-split-joe-keery-rumour-and-why-there-is-still-no-confirmed-boyfriend/",
+              "source": "www.mcgoo.com.au"
+            },
+            {
+              "title": "Carlos González confiesa el momento fan de Ambrossi con Sabrina Carpenter: \"Parecía la del pueblo, pero tienes la foto\"",
+              "url": "https://www.lasexta.com/programas/cara-show-marc-giro/carlos-gonzalez-confiesa-momento-fan-ambrossi-sabrina-carpenter-parecia-pueblo-pero-tienes-foto_202612246b2c53a9a7447d0a78c9141a.html",
+              "source": "LaSexta"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdsqwILrQqPTWT3u9CH5U9JpVtXTxM5Akcv4EmlgXUoYdWoKZ9hiXvKcMPTAI",
+          "imageSource": "Yahoo"
+        },
+        {
+          "title": "borja cifras y letras",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Quién es Borja Penalba, el nuevo concursante de 'Cifras y letras': de dónde es, edad, profesión, qué haría con el premio y curiosidades",
+              "url": "https://www.elconfidencial.com/television/programas-tv/2026-12-23/perfil-borja-penalba-nuevo-concursante-cifras-y-letras-la2_4490398/",
+              "source": "El Confidencial"
+            },
+            {
+              "title": "La insólita historia de Borja Penalba, el 'giróvago' que concursa en 'Cifras y letras': nominado al Goya con Lluís Llach y un pasado con la 'Banda del capitán canalla'",
+              "url": "https://www.eleconomista.es/informalia/television/noticias/14039398/12/26/la-insolita-historia-de-borja-penalba-el-girovago-que-concursa-en-cifras-y-letras-nominado-al-goya-con-lluis-llach-y-un-pasado-con-la-banda-del-capitan-canalla.html",
+              "source": "El Economista"
+            },
+            {
+              "title": "Borja Penalba conquista Cifras y letras y releva a Sebastián",
+              "url": "https://beritajejaring.co.id/es/borja-penalba-conquista-cifras-letras",
+              "source": "BeritaJejaring.co.id"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrNz-CzINhcLhv-OsIXOFy5jDC_63gRgDyOh_VzdoR8AayBPe3ckS5V4_1vm0",
+          "imageSource": "El Confidencial"
+        },
+        {
+          "title": "jordi turull",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T22:40:00.000Z",
+          "news": [
+            {
+              "title": "Laura Turull, la hija del líder nacionalista, aprueba -con nota- la oposición a fiscal y jurará la Constitución y lealtad el Rey",
+              "url": "https://www.elmundo.es/loc/famosos/2026/12/23/6b2bbb55fdddffba3a8b4583.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "El Gobierno en funciones prorroga el impuesto a la banca con los apoyos de Junts y el PNV",
+              "url": "https://www.lavanguardia.com/economia/20261222/11714820/gobierno-funciones-prorroga-impuesto-banca-apoyos-junts-pnv.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "La llamada de Turull al PNV para mantener el ‘impuestazo’ a la banca: “Aitor, no nos puedes dejar solos”",
+              "url": "https://www.vozpopuli.com/economia/banca/la-llamada-de-turull-al-pnv-para-mantener-el-impuestazo-a-la-banca-aitor-no-nos-puedes-dejar-solos.html",
+              "source": "Vozpopuli"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPY2xTd16G9Bs_EsXU1SdLrHptv9BWPNdShMc09YiR0ka7xKPE1Mpz7bOFfv4",
+          "imageSource": "El Mundo"
+        },
+        {
+          "title": "kira miro",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T22:40:00.000Z",
+          "news": [
+            {
+              "title": "Prado Núñez de Arenas, peluquera: \"El semirrecogido de Kira Miró es un peinado perfecto para cambiar completamente de imagen sin renunciar al pelo largo\"",
+              "url": "https://www.hola.com/belleza/20261223942446/kira-miro-semirrecogido-facil-pelo-suelto-premios-forque/",
+              "source": "HOLA"
+            },
+            {
+              "title": "Kira Miró combina sus hábitos saludables con un estilo inspirado en los años 60",
+              "url": "https://beritajejaring.co.id/es/kira-miro-estilo-habitos-saludables",
+              "source": "BeritaJejaring.co.id"
+            },
+            {
+              "title": "Kira Miró sobre su posible boda con Salva Reina: “¿Por qué no?”",
+              "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74762943/kira-miro-boda-salva-reina-posible-por-que-no/",
+              "source": "Diez Minutos ES"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpx4jKDGy7piGLAHhpgjlCT6UqMqzF6KX1wmrp_YLjER9uSKnNRRQfdez1gn8",
+          "imageSource": "HOLA"
+        },
+        {
+          "title": "nvda",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-23T22:40:00.000Z",
+          "news": [
+            {
+              "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
+              "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Nvidia to retain ownership of some AI chips, Huang says",
+              "url": "https://www.euronews.com/2026/12/23/nvidia-to-keep-ownership-of-ai-chips-in-doubtful-deals-huang-says",
+              "source": "Euronews.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhBFk79AfVAjBSKohRyFGXnHbio2a2elqFMd3ZHm7EXz-dI-SEyD5cCyNPgw8",
+          "imageSource": "Bloomberg.com"
+        },
+        {
+          "title": "jorge ventosa deja el hormiguero",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-23T22:10:00.000Z",
+          "news": [
+            {
+              "title": "La emotiva despedida de Pablo Motos a Jorge Ventosa en El Hormiguero: \"Ha sido un honor trabajar contigo\"",
+              "url": "https://www.antena3.com/programas/el-hormiguero/emotiva-despedida-pablo-motos-jorge-ventosa-honor-trabajar-contigo_202612236b2c4aa0187d0d4959be7c3f.html",
+              "source": "Antena 3"
+            },
+            {
+              "title": "'El Hormiguero' despide con emoción a su histórico director, que abandona el programa tras 19 años: \"Ha sido un honor\"",
+              "url": "https://www.elperiodico.com/es/tele/yotele/20261224/el-hormiguero-despide-emocion-historico-director-19-anos-137805057",
+              "source": "El Periódico"
+            },
+            {
+              "title": "Pablo Motos se derrumba al despedirse de uno de los pilares de 'El hormiguero' tras 19 años: \"Ha sido un honor\"",
+              "url": "https://www.elconfidencial.com/television/programas-tv/2026-12-23/el-hormiguero-pablo-motos-rompe-llorar-despedirse_4493638/",
+              "source": "El Confidencial"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHUqB0WnDKS09_uEkgw0nNDGlvSNUoGImcwMdkOdqWjy865SyPQT4RmGXXQPs",
+          "imageSource": "Antena 3"
+        },
+        {
+          "title": "campeones",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T22:10:00.000Z",
+          "news": [
+            {
+              "title": "Finaliza el rodaje de \"Campeones 3\", que llegará a los cines el 30 de julio - decine21.com",
+              "url": "https://decine21.com/noticias/132808-campeones-3-estreno",
+              "source": "Decine21"
+            },
+            {
+              "title": "Finaliza el rodaje de Campeones 3, con Javier Cámara y Pepe Lorente, que ya tiene fecha de estreno",
+              "url": "https://www.culturaocio.com/cine/noticia-finaliza-rodaje-campeones-contara-javier-camara-pepe-lorente-ya-tiene-fecha-estreno-20261223140604.html",
+              "source": "CulturaOcio"
+            },
+            {
+              "title": "[Noticias] 'Campeones 3' termina su rodaje con Alba Planas, Javier Cámara y una nueva historia que contar",
+              "url": "https://www.loslunesseriefilos.com/2026/12/campeones-3-estreno-reparto-sinopsis.html",
+              "source": "Los Lunes Seriéfilos"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ22H5zXQev1ddXW7iEinEch3mJ92wteGkQFw_mZLoEayO4DqXIbo8YjqwWzHc",
+          "imageSource": "CulturaOcio"
+        },
+        {
+          "title": "cindy crawford",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-23T22:00:00.000Z",
+          "news": [
+            {
+              "title": "Cindy Crawford's double family tragedy: 'Breaking down constantly'",
+              "url": "https://www.dailymail.com/tvshowbiz/article-16380199/cindy-crawford-presley-gerber-brother-dead.html",
+              "source": "Daily Mail"
+            },
+            {
+              "title": "Cindy Crawford is leaning on 'very few people' after Presley Gerber's death, friend says",
+              "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/cindy-crawford-leaning-very-few-230908791.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Chilling similarity that pushed Cindy Crawford closer to her mom after son's death at 27",
+              "url": "https://www.newsbreak.com/the-mirror-us-1900780/5086549117387-chilling-similarity-that-pushed-cindy-crawford-closer-to-her-mom-after-son-s-death-at-27",
+              "source": "NewsBreak: Local News & Alerts"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8-U0OlB3qKJOHe0xA_vHinCFC48KC6t9RgtspdVel16bK01xQdvSzlDEQuK4",
+          "imageSource": "Daily Mail"
+        }
+      ]
+    }
+  ]
+}

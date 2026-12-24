@@ -1,0 +1,243 @@
+{
+  "country": "RU",
+  "date": "2026-12-24",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-24T00:33:44.423Z",
+      "items": [
+        {
+          "title": "погода красноярск",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T00:10:00.000Z",
+          "news": [
+            {
+              "title": "В Сибирь приходит очень морозная погода",
+              "url": "https://www.gismeteo.ru/news/weather/v-sibir-prihodit-ochen-moroznaja-pogoda/",
+              "source": "GISMETEO.Новости"
+            },
+            {
+              "title": "В Красноярске среда станет самым морозным днем на этой неделе",
+              "url": "https://newslab.ru/news/1450931",
+              "source": "Newslab"
+            },
+            {
+              "title": "В центральных округах Красноярского края 24 декабря ожидается до −40 градусов",
+              "url": "https://pogoda.mail.ru/news/73583833/",
+              "source": "Погода Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRShgDIxXMYc_U098L3GXfK8mzJfV54Oo4XFeleLZVZlIDJdUw-WYHqlmAsU8Q",
+          "imageSource": "GISMETEO.Новости"
+        },
+        {
+          "title": "погода барнаул",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Прогноз погоды: морозы усиливаются",
+              "url": "https://www.gorno-altaisk.info/news/199116",
+              "source": "Новости Горного Алтая"
+            },
+            {
+              "title": "О прогнозе погоды в Алтайском крае на 24 декабря рассказали синоптики.",
+              "url": "https://altapress.ru/story/yuzhniy-veter-prineset-poteplenie-v-altayskiy-kray-dekabrya-399666",
+              "source": "Алтапресс — новости Барнаула и Алтайского края"
+            },
+            {
+              "title": "Какая погода будет на Алтае в предпоследнюю неделю декабря и сколько будет градусов?",
+              "url": "https://www.amic.ru/news/30-gradusnye-morozy-i-meteli-kakaya-pogoda-budet-na-altae-v-predposlednyuyu-nedelyu-dekabrya-599322",
+              "source": "Amic.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShhdobwRCC0bxEd18nFXmRuGOZvMnsCWBBBufCyl73zEJEWsJ5AaNP10yEbKg",
+          "imageSource": "Новости Горного Алтая"
+        },
+        {
+          "title": "погода хабаровск",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T00:00:00.000Z",
+          "news": [
+            {
+              "title": "В Хабаровском крае вновь ожидаются аномальные морозы",
+              "url": "https://gubernia.com/v-habarovskom-krae-vnov-ozhidajutsja-anomalnye-morozy/",
+              "source": "Губерния Онлайн"
+            },
+            {
+              "title": "Прогноз погоды в Хабаровске и крае на четверг, 24 декабря",
+              "url": "https://www.dvnovosti.ru/khab/2026/12/24/200632/",
+              "source": "Новости Хабаровска"
+            },
+            {
+              "title": "Утро в Хабаровске",
+              "url": "https://amurmedia.ru/news/2721641/",
+              "source": "AmurMedia"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvskDk4LicmYwQAQeF2hYmzWIbvCHzNXy13U_6KlDO7VoQEeqpC2frKDT27pU",
+          "imageSource": "Губерния Онлайн"
+        },
+        {
+          "title": "накопительная часть пенсии",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Госдума утвердила в первом чтении пятилетнюю «заморозку» софинансирования в ПДС",
+              "url": "https://bankinform.ru/news/144204",
+              "source": "БанкИнформСервис"
+            },
+            {
+              "title": "Принят закон о совершенствовании программы долгосрочных сбережений",
+              "url": "http://duma.gov.ru/news/64778/",
+              "source": "Государственная Дума"
+            },
+            {
+              "title": "Власти окончательно определились, как поступят с пенсионными накоплениями россиян",
+              "url": "https://www.banki.ru/news/lenta/?id=11030149",
+              "source": "Банки.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIPplewpNNeMWL--AD2Fb6RcBSdtBeTu83iy6PN9QdUd6ju1RBTWnoVZFvpeI",
+          "imageSource": "БанкИнформСервис"
+        },
+        {
+          "title": "татьяна анатольевна тарасова​",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Фетисов — о состоянии Тарасовой: «Есть некие нюансы, о которых не хочется говорить. Конечно, она боец с характером»",
+              "url": "https://sport24.ru/figureskating/news-907435-fetisov-o-sostoyanii-tarasovoy-yest-nekiye-nyuansy-o-kotorykh-ne-khochetsya-govorit-konechno-ona-boyets-s-kharakterom",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "«Тяжело наблюдать за всем этим». Ягудин эмоционально высказался о самочувствии Тарасовой",
+              "url": "https://www.championat.ru/figureskating/news-6749012-tyazhelo-nablyudat-za-vsem-etim-yagudin-emocionalno-vyskazalsya-o-samochuvstvii-tarasovoj.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Племянник Татьяны Тарасовой назвал спекуляцией сообщения о ее коме",
+              "url": "https://www.fontanka.ru/2026/12/22/76849502/",
+              "source": "ФОНТАНКА.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzphA4DGQdJqO9OGOcKY3TC3MtgFLNdXSwvb413uF5jJXmgUNjxZDYU2Ode6o",
+          "imageSource": "Sport24.ru"
+        },
+        {
+          "title": "погода в новосибирске",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Какой будет погода в Москве и регионах России на новогодние праздники",
+              "url": "https://www.vedomosti.ru/society/articles/2026/12/23/1423227-kakoi-budet-pogoda",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Какая погода ждет южноуральцев в новогоднюю ночь — 2027",
+              "url": "https://pogoda.mail.ru/news/73585637/",
+              "source": "Погода Mail"
+            },
+            {
+              "title": "Уточненный прогноз погоды на новогоднюю ночь 31 декабря и первые дни января по регионам",
+              "url": "https://penzavzglyad.ru/novosti-rossii/214306/utochnennyy-prognoz-pogody-na-novogodnyuyu-noch-31-dekabrya-i-pervye-dni-yanvarya-po-regionam",
+              "source": "Пенза-Взгляд: новости Пензы и области сегодня"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0VeL9gtnj_UY2TqqJtiKd42dbUEr75OxOE_eViKtLxW9lC2NRA5oVy4hxhlM",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "служба безопасности украины",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-23T23:40:00.000Z",
+          "news": [
+            {
+              "title": "В Крыму мужчину приговорили к 20 годам колонии по обвинению в «госизмене» – российская прокуратура",
+              "url": "https://ru.krymr.com/a/news-krym-prigovor-20-let-kolonii-gosizmena-rossiyskaya-prokuratura/33926374.html",
+              "source": "Крым.Реалии"
+            },
+            {
+              "title": "В Крыму приговорили пособника спецслужбы Украины к 20 годам колонии",
+              "url": "https://sevastopol.su/news/v-krymu-prigovorili-posobnika-specsluzhby-ukrainy-k-20-godam-kolonii",
+              "source": "ForPost"
+            },
+            {
+              "title": "Житель Крыма получил 20 лет колонии за госизмену",
+              "url": "https://news.ru/regions/zhitel-kryma-poluchil-20-let-kolonii-za-gosizmenu",
+              "source": "NEWS.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJUPJoKk_gBPvaeNLfiKzjPBjoYDoo6EqP76Gomd_XXxE8BWx1nxix_pucvrM",
+          "imageSource": "Крым.Реалии"
+        },
+        {
+          "title": "погода новокузнецк",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-23T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Кузбасс трещит от холода: температура в городах разошлась на 21 градус",
+              "url": "https://www.nsk.om1.ru/news/pogoda/445132-kuzbass_treshhit_ot_kholoda_temperatura_v_gorodakh_razoshlas_na_21_gradus/",
+              "source": "Om1 Новосибирск"
+            },
+            {
+              "title": "Синоптики дали прогноз погоды на 24 декабря в Кузбассе",
+              "url": "https://gazeta.a42.ru/lenta/news/237648-sinoptiki-dali-prognoz-pogody-na-24-dekabrya-v-kuzbasse",
+              "source": "gazeta@a42"
+            },
+            {
+              "title": "Морозы до −35 идут в Кузбасс и на этот раз накроют юг",
+              "url": "https://vashgorod.ru/post11114037",
+              "source": "ВашГород"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR2bmh7k1cla_WVPVe7g9rn11adoRd3ul4IHfMdWtOXYzkJT0QEMH7Jj2FbefQ",
+          "imageSource": "Om1 Новосибирск"
+        },
+        {
+          "title": "тариф",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-23T23:30:00.000Z",
+          "news": [
+            {
+              "title": "ЦБ ждет эффект от повышения тарифов для инфляции в 2027 году на уровне 2026 года",
+              "url": "https://www.interfax.ru/business/1138492",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Собянин: тарифы на коммунальные услуги в Москве вырастут на 10%",
+              "url": "https://www.vedomosti.ru/society/news/2026/12/23/1423221-tarifi-virastut",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Экономист: Рост платы за коммунальные услуги в Москве ниже среднего по России",
+              "url": "https://www.mskagency.ru/materials/3580502",
+              "source": "Агентство городских новостей «Москва»"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRc_m4L9ZSWWUIO8S86Te34YjPMrWWfPtVb20T4pcIjFG3esNtJbbMad-ymooc",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "погода иркутск",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-23T23:00:00.000Z",
+          "news": []
+        }
+      ]
+    }
+  ]
+}
