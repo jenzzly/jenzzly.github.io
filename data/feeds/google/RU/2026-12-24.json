@@ -694,6 +694,225 @@
           "imageSource": "URA.RU"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T20:22:30.979Z",
+      "items": [
+        {
+          "title": "калмыков перевяз",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T19:50:00.000Z",
+          "news": []
+        },
+        {
+          "title": "бустер",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T18:50:00.000Z",
+          "news": []
+        },
+        {
+          "title": "кирилл капризов",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T18:00:00.000Z",
+          "news": [
+            {
+              "title": "У Капризова последний шанс завоевать Кубок Стэнли? «Миннесоте» надо идти ва-банк",
+              "url": "https://www.championat.ru/hockey/article-6752990-kaprizov-s-minnesotoj-mozhet-vyigrat-kubok-stenli-tolko-v-etom-godu-kontrakt-hyuza-obmen-malkina-mnenie.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Капризов бессилен против Панарина, Бобровский грохнул антирекорд, великан Силаев — с первым голом. Наши в НХЛ",
+              "url": "https://sport24.ru/hockey/article-kaprizov-bessilen-protiv-panarina-bobrovskiy-grokhnul-antirekord-velikan-silayev-s-pervym-golom-nashi-v-nkhl",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "«Лос‑Анджелес» разгромил «Миннесоту» в матче НХЛ, Панарин оформил ассистентский хет‑трик",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/NHL/spbnews_NI2399073_LosAndzheles_razgromil_Minnesotu_v_matche_NKhL_Panarin_oformil_assistentskij_khettrik",
+              "source": "Sportbox"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkvt7OYd51zod-2g8yM0e6syIKJ7ijh90ni-trmOMaASLHZTRZ1AYcK2T3Qx8",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "айза",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T17:50:00.000Z",
+          "news": [
+            {
+              "title": "Айза-Лилуна Ай рассказала, сколько стоит обучение двоих сыновей в одной из московских школ",
+              "url": "https://tv.mail.ru/news/148971-ajza-liluna-aj-rasskazala-pochemu-otkazalas-ot-shkoly-v-moskve-za-10-mln-rublej/",
+              "source": "ТВ Mail"
+            },
+            {
+              "title": "«Муж ошибся на нолик»: Айза отказалась платить 11,2 млн за обучение сыновей",
+              "url": "https://neva.today/news/2026/12/23/817381",
+              "source": "Neva.Today"
+            },
+            {
+              "title": "Айза покинула Бали из-за угроз мошенников",
+              "url": "https://muz-tv.ru/news/ayza-pokinula-bali-iz-za-ugroz-moshennikov/",
+              "source": "muz-tv.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoYamwDqPNKCb2ptAFjNeiUt1T7CkoDPC56otkB6zI5ZhqhR-HCZIUK_hkpf4",
+          "imageSource": "ТВ Mail"
+        },
+        {
+          "title": "нефть",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-24T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Трамп назвал условие для проведения военной операции США на Кубе",
+              "url": "https://www.forbes.ru/society/575144-tramp-nazval-uslovie-dla-provedenia-voennoj-operacii-ssa-na-kube",
+              "source": "Forbes.ru"
+            },
+            {
+              "title": "NBC: США определятся с военными действиями на Кубе в ближайшие недели",
+              "url": "https://vfokuse.mail.ru/news/69657565-nbc-ssha-opredelyatsya-s-voennyimi-dejstviyami-na-kube-v-blizhajshie-nedeli/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Трамп все еще хочет надавить на кубинский режим. Но признает, что военное вмешательство не принесет выгоды США — потому что «у Кубы нет нефти»",
+              "url": "https://meduza.io/feature/2026/12/24/tramp-vse-esche-hochet-nadavit-na-kubinskiy-rezhim-no-priznaet-chto-voennoe-vmeshatelstvo-ne-prineset-vygody-ssha-potomu-chto-u-kuby-net-nefti",
+              "source": "Meduza"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSInjAuWOlHRbWpUPtYGWTALhTRDwpuka6gV1QeAEADxja5-m6Mmez8r0naa6w",
+          "imageSource": "Forbes.ru"
+        },
+        {
+          "title": "бельгия",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Бельгия передаст Украине новую партию истребителей F-16",
+              "url": "https://www.svoboda.org/a/beljgiya-peredast-ukraine-novuyu-partiyu-istrebiteley-f-16/33927315.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Бельгия подарила Украине на Рождество старые истребители F-16",
+              "url": "https://ura.news/news/1053156039",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Бельгия объявила о передаче Украине десяти истребителей F-16. Поставки самолетов обещали начать еще в 2024 году",
+              "url": "https://theins.ru/news/301037",
+              "source": "The Insider"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQjtwAOKFB6GEvrV1B33l8l7bSbRr01B74HENAAW43VKEJ7EzocxLwvv8bn3LY",
+          "imageSource": "Радио Свобода"
+        },
+        {
+          "title": "юрген клопп",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T17:30:00.000Z",
+          "news": [
+            {
+              "title": "Юрген Клопп рассказал, как похудел на 20 килограммов",
+              "url": "https://sportmail.ru/news/football/72999817/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "«Никто не хочет смотреть на стариков». Клопп — о своей внешности",
+              "url": "https://legalbet.ru/news/62022132-437403-nikto-ne-hochet-smotret-na-starikov-klopp-o-svoey/",
+              "source": "legalbet.ru"
+            },
+            {
+              "title": "Клопп рассказал о пересадке волос, новых зубах и потере 20 килограммов",
+              "url": "https://www.euro-football.ru/article/1003876948/1006458393_klopp_rasskazal_o_peresadke_volos_novyih_zubah_i_potere_20_kilogrammov",
+              "source": "Евро-Футбол"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2S8weBcF6Ywcu7_LkhPEnn-O2M_eNgZthD7PnnqK9lc8e1CFXP1M_tD3nHpI",
+          "imageSource": "Спорт Mail"
+        },
+        {
+          "title": "бешикташ – эскишехирспор",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Бешикташ ― Эскишехирспор: превью",
+              "url": "https://soccer365.ru/news/28713/",
+              "source": "Soccer365"
+            },
+            {
+              "title": "Прогноз редакции на матч Бешикташ - Эскишехирспор 24 декабря 2026",
+              "url": "https://stavka.tv/matches/soccer/24-12-2026-besiktas-istanbul-eskisehirspor",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "«Бешикташ» забил пять голов «Эскишехирспору» в Кубке Турции, Рашица оформил хет-трик",
+              "url": "https://www.euro-football.ru/article/40/1006458394_beshiktash_zabil_pyat_golov_eskishehirsporu_v_kubke_turcii_rashica_oformil_het-trik",
+              "source": "Евро-Футбол"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgnvhuDgqn_GVlF8E15NqSeU8XXQ6h-6bxck-5ArKQDSm8-JoT5cAc3msmZDw",
+          "imageSource": "Soccer365"
+        },
+        {
+          "title": "кевин де брёйне",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-24T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Стали известны причины скорого ухода Кевина Де Брёйне из «Наполи» — Footmercato",
+              "url": "https://www.championat.ru/football/news-6753296-stali-izvestny-prichiny-skorogo-uhoda-kevina-de-bryojne-iz-napoli-footmercato.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "La Gazzetta dello Sport: де Брейне близок к переходу из «Наполи» в ПСВ",
+              "url": "https://www.sport-express.net/football/gollandiya/news/la-gazzetta-dello-sport-de-breyne-blizok-k-perehodu-iz-napoli-v-psv-2489512/",
+              "source": "sport-express.net"
+            },
+            {
+              "title": "Де Брюйне близок к переходу из «Наполи» в ПСВ",
+              "url": "https://www.soccer.ru/news/1445702/de-bryuyne-kevin-psv",
+              "source": "Soccer.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0eFHadaX7PdZYZWRIWwE3HYjP_LyAYuXL9sRvzNTRxM78dZE5r2CbOUJfXb8",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "глава чеченской республики",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-24T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Заседание Государственного Совета",
+              "url": "http://www.kremlin.ru/events/president/news/81670",
+              "source": "Президент России"
+            },
+            {
+              "title": "Кадыров прибыл на Госсовет в Кремль – на кадрах ТАСС он еле идёт",
+              "url": "https://www.svoboda.org/a/kadyrov-pribyl-na-gossovet-v-kremlj-na-kadrah-tass-on-ele-idyot/33927129.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Мэр Москвы принял участие в Госсовете по вопросам историко-культурного наследия",
+              "url": "https://www.mos.ru/mayor/themes/16468050/",
+              "source": "Официальный сайт Мэра Москвы"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7Z_Jb7L_HX31l1BeMbKCablJoJG9kZk5I5V9vDhM9bKYjpgHAD-oN8vehjok",
+          "imageSource": "Президент России"
+        }
+      ]
     }
   ]
 }

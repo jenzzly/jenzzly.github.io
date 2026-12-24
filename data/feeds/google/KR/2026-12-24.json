@@ -730,6 +730,225 @@
           "imageSource": "뉴스1"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T20:22:30.979Z",
+      "items": [
+        {
+          "title": "roblox",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T16:40:00.000Z",
+          "news": [
+            {
+              "title": "FTC sues Roblox, alleging it misled parents on child safety",
+              "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+              "source": "ABC News - Breaking News, Latest News and Videos"
+            },
+            {
+              "title": "Attorney General seeks to route millions in new settlement money to scrutinized nonprofit",
+              "url": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
+              "source": "Montana Free Press"
+            },
+            {
+              "title": "Federal government joins states for first time in lawsuit against Roblox",
+              "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTnN4oWmlk7trT3POIG6MM1em2bM_cFhKMOBCQgtZWagMz2ZU1LFiFQKiT5cTo",
+          "imageSource": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "fc온라인",
+          "traffic": "500+",
+          "category": "Sports",
+          "started": "2026-12-24T15:50:00.000Z",
+          "news": [
+            {
+              "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+              "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+              "source": "금강일보"
+            },
+            {
+              "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
+              "url": "https://www.osen.co.kr/article/G1112927098",
+              "source": "OSEN"
+            },
+            {
+              "title": "넥슨ㆍ대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
+              "url": "https://www.etoday.co.kr/news/view/2663961",
+              "source": "이투데이"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjMH3kfSQm7kNYiudtkq_TnfSzNg1uHT952JVb4vvtziqAAZ2NzkB-JymmvOc",
+          "imageSource": "금강일보"
+        },
+        {
+          "title": "천천히 강렬하게 파트3",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:50:00.000Z",
+          "news": [
+            {
+              "title": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
+              "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
+              "source": "미디어오늘"
+            },
+            {
+              "title": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
+              "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "'천천히 강렬하게', 공개 2주차에도 2위…시청자 빨아 당기지 못했다",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906668",
+              "source": "SBS 뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkIpSax2t-7K7L0hST65bmSX0RUy7KJIB4JOb2Ew2UXR2FaGIuNqkgeYPbhAc",
+          "imageSource": "미디어오늘"
+        },
+        {
+          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T14:40:00.000Z",
+          "news": [
+            {
+              "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8747069",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "성시경, 겨울 감성 발라드 발매…싱어송라이터 적재 작곡 참여",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907607",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "성시경, 24일 감성 발라드로 컴백…발라드 황태자의 귀환",
+              "url": "https://www.donga.com/news/Entertainment/article/all/20261223/135252824/1",
+              "source": "동아일보"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRniq4f1OY1AztkGekOqcmLolita4QIp0KD3SQPPrYWwLcJP59BzQTzqgzgVDQ",
+          "imageSource": "KBS 뉴스"
+        },
+        {
+          "title": "에어버스 a321neo",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:40:00.000Z",
+          "news": [
+            {
+              "title": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
+              "url": "https://www.mk.co.kr/news/business/12242392",
+              "source": "매일경제"
+            },
+            {
+              "title": "국내 항공사, 좌석당 비용 낮추려 A321neo 도입 확대",
+              "url": "https://tradersunion.com/ko/news/companies/show/4853473-korean-airlines-a321neo-seat-costs/",
+              "source": "Traders Union"
+            },
+            {
+              "title": "대한항공 “인천공항↔히로시마 직항 띄웠다”",
+              "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+              "source": "인천일보"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSKvTC0f5mo5TRE1ipf4BM0LkJ6T6G8hzEnoniA3dvuVGmtAmAT1bRPWUxjbBk",
+          "imageSource": "매일경제"
+        },
+        {
+          "title": "소방",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T14:30:00.000Z",
+          "news": []
+        },
+        {
+          "title": "서장훈",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T14:00:00.000Z",
+          "news": [
+            {
+              "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
+              "url": "https://sports.donga.com/ent/article/all/20261224/135260512/1",
+              "source": "스포츠동아"
+            },
+            {
+              "title": "‘이혼숙려캠프’ 규칙 부부 외도 인정·출산일 만취 장면 예고",
+              "url": "https://www.jejutwn.com/news/article.html?no=465897",
+              "source": "제주교통복지신문"
+            },
+            {
+              "title": "'이혼숙려캠프' 규칙 부부, 임신 중 외도에 만취 폭행까지",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792589",
+              "source": "국제뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEceIO9I3hstZnFkiTE33x3QeBk6ZQd9CUMSPtv9g3-_P-tgy3QNjfFUy_Jkk",
+          "imageSource": "스포츠동아"
+        },
+        {
+          "title": "유럽 중앙은행",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T13:50:00.000Z",
+          "news": [
+            {
+              "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8747594",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "해킹에 금융망 마비될라…캐나다 ATM서 소액권 인출 늘어",
+              "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02109046645681800",
+              "source": "마켓인"
+            },
+            {
+              "title": "사이버 공격 대비 캐나다 권고... 내가 비상식량 대신 산 것",
+              "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297009",
+              "source": "OhmyNews"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQUHFK44CYHF-j7Jbn-jsKLPxI_7Xviitp2kvPd5Nisbdb34U5zlitOuTc_V2c",
+          "imageSource": "KBS 뉴스"
+        },
+        {
+          "title": "중소벤처기업진흥공단",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T13:20:00.000Z",
+          "news": []
+        },
+        {
+          "title": "이상민",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-24T13:10:00.000Z",
+          "news": [
+            {
+              "title": "이상민 “채권자들에 확인, 7~8년 누군가 묵묵히 저의 채무 대위변제한 사실 없어”",
+              "url": "https://weekly.khan.co.kr/article/202612241944001",
+              "source": "주간경향"
+            },
+            {
+              "title": "이상민, 채권자들 직접 만났다⋯이혜영 40억 대위변제 주장에 \"그런 사실 없다\"",
+              "url": "https://www.etoday.co.kr/news/view/2665300",
+              "source": "이투데이"
+            },
+            {
+              "title": "'이상민 빚 대위변제' 이헤영, 외통수 제대로 걸렸다..증명 또는 시청자 기만 '갈림길' [핫피플]",
+              "url": "https://www.chosun.com/entertainments/broadcast/2026/12/24/GM3DANDCMRSWKMLGHFSTINJYGA/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTkjcSoncjxYNuIXK2cSZFvesx9waLSeQir2eziI1_rYVcEfH_k4jEG56NcClM",
+          "imageSource": "주간경향"
+        }
+      ]
     }
   ]
 }

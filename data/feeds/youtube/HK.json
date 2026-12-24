@@ -1,6 +1,6 @@
 {
   "country": "HK",
-  "updatedAt": "2026-12-24T14:30:39.524Z",
+  "updatedAt": "2026-12-24T20:22:30.979Z",
   "items": [
     {
       "id": "ItlRNtYGrBQ",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2026-12-03T10:02:06Z",
       "thumbnail": "https://i.ytimg.com/vi/ItlRNtYGrBQ/maxresdefault.jpg",
-      "views": 7966951,
+      "views": 8178323,
       "url": "https://www.youtube.com/watch?v=ItlRNtYGrBQ"
     },
     {
@@ -19,7 +19,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-22T14:07:52Z",
       "thumbnail": "https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg",
-      "views": 15029565,
+      "views": 15336654,
       "url": "https://www.youtube.com/watch?v=nij2SeF120M"
     },
     {
@@ -29,7 +29,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-23T04:00:36Z",
       "thumbnail": "https://i.ytimg.com/vi/3zX2RpaBm4U/maxresdefault.jpg",
-      "views": 77471,
+      "views": 80003,
       "url": "https://www.youtube.com/watch?v=3zX2RpaBm4U"
     },
     {
@@ -39,38 +39,8 @@
       "category": "Music",
       "publishedAt": "2026-12-22T05:03:27Z",
       "thumbnail": "https://i.ytimg.com/vi/nZhydgl9bpA/maxresdefault.jpg",
-      "views": 26858,
+      "views": 28259,
       "url": "https://www.youtube.com/watch?v=nZhydgl9bpA"
-    },
-    {
-      "id": "CEJm5_Rj8VY",
-      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-      "channel": "Team Cherry",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T05:11:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
-      "views": 4610285,
-      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
-    },
-    {
-      "id": "srIBxKappwM",
-      "title": "[JFFLIVE] 多人線上桌遊 高爾夫球大賽 ft. 道地蒟蒻啫喱飲",
-      "channel": "JFFLive",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-17T18:15:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/srIBxKappwM/maxresdefault.jpg",
-      "views": 205987,
-      "url": "https://www.youtube.com/watch?v=srIBxKappwM"
-    },
-    {
-      "id": "gPpMjt5tqk0",
-      "title": "The rain of colours",
-      "channel": "Vincy So - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-20T16:02:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/gPpMjt5tqk0/maxresdefault.jpg",
-      "views": 34236,
-      "url": "https://www.youtube.com/watch?v=gPpMjt5tqk0"
     },
     {
       "id": "gX3fZEG0odA",
@@ -79,7 +49,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-22T13:58:14Z",
       "thumbnail": "https://i.ytimg.com/vi/gX3fZEG0odA/maxresdefault.jpg",
-      "views": 59754,
+      "views": 67581,
       "url": "https://www.youtube.com/watch?v=gX3fZEG0odA"
     },
     {
@@ -89,8 +59,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T04:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/Y7S3R0WiWpE/maxresdefault.jpg",
-      "views": 110925,
+      "views": 118142,
       "url": "https://www.youtube.com/watch?v=Y7S3R0WiWpE"
+    },
+    {
+      "id": "gPpMjt5tqk0",
+      "title": "The rain of colours",
+      "channel": "Vincy So - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-20T16:02:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/gPpMjt5tqk0/maxresdefault.jpg",
+      "views": 35711,
+      "url": "https://www.youtube.com/watch?v=gPpMjt5tqk0"
+    },
+    {
+      "id": "CEJm5_Rj8VY",
+      "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+      "channel": "Team Cherry",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T05:11:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
+      "views": 4859027,
+      "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
+    },
+    {
+      "id": "srIBxKappwM",
+      "title": "[JFFLIVE] 多人線上桌遊 高爾夫球大賽 ft. 道地蒟蒻啫喱飲",
+      "channel": "JFFLive",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-17T18:15:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/srIBxKappwM/maxresdefault.jpg",
+      "views": 206114,
+      "url": "https://www.youtube.com/watch?v=srIBxKappwM"
     },
     {
       "id": "eehMFeqiGmQ",
@@ -99,7 +99,7 @@
       "category": "Music",
       "publishedAt": "2026-12-21T14:00:18Z",
       "thumbnail": "https://i.ytimg.com/vi/eehMFeqiGmQ/maxresdefault.jpg",
-      "views": 128991,
+      "views": 135565,
       "url": "https://www.youtube.com/watch?v=eehMFeqiGmQ"
     },
     {
@@ -109,18 +109,18 @@
       "category": "Movies",
       "publishedAt": "2026-12-20T03:29:35Z",
       "thumbnail": "https://i.ytimg.com/vi/FN42T38Ok4k/maxresdefault.jpg",
-      "views": 12224707,
+      "views": 12489399,
       "url": "https://www.youtube.com/watch?v=FN42T38Ok4k"
     },
     {
-      "id": "Lcv4odhKebk",
-      "title": "我去朋友家一起玩，但！他妹有一個白臉的朋友.. 只有我看得見他?!【ROBLOX Horror Stories HOB - 有感筆電】",
-      "channel": "有感筆電 Daptoper",
+      "id": "OrifKP5qt3c",
+      "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
+      "channel": "Brawl Stars",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T10:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/Lcv4odhKebk/maxresdefault.jpg",
-      "views": 318617,
-      "url": "https://www.youtube.com/watch?v=Lcv4odhKebk"
+      "publishedAt": "2026-12-24T07:59:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/OrifKP5qt3c/maxresdefault.jpg",
+      "views": 7199380,
+      "url": "https://www.youtube.com/watch?v=OrifKP5qt3c"
     },
     {
       "id": "MLGg7wACK0w",
@@ -129,8 +129,38 @@
       "category": "Music",
       "publishedAt": "2026-12-23T05:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/MLGg7wACK0w/maxresdefault.jpg",
-      "views": 131473,
+      "views": 160310,
       "url": "https://www.youtube.com/watch?v=MLGg7wACK0w"
+    },
+    {
+      "id": "PCEHrRdGVlA",
+      "title": "《3 體》第 2 季 | 正式預告 | Netflix",
+      "channel": "Netflix Taiwan",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T15:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/PCEHrRdGVlA/maxresdefault.jpg",
+      "views": 129438,
+      "url": "https://www.youtube.com/watch?v=PCEHrRdGVlA"
+    },
+    {
+      "id": "Lcv4odhKebk",
+      "title": "我去朋友家一起玩，但！他妹有一個白臉的朋友.. 只有我看得見他?!【ROBLOX Horror Stories HOB - 有感筆電】",
+      "channel": "有感筆電 Daptoper",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T10:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/Lcv4odhKebk/maxresdefault.jpg",
+      "views": 329161,
+      "url": "https://www.youtube.com/watch?v=Lcv4odhKebk"
+    },
+    {
+      "id": "PsPUTPu5nwA",
+      "title": "Arvin 曾傲棐 & Serrini《友路》 (Only Friends)[Official MV]",
+      "channel": "Arvin 曾傲棐",
+      "category": "Music",
+      "publishedAt": "2026-12-22T05:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/PsPUTPu5nwA/maxresdefault.jpg",
+      "views": 83227,
+      "url": "https://www.youtube.com/watch?v=PsPUTPu5nwA"
     },
     {
       "id": "m9c_FyYgxcQ",
@@ -139,7 +169,7 @@
       "category": "Music",
       "publishedAt": "2026-12-22T15:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/m9c_FyYgxcQ/maxresdefault.jpg",
-      "views": 1939585,
+      "views": 1996253,
       "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ"
     },
     {
@@ -149,38 +179,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-22T21:12:30Z",
       "thumbnail": "https://i.ytimg.com/vi/JoqDFofwHNY/maxresdefault.jpg",
-      "views": 679015,
+      "views": 700535,
       "url": "https://www.youtube.com/watch?v=JoqDFofwHNY"
-    },
-    {
-      "id": "PsPUTPu5nwA",
-      "title": "Arvin 曾傲棐 & Serrini《友路》 (Only Friends)[Official MV]",
-      "channel": "Arvin 曾傲棐",
-      "category": "Music",
-      "publishedAt": "2026-12-22T05:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/PsPUTPu5nwA/maxresdefault.jpg",
-      "views": 79935,
-      "url": "https://www.youtube.com/watch?v=PsPUTPu5nwA"
-    },
-    {
-      "id": "PCEHrRdGVlA",
-      "title": "《3 體》第 2 季 | 正式預告 | Netflix",
-      "channel": "Netflix Taiwan",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T15:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/PCEHrRdGVlA/maxresdefault.jpg",
-      "views": 97090,
-      "url": "https://www.youtube.com/watch?v=PCEHrRdGVlA"
-    },
-    {
-      "id": "OrifKP5qt3c",
-      "title": "A Brawlidays to Remember! (Brawl Stars Animation)",
-      "channel": "Brawl Stars",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T07:59:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/OrifKP5qt3c/maxresdefault.jpg",
-      "views": 4066660,
-      "url": "https://www.youtube.com/watch?v=OrifKP5qt3c"
     },
     {
       "id": "nGwjV1u8Ziw",
@@ -189,7 +189,7 @@
       "category": "Music",
       "publishedAt": "2026-12-12T04:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/nGwjV1u8Ziw/maxresdefault.jpg",
-      "views": 2226958,
+      "views": 2262205,
       "url": "https://www.youtube.com/watch?v=nGwjV1u8Ziw"
     },
     {
@@ -199,7 +199,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-13T10:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/fHLB8pR1me8/maxresdefault.jpg",
-      "views": 579910,
+      "views": 584534,
       "url": "https://www.youtube.com/watch?v=fHLB8pR1me8"
     },
     {
@@ -209,18 +209,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T11:35:34Z",
       "thumbnail": "https://i.ytimg.com/vi/QvT_NHY-xUk/maxresdefault.jpg",
-      "views": 37919,
+      "views": 43156,
       "url": "https://www.youtube.com/watch?v=QvT_NHY-xUk"
     },
     {
-      "id": "0N6HXeFByh8",
-      "title": "罪過",
-      "channel": "Kelly Chen - Topic",
+      "id": "NJI21Rwx64Y",
+      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
+      "channel": "Christmas Songs and Carols - Love to Sing",
       "category": "Music",
-      "publishedAt": "2026-12-21T05:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/0N6HXeFByh8/maxresdefault.jpg",
-      "views": 41337,
-      "url": "https://www.youtube.com/watch?v=0N6HXeFByh8"
+      "publishedAt": "2026-12-22T14:15:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/maxresdefault.jpg",
+      "views": 2963223,
+      "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y"
     },
     {
       "id": "ICA0FzFn1eE",
@@ -229,7 +229,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-15T06:45:15Z",
       "thumbnail": "https://i.ytimg.com/vi/ICA0FzFn1eE/maxresdefault.jpg",
-      "views": 135093553,
+      "views": 135966749,
       "url": "https://www.youtube.com/watch?v=ICA0FzFn1eE"
     },
     {
@@ -239,18 +239,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T17:30:08Z",
       "thumbnail": "https://i.ytimg.com/vi/lD4hM0P7hBI/maxresdefault.jpg",
-      "views": 6736798,
+      "views": 6903705,
       "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI"
     },
     {
-      "id": "DldSrys1eBA",
-      "title": "前世的債今生的緣 (R&B新版)",
-      "channel": "田欢馨 - Topic",
+      "id": "0N6HXeFByh8",
+      "title": "罪過",
+      "channel": "Kelly Chen - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-13T14:07:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/DldSrys1eBA/maxresdefault.jpg",
-      "views": 356405,
-      "url": "https://www.youtube.com/watch?v=DldSrys1eBA"
+      "publishedAt": "2026-12-21T05:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/0N6HXeFByh8/maxresdefault.jpg",
+      "views": 43015,
+      "url": "https://www.youtube.com/watch?v=0N6HXeFByh8"
     },
     {
       "id": "xzusELQ8lJU",
@@ -259,7 +259,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-14T17:00:32Z",
       "thumbnail": "https://i.ytimg.com/vi/xzusELQ8lJU/maxresdefault.jpg",
-      "views": 20724156,
+      "views": 20861148,
       "url": "https://www.youtube.com/watch?v=xzusELQ8lJU"
     },
     {
@@ -269,18 +269,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-18T20:59:59Z",
       "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/maxresdefault.jpg",
-      "views": 12326750,
+      "views": 12455585,
       "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M"
     },
     {
-      "id": "NJI21Rwx64Y",
-      "title": "Christmas Songs Playlist 🎅 Top Christmas Songs of All Time Playlist 2026 🎄 Best Christmas Music",
-      "channel": "Christmas Songs and Carols - Love to Sing",
+      "id": "DldSrys1eBA",
+      "title": "前世的債今生的緣 (R&B新版)",
+      "channel": "田欢馨 - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-22T14:15:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/maxresdefault.jpg",
-      "views": 1978503,
-      "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y"
+      "publishedAt": "2026-12-13T14:07:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/DldSrys1eBA/maxresdefault.jpg",
+      "views": 368945,
+      "url": "https://www.youtube.com/watch?v=DldSrys1eBA"
     },
     {
       "id": "FtVo5gDdU8I",
@@ -289,7 +289,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-23T13:18:22Z",
       "thumbnail": "https://i.ytimg.com/vi/FtVo5gDdU8I/maxresdefault.jpg",
-      "views": 10977,
+      "views": 11579,
       "url": "https://www.youtube.com/watch?v=FtVo5gDdU8I"
     },
     {
@@ -299,7 +299,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T08:33:20Z",
       "thumbnail": "https://i.ytimg.com/vi/OotMmDoECiU/maxresdefault.jpg",
-      "views": 17156,
+      "views": 19105,
       "url": "https://www.youtube.com/watch?v=OotMmDoECiU"
     },
     {
@@ -309,7 +309,7 @@
       "category": "Music",
       "publishedAt": "2026-11-29T16:01:33Z",
       "thumbnail": "https://i.ytimg.com/vi/q-IpF79mlME/maxresdefault.jpg",
-      "views": 63307,
+      "views": 66379,
       "url": "https://www.youtube.com/watch?v=q-IpF79mlME"
     },
     {
@@ -319,7 +319,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-21T17:13:16Z",
       "thumbnail": "https://i.ytimg.com/vi/PZC686RzKBo/maxresdefault.jpg",
-      "views": 421878,
+      "views": 467264,
       "url": "https://www.youtube.com/watch?v=PZC686RzKBo"
     },
     {
@@ -329,7 +329,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T19:27:28Z",
       "thumbnail": "https://i.ytimg.com/vi/lU4T7kBpYC8/maxresdefault.jpg",
-      "views": 1831751,
+      "views": 2218416,
       "url": "https://www.youtube.com/watch?v=lU4T7kBpYC8"
     },
     {
@@ -339,7 +339,7 @@
       "category": "Music",
       "publishedAt": "2026-12-15T02:02:46Z",
       "thumbnail": "https://i.ytimg.com/vi/rNNhHNKMHUI/maxresdefault.jpg",
-      "views": 323609,
+      "views": 326924,
       "url": "https://www.youtube.com/watch?v=rNNhHNKMHUI"
     },
     {
@@ -349,18 +349,18 @@
       "category": "Movies",
       "publishedAt": "2026-12-21T03:03:48Z",
       "thumbnail": "https://i.ytimg.com/vi/aq7zRgGYHZs/maxresdefault.jpg",
-      "views": 285087,
+      "views": 289531,
       "url": "https://www.youtube.com/watch?v=aq7zRgGYHZs"
     },
     {
-      "id": "Plc4efrtpCc",
-      "title": "我把AI丟進【Minecraft空島】100天！結果他居然蓋出了一座城市？",
-      "channel": "紅月",
+      "id": "lZWm-suAD4M",
+      "title": "達哥 平安夜2026 聖誕直播",
+      "channel": "undergroundDV 達哥",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/Plc4efrtpCc/maxresdefault.jpg",
-      "views": 197498,
-      "url": "https://www.youtube.com/watch?v=Plc4efrtpCc"
+      "publishedAt": "2026-12-24T18:52:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/lZWm-suAD4M/maxresdefault.jpg",
+      "views": 30280,
+      "url": "https://www.youtube.com/watch?v=lZWm-suAD4M"
     },
     {
       "id": "QhRFmWTfIZg",
@@ -369,7 +369,7 @@
       "category": "Music",
       "publishedAt": "2026-12-01T13:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/QhRFmWTfIZg/maxresdefault.jpg",
-      "views": 1054879,
+      "views": 1059637,
       "url": "https://www.youtube.com/watch?v=QhRFmWTfIZg"
     },
     {
@@ -379,18 +379,18 @@
       "category": "Movies",
       "publishedAt": "2026-11-24T12:30:08Z",
       "thumbnail": "https://i.ytimg.com/vi/wz3fF-oSsAY/maxresdefault.jpg",
-      "views": 496420,
+      "views": 496831,
       "url": "https://www.youtube.com/watch?v=wz3fF-oSsAY"
     },
     {
-      "id": "y2pVItmpkP0",
-      "title": "達哥 GTA6 #23 做冬",
-      "channel": "undergroundDV 達哥",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T18:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/y2pVItmpkP0/maxresdefault.jpg",
-      "views": 35297,
-      "url": "https://www.youtube.com/watch?v=y2pVItmpkP0"
+      "id": "Je14lPorD14",
+      "title": "【壓制戰 Season 1】EXPERT 01-15 滿星配置說明 合共6UR｜高達G世代永恆｜SD Gundam G Generation ETERNAL",
+      "channel": "Hologram",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-24T08:25:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/Je14lPorD14/maxresdefault.jpg",
+      "views": 33846,
+      "url": "https://www.youtube.com/watch?v=Je14lPorD14"
     },
     {
       "id": "rrrCL2kE1ZU",
@@ -399,7 +399,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T16:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/rrrCL2kE1ZU/maxresdefault.jpg",
-      "views": 55418,
+      "views": 56026,
       "url": "https://www.youtube.com/watch?v=rrrCL2kE1ZU"
     },
     {
@@ -409,108 +409,18 @@
       "category": "Movies",
       "publishedAt": "2026-12-19T01:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/O8FP40hRz6o/maxresdefault.jpg",
-      "views": 442271,
+      "views": 444570,
       "url": "https://www.youtube.com/watch?v=O8FP40hRz6o"
     },
     {
-      "id": "TTQ3YH1_YXg",
-      "title": "[JFFLIVE精華]JFFT高爾夫球大賽 個個打假爭做第四名?｜床哥米爺雙人sit up | 爭啲要去東涌? | 多人線上桌遊精華@JFFTHK​@JFFLiveChannel​",
-      "channel": "鉸剪師兄",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-19T04:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/TTQ3YH1_YXg/maxresdefault.jpg",
-      "views": 79701,
-      "url": "https://www.youtube.com/watch?v=TTQ3YH1_YXg"
-    },
-    {
-      "id": "WK-HjapT2Cg",
-      "title": "岑寧兒 Yoyo Sham-還在 官方MV",
-      "channel": "thisisyoyotube",
-      "category": "Music",
-      "publishedAt": "2026-12-10T12:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/WK-HjapT2Cg/sddefault.jpg",
-      "views": 308919,
-      "url": "https://www.youtube.com/watch?v=WK-HjapT2Cg"
-    },
-    {
-      "id": "-98iY1V__Dk",
-      "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
-      "channel": "IGN",
+      "id": "Plc4efrtpCc",
+      "title": "我把AI丟進【Minecraft空島】100天！結果他居然蓋出了一座城市？",
+      "channel": "紅月",
       "category": "Gaming",
-      "publishedAt": "2026-12-11T01:29:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/-98iY1V__Dk/maxresdefault.jpg",
-      "views": 9340533,
-      "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
-    },
-    {
-      "id": "WYzbSRvg6XM",
-      "title": "【G世代永恆】「G復國」竟然真係可以單獨擔大旗！「做冬」直播 內容分析/討論！#gundam #g世代永恆  #ggeneration",
-      "channel": "PlayLab 模型遊戲頻道",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-22T13:24:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/WYzbSRvg6XM/maxresdefault.jpg",
-      "views": 16454,
-      "url": "https://www.youtube.com/watch?v=WYzbSRvg6XM"
-    },
-    {
-      "id": "wqMG5wB0mPc",
-      "title": "就係咁隨意",
-      "channel": "Teddy Fan - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-18T16:03:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/wqMG5wB0mPc/maxresdefault.jpg",
-      "views": 20600,
-      "url": "https://www.youtube.com/watch?v=wqMG5wB0mPc"
-    },
-    {
-      "id": "qfp8ZMglYvQ",
-      "title": "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
-      "channel": "Marvel Entertainment",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-08T18:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/qfp8ZMglYvQ/maxresdefault.jpg",
-      "views": 19963515,
-      "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ"
-    },
-    {
-      "id": "G3L1jCPHl9k",
-      "title": "準備500萬在氪金網遊裡瘋狂氪金，結局會怎樣？",
-      "channel": "老孫聊遊戲",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T11:02:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/G3L1jCPHl9k/maxresdefault.jpg",
-      "views": 302288,
-      "url": "https://www.youtube.com/watch?v=G3L1jCPHl9k"
-    },
-    {
-      "id": "HA9XH035LJ0",
-      "title": "古巨基 Leo Ku《勁金K歌》[Studio Version]",
-      "channel": "古巨基 Leo Ku",
-      "category": "Music",
-      "publishedAt": "2026-12-04T05:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/HA9XH035LJ0/maxresdefault.jpg",
-      "views": 1019876,
-      "url": "https://www.youtube.com/watch?v=HA9XH035LJ0"
-    },
-    {
-      "id": "lbnbHkpQRPw",
-      "title": "Sonic the Hedgehog 4 | Official Trailer (2027 movie)",
-      "channel": "Paramount Pictures",
-      "category": "Movies",
-      "publishedAt": "2026-12-09T14:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/lbnbHkpQRPw/maxresdefault.jpg",
-      "views": 22222802,
-      "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw"
-    },
-    {
-      "id": "WsKYLMh_wts",
-      "title": "【魚丸介紹】專業賽評怎麼看 S17 LCK 轉會？T1 找回 Zeus 影響了什麼？GEN、KT 可能出乎大家預料？｜S17 LCK 轉會討論上集｜Ft. ART",
-      "channel": "魚丸Yuwan",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T04:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/WsKYLMh_wts/maxresdefault.jpg",
-      "views": 93374,
-      "url": "https://www.youtube.com/watch?v=WsKYLMh_wts"
+      "publishedAt": "2026-12-22T09:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/Plc4efrtpCc/maxresdefault.jpg",
+      "views": 215566,
+      "url": "https://www.youtube.com/watch?v=Plc4efrtpCc"
     },
     {
       "id": "9kWvsMCzyCU",
@@ -519,28 +429,98 @@
       "category": "Music",
       "publishedAt": "2026-12-22T13:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/9kWvsMCzyCU/maxresdefault.jpg",
-      "views": 5629027,
+      "views": 5993708,
       "url": "https://www.youtube.com/watch?v=9kWvsMCzyCU"
     },
     {
-      "id": "4uzj1c_PFMM",
-      "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-      "channel": "Focus Features",
-      "category": "Movies",
-      "publishedAt": "2026-12-23T13:24:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/4uzj1c_PFMM/maxresdefault.jpg",
-      "views": 5512363,
-      "url": "https://www.youtube.com/watch?v=4uzj1c_PFMM"
+      "id": "-98iY1V__Dk",
+      "title": "The Witcher 4 - Official Story Trailer | The Game Awards 2026",
+      "channel": "IGN",
+      "category": "Gaming",
+      "publishedAt": "2026-12-11T01:29:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/-98iY1V__Dk/maxresdefault.jpg",
+      "views": 9353809,
+      "url": "https://www.youtube.com/watch?v=-98iY1V__Dk"
     },
     {
-      "id": "UJJNw6hESsY",
-      "title": "『12月22號前瞻直播—懶人包』雙限池真的要留石、終於復刻《真‧飛鳥》支援人員新技能強化！【SD鋼彈 G世代永恆】SD Gundam G Generation ETERNAL (附 字幕 粵語)",
+      "id": "G3L1jCPHl9k",
+      "title": "準備500萬在氪金網遊裡瘋狂氪金，結局會怎樣？",
+      "channel": "老孫聊遊戲",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T11:02:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/G3L1jCPHl9k/maxresdefault.jpg",
+      "views": 359687,
+      "url": "https://www.youtube.com/watch?v=G3L1jCPHl9k"
+    },
+    {
+      "id": "WK-HjapT2Cg",
+      "title": "岑寧兒 Yoyo Sham-還在 官方MV",
+      "channel": "thisisyoyotube",
+      "category": "Music",
+      "publishedAt": "2026-12-10T12:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/WK-HjapT2Cg/sddefault.jpg",
+      "views": 316937,
+      "url": "https://www.youtube.com/watch?v=WK-HjapT2Cg"
+    },
+    {
+      "id": "qfp8ZMglYvQ",
+      "title": "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
+      "channel": "Marvel Entertainment",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-08T18:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/qfp8ZMglYvQ/maxresdefault.jpg",
+      "views": 19984356,
+      "url": "https://www.youtube.com/watch?v=qfp8ZMglYvQ"
+    },
+    {
+      "id": "TTQ3YH1_YXg",
+      "title": "[JFFLIVE精華]JFFT高爾夫球大賽 個個打假爭做第四名?｜床哥米爺雙人sit up | 爭啲要去東涌? | 多人線上桌遊精華@JFFTHK​@JFFLiveChannel​",
+      "channel": "鉸剪師兄",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-19T04:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/TTQ3YH1_YXg/maxresdefault.jpg",
+      "views": 80178,
+      "url": "https://www.youtube.com/watch?v=TTQ3YH1_YXg"
+    },
+    {
+      "id": "wqMG5wB0mPc",
+      "title": "就係咁隨意",
+      "channel": "Teddy Fan - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-18T16:03:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/wqMG5wB0mPc/maxresdefault.jpg",
+      "views": 21372,
+      "url": "https://www.youtube.com/watch?v=wqMG5wB0mPc"
+    },
+    {
+      "id": "WYzbSRvg6XM",
+      "title": "【G世代永恆】「G復國」竟然真係可以單獨擔大旗！「做冬」直播 內容分析/討論！#gundam #g世代永恆  #ggeneration",
+      "channel": "PlayLab 模型遊戲頻道",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-22T13:24:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/WYzbSRvg6XM/maxresdefault.jpg",
+      "views": 16511,
+      "url": "https://www.youtube.com/watch?v=WYzbSRvg6XM"
+    },
+    {
+      "id": "HA9XH035LJ0",
+      "title": "古巨基 Leo Ku《勁金K歌》[Studio Version]",
+      "channel": "古巨基 Leo Ku",
+      "category": "Music",
+      "publishedAt": "2026-12-04T05:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/HA9XH035LJ0/maxresdefault.jpg",
+      "views": 1028520,
+      "url": "https://www.youtube.com/watch?v=HA9XH035LJ0"
+    },
+    {
+      "id": "2EbYJqNnBdQ",
+      "title": "『Ｓ1壓制戰—３大注意事項！』UR機體推薦建議《全新免費UR池》、Step up池別亂抽！【SD鋼彈 G世代永恆】SD Gundam G Generation ETERNAL (附 字幕 粵語)",
       "channel": "大聲宗",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T13:50:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/UJJNw6hESsY/maxresdefault.jpg",
-      "views": 48266,
-      "url": "https://www.youtube.com/watch?v=UJJNw6hESsY"
+      "publishedAt": "2026-12-24T10:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/2EbYJqNnBdQ/maxresdefault.jpg",
+      "views": 34538,
+      "url": "https://www.youtube.com/watch?v=2EbYJqNnBdQ"
     },
     {
       "id": "SKrbkGFJZNI",
@@ -549,18 +529,18 @@
       "category": "Music",
       "publishedAt": "2026-12-20T16:04:58Z",
       "thumbnail": "https://i.ytimg.com/vi/SKrbkGFJZNI/maxresdefault.jpg",
-      "views": 20717,
+      "views": 21474,
       "url": "https://www.youtube.com/watch?v=SKrbkGFJZNI"
     },
     {
-      "id": "Ex6voZc-T8g",
-      "title": "Solving the M4TCHB0X Mystery 2",
-      "channel": "Wifies",
+      "id": "WsKYLMh_wts",
+      "title": "【魚丸介紹】專業賽評怎麼看 S17 LCK 轉會？T1 找回 Zeus 影響了什麼？GEN、KT 可能出乎大家預料？｜S17 LCK 轉會討論上集｜Ft. ART",
+      "channel": "魚丸Yuwan",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T01:45:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ex6voZc-T8g/maxresdefault.jpg",
-      "views": 3739119,
-      "url": "https://www.youtube.com/watch?v=Ex6voZc-T8g"
+      "publishedAt": "2026-12-23T04:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/WsKYLMh_wts/maxresdefault.jpg",
+      "views": 97964,
+      "url": "https://www.youtube.com/watch?v=WsKYLMh_wts"
     },
     {
       "id": "S9_TT7-LvsQ",
@@ -569,18 +549,18 @@
       "category": "Travel",
       "publishedAt": "2026-12-07T14:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/S9_TT7-LvsQ/maxresdefault.jpg",
-      "views": 399050,
+      "views": 400229,
       "url": "https://www.youtube.com/watch?v=S9_TT7-LvsQ"
     },
     {
-      "id": "qH8NiO1OtKg",
-      "title": "【Stanley】特效流汎汎姊再肉都是五箭就送你下去！上次分析多蘭的汎汎姐出裝竟被多蘭媽寫500字長文罵？對不起我不敢了QQ！27分鐘輸一倍人頭還能否無情逆轉？會戰射前排就好有兩個大坦何必出暴擊裝呢？",
+      "id": "ARqXsK4yUQw",
+      "title": "【Stanley】核彈庫奇&百爆女警挑戰15分鐘了解對手！前*n世界冠軍慘遭系統噁心。。明明戳的人不是我卻被RIOT懲罰強制我坐牢？系統噁心我送我來破壞NG休閒玩家的遊戲體驗？這遊戲就是一個噁心的巡迴",
       "channel": "Stanley 史丹利",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T09:45:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/qH8NiO1OtKg/maxresdefault.jpg",
-      "views": 148668,
-      "url": "https://www.youtube.com/watch?v=qH8NiO1OtKg"
+      "publishedAt": "2026-12-24T09:30:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/ARqXsK4yUQw/maxresdefault.jpg",
+      "views": 127679,
+      "url": "https://www.youtube.com/watch?v=ARqXsK4yUQw"
     },
     {
       "id": "I0OJc7eKY3E",
@@ -589,18 +569,18 @@
       "category": "Music",
       "publishedAt": "2026-12-22T03:16:52Z",
       "thumbnail": "https://i.ytimg.com/vi/I0OJc7eKY3E/maxresdefault.jpg",
-      "views": 477108,
+      "views": 509498,
       "url": "https://www.youtube.com/watch?v=I0OJc7eKY3E"
     },
     {
-      "id": "GgeBqdcqCqc",
-      "title": "【Blox Fruits】毒液重做展示！龍果新形態北方龍！高質量更新！【Roblox 海賊王】【機械方塊】",
-      "channel": "R子",
+      "id": "Ex6voZc-T8g",
+      "title": "Solving the M4TCHB0X Mystery 2",
+      "channel": "Wifies",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T07:18:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/GgeBqdcqCqc/maxresdefault.jpg",
-      "views": 184129,
-      "url": "https://www.youtube.com/watch?v=GgeBqdcqCqc"
+      "publishedAt": "2026-12-21T01:45:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ex6voZc-T8g/maxresdefault.jpg",
+      "views": 3814946,
+      "url": "https://www.youtube.com/watch?v=Ex6voZc-T8g"
     },
     {
       "id": "ygrrDPeQFv8",
@@ -609,18 +589,18 @@
       "category": "Music",
       "publishedAt": "2026-12-21T16:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/ygrrDPeQFv8/maxresdefault.jpg",
-      "views": 88113,
+      "views": 92587,
       "url": "https://www.youtube.com/watch?v=ygrrDPeQFv8"
     },
     {
-      "id": "vKhEwAI9WzY",
-      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-      "channel": "Gamer Robot",
+      "id": "GgeBqdcqCqc",
+      "title": "【Blox Fruits】毒液重做展示！龍果新形態北方龍！高質量更新！【Roblox 海賊王】【機械方塊】",
+      "channel": "R子",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T03:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
-      "views": 6832928,
-      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
+      "publishedAt": "2026-12-22T07:18:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/GgeBqdcqCqc/maxresdefault.jpg",
+      "views": 196055,
+      "url": "https://www.youtube.com/watch?v=GgeBqdcqCqc"
     },
     {
       "id": "HnEPHzZQHsc",
@@ -629,18 +609,18 @@
       "category": "Music",
       "publishedAt": "2026-12-08T05:00:21Z",
       "thumbnail": "https://i.ytimg.com/vi/HnEPHzZQHsc/maxresdefault.jpg",
-      "views": 129608,
+      "views": 130578,
       "url": "https://www.youtube.com/watch?v=HnEPHzZQHsc"
     },
     {
-      "id": "mlk9o_ecNCo",
-      "title": "性感女神也能男女通吃，TIFA如何打破DEI枷鎖？拒絕政確的女角色們：Tifa Lockhart｜最終幻想（太空戰士）Final Fantasy 角色趣聞｜Uwants遊戲講",
-      "channel": "Uwants 遊戲講 ",
+      "id": "vKhEwAI9WzY",
+      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+      "channel": "Gamer Robot",
       "category": "Gaming",
-      "publishedAt": "2026-12-16T12:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/mlk9o_ecNCo/maxresdefault.jpg",
-      "views": 185034,
-      "url": "https://www.youtube.com/watch?v=mlk9o_ecNCo"
+      "publishedAt": "2026-12-22T03:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
+      "views": 7119110,
+      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
     },
     {
       "id": "JrqkjWCXKUk",
@@ -649,18 +629,18 @@
       "category": "Music",
       "publishedAt": "2026-12-18T10:13:18Z",
       "thumbnail": "https://i.ytimg.com/vi/JrqkjWCXKUk/maxresdefault.jpg",
-      "views": 33577,
+      "views": 34952,
       "url": "https://www.youtube.com/watch?v=JrqkjWCXKUk"
     },
     {
-      "id": "wdQpiNvdSCo",
-      "title": "转会期大结局！AL和Hope锁死，IG新教练敢用他？RNG旧将齐聚WBG【LPL转会期总结】",
-      "channel": "LOL丶诺诺",
+      "id": "mlk9o_ecNCo",
+      "title": "性感女神也能男女通吃，TIFA如何打破DEI枷鎖？拒絕政確的女角色們：Tifa Lockhart｜最終幻想（太空戰士）Final Fantasy 角色趣聞｜Uwants遊戲講",
+      "channel": "Uwants 遊戲講 ",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T03:44:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/wdQpiNvdSCo/maxresdefault.jpg",
-      "views": 112558,
-      "url": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
+      "publishedAt": "2026-12-16T12:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/mlk9o_ecNCo/maxresdefault.jpg",
+      "views": 186133,
+      "url": "https://www.youtube.com/watch?v=mlk9o_ecNCo"
     },
     {
       "id": "Jko5FhZbxvE",
@@ -669,18 +649,18 @@
       "category": "Music",
       "publishedAt": "2026-12-22T10:00:39Z",
       "thumbnail": "https://i.ytimg.com/vi/Jko5FhZbxvE/maxresdefault.jpg",
-      "views": 652170,
+      "views": 695653,
       "url": "https://www.youtube.com/watch?v=Jko5FhZbxvE"
     },
     {
-      "id": "HKhnS7vyClg",
-      "title": "上限最佳陣容，中國新星加盟球隊！口出狂言引發單挑大戰！CBA猛虎隊第二集",
-      "channel": "Junior杰青",
+      "id": "wdQpiNvdSCo",
+      "title": "转会期大结局！AL和Hope锁死，IG新教练敢用他？RNG旧将齐聚WBG【LPL转会期总结】",
+      "channel": "LOL丶诺诺",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T10:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/HKhnS7vyClg/maxresdefault.jpg",
-      "views": 14396,
-      "url": "https://www.youtube.com/watch?v=HKhnS7vyClg"
+      "publishedAt": "2026-12-23T03:44:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/wdQpiNvdSCo/maxresdefault.jpg",
+      "views": 117564,
+      "url": "https://www.youtube.com/watch?v=wdQpiNvdSCo"
     },
     {
       "id": "Ss1rR8s6KeM",
@@ -689,18 +669,18 @@
       "category": "Music",
       "publishedAt": "2026-12-06T16:02:50Z",
       "thumbnail": "https://i.ytimg.com/vi/Ss1rR8s6KeM/maxresdefault.jpg",
-      "views": 1213404,
+      "views": 1227027,
       "url": "https://www.youtube.com/watch?v=Ss1rR8s6KeM"
     },
     {
-      "id": "EZ3IluMYlAw",
-      "title": "一口氣通關砍一棵樹並種下一顆蛋！靠拍賣市場成功暴富！【Chop a Tree and Grow an Egg 】【Roblox】",
-      "channel": "R子_第2頻道",
+      "id": "HKhnS7vyClg",
+      "title": "上限最佳陣容，中國新星加盟球隊！口出狂言引發單挑大戰！CBA猛虎隊第二集",
+      "channel": "Junior杰青",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T12:04:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/EZ3IluMYlAw/maxresdefault.jpg",
-      "views": 124399,
-      "url": "https://www.youtube.com/watch?v=EZ3IluMYlAw"
+      "publishedAt": "2026-12-23T10:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/HKhnS7vyClg/maxresdefault.jpg",
+      "views": 15471,
+      "url": "https://www.youtube.com/watch?v=HKhnS7vyClg"
     },
     {
       "id": "FiBr45-yKw8",
@@ -709,18 +689,18 @@
       "category": "Music",
       "publishedAt": "2026-11-25T10:02:44Z",
       "thumbnail": "https://i.ytimg.com/vi/FiBr45-yKw8/maxresdefault.jpg",
-      "views": 813195,
+      "views": 820301,
       "url": "https://www.youtube.com/watch?v=FiBr45-yKw8"
     },
     {
-      "id": "Fs-sQUAFI5g",
-      "title": "The Masks took me in CHINA! (The Movie)",
-      "channel": "Xenost ",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T11:54:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/Fs-sQUAFI5g/maxresdefault.jpg",
-      "views": 1786611,
-      "url": "https://www.youtube.com/watch?v=Fs-sQUAFI5g"
+      "id": "EZ3IluMYlAw",
+      "title": "一口氣通關砍一棵樹並種下一顆蛋！靠拍賣市場成功暴富！【Chop a Tree and Grow an Egg 】【Roblox】",
+      "channel": "R子_第2頻道",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T12:04:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/EZ3IluMYlAw/maxresdefault.jpg",
+      "views": 131695,
+      "url": "https://www.youtube.com/watch?v=EZ3IluMYlAw"
     },
     {
       "id": "SyZQVKoWznM",
@@ -729,18 +709,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-18T12:45:09Z",
       "thumbnail": "https://i.ytimg.com/vi/SyZQVKoWznM/maxresdefault.jpg",
-      "views": 1539402,
+      "views": 1596986,
       "url": "https://www.youtube.com/watch?v=SyZQVKoWznM"
     },
     {
-      "id": "YgPaqS8z0ZI",
-      "title": "華強北新遊戲機王｜Odin3 portal｜插電話卡無極8.8寸Y700五代｜FC27足球｜機械人大戰3款獄篇漢化版｜全人物侍魂·曉｜RP6｜深圳好去處",
-      "channel": "機械貓",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T01:30:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/YgPaqS8z0ZI/maxresdefault.jpg",
-      "views": 29853,
-      "url": "https://www.youtube.com/watch?v=YgPaqS8z0ZI"
+      "id": "Fs-sQUAFI5g",
+      "title": "The Masks took me in CHINA! (The Movie)",
+      "channel": "Xenost ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T11:54:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/Fs-sQUAFI5g/maxresdefault.jpg",
+      "views": 2024890,
+      "url": "https://www.youtube.com/watch?v=Fs-sQUAFI5g"
     },
     {
       "id": "GWySmev2Xc4",
@@ -749,18 +729,18 @@
       "category": "Music",
       "publishedAt": "2026-12-22T15:02:30Z",
       "thumbnail": "https://i.ytimg.com/vi/GWySmev2Xc4/maxresdefault.jpg",
-      "views": 1285152,
+      "views": 1424181,
       "url": "https://www.youtube.com/watch?v=GWySmev2Xc4"
     },
     {
-      "id": "LSKR1NUtAM4",
-      "title": "$100 Every Second You Survive 6 Stars",
-      "channel": "MrBeast Gaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T17:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/maxresdefault.jpg",
-      "views": 38700230,
-      "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
+      "id": "YgPaqS8z0ZI",
+      "title": "華強北新遊戲機王｜Odin3 portal｜插電話卡無極8.8寸Y700五代｜FC27足球｜機械人大戰3款獄篇漢化版｜全人物侍魂·曉｜RP6｜深圳好去處",
+      "channel": "機械貓",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T01:30:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/YgPaqS8z0ZI/maxresdefault.jpg",
+      "views": 33655,
+      "url": "https://www.youtube.com/watch?v=YgPaqS8z0ZI"
     },
     {
       "id": "l7MqQS7qI3o",
@@ -769,18 +749,18 @@
       "category": "Music",
       "publishedAt": "2026-11-25T10:00:36Z",
       "thumbnail": "https://i.ytimg.com/vi/l7MqQS7qI3o/maxresdefault.jpg",
-      "views": 97421,
+      "views": 98102,
       "url": "https://www.youtube.com/watch?v=l7MqQS7qI3o"
     },
     {
-      "id": "gJpOpYnxREI",
-      "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
-      "channel": "Hay Day",
+      "id": "LSKR1NUtAM4",
+      "title": "$100 Every Second You Survive 6 Stars",
+      "channel": "MrBeast Gaming",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T08:05:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/gJpOpYnxREI/maxresdefault.jpg",
-      "views": 3598569,
-      "url": "https://www.youtube.com/watch?v=gJpOpYnxREI"
+      "publishedAt": "2026-12-19T17:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/maxresdefault.jpg",
+      "views": 39491267,
+      "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
     },
     {
       "id": "6yLCLkpbvws",
@@ -789,18 +769,18 @@
       "category": "Music",
       "publishedAt": "2026-12-13T10:04:20Z",
       "thumbnail": "https://i.ytimg.com/vi/6yLCLkpbvws/maxresdefault.jpg",
-      "views": 83502,
+      "views": 84638,
       "url": "https://www.youtube.com/watch?v=6yLCLkpbvws"
     },
     {
-      "id": "ui1HoLTHspU",
-      "title": "《SD鋼彈 G世代 永恆》更新計畫直播",
-      "channel": "GUNDAM CHANNEL INTL",
+      "id": "gJpOpYnxREI",
+      "title": "FREE FARM PASS! Already Have It? Get 3 FREE Crates!",
+      "channel": "Hay Day",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T11:57:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/ui1HoLTHspU/maxresdefault.jpg",
-      "views": 42816,
-      "url": "https://www.youtube.com/watch?v=ui1HoLTHspU"
+      "publishedAt": "2026-12-23T08:05:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/gJpOpYnxREI/maxresdefault.jpg",
+      "views": 4268880,
+      "url": "https://www.youtube.com/watch?v=gJpOpYnxREI"
     },
     {
       "id": "1jHjIysy_Sg",
@@ -809,18 +789,18 @@
       "category": "Music",
       "publishedAt": "2026-11-27T12:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/1jHjIysy_Sg/maxresdefault.jpg",
-      "views": 1429730,
+      "views": 1438901,
       "url": "https://www.youtube.com/watch?v=1jHjIysy_Sg"
     },
     {
-      "id": "7gO09EiM4hk",
-      "title": "AIC 2026 八強賽D4－2026/12/20《Garena 傳說對決》",
-      "channel": "Garena 傳說對決",
+      "id": "ui1HoLTHspU",
+      "title": "《SD鋼彈 G世代 永恆》更新計畫直播",
+      "channel": "GUNDAM CHANNEL INTL",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T15:43:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/7gO09EiM4hk/maxresdefault.jpg",
-      "views": 355590,
-      "url": "https://www.youtube.com/watch?v=7gO09EiM4hk"
+      "publishedAt": "2026-12-22T11:57:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/ui1HoLTHspU/maxresdefault.jpg",
+      "views": 42864,
+      "url": "https://www.youtube.com/watch?v=ui1HoLTHspU"
     },
     {
       "id": "iYXi-emnqJU",
@@ -829,18 +809,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-11T11:19:53Z",
       "thumbnail": "https://i.ytimg.com/vi/iYXi-emnqJU/maxresdefault.jpg",
-      "views": 145541,
+      "views": 146842,
       "url": "https://www.youtube.com/watch?v=iYXi-emnqJU"
     },
     {
-      "id": "0qQqej2W7KA",
-      "title": "🔴【GTA 6】Day 23 講左三日，真正要完第四章了！《60FPS DLSS5》 📅21-12-2026 22:00",
-      "channel": "陳兩儀 Chan 22",
+      "id": "7gO09EiM4hk",
+      "title": "AIC 2026 八強賽D4－2026/12/20《Garena 傳說對決》",
+      "channel": "Garena 傳說對決",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T18:20:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/0qQqej2W7KA/maxresdefault.jpg",
-      "views": 22792,
-      "url": "https://www.youtube.com/watch?v=0qQqej2W7KA"
+      "publishedAt": "2026-12-20T15:43:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/7gO09EiM4hk/maxresdefault.jpg",
+      "views": 356330,
+      "url": "https://www.youtube.com/watch?v=7gO09EiM4hk"
     },
     {
       "id": "12s3TIigzeI",
@@ -849,248 +829,8 @@
       "category": "Music",
       "publishedAt": "2026-12-03T09:02:33Z",
       "thumbnail": "https://i.ytimg.com/vi/12s3TIigzeI/maxresdefault.jpg",
-      "views": 22499863,
+      "views": 22680496,
       "url": "https://www.youtube.com/watch?v=12s3TIigzeI"
-    },
-    {
-      "id": "VPlMOXbyJ5c",
-      "title": "skibidi toilet 83 (full episode)",
-      "channel": "skibidi",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-18T15:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/VPlMOXbyJ5c/maxresdefault.jpg",
-      "views": 7029229,
-      "url": "https://www.youtube.com/watch?v=VPlMOXbyJ5c"
-    },
-    {
-      "id": "Vecx3H1oZus",
-      "title": "女也 2：Herstory 2 with Mayday｜A-Lin [ 後來的我們 Here, After, Us ] Official Music Video（特別演出：陽光女子合唱團）",
-      "channel": "相信音樂BinMusic",
-      "category": "Music",
-      "publishedAt": "2026-12-10T06:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/Vecx3H1oZus/maxresdefault.jpg",
-      "views": 1711473,
-      "url": "https://www.youtube.com/watch?v=Vecx3H1oZus"
-    },
-    {
-      "id": "gXfuLyS5NdM",
-      "title": "Never Kill This Ragdoll..",
-      "channel": "fiveuy",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-20T23:36:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/gXfuLyS5NdM/maxresdefault.jpg",
-      "views": 5758702,
-      "url": "https://www.youtube.com/watch?v=gXfuLyS5NdM"
-    },
-    {
-      "id": "XE9IWMQmsb8",
-      "title": "後來的我們",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-09T10:01:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/XE9IWMQmsb8/maxresdefault.jpg",
-      "views": 636059,
-      "url": "https://www.youtube.com/watch?v=XE9IWMQmsb8"
-    },
-    {
-      "id": "lTpXC4MuomU",
-      "title": "RIVALS $250,000 電競國家盃｜我竟然對上世界第二名",
-      "channel": "SlingshotBwai 彈弓男孩",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T05:36:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/lTpXC4MuomU/maxresdefault.jpg",
-      "views": 258792,
-      "url": "https://www.youtube.com/watch?v=lTpXC4MuomU"
-    },
-    {
-      "id": "tAbscpUsPB0",
-      "title": "陳奕迅 Eason Chan - 沙龍 (Official Music Video)",
-      "channel": "EasonChanVEVO",
-      "category": "Music",
-      "publishedAt": "2026-12-18T16:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/tAbscpUsPB0/maxresdefault.jpg",
-      "views": 61686,
-      "url": "https://www.youtube.com/watch?v=tAbscpUsPB0"
-    },
-    {
-      "id": "X_KFT4HtwGc",
-      "title": "【阿金】學會穿牆神技！強行穿進1000萬大銀行跟男子監獄，裡面竟然還有錢？！《GTA6》",
-      "channel": "Kim 阿金",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T08:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/X_KFT4HtwGc/maxresdefault.jpg",
-      "views": 43351,
-      "url": "https://www.youtube.com/watch?v=X_KFT4HtwGc"
-    },
-    {
-      "id": "NoFWreBOS6A",
-      "title": "The Lights Are Still On",
-      "channel": "Ryzen - Topic",
-      "category": "Music",
-      "publishedAt": "2026-11-28T11:15:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/NoFWreBOS6A/maxresdefault.jpg",
-      "views": 828762,
-      "url": "https://www.youtube.com/watch?v=NoFWreBOS6A"
-    },
-    {
-      "id": "v491zqQMyd8",
-      "title": "現代最強卡進化女皇VS史上最垃圾卡牌黃毛房子 你才是挑戰者 南蠻入侵登上終極冠軍【皇室戰爭】",
-      "channel": "塔米糕",
-      "category": "Gaming",
-      "publishedAt": "2026-12-17T18:54:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/v491zqQMyd8/maxresdefault.jpg",
-      "views": 112387,
-      "url": "https://www.youtube.com/watch?v=v491zqQMyd8"
-    },
-    {
-      "id": "PiHppQiPMxs",
-      "title": "Feng Ze 邱鋒澤 - 死都不刀 Missed Blade (Official Music Video) Feat. 賴晏駒-小賴Lai",
-      "channel": "Feng Ze邱鋒澤",
-      "category": "Music",
-      "publishedAt": "2026-12-16T14:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/PiHppQiPMxs/maxresdefault.jpg",
-      "views": 243373,
-      "url": "https://www.youtube.com/watch?v=PiHppQiPMxs"
-    },
-    {
-      "id": "dNuCPbh_Z88",
-      "title": "Firefly Afterflare & Finality MC Gameplay Showcase | HSR 5.0",
-      "channel": "NaxxaSR",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T06:16:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/dNuCPbh_Z88/maxresdefault.jpg",
-      "views": 155759,
-      "url": "https://www.youtube.com/watch?v=dNuCPbh_Z88"
-    },
-    {
-      "id": "THIbE_GzajQ",
-      "title": "無情力",
-      "channel": "Winka Chan - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-04T05:04:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/THIbE_GzajQ/maxresdefault.jpg",
-      "views": 101722,
-      "url": "https://www.youtube.com/watch?v=THIbE_GzajQ"
-    },
-    {
-      "id": "Je14lPorD14",
-      "title": "【壓制戰 Season 1】EXPERT 01-15 滿星配置說明 合共6UR｜高達G世代永恆｜SD Gundam G Generation ETERNAL",
-      "channel": "Hologram",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T08:25:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/Je14lPorD14/maxresdefault.jpg",
-      "views": 17523,
-      "url": "https://www.youtube.com/watch?v=Je14lPorD14"
-    },
-    {
-      "id": "V2HdYJVmepg",
-      "title": "JISOO - CLICK | NPOP LIMITED EDITION - SIDE A",
-      "channel": "JISOO",
-      "category": "Music",
-      "publishedAt": "2026-12-21T04:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/V2HdYJVmepg/maxresdefault.jpg",
-      "views": 1677725,
-      "url": "https://www.youtube.com/watch?v=V2HdYJVmepg"
-    },
-    {
-      "id": "sWIJMZnlVg0",
-      "title": "手機打機必備升級！精選手機手掣大比拼：Xbox Nano、ASUS ROG Tessen、Pocket Taco，拆解手感與伏位｜#廣東話 #產品介紹",
-      "channel": "Price.com.hk 香港格價網",
-      "category": "Technology",
-      "publishedAt": "2026-12-23T12:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/sWIJMZnlVg0/maxresdefault.jpg",
-      "views": 22443,
-      "url": "https://www.youtube.com/watch?v=sWIJMZnlVg0"
-    },
-    {
-      "id": "EWLIVoDJ26s",
-      "title": "BIGBANG - ‘기립 (GiiiRIP)’ PERFORMANCE VIDEO",
-      "channel": "BIGBANG",
-      "category": "Music",
-      "publishedAt": "2026-12-04T09:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/EWLIVoDJ26s/maxresdefault.jpg",
-      "views": 4920070,
-      "url": "https://www.youtube.com/watch?v=EWLIVoDJ26s"
-    },
-    {
-      "id": "-sGBeJfB8MU",
-      "title": "I Secretly Made a Viral Game",
-      "channel": "Dani",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-18T15:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/-sGBeJfB8MU/maxresdefault.jpg",
-      "views": 14209509,
-      "url": "https://www.youtube.com/watch?v=-sGBeJfB8MU"
-    },
-    {
-      "id": "TBTLyzxcR4M",
-      "title": "Gordon Flanders - 冬天沒有說 Silent Winter (Official Lyric Video)",
-      "channel": "Gordon Flanders",
-      "category": "Music",
-      "publishedAt": "2026-12-16T13:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/TBTLyzxcR4M/maxresdefault.jpg",
-      "views": 96108,
-      "url": "https://www.youtube.com/watch?v=TBTLyzxcR4M"
-    },
-    {
-      "id": "5_4WS58JiGI",
-      "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
-      "channel": "GothamChess",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-21T19:53:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/5_4WS58JiGI/maxresdefault.jpg",
-      "views": 3916009,
-      "url": "https://www.youtube.com/watch?v=5_4WS58JiGI"
-    },
-    {
-      "id": "xi4gYMG0A_Y",
-      "title": "Winka 陳泳伽 《無情力》（Heartless）Official Music Video",
-      "channel": "COLLAR",
-      "category": "Music",
-      "publishedAt": "2026-12-04T14:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/xi4gYMG0A_Y/maxresdefault.jpg",
-      "views": 140918,
-      "url": "https://www.youtube.com/watch?v=xi4gYMG0A_Y"
-    },
-    {
-      "id": "DUh49INUEhE",
-      "title": "MHN  麻雙刀/棘龍重弩/萬聖笛第12季最新配裝~~超高爆發!一直麻一直爽~MONSTER HUNTER NOW",
-      "channel": "Game Time 尋樂",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T09:02:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/DUh49INUEhE/maxresdefault.jpg",
-      "views": 11111,
-      "url": "https://www.youtube.com/watch?v=DUh49INUEhE"
-    },
-    {
-      "id": "mZDAC5Sl2hw",
-      "title": "星街すいせい - だって僕は / THE FIRST TAKE",
-      "channel": "THE FIRST TAKE",
-      "category": "Music",
-      "publishedAt": "2026-12-23T13:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/mZDAC5Sl2hw/maxresdefault.jpg",
-      "views": 1004154,
-      "url": "https://www.youtube.com/watch?v=mZDAC5Sl2hw"
-    },
-    {
-      "id": "UpscUXMl9o8",
-      "title": "Biboo在GTA6聽到香港經典廣東話歌曲《敢愛敢做》就直接愛上! 一直跟著節奏點頭可愛到不行，還要聽完整首才願意下車【Biboo】【hololive中文精華】",
-      "channel": "我不是DD",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T11:27:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/UpscUXMl9o8/maxresdefault.jpg",
-      "views": 52541,
-      "url": "https://www.youtube.com/watch?v=UpscUXMl9o8"
-    },
-    {
-      "id": "37SynpOT4Fs",
-      "title": "愿你听懂走过风雨后，才懂得靠自己。半生风雪一场梦，回首已是陌路人 | #云听尘歌 #人生感悟",
-      "channel": "云听尘歌",
-      "category": "Music",
-      "publishedAt": "2026-11-22T23:15:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/37SynpOT4Fs/maxresdefault.jpg",
-      "views": 685301,
-      "url": "https://www.youtube.com/watch?v=37SynpOT4Fs"
     },
     {
       "id": "fwF1U_9YlGc",
@@ -1099,18 +839,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T09:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/fwF1U_9YlGc/maxresdefault.jpg",
-      "views": 59306,
+      "views": 100121,
       "url": "https://www.youtube.com/watch?v=fwF1U_9YlGc"
     },
     {
-      "id": "bCDiytEKOPs",
-      "title": "Harugatomori - When Spring Glows",
-      "channel": "Kenshi Yonezu - Topic",
+      "id": "Vecx3H1oZus",
+      "title": "女也 2：Herstory 2 with Mayday｜A-Lin [ 後來的我們 Here, After, Us ] Official Music Video（特別演出：陽光女子合唱團）",
+      "channel": "相信音樂BinMusic",
       "category": "Music",
-      "publishedAt": "2026-12-13T10:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/bCDiytEKOPs/maxresdefault.jpg",
-      "views": 1248932,
-      "url": "https://www.youtube.com/watch?v=bCDiytEKOPs"
+      "publishedAt": "2026-12-10T06:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/Vecx3H1oZus/maxresdefault.jpg",
+      "views": 1733551,
+      "url": "https://www.youtube.com/watch?v=Vecx3H1oZus"
+    },
+    {
+      "id": "0qQqej2W7KA",
+      "title": "🔴【GTA 6】Day 23 講左三日，真正要完第四章了！《60FPS DLSS5》 📅21-12-2026 22:00",
+      "channel": "陳兩儀 Chan 22",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T18:20:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/0qQqej2W7KA/maxresdefault.jpg",
+      "views": 22886,
+      "url": "https://www.youtube.com/watch?v=0qQqej2W7KA"
+    },
+    {
+      "id": "XE9IWMQmsb8",
+      "title": "後來的我們",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-09T10:01:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/XE9IWMQmsb8/maxresdefault.jpg",
+      "views": 642287,
+      "url": "https://www.youtube.com/watch?v=XE9IWMQmsb8"
     },
     {
       "id": "LFLzE8I1vas",
@@ -1119,148 +879,128 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T02:13:43Z",
       "thumbnail": "https://i.ytimg.com/vi/LFLzE8I1vas/maxresdefault.jpg",
-      "views": 22426,
+      "views": 33202,
       "url": "https://www.youtube.com/watch?v=LFLzE8I1vas"
     },
     {
-      "id": "cCpBqHKPh-E",
-      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
-      "channel": "AnythingBecomeMoe",
+      "id": "tAbscpUsPB0",
+      "title": "陳奕迅 Eason Chan - 沙龍 (Official Music Video)",
+      "channel": "EasonChanVEVO",
       "category": "Music",
-      "publishedAt": "2026-12-18T09:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/maxresdefault.jpg",
-      "views": 7466336,
-      "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E"
+      "publishedAt": "2026-12-18T16:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/tAbscpUsPB0/maxresdefault.jpg",
+      "views": 63046,
+      "url": "https://www.youtube.com/watch?v=tAbscpUsPB0"
     },
     {
-      "id": "1duwogQKvPc",
-      "title": "POOR to RICH 💸",
-      "channel": "Peter",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T06:15:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/1duwogQKvPc/maxresdefault.jpg",
-      "views": 2783383,
-      "url": "https://www.youtube.com/watch?v=1duwogQKvPc"
-    },
-    {
-      "id": "MXHleETq50c",
-      "title": "SNOWMAN",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-11-30T16:02:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/MXHleETq50c/maxresdefault.jpg",
-      "views": 138471,
-      "url": "https://www.youtube.com/watch?v=MXHleETq50c"
-    },
-    {
-      "id": "5WQH6ESyRlQ",
-      "title": "華強北遊戲機｜奧丁3 Portal｜RP Duo｜RGDDS雙屏掌機｜龍珠RPG｜超級粉絲價1XX部｜ZH電玩｜ZH輝哥｜深圳好去處",
-      "channel": "熙遊記",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T09:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/5WQH6ESyRlQ/maxresdefault.jpg",
-      "views": 13893,
-      "url": "https://www.youtube.com/watch?v=5WQH6ESyRlQ"
-    },
-    {
-      "id": "p0AdNrnXwfg",
-      "title": "aespa 에스파 'Jingle Bell Rock' @2026 aespa FAN MEETING \"MY 보고싶다 ae가\"",
-      "channel": "aespa",
-      "category": "Music",
-      "publishedAt": "2026-12-17T11:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/p0AdNrnXwfg/maxresdefault.jpg",
-      "views": 1154893,
-      "url": "https://www.youtube.com/watch?v=p0AdNrnXwfg"
-    },
-    {
-      "id": "NSc7fqDvRYQ",
-      "title": "混子队友成功激起了我的胜负欲",
-      "channel": "峡谷混学家",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T10:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/NSc7fqDvRYQ/hqdefault.jpg",
-      "views": 50229,
-      "url": "https://www.youtube.com/watch?v=NSc7fqDvRYQ"
-    },
-    {
-      "id": "vpx3xSFXfSo",
-      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-      "channel": "Travis Scott",
-      "category": "Movies",
-      "publishedAt": "2026-12-23T20:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
-      "views": 3234430,
-      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
-    },
-    {
-      "id": "LsidPpGZGzU",
-      "title": "別在廚房偷吃東西！但不吃你就會餓死！",
-      "channel": "与阿山",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T04:59:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/LsidPpGZGzU/maxresdefault.jpg",
-      "views": 24672,
-      "url": "https://www.youtube.com/watch?v=LsidPpGZGzU"
-    },
-    {
-      "id": "rq1SZnr-q1o",
-      "title": "STRANGER THAN HEAVEN",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T14:02:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/rq1SZnr-q1o/maxresdefault.jpg",
-      "views": 1944989,
-      "url": "https://www.youtube.com/watch?v=rq1SZnr-q1o"
-    },
-    {
-      "id": "pEDcJwmk4Vo",
-      "title": "不只打不死，還能打出超高傷害！雷吉艾斯和棄世猴的進攻型雪天戰術！【寶可夢 Champions｜M-D】#寶可夢冠軍 #寶可夢對戰 #雙打對戰 #nintendoswitch2",
-      "channel": "Fiske Pokémon",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T09:25:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/pEDcJwmk4Vo/maxresdefault.jpg",
-      "views": 88916,
-      "url": "https://www.youtube.com/watch?v=pEDcJwmk4Vo"
-    },
-    {
-      "id": "VUeF0LfoSyI",
-      "title": "捂著心跳",
-      "channel": "Sabrina 胡恂舞 - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-13T10:03:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/VUeF0LfoSyI/maxresdefault.jpg",
-      "views": 431846,
-      "url": "https://www.youtube.com/watch?v=VUeF0LfoSyI"
-    },
-    {
-      "id": "Unycb2BB6J0",
-      "title": "モンストニュース[12/24]モンストの最新情報をお届けします！【モンスト公式】",
-      "channel": "モンスト（モンスターストライク）公式",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T07:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/Unycb2BB6J0/maxresdefault.jpg",
-      "views": 426497,
-      "url": "https://www.youtube.com/watch?v=Unycb2BB6J0"
-    },
-    {
-      "id": "NlR5SLvu1mI",
-      "title": "SUPER JUNIOR-D&E ‘FACE CHECK’ MV",
-      "channel": "SUPER JUNIOR-D&E",
+      "id": "VPlMOXbyJ5c",
+      "title": "skibidi toilet 83 (full episode)",
+      "channel": "skibidi",
       "category": "Entertainment",
-      "publishedAt": "2026-12-16T09:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/NlR5SLvu1mI/maxresdefault.jpg",
-      "views": 494407,
-      "url": "https://www.youtube.com/watch?v=NlR5SLvu1mI"
+      "publishedAt": "2026-12-18T15:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/VPlMOXbyJ5c/maxresdefault.jpg",
+      "views": 7119322,
+      "url": "https://www.youtube.com/watch?v=VPlMOXbyJ5c"
     },
     {
-      "id": "FZcTjE_PdBU",
-      "title": "10,000 Minecraft Player War: END vs NETHER",
-      "channel": "Spoke",
+      "id": "NoFWreBOS6A",
+      "title": "The Lights Are Still On",
+      "channel": "Ryzen - Topic",
+      "category": "Music",
+      "publishedAt": "2026-11-28T11:15:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/NoFWreBOS6A/maxresdefault.jpg",
+      "views": 838830,
+      "url": "https://www.youtube.com/watch?v=NoFWreBOS6A"
+    },
+    {
+      "id": "gXfuLyS5NdM",
+      "title": "Never Kill This Ragdoll..",
+      "channel": "fiveuy",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-20T23:36:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/gXfuLyS5NdM/maxresdefault.jpg",
+      "views": 5889358,
+      "url": "https://www.youtube.com/watch?v=gXfuLyS5NdM"
+    },
+    {
+      "id": "PiHppQiPMxs",
+      "title": "Feng Ze 邱鋒澤 - 死都不刀 Missed Blade (Official Music Video) Feat. 賴晏駒-小賴Lai",
+      "channel": "Feng Ze邱鋒澤",
+      "category": "Music",
+      "publishedAt": "2026-12-16T14:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/PiHppQiPMxs/maxresdefault.jpg",
+      "views": 245776,
+      "url": "https://www.youtube.com/watch?v=PiHppQiPMxs"
+    },
+    {
+      "id": "lTpXC4MuomU",
+      "title": "RIVALS $250,000 電競國家盃｜我竟然對上世界第二名",
+      "channel": "SlingshotBwai 彈弓男孩",
       "category": "Gaming",
-      "publishedAt": "2026-12-11T18:15:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/FZcTjE_PdBU/maxresdefault.jpg",
-      "views": 12793367,
-      "url": "https://www.youtube.com/watch?v=FZcTjE_PdBU"
+      "publishedAt": "2026-12-20T05:36:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/lTpXC4MuomU/maxresdefault.jpg",
+      "views": 264605,
+      "url": "https://www.youtube.com/watch?v=lTpXC4MuomU"
+    },
+    {
+      "id": "THIbE_GzajQ",
+      "title": "無情力",
+      "channel": "Winka Chan - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-04T05:04:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/THIbE_GzajQ/maxresdefault.jpg",
+      "views": 102313,
+      "url": "https://www.youtube.com/watch?v=THIbE_GzajQ"
+    },
+    {
+      "id": "X_KFT4HtwGc",
+      "title": "【阿金】學會穿牆神技！強行穿進1000萬大銀行跟男子監獄，裡面竟然還有錢？！《GTA6》",
+      "channel": "Kim 阿金",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T08:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/X_KFT4HtwGc/maxresdefault.jpg",
+      "views": 45793,
+      "url": "https://www.youtube.com/watch?v=X_KFT4HtwGc"
+    },
+    {
+      "id": "V2HdYJVmepg",
+      "title": "JISOO - CLICK | NPOP LIMITED EDITION - SIDE A",
+      "channel": "JISOO",
+      "category": "Music",
+      "publishedAt": "2026-12-21T04:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/V2HdYJVmepg/maxresdefault.jpg",
+      "views": 1736991,
+      "url": "https://www.youtube.com/watch?v=V2HdYJVmepg"
+    },
+    {
+      "id": "v491zqQMyd8",
+      "title": "現代最強卡進化女皇VS史上最垃圾卡牌黃毛房子 你才是挑戰者 南蠻入侵登上終極冠軍【皇室戰爭】",
+      "channel": "塔米糕",
+      "category": "Gaming",
+      "publishedAt": "2026-12-17T18:54:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/v491zqQMyd8/maxresdefault.jpg",
+      "views": 113300,
+      "url": "https://www.youtube.com/watch?v=v491zqQMyd8"
+    },
+    {
+      "id": "EWLIVoDJ26s",
+      "title": "BIGBANG - ‘기립 (GiiiRIP)’ PERFORMANCE VIDEO",
+      "channel": "BIGBANG",
+      "category": "Music",
+      "publishedAt": "2026-12-04T09:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/EWLIVoDJ26s/maxresdefault.jpg",
+      "views": 4949060,
+      "url": "https://www.youtube.com/watch?v=EWLIVoDJ26s"
+    },
+    {
+      "id": "KkOlZoKGuQk",
+      "title": "告不完根本就告不完",
+      "channel": "塔防菜鳥",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T11:21:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/KkOlZoKGuQk/maxresdefault.jpg",
+      "views": 21243,
+      "url": "https://www.youtube.com/watch?v=KkOlZoKGuQk"
     },
     {
       "id": "m1KS6jW8VWg",
@@ -1269,18 +1009,278 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T09:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/m1KS6jW8VWg/maxresdefault.jpg",
-      "views": 226288,
+      "views": 365011,
       "url": "https://www.youtube.com/watch?v=m1KS6jW8VWg"
     },
     {
-      "id": "Aw97hXf29nM",
-      "title": "#21【極難巢穴】今晚全清拿稱號！S1賽季12月25日登場【魔物獵人：旅人】26.12.23",
-      "channel": "雪糕仔",
+      "id": "dNuCPbh_Z88",
+      "title": "Firefly Afterflare & Finality MC Gameplay Showcase | HSR 5.0",
+      "channel": "NaxxaSR",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T19:03:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/Aw97hXf29nM/maxresdefault.jpg",
-      "views": 3896,
-      "url": "https://www.youtube.com/watch?v=Aw97hXf29nM"
+      "publishedAt": "2026-12-24T06:16:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/dNuCPbh_Z88/maxresdefault.jpg",
+      "views": 188249,
+      "url": "https://www.youtube.com/watch?v=dNuCPbh_Z88"
+    },
+    {
+      "id": "p0AdNrnXwfg",
+      "title": "aespa 에스파 'Jingle Bell Rock' @2026 aespa FAN MEETING \"MY 보고싶다 ae가\"",
+      "channel": "aespa",
+      "category": "Music",
+      "publishedAt": "2026-12-17T11:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/p0AdNrnXwfg/maxresdefault.jpg",
+      "views": 1195219,
+      "url": "https://www.youtube.com/watch?v=p0AdNrnXwfg"
+    },
+    {
+      "id": "zkEdm2gG__M",
+      "title": "AI連5星難圖都攻克了！完美掌控360鏡飄過彎！這些誇張的路線其實人類已經試過了？｜跑跑卡丁車【爆哥Neal】",
+      "channel": "爆哥Neal",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T11:00:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/zkEdm2gG__M/maxresdefault.jpg",
+      "views": 208215,
+      "url": "https://www.youtube.com/watch?v=zkEdm2gG__M"
+    },
+    {
+      "id": "TBTLyzxcR4M",
+      "title": "Gordon Flanders - 冬天沒有說 Silent Winter (Official Lyric Video)",
+      "channel": "Gordon Flanders",
+      "category": "Music",
+      "publishedAt": "2026-12-16T13:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/TBTLyzxcR4M/maxresdefault.jpg",
+      "views": 99401,
+      "url": "https://www.youtube.com/watch?v=TBTLyzxcR4M"
+    },
+    {
+      "id": "UpscUXMl9o8",
+      "title": "Biboo在GTA6聽到香港經典廣東話歌曲《敢愛敢做》就直接愛上! 一直跟著節奏點頭可愛到不行，還要聽完整首才願意下車【Biboo】【hololive中文精華】",
+      "channel": "我不是DD",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T11:27:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/UpscUXMl9o8/maxresdefault.jpg",
+      "views": 63247,
+      "url": "https://www.youtube.com/watch?v=UpscUXMl9o8"
+    },
+    {
+      "id": "xi4gYMG0A_Y",
+      "title": "Winka 陳泳伽 《無情力》（Heartless）Official Music Video",
+      "channel": "COLLAR",
+      "category": "Music",
+      "publishedAt": "2026-12-04T14:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/xi4gYMG0A_Y/maxresdefault.jpg",
+      "views": 141948,
+      "url": "https://www.youtube.com/watch?v=xi4gYMG0A_Y"
+    },
+    {
+      "id": "gVLtRfd6Vcg",
+      "title": "🔴 BLOX FRUITS VENOM REWORK UPDATE 31 OFFICIAL COUNTDOWN!",
+      "channel": "Kitt Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T17:56:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/gVLtRfd6Vcg/maxresdefault.jpg",
+      "views": 1581698,
+      "url": "https://www.youtube.com/watch?v=gVLtRfd6Vcg"
+    },
+    {
+      "id": "mZDAC5Sl2hw",
+      "title": "星街すいせい - だって僕は / THE FIRST TAKE",
+      "channel": "THE FIRST TAKE",
+      "category": "Music",
+      "publishedAt": "2026-12-23T13:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/mZDAC5Sl2hw/maxresdefault.jpg",
+      "views": 1180633,
+      "url": "https://www.youtube.com/watch?v=mZDAC5Sl2hw"
+    },
+    {
+      "id": "sWIJMZnlVg0",
+      "title": "手機打機必備升級！精選手機手掣大比拼：Xbox Nano、ASUS ROG Tessen、Pocket Taco，拆解手感與伏位｜#廣東話 #產品介紹",
+      "channel": "Price.com.hk 香港格價網",
+      "category": "Technology",
+      "publishedAt": "2026-12-23T12:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/sWIJMZnlVg0/maxresdefault.jpg",
+      "views": 25971,
+      "url": "https://www.youtube.com/watch?v=sWIJMZnlVg0"
+    },
+    {
+      "id": "37SynpOT4Fs",
+      "title": "愿你听懂走过风雨后，才懂得靠自己。半生风雪一场梦，回首已是陌路人 | #云听尘歌 #人生感悟",
+      "channel": "云听尘歌",
+      "category": "Music",
+      "publishedAt": "2026-11-22T23:15:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/37SynpOT4Fs/maxresdefault.jpg",
+      "views": 686015,
+      "url": "https://www.youtube.com/watch?v=37SynpOT4Fs"
+    },
+    {
+      "id": "-sGBeJfB8MU",
+      "title": "I Secretly Made a Viral Game",
+      "channel": "Dani",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T15:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/-sGBeJfB8MU/maxresdefault.jpg",
+      "views": 14398390,
+      "url": "https://www.youtube.com/watch?v=-sGBeJfB8MU"
+    },
+    {
+      "id": "bCDiytEKOPs",
+      "title": "Harugatomori - When Spring Glows",
+      "channel": "Kenshi Yonezu - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-13T10:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/bCDiytEKOPs/maxresdefault.jpg",
+      "views": 1261757,
+      "url": "https://www.youtube.com/watch?v=bCDiytEKOPs"
+    },
+    {
+      "id": "5_4WS58JiGI",
+      "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
+      "channel": "GothamChess",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-21T19:53:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/5_4WS58JiGI/maxresdefault.jpg",
+      "views": 3997983,
+      "url": "https://www.youtube.com/watch?v=5_4WS58JiGI"
+    },
+    {
+      "id": "cCpBqHKPh-E",
+      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
+      "channel": "AnythingBecomeMoe",
+      "category": "Music",
+      "publishedAt": "2026-12-18T09:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/maxresdefault.jpg",
+      "views": 7782095,
+      "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E"
+    },
+    {
+      "id": "RNOh7ddigp0",
+      "title": "MHO 置頂有重要補充!!25號改版S1前, 這些事優先做!!輕鬆爬塔150層!! 魔物獵人旅人攻略",
+      "channel": "Game Time 尋樂",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T10:11:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/RNOh7ddigp0/maxresdefault.jpg",
+      "views": 12206,
+      "url": "https://www.youtube.com/watch?v=RNOh7ddigp0"
+    },
+    {
+      "id": "MXHleETq50c",
+      "title": "SNOWMAN",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-11-30T16:02:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/MXHleETq50c/maxresdefault.jpg",
+      "views": 139360,
+      "url": "https://www.youtube.com/watch?v=MXHleETq50c"
+    },
+    {
+      "id": "mwtlCNaviqU",
+      "title": "畢力吉翁最狡猾的玩法！",
+      "channel": "Smite 史邁",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T11:51:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/mwtlCNaviqU/maxresdefault.jpg",
+      "views": 27249,
+      "url": "https://www.youtube.com/watch?v=mwtlCNaviqU"
+    },
+    {
+      "id": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "channel": "Travis Scott",
+      "category": "Movies",
+      "publishedAt": "2026-12-23T20:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
+      "views": 4341259,
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
+    },
+    {
+      "id": "COJZIlWsLKk",
+      "title": "【モンスト】今年的合作很不一樣呢...下一個最重要的news也是...｜怪物彈珠",
+      "channel": "ARES WAI(AW)",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T10:43:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/COJZIlWsLKk/maxresdefault.jpg",
+      "views": 9339,
+      "url": "https://www.youtube.com/watch?v=COJZIlWsLKk"
+    },
+    {
+      "id": "rq1SZnr-q1o",
+      "title": "STRANGER THAN HEAVEN",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T14:02:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/rq1SZnr-q1o/maxresdefault.jpg",
+      "views": 2003598,
+      "url": "https://www.youtube.com/watch?v=rq1SZnr-q1o"
+    },
+    {
+      "id": "1duwogQKvPc",
+      "title": "POOR to RICH 💸",
+      "channel": "Peter",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T06:15:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/1duwogQKvPc/maxresdefault.jpg",
+      "views": 2964988,
+      "url": "https://www.youtube.com/watch?v=1duwogQKvPc"
+    },
+    {
+      "id": "VUeF0LfoSyI",
+      "title": "捂著心跳",
+      "channel": "Sabrina 胡恂舞 - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-13T10:03:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/VUeF0LfoSyI/maxresdefault.jpg",
+      "views": 436214,
+      "url": "https://www.youtube.com/watch?v=VUeF0LfoSyI"
+    },
+    {
+      "id": "h2la1Yub9IM",
+      "title": "PAD パズドラ 火影詳細情報！火木隊可能極易組到！再不斬阿白完美組合",
+      "channel": "石像鬼 阿鬼",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T12:48:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/h2la1Yub9IM/maxresdefault.jpg",
+      "views": 5975,
+      "url": "https://www.youtube.com/watch?v=h2la1Yub9IM"
+    },
+    {
+      "id": "NlR5SLvu1mI",
+      "title": "SUPER JUNIOR-D&E ‘FACE CHECK’ MV",
+      "channel": "SUPER JUNIOR-D&E",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-16T09:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/NlR5SLvu1mI/maxresdefault.jpg",
+      "views": 509946,
+      "url": "https://www.youtube.com/watch?v=NlR5SLvu1mI"
+    },
+    {
+      "id": "5WQH6ESyRlQ",
+      "title": "華強北遊戲機｜奧丁3 Portal｜RP Duo｜RGDDS雙屏掌機｜龍珠RPG｜超級粉絲價1XX部｜ZH電玩｜ZH輝哥｜深圳好去處",
+      "channel": "熙遊記",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T09:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/5WQH6ESyRlQ/maxresdefault.jpg",
+      "views": 16563,
+      "url": "https://www.youtube.com/watch?v=5WQH6ESyRlQ"
+    },
+    {
+      "id": "PMnd1HPll-Y",
+      "title": "tuki.『ヘイセイレトロ』Official Music Video🎄🎅",
+      "channel": "tuki.(17)",
+      "category": "Music",
+      "publishedAt": "2026-12-24T12:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/PMnd1HPll-Y/maxresdefault.jpg",
+      "views": 92191,
+      "url": "https://www.youtube.com/watch?v=PMnd1HPll-Y"
+    },
+    {
+      "id": "NSc7fqDvRYQ",
+      "title": "混子队友成功激起了我的胜负欲",
+      "channel": "峡谷混学家",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T10:00:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/NSc7fqDvRYQ/hqdefault.jpg",
+      "views": 53430,
+      "url": "https://www.youtube.com/watch?v=NSc7fqDvRYQ"
     },
     {
       "id": "LJYg2gew3NA",
@@ -1289,18 +1289,18 @@
       "category": "Music",
       "publishedAt": "2026-12-18T12:59:59Z",
       "thumbnail": "https://i.ytimg.com/vi/LJYg2gew3NA/maxresdefault.jpg",
-      "views": 599842,
+      "views": 616490,
       "url": "https://www.youtube.com/watch?v=LJYg2gew3NA"
     },
     {
-      "id": "lkw9ZCOvwEs",
-      "title": "Gear | 吃雞上大分就是要拼！高貴的盜宗我回來啦！三星約瑞科邊吸邊點名！",
-      "channel": "Gear花輪",
+      "id": "LsidPpGZGzU",
+      "title": "別在廚房偷吃東西！但不吃你就會餓死！",
+      "channel": "与阿山",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:30:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/lkw9ZCOvwEs/maxresdefault.jpg",
-      "views": 70780,
-      "url": "https://www.youtube.com/watch?v=lkw9ZCOvwEs"
+      "publishedAt": "2026-12-24T04:59:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/LsidPpGZGzU/maxresdefault.jpg",
+      "views": 37946,
+      "url": "https://www.youtube.com/watch?v=LsidPpGZGzU"
     },
     {
       "id": "ZtypD4FM61Y",
@@ -1309,18 +1309,18 @@
       "category": "Music",
       "publishedAt": "2026-12-24T03:25:06Z",
       "thumbnail": "https://i.ytimg.com/vi/ZtypD4FM61Y/maxresdefault.jpg",
-      "views": 115338,
+      "views": 178136,
       "url": "https://www.youtube.com/watch?v=ZtypD4FM61Y"
     },
     {
-      "id": "1Xb0jp5vids",
-      "title": "有沒有正常人來投稿... Mooda 快被觀眾氣瘋了😭✌️【Mooda 官方中文頻道】",
-      "channel": "Mooda 官方中文頻道",
+      "id": "pEDcJwmk4Vo",
+      "title": "不只打不死，還能打出超高傷害！雷吉艾斯和棄世猴的進攻型雪天戰術！【寶可夢 Champions｜M-D】#寶可夢冠軍 #寶可夢對戰 #雙打對戰 #nintendoswitch2",
+      "channel": "Fiske Pokémon",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T10:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/1Xb0jp5vids/maxresdefault.jpg",
-      "views": 148420,
-      "url": "https://www.youtube.com/watch?v=1Xb0jp5vids"
+      "publishedAt": "2026-12-19T09:25:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/pEDcJwmk4Vo/maxresdefault.jpg",
+      "views": 90001,
+      "url": "https://www.youtube.com/watch?v=pEDcJwmk4Vo"
     },
     {
       "id": "MSntW5Nmq4w",
@@ -1329,18 +1329,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-17T09:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/MSntW5Nmq4w/maxresdefault.jpg",
-      "views": 784975,
+      "views": 811522,
       "url": "https://www.youtube.com/watch?v=MSntW5Nmq4w"
     },
     {
-      "id": "o7cNP8JdvVU",
-      "title": "Nightblue3 中文版｜充能流凱特琳中路竟然真的壞掉了！｜非主流挑戰 #35",
-      "channel": "Nightblue3 官方中譯版",
+      "id": "Unycb2BB6J0",
+      "title": "モンストニュース[12/24]モンストの最新情報をお届けします！【モンスト公式】",
+      "channel": "モンスト（モンスターストライク）公式",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T13:58:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/o7cNP8JdvVU/maxresdefault.jpg",
-      "views": 24880,
-      "url": "https://www.youtube.com/watch?v=o7cNP8JdvVU"
+      "publishedAt": "2026-12-24T07:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/Unycb2BB6J0/maxresdefault.jpg",
+      "views": 465028,
+      "url": "https://www.youtube.com/watch?v=Unycb2BB6J0"
     },
     {
       "id": "svrIaiM-5Y0",
@@ -1349,18 +1349,18 @@
       "category": "Music",
       "publishedAt": "2026-12-06T16:00:13Z",
       "thumbnail": "https://i.ytimg.com/vi/svrIaiM-5Y0/maxresdefault.jpg",
-      "views": 65636,
+      "views": 66106,
       "url": "https://www.youtube.com/watch?v=svrIaiM-5Y0"
     },
     {
-      "id": "l5WE6GmJaRQ",
-      "title": "【JFFLive 精華】JFFT 高爾夫球大賽！18洞瘋狂入水撞樹大崩盤！米師傅尾段急起直追差少少打和?",
-      "channel": "泰倫斯",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-18T05:42:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/l5WE6GmJaRQ/maxresdefault.jpg",
-      "views": 34854,
-      "url": "https://www.youtube.com/watch?v=l5WE6GmJaRQ"
+      "id": "FZcTjE_PdBU",
+      "title": "10,000 Minecraft Player War: END vs NETHER",
+      "channel": "Spoke",
+      "category": "Gaming",
+      "publishedAt": "2026-12-11T18:15:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/FZcTjE_PdBU/maxresdefault.jpg",
+      "views": 12839532,
+      "url": "https://www.youtube.com/watch?v=FZcTjE_PdBU"
     },
     {
       "id": "wMGpj3HZjHE",
@@ -1369,18 +1369,18 @@
       "category": "Music",
       "publishedAt": "2026-12-16T11:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/wMGpj3HZjHE/maxresdefault.jpg",
-      "views": 6945222,
+      "views": 7114391,
       "url": "https://www.youtube.com/watch?v=wMGpj3HZjHE"
     },
     {
-      "id": "78Mu1WddA-U",
-      "title": "【原神】安娜絲塔夏❄️最完整培養攻略▸至冬人權×冰之女皇！主C/副C配隊&手法詳解！0~6命不可不知的女皇操作細節！聖遺物/畢業面板/抽取建議！ ▹璐洛洛◃",
-      "channel": "璐洛洛 Ruroro【人造人Vtuber】",
+      "id": "Aw97hXf29nM",
+      "title": "#21【極難巢穴】今晚全清拿稱號！S1賽季12月25日登場【魔物獵人：旅人】26.12.23",
+      "channel": "雪糕仔",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T11:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/78Mu1WddA-U/maxresdefault.jpg",
-      "views": 75341,
-      "url": "https://www.youtube.com/watch?v=78Mu1WddA-U"
+      "publishedAt": "2026-12-23T19:03:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/Aw97hXf29nM/maxresdefault.jpg",
+      "views": 3955,
+      "url": "https://www.youtube.com/watch?v=Aw97hXf29nM"
     },
     {
       "id": "gPIUBG3fYko",
@@ -1389,18 +1389,18 @@
       "category": "Music",
       "publishedAt": "2026-12-23T11:04:16Z",
       "thumbnail": "https://i.ytimg.com/vi/gPIUBG3fYko/maxresdefault.jpg",
-      "views": 180771,
+      "views": 211669,
       "url": "https://www.youtube.com/watch?v=gPIUBG3fYko"
     },
     {
-      "id": "y5Bs4Wzvc2U",
-      "title": "SIDEMEN AMONG US DOOMSDAY",
-      "channel": "MoreSidemen",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T21:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/y5Bs4Wzvc2U/maxresdefault.jpg",
-      "views": 1662712,
-      "url": "https://www.youtube.com/watch?v=y5Bs4Wzvc2U"
+      "id": "lkw9ZCOvwEs",
+      "title": "Gear | 吃雞上大分就是要拼！高貴的盜宗我回來啦！三星約瑞科邊吸邊點名！",
+      "channel": "Gear花輪",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T09:30:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/lkw9ZCOvwEs/maxresdefault.jpg",
+      "views": 72415,
+      "url": "https://www.youtube.com/watch?v=lkw9ZCOvwEs"
     },
     {
       "id": "2eqgpUM4OSQ",
@@ -1409,18 +1409,18 @@
       "category": "Music",
       "publishedAt": "2026-12-16T11:59:58Z",
       "thumbnail": "https://i.ytimg.com/vi/2eqgpUM4OSQ/maxresdefault.jpg",
-      "views": 1189433,
+      "views": 1202099,
       "url": "https://www.youtube.com/watch?v=2eqgpUM4OSQ"
     },
     {
-      "id": "K8yaYZA3QV4",
-      "title": "【薩爾達傳說】真人電影版 12大內容逐幀分析，來看看到底藏多少彩蛋吧",
-      "channel": "牛肉騰",
+      "id": "1Xb0jp5vids",
+      "title": "有沒有正常人來投稿... Mooda 快被觀眾氣瘋了😭✌️【Mooda 官方中文頻道】",
+      "channel": "Mooda 官方中文頻道",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T08:34:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/K8yaYZA3QV4/maxresdefault.jpg",
-      "views": 77484,
-      "url": "https://www.youtube.com/watch?v=K8yaYZA3QV4"
+      "publishedAt": "2026-12-21T10:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/1Xb0jp5vids/maxresdefault.jpg",
+      "views": 153503,
+      "url": "https://www.youtube.com/watch?v=1Xb0jp5vids"
     },
     {
       "id": "4tTjwR1MUE0",
@@ -1429,18 +1429,18 @@
       "category": "Music",
       "publishedAt": "2026-11-25T09:14:31Z",
       "thumbnail": "https://i.ytimg.com/vi/4tTjwR1MUE0/maxresdefault.jpg",
-      "views": 1200041,
+      "views": 1202621,
       "url": "https://www.youtube.com/watch?v=4tTjwR1MUE0"
     },
     {
-      "id": "FBlHkq5RKxg",
-      "title": "【SD高達G世代永恆】壓制戰 SEASON 1 玩法介紹！3個月長期戰、報酬整理、仇恨的螺旋 更新雜談｜GGen Eternal Domination S1",
-      "channel": "Charmainejai 小小明仔",
+      "id": "o7cNP8JdvVU",
+      "title": "Nightblue3 中文版｜充能流凱特琳中路竟然真的壞掉了！｜非主流挑戰 #35",
+      "channel": "Nightblue3 官方中譯版",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T17:34:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/FBlHkq5RKxg/maxresdefault.jpg",
-      "views": 22587,
-      "url": "https://www.youtube.com/watch?v=FBlHkq5RKxg"
+      "publishedAt": "2026-12-23T13:58:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/o7cNP8JdvVU/maxresdefault.jpg",
+      "views": 30566,
+      "url": "https://www.youtube.com/watch?v=o7cNP8JdvVU"
     },
     {
       "id": "qWO-yzgNjkQ",
@@ -1449,18 +1449,18 @@
       "category": "Music",
       "publishedAt": "2026-12-24T11:00:21Z",
       "thumbnail": "https://i.ytimg.com/vi/qWO-yzgNjkQ/maxresdefault.jpg",
-      "views": 131765,
+      "views": 305263,
       "url": "https://www.youtube.com/watch?v=qWO-yzgNjkQ"
     },
     {
-      "id": "d8CAa1rYhHY",
-      "title": "【灣仔放假好去處】免費任玩大量復古經典遊戲〡街機版《拳皇98》＋極罕連盒 Atari 2600 展出！專訪 Retro.HK 用愛發電5年差啲執笠：點解仲要堅持搬大牛龜電視搞復古遊戲展？",
-      "channel": "GadgetGang HK",
-      "category": "Technology",
-      "publishedAt": "2026-12-22T13:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/d8CAa1rYhHY/maxresdefault.jpg",
-      "views": 27017,
-      "url": "https://www.youtube.com/watch?v=d8CAa1rYhHY"
+      "id": "l5WE6GmJaRQ",
+      "title": "【JFFLive 精華】JFFT 高爾夫球大賽！18洞瘋狂入水撞樹大崩盤！米師傅尾段急起直追差少少打和?",
+      "channel": "泰倫斯",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T05:42:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/l5WE6GmJaRQ/maxresdefault.jpg",
+      "views": 34898,
+      "url": "https://www.youtube.com/watch?v=l5WE6GmJaRQ"
     },
     {
       "id": "6qz_nkDlcQo",
@@ -1469,18 +1469,18 @@
       "category": "Music",
       "publishedAt": "2026-12-17T05:02:52Z",
       "thumbnail": "https://i.ytimg.com/vi/6qz_nkDlcQo/maxresdefault.jpg",
-      "views": 676977,
+      "views": 691052,
       "url": "https://www.youtube.com/watch?v=6qz_nkDlcQo"
     },
     {
-      "id": "b9dIXVCaFjc",
-      "title": "太夸张了...这是历史上最强的新秀！【大前锋之王#1】",
-      "channel": "夜宵Grey",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T10:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/b9dIXVCaFjc/maxresdefault.jpg",
-      "views": 26153,
-      "url": "https://www.youtube.com/watch?v=b9dIXVCaFjc"
+      "id": "78Mu1WddA-U",
+      "title": "【原神】安娜絲塔夏❄️最完整培養攻略▸至冬人權×冰之女皇！主C/副C配隊&手法詳解！0~6命不可不知的女皇操作細節！聖遺物/畢業面板/抽取建議！ ▹璐洛洛◃",
+      "channel": "璐洛洛 Ruroro【人造人Vtuber】",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T11:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/78Mu1WddA-U/maxresdefault.jpg",
+      "views": 78278,
+      "url": "https://www.youtube.com/watch?v=78Mu1WddA-U"
     },
     {
       "id": "9AYVrnj8Thc",
@@ -1489,58 +1489,18 @@
       "category": "Music",
       "publishedAt": "2026-12-17T11:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/9AYVrnj8Thc/maxresdefault.jpg",
-      "views": 596178,
+      "views": 615488,
       "url": "https://www.youtube.com/watch?v=9AYVrnj8Thc"
     },
     {
-      "id": "XbksREuT7xg",
-      "title": "【モンスト】大福利送1隻！？勁？值得抽？｜怪物彈珠",
-      "channel": "ARES WAI(AW)",
-      "category": "Gaming",
-      "publishedAt": "2026-12-17T11:32:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/XbksREuT7xg/maxresdefault.jpg",
-      "views": 20758,
-      "url": "https://www.youtube.com/watch?v=XbksREuT7xg"
-    },
-    {
-      "id": "P00XM32GSN8",
-      "title": "G.E.M.鄧紫棋【任天堂 Play On】Official Music Video",
-      "channel": "GEM鄧紫棋",
-      "category": "Music",
-      "publishedAt": "2026-12-07T11:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/P00XM32GSN8/maxresdefault.jpg",
-      "views": 4443450,
-      "url": "https://www.youtube.com/watch?v=P00XM32GSN8"
-    },
-    {
-      "id": "9arGC6FLxIA",
-      "title": "1.0第一週40個最佳流派列表 最後還是敗給了十狂怒嗎....  POE2 Path of Exile2 流亡黯道2 瓦爾克拉斯征服者",
-      "channel": "惡魔貓和幾吉和點點DevilCatwith2cats",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T13:54:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/9arGC6FLxIA/maxresdefault.jpg",
-      "views": 106360,
-      "url": "https://www.youtube.com/watch?v=9arGC6FLxIA"
-    },
-    {
-      "id": "rehCp6HRJT8",
-      "title": "VIVA 《BABY Savage》Stage Practice Version",
-      "channel": "VIVA Official",
-      "category": "Music",
-      "publishedAt": "2026-12-21T13:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/rehCp6HRJT8/maxresdefault.jpg",
-      "views": 6907,
-      "url": "https://www.youtube.com/watch?v=rehCp6HRJT8"
-    },
-    {
-      "id": "LHLENAH8H3U",
-      "title": "陆服巅峰超巨l【Damian Lillard】利拉德上线第一天掀起三分风暴，超快出手、极小缩圈和远距离投篮，挡拆之后投三分球更加致命",
-      "channel": "30savage-YouTube",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T09:30:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/LHLENAH8H3U/maxresdefault.jpg",
-      "views": 7839,
-      "url": "https://www.youtube.com/watch?v=LHLENAH8H3U"
+      "id": "y5Bs4Wzvc2U",
+      "title": "SIDEMEN AMONG US DOOMSDAY",
+      "channel": "MoreSidemen",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T21:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/y5Bs4Wzvc2U/maxresdefault.jpg",
+      "views": 2150918,
+      "url": "https://www.youtube.com/watch?v=y5Bs4Wzvc2U"
     },
     {
       "id": "0EBMcY30Usk",
@@ -1549,18 +1509,78 @@
       "category": "Music",
       "publishedAt": "2026-11-25T08:45:57Z",
       "thumbnail": "https://i.ytimg.com/vi/0EBMcY30Usk/maxresdefault.jpg",
-      "views": 409890,
+      "views": 417687,
       "url": "https://www.youtube.com/watch?v=0EBMcY30Usk"
     },
     {
-      "id": "by7pqCzTFnk",
-      "title": "職業選手發文指控官方對於外掛的不作為！官方半夜緊急公告致歉！未來將有受外掛影響的補償機制！【荒野亂鬥】",
-      "channel": "盛主播",
+      "id": "K8yaYZA3QV4",
+      "title": "【薩爾達傳說】真人電影版 12大內容逐幀分析，來看看到底藏多少彩蛋吧",
+      "channel": "牛肉騰",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/by7pqCzTFnk/maxresdefault.jpg",
-      "views": 99085,
-      "url": "https://www.youtube.com/watch?v=by7pqCzTFnk"
+      "publishedAt": "2026-12-23T08:34:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/K8yaYZA3QV4/maxresdefault.jpg",
+      "views": 90091,
+      "url": "https://www.youtube.com/watch?v=K8yaYZA3QV4"
+    },
+    {
+      "id": "sQHYot5JuRE",
+      "title": "羅啟豪 Ramon Lo - 《O Holy Night》",
+      "channel": "羅啟豪 Ramon Lo",
+      "category": "Music",
+      "publishedAt": "2026-12-24T16:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/sQHYot5JuRE/maxresdefault.jpg",
+      "views": 533,
+      "url": "https://www.youtube.com/watch?v=sQHYot5JuRE"
+    },
+    {
+      "id": "FBlHkq5RKxg",
+      "title": "【SD高達G世代永恆】壓制戰 SEASON 1 玩法介紹！3個月長期戰、報酬整理、仇恨的螺旋 更新雜談｜GGen Eternal Domination S1",
+      "channel": "Charmainejai 小小明仔",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T17:34:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/FBlHkq5RKxg/maxresdefault.jpg",
+      "views": 24405,
+      "url": "https://www.youtube.com/watch?v=FBlHkq5RKxg"
+    },
+    {
+      "id": "P00XM32GSN8",
+      "title": "G.E.M.鄧紫棋【任天堂 Play On】Official Music Video",
+      "channel": "GEM鄧紫棋",
+      "category": "Music",
+      "publishedAt": "2026-12-07T11:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/P00XM32GSN8/maxresdefault.jpg",
+      "views": 4491738,
+      "url": "https://www.youtube.com/watch?v=P00XM32GSN8"
+    },
+    {
+      "id": "d8CAa1rYhHY",
+      "title": "【灣仔放假好去處】免費任玩大量復古經典遊戲〡街機版《拳皇98》＋極罕連盒 Atari 2600 展出！專訪 Retro.HK 用愛發電5年差啲執笠：點解仲要堅持搬大牛龜電視搞復古遊戲展？",
+      "channel": "GadgetGang HK",
+      "category": "Technology",
+      "publishedAt": "2026-12-22T13:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/d8CAa1rYhHY/maxresdefault.jpg",
+      "views": 28268,
+      "url": "https://www.youtube.com/watch?v=d8CAa1rYhHY"
+    },
+    {
+      "id": "rehCp6HRJT8",
+      "title": "VIVA 《BABY Savage》Stage Practice Version",
+      "channel": "VIVA Official",
+      "category": "Music",
+      "publishedAt": "2026-12-21T13:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/rehCp6HRJT8/maxresdefault.jpg",
+      "views": 6961,
+      "url": "https://www.youtube.com/watch?v=rehCp6HRJT8"
+    },
+    {
+      "id": "b9dIXVCaFjc",
+      "title": "太夸张了...这是历史上最强的新秀！【大前锋之王#1】",
+      "channel": "夜宵Grey",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T10:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/b9dIXVCaFjc/maxresdefault.jpg",
+      "views": 29973,
+      "url": "https://www.youtube.com/watch?v=b9dIXVCaFjc"
     },
     {
       "id": "KlSZjwG76Kw",
@@ -1569,18 +1589,18 @@
       "category": "Music",
       "publishedAt": "2026-12-19T12:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/KlSZjwG76Kw/maxresdefault.jpg",
-      "views": 23190,
+      "views": 23841,
       "url": "https://www.youtube.com/watch?v=KlSZjwG76Kw"
     },
     {
-      "id": "daYb1giL2XQ",
-      "title": "【Sirenia海牛】來看FS VS TEN 泰國內戰誰會前進四強!?",
-      "channel": "Sirenia海牛",
+      "id": "9arGC6FLxIA",
+      "title": "1.0第一週40個最佳流派列表 最後還是敗給了十狂怒嗎....  POE2 Path of Exile2 流亡黯道2 瓦爾克拉斯征服者",
+      "channel": "惡魔貓和幾吉和點點DevilCatwith2cats",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T15:35:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/daYb1giL2XQ/maxresdefault.jpg",
-      "views": 125244,
-      "url": "https://www.youtube.com/watch?v=daYb1giL2XQ"
+      "publishedAt": "2026-12-20T13:54:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/9arGC6FLxIA/maxresdefault.jpg",
+      "views": 108425,
+      "url": "https://www.youtube.com/watch?v=9arGC6FLxIA"
     },
     {
       "id": "ISdnZCJd5vI",
@@ -1589,18 +1609,18 @@
       "category": "Music",
       "publishedAt": "2026-11-23T09:27:57Z",
       "thumbnail": "https://i.ytimg.com/vi/ISdnZCJd5vI/maxresdefault.jpg",
-      "views": 580848,
+      "views": 585343,
       "url": "https://www.youtube.com/watch?v=ISdnZCJd5vI"
     },
     {
-      "id": "5ZxToDY7xdY",
-      "title": "【GTA6 攻略】錯過就沒了！超好看隱藏服裝收集！任務限定服裝保存技巧、露西亞兔兔睡衣＆傑森專屬套裝！",
-      "channel": "達爾 daerr",
+      "id": "LHLENAH8H3U",
+      "title": "陆服巅峰超巨l【Damian Lillard】利拉德上线第一天掀起三分风暴，超快出手、极小缩圈和远距离投篮，挡拆之后投三分球更加致命",
+      "channel": "30savage-YouTube",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T09:30:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/5ZxToDY7xdY/maxresdefault.jpg",
-      "views": 32953,
-      "url": "https://www.youtube.com/watch?v=5ZxToDY7xdY"
+      "publishedAt": "2026-12-24T09:30:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/LHLENAH8H3U/maxresdefault.jpg",
+      "views": 14625,
+      "url": "https://www.youtube.com/watch?v=LHLENAH8H3U"
     },
     {
       "id": "ikM0j1ZIGr0",
@@ -1609,18 +1629,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-23T11:58:10Z",
       "thumbnail": "https://i.ytimg.com/vi/ikM0j1ZIGr0/maxresdefault.jpg",
-      "views": 595206,
+      "views": 676499,
       "url": "https://www.youtube.com/watch?v=ikM0j1ZIGr0"
     },
     {
-      "id": "P09yIH-K0t8",
-      "title": "AI玩跑跑卡丁車再突破！這遊戲已經被AI玩壞了！人類也能做到AI式Link連噴？｜跑跑卡丁車【爆哥Neal】",
-      "channel": "爆哥Neal",
+      "id": "by7pqCzTFnk",
+      "title": "職業選手發文指控官方對於外掛的不作為！官方半夜緊急公告致歉！未來將有受外掛影響的補償機制！【荒野亂鬥】",
+      "channel": "盛主播",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T10:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/P09yIH-K0t8/maxresdefault.jpg",
-      "views": 334362,
-      "url": "https://www.youtube.com/watch?v=P09yIH-K0t8"
+      "publishedAt": "2026-12-22T09:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/by7pqCzTFnk/maxresdefault.jpg",
+      "views": 101806,
+      "url": "https://www.youtube.com/watch?v=by7pqCzTFnk"
     },
     {
       "id": "blPcw1yem4o",
@@ -1629,18 +1649,18 @@
       "category": "Music",
       "publishedAt": "2026-12-23T10:59:17Z",
       "thumbnail": "https://i.ytimg.com/vi/blPcw1yem4o/maxresdefault.jpg",
-      "views": 186443,
+      "views": 211600,
       "url": "https://www.youtube.com/watch?v=blPcw1yem4o"
     },
     {
-      "id": "b-hl7GM2VjY",
-      "title": "四大兵種強勢出擊！卯足全力極限1v2反殺..最後連核彈兵都派出來了！【Rivals 競爭者】",
-      "channel": "RD 阿東",
+      "id": "daYb1giL2XQ",
+      "title": "【Sirenia海牛】來看FS VS TEN 泰國內戰誰會前進四強!?",
+      "channel": "Sirenia海牛",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T10:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/b-hl7GM2VjY/maxresdefault.jpg",
-      "views": 73335,
-      "url": "https://www.youtube.com/watch?v=b-hl7GM2VjY"
+      "publishedAt": "2026-12-20T15:35:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/daYb1giL2XQ/maxresdefault.jpg",
+      "views": 125315,
+      "url": "https://www.youtube.com/watch?v=daYb1giL2XQ"
     },
     {
       "id": "cBb54DSFt9U",
@@ -1649,18 +1669,18 @@
       "category": "Music",
       "publishedAt": "2026-12-09T10:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/cBb54DSFt9U/maxresdefault.jpg",
-      "views": 2857000,
+      "views": 2863087,
       "url": "https://www.youtube.com/watch?v=cBb54DSFt9U"
     },
     {
-      "id": "4y5_pzhCQmc",
-      "title": "因宣傳PS5主機擁有最棒體驗而被玩家打臉！索尼為了避免玩家破防棄坑遊戲而申請新專利？2026年最具爭議的遊戲公司【索尼 Playstation】的爭議事件",
-      "channel": "GamerSecret 玩家機密",
+      "id": "5ZxToDY7xdY",
+      "title": "【GTA6 攻略】錯過就沒了！超好看隱藏服裝收集！任務限定服裝保存技巧、露西亞兔兔睡衣＆傑森專屬套裝！",
+      "channel": "達爾 daerr",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T11:01:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/4y5_pzhCQmc/maxresdefault.jpg",
-      "views": 141285,
-      "url": "https://www.youtube.com/watch?v=4y5_pzhCQmc"
+      "publishedAt": "2026-12-22T09:30:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/5ZxToDY7xdY/maxresdefault.jpg",
+      "views": 33835,
+      "url": "https://www.youtube.com/watch?v=5ZxToDY7xdY"
     },
     {
       "id": "oOkk8T1WoEk",
@@ -1669,18 +1689,18 @@
       "category": "Music",
       "publishedAt": "2026-12-10T21:58:39Z",
       "thumbnail": "https://i.ytimg.com/vi/oOkk8T1WoEk/maxresdefault.jpg",
-      "views": 1888140,
+      "views": 1907255,
       "url": "https://www.youtube.com/watch?v=oOkk8T1WoEk"
     },
     {
-      "id": "bA5fFICYjWU",
-      "title": "【NowLoadingが終わらない】終わらせたい『NowLoading』をッッ！ぺこ！【ホロライブ/兎田ぺこら】",
-      "channel": "Pekora Ch. 兎田ぺこら",
+      "id": "b-hl7GM2VjY",
+      "title": "四大兵種強勢出擊！卯足全力極限1v2反殺..最後連核彈兵都派出來了！【Rivals 競爭者】",
+      "channel": "RD 阿東",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T15:47:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/bA5fFICYjWU/maxresdefault.jpg",
-      "views": 777717,
-      "url": "https://www.youtube.com/watch?v=bA5fFICYjWU"
+      "publishedAt": "2026-12-23T10:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/b-hl7GM2VjY/maxresdefault.jpg",
+      "views": 80052,
+      "url": "https://www.youtube.com/watch?v=b-hl7GM2VjY"
     },
     {
       "id": "XF6lYAFK7UE",
@@ -1689,8 +1709,28 @@
       "category": "Music",
       "publishedAt": "2026-12-22T10:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/XF6lYAFK7UE/maxresdefault.jpg",
-      "views": 344527,
+      "views": 360336,
       "url": "https://www.youtube.com/watch?v=XF6lYAFK7UE"
+    },
+    {
+      "id": "4y5_pzhCQmc",
+      "title": "因宣傳PS5主機擁有最棒體驗而被玩家打臉！索尼為了避免玩家破防棄坑遊戲而申請新專利？2026年最具爭議的遊戲公司【索尼 Playstation】的爭議事件",
+      "channel": "GamerSecret 玩家機密",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T11:01:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/4y5_pzhCQmc/maxresdefault.jpg",
+      "views": 142356,
+      "url": "https://www.youtube.com/watch?v=4y5_pzhCQmc"
+    },
+    {
+      "id": "bA5fFICYjWU",
+      "title": "【NowLoadingが終わらない】終わらせたい『NowLoading』をッッ！ぺこ！【ホロライブ/兎田ぺこら】",
+      "channel": "Pekora Ch. 兎田ぺこら",
+      "category": "Gaming",
+      "publishedAt": "2026-12-20T15:47:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/bA5fFICYjWU/maxresdefault.jpg",
+      "views": 778389,
+      "url": "https://www.youtube.com/watch?v=bA5fFICYjWU"
     },
     {
       "id": "h4U-Ox7UiCY",
@@ -1699,18 +1739,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T10:15:32Z",
       "thumbnail": "https://i.ytimg.com/vi/h4U-Ox7UiCY/maxresdefault.jpg",
-      "views": 96055,
+      "views": 99947,
       "url": "https://www.youtube.com/watch?v=h4U-Ox7UiCY"
     },
     {
-      "id": "facbcD1b2B4",
-      "title": "TAEYEON 태연 'Unspecial' MV",
-      "channel": "SMTOWN",
-      "category": "Music",
-      "publishedAt": "2026-11-30T09:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/facbcD1b2B4/maxresdefault.jpg",
-      "views": 3921763,
-      "url": "https://www.youtube.com/watch?v=facbcD1b2B4"
+      "id": "6ECbM5dCEsI",
+      "title": "【GTA 6】DAY18  聖誕女人出沒注意！兩人發錢寒！？平安夜其實我只想要錢！？？｜俠盜獵車手VI｜姐姐GG｜🌙24-12-2026",
+      "channel": "姐姐GG",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T20:17:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/6ECbM5dCEsI/maxresdefault.jpg",
+      "views": 4968,
+      "url": "https://www.youtube.com/watch?v=6ECbM5dCEsI"
     },
     {
       "id": "ht8_LDjiv8Q",
@@ -1719,8 +1759,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T09:49:19Z",
       "thumbnail": "https://i.ytimg.com/vi/ht8_LDjiv8Q/maxresdefault.jpg",
-      "views": 214637,
+      "views": 225709,
       "url": "https://www.youtube.com/watch?v=ht8_LDjiv8Q"
+    },
+    {
+      "id": "Sm5pek69_30",
+      "title": "我邀請了兩位荒野Coser與我一起完成亂鬥聖誕節挑戰! (聖誕節特輯)",
+      "channel": "馬克杯",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T11:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/Sm5pek69_30/maxresdefault.jpg",
+      "views": 50174,
+      "url": "https://www.youtube.com/watch?v=Sm5pek69_30"
     },
     {
       "id": "i4XzwlCJtLU",
@@ -1729,7 +1779,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T11:29:51Z",
       "thumbnail": "https://i.ytimg.com/vi/i4XzwlCJtLU/maxresdefault.jpg",
-      "views": 56478,
+      "views": 65972,
       "url": "https://www.youtube.com/watch?v=i4XzwlCJtLU"
     },
     {
@@ -1739,18 +1789,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T07:25:49Z",
       "thumbnail": "https://i.ytimg.com/vi/wXFa6-x0Rpo/maxresdefault.jpg",
-      "views": 56023,
+      "views": 57921,
       "url": "https://www.youtube.com/watch?v=wXFa6-x0Rpo"
     },
     {
-      "id": "uWASGZsFu3c",
-      "title": "PAD パズドラ 佐助X大蛇丸 暗十字隊！產珠角竟然無解Lock?大蛇丸自回超高？",
-      "channel": "石像鬼 阿鬼",
+      "id": "IunhB-uZF9I",
+      "title": "《魔物獵人：旅人》官方大轉彎！銀幣無上限！？絲特莉雅根本沒改弱！尤米亞影片一起看～明天S1雷狼龍開打！【三叔公】",
+      "channel": "三叔公",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T10:54:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/uWASGZsFu3c/maxresdefault.jpg",
-      "views": 10415,
-      "url": "https://www.youtube.com/watch?v=uWASGZsFu3c"
+      "publishedAt": "2026-12-24T10:41:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/IunhB-uZF9I/maxresdefault.jpg",
+      "views": 11179,
+      "url": "https://www.youtube.com/watch?v=IunhB-uZF9I"
     },
     {
       "id": "k3H2zd9Lr9U",
@@ -1759,7 +1809,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T11:30:18Z",
       "thumbnail": "https://i.ytimg.com/vi/k3H2zd9Lr9U/maxresdefault.jpg",
-      "views": 25503,
+      "views": 26143,
       "url": "https://www.youtube.com/watch?v=k3H2zd9Lr9U"
     },
     {
@@ -1769,18 +1819,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-18T11:07:40Z",
       "thumbnail": "https://i.ytimg.com/vi/3PVmCKS-B5s/maxresdefault.jpg",
-      "views": 559959,
+      "views": 564488,
       "url": "https://www.youtube.com/watch?v=3PVmCKS-B5s"
     },
     {
-      "id": "EalMJpoCKGc",
-      "title": "holy aura",
-      "channel": "Ken",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/EalMJpoCKGc/maxresdefault.jpg",
-      "views": 127507,
-      "url": "https://www.youtube.com/watch?v=EalMJpoCKGc"
+      "id": "-l5IdXpkD-4",
+      "title": "I Got Possessed in Minecraft",
+      "channel": "ManePear",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T12:01:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/-l5IdXpkD-4/maxresdefault.jpg",
+      "views": 661752,
+      "url": "https://www.youtube.com/watch?v=-l5IdXpkD-4"
+    },
+    {
+      "id": "Eng6IdH2WfA",
+      "title": "壓制戰差評如潮?! 淺談近期更新! 標籤太限制?關卡太多?電腦太蠢?【CC字幕 SD 鋼彈 G 世代 永恆】",
+      "channel": "帽子遊戲頻道",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T13:37:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/Eng6IdH2WfA/maxresdefault.jpg",
+      "views": 6347,
+      "url": "https://www.youtube.com/watch?v=Eng6IdH2WfA"
     },
     {
       "id": "nOIH8ja_WKw",
@@ -1789,7 +1849,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T09:09:23Z",
       "thumbnail": "https://i.ytimg.com/vi/nOIH8ja_WKw/maxresdefault.jpg",
-      "views": 843331,
+      "views": 843996,
       "url": "https://www.youtube.com/watch?v=nOIH8ja_WKw"
     },
     {
@@ -1799,7 +1859,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T11:57:39Z",
       "thumbnail": "https://i.ytimg.com/vi/1vZxysaNo98/maxresdefault.jpg",
-      "views": 315470,
+      "views": 316561,
       "url": "https://www.youtube.com/watch?v=1vZxysaNo98"
     },
     {
@@ -1809,7 +1869,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-22T10:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/bhO7BZi0ci8/maxresdefault.jpg",
-      "views": 71903,
+      "views": 73509,
       "url": "https://www.youtube.com/watch?v=bhO7BZi0ci8"
     },
     {
@@ -1819,7 +1879,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-19T10:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/0WBYyQLxfRE/maxresdefault.jpg",
-      "views": 122882,
+      "views": 124386,
       "url": "https://www.youtube.com/watch?v=0WBYyQLxfRE"
     },
     {
@@ -1829,7 +1889,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T11:19:06Z",
       "thumbnail": "https://i.ytimg.com/vi/GArfdxjaJy0/maxresdefault.jpg",
-      "views": 64169,
+      "views": 64762,
       "url": "https://www.youtube.com/watch?v=GArfdxjaJy0"
     },
     {
@@ -1839,7 +1899,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T16:20:47Z",
       "thumbnail": "https://i.ytimg.com/vi/Des_syfoX6o/maxresdefault.jpg",
-      "views": 207250,
+      "views": 209288,
       "url": "https://www.youtube.com/watch?v=Des_syfoX6o"
     },
     {
@@ -1849,7 +1909,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T09:00:36Z",
       "thumbnail": "https://i.ytimg.com/vi/XQNqsnDVb-4/maxresdefault.jpg",
-      "views": 38124,
+      "views": 38715,
       "url": "https://www.youtube.com/watch?v=XQNqsnDVb-4"
     },
     {
@@ -1859,7 +1919,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T18:02:51Z",
       "thumbnail": "https://i.ytimg.com/vi/w3Dt9vOoFEY/maxresdefault.jpg",
-      "views": 3648,
+      "views": 3780,
       "url": "https://www.youtube.com/watch?v=w3Dt9vOoFEY"
     },
     {
@@ -1869,7 +1929,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T04:15:06Z",
       "thumbnail": "https://i.ytimg.com/vi/VC4pnNqlwXU/maxresdefault.jpg",
-      "views": 41389,
+      "views": 47533,
       "url": "https://www.youtube.com/watch?v=VC4pnNqlwXU"
     },
     {
@@ -1879,7 +1939,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T11:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/b6idYBadLSo/maxresdefault.jpg",
-      "views": 6500,
+      "views": 6508,
       "url": "https://www.youtube.com/watch?v=b6idYBadLSo"
     },
     {
@@ -1889,7 +1949,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T12:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/ENs8a53JeX4/maxresdefault.jpg",
-      "views": 63348,
+      "views": 65736,
       "url": "https://www.youtube.com/watch?v=ENs8a53JeX4"
     },
     {
@@ -1899,7 +1959,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-19T21:45:44Z",
       "thumbnail": "https://i.ytimg.com/vi/FRvuovuyUhE/maxresdefault.jpg",
-      "views": 2407911,
+      "views": 2454190,
       "url": "https://www.youtube.com/watch?v=FRvuovuyUhE"
     },
     {
@@ -1909,7 +1969,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T09:27:56Z",
       "thumbnail": "https://i.ytimg.com/vi/5Rren7ZVMz8/maxresdefault.jpg",
-      "views": 17472,
+      "views": 18032,
       "url": "https://www.youtube.com/watch?v=5Rren7ZVMz8"
     },
     {
@@ -1919,8 +1979,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T11:04:49Z",
       "thumbnail": "https://i.ytimg.com/vi/7yzv3T4Oles/maxresdefault.jpg",
-      "views": 175291,
+      "views": 182953,
       "url": "https://www.youtube.com/watch?v=7yzv3T4Oles"
+    },
+    {
+      "id": "NUMP-k_d1OI",
+      "title": "サイレントヒルfやるやで",
+      "channel": "Ado",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T14:32:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/NUMP-k_d1OI/maxresdefault.jpg",
+      "views": 827412,
+      "url": "https://www.youtube.com/watch?v=NUMP-k_d1OI"
     },
     {
       "id": "OzNmpcR42SU",
@@ -1929,78 +1999,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-18T09:00:00Z",
       "thumbnail": "https://i.ytimg.com/vi/OzNmpcR42SU/maxresdefault.jpg",
-      "views": 175174,
+      "views": 176617,
       "url": "https://www.youtube.com/watch?v=OzNmpcR42SU"
-    },
-    {
-      "id": "utkpf_qeAr8",
-      "title": "《魔物獵人：旅人》S1前必須知道的事！2隻新角技能搶先看！武器改動、鋼龍繪影、輝光結晶、12/23重要改動！香港課金比台灣多！？iPhone Duo終於適配～【三叔公】",
-      "channel": "三叔公",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T09:00:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/utkpf_qeAr8/maxresdefault.jpg",
-      "views": 20901,
-      "url": "https://www.youtube.com/watch?v=utkpf_qeAr8"
-    },
-    {
-      "id": "XbNyc7Azh7A",
-      "title": "Protecting the Tomb of the Minecraft Mafia",
-      "channel": "FlameFrags",
-      "category": "Gaming",
-      "publishedAt": "2026-12-07T14:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/XbNyc7Azh7A/maxresdefault.jpg",
-      "views": 12842328,
-      "url": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
-    },
-    {
-      "id": "za3grCzoRNU",
-      "title": "從技術遊戲到數值遊戲，龍族拼圖這 15 年發生了什麼？｜《龍族拼圖》《神魔之塔》",
-      "channel": "遊幕遊",
-      "category": "Gaming",
-      "publishedAt": "2026-12-18T04:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/za3grCzoRNU/maxresdefault.jpg",
-      "views": 312532,
-      "url": "https://www.youtube.com/watch?v=za3grCzoRNU"
-    },
-    {
-      "id": "ZmJblQr3UAk",
-      "title": "【白銀之城】論角色設計的藝術!! | 懸疑推理與白銀幻想 | 年度最佳雨天遊戲",
-      "channel": "平民遊戲工作室 | Ordinary Gaming Studio",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T10:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZmJblQr3UAk/maxresdefault.jpg",
-      "views": 10061,
-      "url": "https://www.youtube.com/watch?v=ZmJblQr3UAk"
-    },
-    {
-      "id": "iOjP9rejz0c",
-      "title": "MHN 麻痹【蓄力】武器攻略!!速刷10星实战秀!!【麻痺チャージ武器攻略!! ★10モンスター爆速周回＆実戦集!!】",
-      "channel": "艾路",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T09:30:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/iOjP9rejz0c/maxresdefault.jpg",
-      "views": 14192,
-      "url": "https://www.youtube.com/watch?v=iOjP9rejz0c"
-    },
-    {
-      "id": "sbcjwtEDFBE",
-      "title": "美納斯，一場都輸不了！",
-      "channel": "Smite 史邁",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T12:45:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/sbcjwtEDFBE/maxresdefault.jpg",
-      "views": 57016,
-      "url": "https://www.youtube.com/watch?v=sbcjwtEDFBE"
-    },
-    {
-      "id": "XHAtz5gOJPU",
-      "title": "12月22日直播总结·卡池篇！限定G自我+命运SpecII确认…一击必杀第二次复刻！？｜SD高达G世纪永恒｜GGET｜機動戰士鋼彈｜SD鋼彈｜G Generation ETERNAL",
-      "channel": "守矢早苗Moriya",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T14:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/XHAtz5gOJPU/maxresdefault.jpg",
-      "views": 17505,
-      "url": "https://www.youtube.com/watch?v=XHAtz5gOJPU"
     }
   ],
   "error": ""

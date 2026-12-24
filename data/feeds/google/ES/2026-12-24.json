@@ -761,6 +761,261 @@
           "imageSource": "CNBC"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-24T20:22:30.979Z",
+      "items": [
+        {
+          "title": "weather tomorrow",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Wet spell ahead: PAU advises farmers not to irrigate fields",
+              "url": "https://www.hindustantimes.com/cities/chandigarh-news/wet-spell-ahead-pau-advises-farmers-not-to-irrigate-fields-101798132753540.html",
+              "source": "Hindustan Times"
+            },
+            {
+              "title": "Chandigarh Tricity to see 3-day Christmas rain spell, thunderstorms; temperatures set to dip",
+              "url": "https://www.tribuneindia.com/news/chandigarh/chandigarh-tricity-to-see-3-day-christmas-rain-spell-thunderstorms-temperatures-set-to-dip/",
+              "source": "The Tribune"
+            },
+            {
+              "title": "Weather tomorrow, December 24: IMD forecasts rain in parts of north India, dense fog to persist across sev",
+              "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-today-december-24-imd-forecasts-rain-in-parts-of-north-india-dense-fog-to-persist-across-several-states/articleshow/136989653.cms",
+              "source": "The Economic Times"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEL5m4l0muk5e13Gdlotk3rJ5W4WFUnYwS9HK0OQlO49JgijXZ5W-10bi07hw",
+          "imageSource": "Hindustan Times"
+        },
+        {
+          "title": "luis de la fuente",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Luis de la Fuente, seleccionador de España: “En Navidad, dejo su sitio al que cocina. Nos juntamos mucho en familia, es una época que me gusta”",
+              "url": "https://www.marca.com/bienestar/alimentacion/2026/12/23/luis-fuente-seleccionador-espana-navidad-dejo-sitio-cocina-juntamos-familia-epoca-me-gusta.html",
+              "source": "MARCA"
+            },
+            {
+              "title": "Luis de la Fuente: \"En Navidad nos juntamos mucho la familia, pero no cocino, y el resto del año tampoco. Soy de buen comer y disfruto de la buena mesa. Prefiero los Reyes Magos antes que Papá Noel\"",
+              "url": "https://www.semana.es/corazon/luis-fuente-navidad-nos-juntamos-mucho-familia-pero-no-cocino-resto-ano-tampoco-soy-buen-comer-disfruto-buena-mesa-prefiero-reyes-magos-antes-que-papa-noel_2824183",
+              "source": "Semana"
+            },
+            {
+              "title": "Luis de la Fuente: «Sólo pido salud, lo demás hay que ganárselo»",
+              "url": "https://okdiario.com/deportes/luis-fuente-solo-pido-salud-lo-demas-hay-que-ganarselo-21454903",
+              "source": "OkDiario"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4ROZWcGYFiKPeK6UhauFevIstHU5DfGrd1BLxgxjnsx44cLsLgYiDzJsPJw0",
+          "imageSource": "MARCA"
+        },
+        {
+          "title": "lara ferreiro",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Así fue la última Navidad del rey Juan Carlos en España: con problemas de salud, sin grandes festejos y el fin del 'christmas' posado con Sofía",
+              "url": "https://www.telecinco.es/famosos/20261224/rey-juan-carlos-ultima-navidad-espana-problemas-salud-sin-festejos-fin-christmas-sofia_18_021035390.html",
+              "source": "Telecinco"
+            },
+            {
+              "title": "Lara Ferreiro, psicóloga: \"Las visitas de las infantas Elena y Cristina a Juan Carlos I durante las Navidades podrían desempeñar una importante función protectora frente al sentimiento de desconexión\"",
+              "url": "https://www.semana.es/realeza/lara-ferreiro-psicologa-visitas-infantas-elena-cristina-juan-carlos-durante-navidades-podrian-desempenar-importante-funcion-protectora-frente-sentimiento-desconexion_2824265",
+              "source": "Semana"
+            },
+            {
+              "title": "Navidad en Zarzuela: de la ausencia de Juan Carlos I a la fecha más difícil para Doña Sofía",
+              "url": "https://www.articulo14.es/politica/casa-real/navidad-en-zarzuela-de-la-ausencia-de-juan-carlos-i-a-la-fecha-mas-dificil-para-dona-sofia-20261224.html",
+              "source": "Artículo 14"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR32-aVL9blYp7rNXAYufTcgqGH-9DLVGp-1xd4RKk2GIhSyAXK_Pu9cP5xEAg",
+          "imageSource": "Telecinco"
+        },
+        {
+          "title": "raja casablanca",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Raja - Wydad : comment regarder gratuitement le grand derby marocain le soir du réveillon ?",
+              "url": "https://www.football365.fr/raja-wydad-comment-regarder-gratuitement-le-grand-derby-marocain-le-soir-du-reveillon-10335141.html",
+              "source": "Football365"
+            },
+            {
+              "title": "Le Raja Casablanca s'offre le derby casablancais",
+              "url": "https://fr.hespress.com/501781-le-raja-casablanca-soffre-le-derby-casablancais.html",
+              "source": "Hespress Français - Actualités du Maroc"
+            },
+            {
+              "title": "Rachid Taoussi : « Le derby est le match qui consacre un entraîneur aux yeux des Casablancais",
+              "url": "https://radiomars.ma/fr/?p=9724",
+              "source": "RADIOMARS"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtGAh3dMWFSAlat7IJWtDwPspvIPdA-dee1LF-iVBUmoKowoSLetczb26TpJU",
+          "imageSource": "Football365"
+        },
+        {
+          "title": "cueva",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T19:50:00.000Z",
+          "news": [
+            {
+              "title": "Ni príncipe godo ni murió en la Edad del Hierro: un nuevo estudio reescribe la historia del esqueleto hallado en una cueva de Burgos",
+              "url": "https://historia.nationalgeographic.com.es/actualidad/ni-principe-godo-ni-murio-edad-hierro-nuevo-estudio-reescribe-historia-esqueleto-hallado-cueva-burgos_27531",
+              "source": "Historia National Geographic"
+            },
+            {
+              "title": "El «príncipe» de la Edad del Bronce encontrado en una cueva de Burgos murió siglos antes de que alguien le dejara al lado un cinturón de estilo tartésico",
+              "url": "https://www.labrujulaverde.com/2026/12/el-principe-de-la-edad-del-bronce-encontrado-en-una-cueva-de-burgos-murio-siglos-antes-de-que-alguien-le-dejara-al-lado-un-cinturon-de-estilo-tartesico",
+              "source": "La Brújula Verde"
+            },
+            {
+              "title": "La comarca de Tarazona y el Moncayo se llena de belenes en una ruta que recorre 17 puntos",
+              "url": "https://www.iglesiaenaragon.com/la-comarca-de-tarazona-y-el-moncayo-se-llena-de-belenes-en-una-ruta-que-recorre-17-puntos",
+              "source": "Iglesia en Aragon"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX5wlyyXrOIHZ82JEgO7Kr93KWy-lG03YHRkwneM06f1knv3LE8YWWeeIPh8w",
+          "imageSource": "Historia National Geographic"
+        },
+        {
+          "title": "chuck norris",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T19:50:00.000Z",
+          "news": [
+            {
+              "title": "Chuck Norris Honored By Family in Tribute Post on First Christmas Eve Since Death",
+              "url": "https://www.tmz.com/2026/12/24/chuck-norris-family-mourns-his-death-christmas-holiday/",
+              "source": "TMZ"
+            },
+            {
+              "title": "De Clint Eastwood y Michael Caine a Dolly Parton y Chuck Norris: 50 famosos que nos han dejado en 2026",
+              "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261224/famosos-fallecidos-2026-137315503",
+              "source": "El Periódico"
+            },
+            {
+              "title": "Las personalidades del cine que se fueron en 2026",
+              "url": "https://theobjective.com/cultura/cine/2026-12-22/fallecidos-cine-2026-dejate-de-peliculas/",
+              "source": "The Objective"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtyS-TWdhZ81DRB-EwsHGQQGLNTiasKz4YbJnIUl9WIVDB84CZ2DwRckvBDEs",
+          "imageSource": "TMZ"
+        },
+        {
+          "title": "pago",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T19:20:00.000Z",
+          "news": [
+            {
+              "title": "El Cabildo inicia el pago de cerca de 3 millones a los propietarios afectados por la expropiación de la carretera de La Laguna a Las Norias",
+              "url": "https://www.eldiario.es/canariasahora/lapalmaahora/politica/cabildo-inicia-pago-cerca-3-millones-euros-propietarios-afectados-expropiacion-carretera-laguna-norias_1_13758546.html",
+              "source": "elDiario.es"
+            },
+            {
+              "title": "Expropiación de terrenos en La Palma: qué falta aún",
+              "url": "https://www.canariasenpleno.com/expropiacion-terrenos-la-palma/",
+              "source": "Canarias en Pleno"
+            },
+            {
+              "title": "El Cabildo de La Palma inicia el pago de las expropiaciones de la carretera LP-213 entre La Laguna y Las Norias",
+              "url": "https://www.diariopalmero.es/texto-diario/mostrar/6145174/cabildo-palma-inicia-pago-expropiaciones-carretera-lp-213-entre-laguna-norias",
+              "source": "Diario Palmero"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG6xUf4PLIEiu-eTymyq954GTg8cTuorAWjsLpp3ni33oqe1UwA8YgtuzF5cM",
+          "imageSource": "elDiario.es"
+        },
+        {
+          "title": "superluna nochebuena",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-24T19:10:00.000Z",
+          "news": [
+            {
+              "title": "La víspera de Navidad y la última superluna de 2026, entre las imágenes del día",
+              "url": "https://www.lavanguardia.com/fotos/20261224/11716709/vispera-navidad-ultima-superluna-2026-imagenes-dia.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "Una superluna histórica saldrá del mar en Castellón esta Nochebuena",
+              "url": "https://www.elperiodicomediterraneo.com/castello-provincia/2026/12/24/superluna-historica-saldra-mar-castellon-137809012.html",
+              "source": "El Periódico Mediterráneo"
+            },
+            {
+              "title": "La superluna de Nochebuena ilumina el cielo de Salamanca con la Luna llena más cercana a la Tierra de 2026",
+              "url": "https://www.salamanca24horas.com/local/superluna-nochebuena-ilumina-cielo-salamanca-luna-llena-cercana-tierra-2026",
+              "source": "Salamanca24horas"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSiRzukw7oSECVk7Eip_1pvhJRDZKBmWCviSXLXkccKBaZ5jCApxgaTPhb-BYk",
+          "imageSource": "La Vanguardia"
+        },
+        {
+          "title": "ceramica cleopatra fc - al-ahly",
+          "traffic": "200+",
+          "category": "Sports",
+          "started": "2026-12-24T19:00:00.000Z",
+          "news": [
+            {
+              "title": "Ceramica Cleopatra vs Al Ahly SC prediction and betting tips 24 December 2026",
+              "url": "https://dailysports.net/predictions/can-al-ahly-close-the-gap-on-pyramids-ceramica-cleopatra-vs-al-ahly-prediction-december-24-2026/",
+              "source": "Dailysports"
+            },
+            {
+              "title": "Al Ahly can cut Pyramids’ lead to five points without Emam Ashour",
+              "url": "https://sportnewsafrica.com/en/news/al-ahly-can-cut-pyramids-lead-to-five-points-without-emam-ashour/",
+              "source": "Sport News Africa"
+            },
+            {
+              "title": "Al Ahly in the Nile League tonight + a packed Premier League Saturday",
+              "url": "https://enterpriseam.com/egypt/2026/12/24/al-ahly-in-the-nile-league-tonight-a-packed-premier-league-saturday/",
+              "source": "EnterpriseAM"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbMElMp43F7dzYaNSvvDzzAfdfEGWmGiL09wRml4hS7pke4H7-4lF8pBHFzPs",
+          "imageSource": "Dailysports"
+        },
+        {
+          "title": "concierto",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T18:50:00.000Z",
+          "news": [
+            {
+              "title": "Kate Middleton, a horas de su esperado concierto navideño en la Abadía de Westminster: sus emotivas y simbólicas palabras",
+              "url": "https://www.hola.com/realeza/casa_inglesa/20261224942895/kate-middleton-esperado-concierto-navideno-emotivas-simbolicas-palabras/",
+              "source": "HOLA"
+            },
+            {
+              "title": "El plan secreto de Kate Middleton con Carlota y Luis horas antes de Navidad: el motivo por el que faltó el príncipe Jorge",
+              "url": "https://www.lavanguardia.com/gente/20261224/11716502/plan-secreto-kate-middleton-carlota-luis-horas-navidad-motivo-falto-principe-jorge.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "Visita sorpresa de Kate Middleton y sus hijos Carlota y Luis a un tradicional espectáculo musical navideño",
+              "url": "https://www.20minutos.es/gente/visita-sorpresa-kate-middleton-sus-hijos-carlota-luis-un-tradicional-espectaculo-musical-navideno_7077526_0.html",
+              "source": "20 Minutos"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBdW3oWYUs5qZGwyTiS-6tMpbxPUz7DP9bBp1UCdwMVec6-FmNRwpkTe9RSgA",
+          "imageSource": "HOLA"
+        }
+      ]
     }
   ]
 }
