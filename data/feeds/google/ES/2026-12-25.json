@@ -256,6 +256,261 @@
           "imageSource": "elDiario.es"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-25T06:41:07.859Z",
+      "items": [
+        {
+          "title": "vivienda",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T06:30:00.000Z",
+          "news": [
+            {
+              "title": "El Supremo da la razón a un torero que reclamó el desahucio de una casa que cedió a su mozo de espadas en 1971 y ocupaban los hijos",
+              "url": "https://www.elmundo.es/madrid/2026/12/24/6b2cbbd921efa0756e8b45ac.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "Un torero cede una casa a su mozo de espadas en 1971 y, más de 50 años después, el Supremo obliga a los hijos a dejarla: “Está acreditado que es titular”",
+              "url": "https://www.lavanguardia.com/vida/20261224/11716247/torero-cede-casa-mozo-espadas-1971-mas-50-anos-supremo-obliga-hijos-dejarla-esta-acreditado-titular.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "El Supremo confirma el desahucio de la vivienda que un torero prestó a su mozo de espadas hace más de 50 años",
+              "url": "https://www.libertaddigital.com/libremercado/2026-12-24/el-supremo-confirma-el-desahucio-de-la-vivienda-que-un-torero-presto-a-su-mozo-de-espadas-hace-mas-de-50-anos-7509490/",
+              "source": "Libertad Digital"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaCgmzLBTTYoLlZ4dAF1UDRF9IoAovkhkOM9FMMKRJwUyJVF3XhCTBo82x1-E",
+          "imageSource": "El Mundo"
+        },
+        {
+          "title": "huelga",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T06:20:00.000Z",
+          "news": [
+            {
+              "title": "La primera huelga nacional del reparto a domicilio llama a parar a 27.000 asalariados",
+              "url": "https://elpais.com/economia/2026-12-25/la-primera-huelga-nacional-del-reparto-a-domicilio-llama-a-parar-a-27000-asalariados.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "El inesperado 'affaire' entre Uber y Glovo: por qué debería importarte si pides comida a domicilio",
+              "url": "https://www.elconfidencial.com/tecnologia/2026-12-23/uber-glovo-competencia-compra_4492434/",
+              "source": "El Confidencial"
+            },
+            {
+              "title": "Aclaín es uno de los «riders» más antiguos de A Coruña: «Nos sancionan con 7 días sin sueldo si no llegamos a tiempo a la entrega»",
+              "url": "https://www.lavozdegalicia.es/noticia/coruna/2026/12/22/aclain-riders-antiguos-coruna-sancionan-7-dias-sueldo-llegamos-tiempo-entrega/00031797937651232630544.htm",
+              "source": "La Voz de Galicia"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmhJaj7sTvi58uE5SrEbYQmq0tE9urUynELlS_cqU1w9lb9-NGoS1X3cfj4eg",
+          "imageSource": "EL PAÍS"
+        },
+        {
+          "title": "juan carlos peinado",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Juan Carlos Peinado demandará a Gonzalo Miró por sus reiterados ataques en televisión",
+              "url": "https://okdiario.com/espana/juan-carlos-peinado-demanda-gonzalo-miro-sus-reiterados-ataques-television-21462586",
+              "source": "OkDiario"
+            },
+            {
+              "title": "¡Tiembla, Gonzalo Miró! El juez Peinado demandará al ’todólogo’ sanchista por los reiterados ataques a su instrucción sobre Begoña Gómez",
+              "url": "https://www.periodistadigital.com/periodismo/20261224/tiembla-gonzalo-miro-juez-peinado-demandara-todologo-sanchista-reiterados-ataques-instruccion-begona-gomez-noticia-689405280091/",
+              "source": "Periodista Digital"
+            },
+            {
+              "title": "La Audiencia obliga a corregir la causa contra Begoña Gómez antes de llevarla a juicio",
+              "url": "https://www.elplural.com/sociedad/tribunales/audiencia-obliga-corregir-causa-contra-begona-gomez-antes-llevarla-juicio_807831102",
+              "source": "Elplural.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW2xDyNx7OcRz3UnZDK4JcxNQCSTHfJJYVECJ3F1Q8JZi4hMf1hVsm2AzPpsI",
+          "imageSource": "OkDiario"
+        },
+        {
+          "title": "a que hora abre el metro el 25 de diciembre",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Horarios del Metro de Madrid, EMT y Cercanías RENFE: ¿a qué hora abren y cierran en Nochebuena y Navidad?",
+              "url": "https://as.com/actualidad/sociedad/horarios-del-metro-de-madrid-emt-y-cercanias-renfe-a-que-hora-abren-y-cierran-en-nochebuena-y-navidad-f202612-n/",
+              "source": "Diario AS"
+            },
+            {
+              "title": "Dispositivo especial de Navidad en el transporte público de Madrid: líneas reforzadas y cortes previstos",
+              "url": "https://www.telemadrid.es/noticias/madrid/navidad-dispositivo-especial-metro-madrid-emt-transporte-publico_1_2890580.html",
+              "source": "Telemadrid"
+            },
+            {
+              "title": "Recorte de horarios en Metro de Madrid y autobuses por Nochebuena y Navidad",
+              "url": "https://www.eldiario.es/madrid/somos/recorte-horarios-metro-madrid-autobuses-nochebuena-navidad_1_13757573.html",
+              "source": "elDiario.es"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFY_vFlgjoEzDV9RD5GnHy3HmSl2ZHZr0JGpqyCiq4yaj4AqhIuXXm_TYd8hs",
+          "imageSource": "Diario AS"
+        },
+        {
+          "title": "marruecos",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-25T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Marruecos hace oficial la salida de Jorge Vilda",
+              "url": "https://www.marca.com/futbol/futbol-femenino/2026/12/24/marruecos-oficial-salida-jorge-vilda.html",
+              "source": "MARCA"
+            },
+            {
+              "title": "\"Me marcho profundamente orgulloso del camino recorrido\"",
+              "url": "https://www.mundodeportivo.com/futbol/femenino/20261224/1004266720/me-marcho-profundamente-orgulloso-camino-recorrido.html",
+              "source": "Mundo Deportivo"
+            },
+            {
+              "title": "Marruecos hace oficial el cese de Jorge Vilda dos meses después de fichar a Éric Blahic",
+              "url": "https://www.abc.es/deportes/futbol/marruecos-oficial-cese-jorge-vilda-dos-meses-20261224160400-nt.html",
+              "source": "ABC"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTM0TjkPi26reGriKDa1Zmhswiqb2dxzDR25sC59kbzq_vinhtcnHLB_1SUd_Q",
+          "imageSource": "MARCA"
+        },
+        {
+          "title": "sorteo lotería nacional",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Lotería Nacional: comprobar sorteo del jueves 24 de diciembre",
+              "url": "https://elpais.com/sorteos/2026-12-24/loteria-nacional-sorteo-del-jueves-24-de-diciembre.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Lotería Nacional: comprobar resultado final y todos los premios del sorteo de ayer jueves 24 de diciembre",
+              "url": "https://www.lavanguardia.com/loterias/20261224/11716734/loteria-nacional-sorteo-hoy-jueves-24-de-diciembre-resultado-premios-en-directo.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "El boleto ganador de la Lotería Nacional de España del jueves 24 de diciembre de 2026 y los números con reintegro",
+              "url": "https://www.elpais.com.uy/mundo/espana/el-boleto-ganador-de-la-loteria-nacional-de-espana-del-jueves-24-de-diciembre-de-2026-y-los-numeros-con-reintegro",
+              "source": "EL PAÍS Uruguay"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjFg7i8GSZcCDT5yB_npRzBPYy_HvnF9cNkL6Du6-gKL_hQhbvAckfaqiUgNk",
+          "imageSource": "EL PAÍS"
+        },
+        {
+          "title": "policía",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T05:40:00.000Z",
+          "news": [
+            {
+              "title": "La Policía de Singapur abate a un conductor de autobús que embistió a decenas de vehículos cuando iba a \"ver extraterrestres\"",
+              "url": "https://www.20minutos.es/internacional/policia-singapur-abate-un-conductor-autobus-que-embistio-decenas-vehiculos-cuando-iba-ver-extraterrestres_7077462_0.html",
+              "source": "20 Minutos"
+            },
+            {
+              "title": "Abatido un conductor de autobús que quería \"ver extraterrestres\" por la Policía de Singapur tras embestir a varios vehículos",
+              "url": "https://www.antena3.com/noticias/mundo/abatido-conductor-autobus-que-queria-ver-extraterrestres-policia-singapur-embestir-varios-vehiculos_202612246b2ceeb5a7447d0a78c94f41.html",
+              "source": "Antena 3 Noticias"
+            },
+            {
+              "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people · EIA",
+              "url": "https://eia.media/es/article/world/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
+              "source": "eia.media"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8TZ-NYTrCoJBQik9Of63HJri-mEXe8ZE3mPTuSMfBrFvdGnuXJthmm8IqCD0",
+          "imageSource": "20 Minutos"
+        },
+        {
+          "title": "google",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T05:10:00.000Z",
+          "news": [
+            {
+              "title": "Rumor says Google will do something unusual to the Pixel 11 line as soon as next week",
+              "url": "https://www.phonearena.com/news/rumor-says-google-will-soon-do-something-unusual-to-the-pixel-11-line_id185779",
+              "source": "PhoneArena"
+            },
+            {
+              "title": "Google hikes Pixel 11 smartphone prices by up to Rs 15,000 from January 1",
+              "url": "https://www.moneycontrol.com/news/consumer/electronics/google-hikes-pixel-11-smartphone-prices-by-up-to-rs-15-000-from-january-1-14109339.html",
+              "source": "Moneycontrol.com"
+            },
+            {
+              "title": "Google's Pixel 11 price hike could be a worrying sign for 2027",
+              "url": "https://www.androidcentral.com/phones/google-pixel/googles-pixel-11-series-is-getting-a-price-hike-but-us-buyers-are-safe-for-now",
+              "source": "Android Central"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9oErGyl1Kv7MbC-ss8cbIEzDeaCYNMPAKVWDx_CwiQ-I-VEtcrybGCS0OArw",
+          "imageSource": "PhoneArena"
+        },
+        {
+          "title": "taxi",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T04:40:00.000Z",
+          "news": [
+            {
+              "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+              "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Three dead, seven injured in Damascus taxi explosion",
+              "url": "https://www.euronews.com/2026/12/24/three-dead-seven-injured-in-damascus-taxi-explosion",
+              "source": "Euronews.com"
+            },
+            {
+              "title": "Three dead as Syria security source reports car bomb in Damascus",
+              "url": "https://www.timesofisrael.com/liveblog_entry/three-dead-as-syria-security-source-reports-car-bomb-in-damascus/",
+              "source": "The Times of Israel"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR6VM6jM0NCAjURsi_3XViY6yG8SsyOpDhesFGqtMErt4K6-Xlo0j-tJ9KrTS4",
+          "imageSource": "Al Jazeera"
+        },
+        {
+          "title": "begoña villacís",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-25T04:10:00.000Z",
+          "news": [
+            {
+              "title": "Zagalón vestido de chándal en la tribuna del Congreso",
+              "url": "https://www.abc.es/opinion/chapu-apaolaza-zagalon-vestido-chandal-tribuna-congreso-20261225013646-nt.html",
+              "source": "ABC"
+            },
+            {
+              "title": "El chándal de 260 euros que ha elegido el diputado antiespañol de ERC para ir al Congreso",
+              "url": "https://www.libertaddigital.com/espana/politica/2026-12-24/el-diputado-de-erc-que-gritaba-puta-espana-llega-en-chandal-de-260-euros-al-congreso-7509504/",
+              "source": "Libertad Digital"
+            },
+            {
+              "title": "Álex Ramon (ERC) responde tras la polémica de su vestimenta: \"A mí la derecha o extrema derecha no me va a decir cómo me tengo que vestir\"",
+              "url": "https://www.antena3.com/programas/espejo-publico/noticias/alex-ramon-erc-responde-polemica-vestimenta-derecha-extrema-derecha-decir-como-tengo-que-vestir_202612246b2cf1bfca3ee244ee0af64f.html",
+              "source": "Antena 3"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0zaAMxXO716LEMLVhprhkspFxsn2IygN_RHA5Bc1X1Wf6a_piZPt8RswNUs0",
+          "imageSource": "ABC"
+        }
+      ]
     }
   ]
 }

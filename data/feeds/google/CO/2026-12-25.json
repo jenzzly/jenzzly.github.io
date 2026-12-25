@@ -256,6 +256,225 @@
           "imageSource": "DW.com"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-25T06:41:07.859Z",
+      "items": [
+        {
+          "title": "árbol",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T06:20:00.000Z",
+          "news": [
+            {
+              "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+              "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o",
+              "source": "BBC"
+            },
+            {
+              "title": "#nacimiento de estrellas",
+              "url": "https://www.gentedesalta.com/tags/nacimiento-estrellas-t41904",
+              "source": "Gente de Salta"
+            },
+            {
+              "title": "'Árbol de Navidad' en el Espacio: ¿A Cuántos Años Luz de la Tierra Está el Cúmulo NGC 2264?",
+              "url": "https://www.nmas.com.mx/ciencia-tecnologia/astronomia/arbol-de-navidad-en-espacio-a-cuantos-anos-luz-de-tierra-esta-cumulo-ngc-2264/",
+              "source": "N+"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQW0HeA1B0mi860gah8GsZztp9ycSqb1YNQb89QM97nlRquZ0leAl2iFsAJJrk",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "iphone 15",
+          "traffic": "100+",
+          "category": "Technology",
+          "started": "2026-12-25T05:50:00.000Z",
+          "news": [
+            {
+              "title": "iPhone getting slimmer",
+              "url": "https://techpana.com/en/gadgets-apple-iphone15-design/",
+              "source": "TechPana"
+            },
+            {
+              "title": "iPhone 15 to be launched in five new models!",
+              "url": "https://techpana.com/en/gadgets-140293/",
+              "source": "TechPana"
+            },
+            {
+              "title": "Type-C charging system in all iPhone 15 models",
+              "url": "https://techpana.com/en/type-c-port-in-all-iphone-model/",
+              "source": "TechPana"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyTlmaFVLF06Fj-XxqU34i7X-VrkFEHgqFA-TgE5DqGDa9WNKwi7ehWOuey8k",
+          "imageSource": "TechPana"
+        },
+        {
+          "title": "apple",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
+              "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
+              "source": "Deadline"
+            },
+            {
+              "title": "Star City, Sugar Among 4 TV Shows Canceled At Apple TV (Report)",
+              "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/",
+              "source": "TVLine"
+            },
+            {
+              "title": "Apple TV’s Cult Classic Sci-Fi Masterpiece Officially Cancelled After 2 Seasons",
+              "url": "https://collider.com/apple-tv-dark-matter-season-3-cancelled/",
+              "source": "Collider"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOdK0eonbRfM6FT5OV4l_PnRVaAsrnzvd1hC1F67HNoTlYrjxMzQV_PQ74iQA",
+          "imageSource": "Deadline"
+        },
+        {
+          "title": "play store",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T05:30:00.000Z",
+          "news": [
+            {
+              "title": "If you're a parent, make these changes to secure your Play Store now",
+              "url": "https://www.androidpolice.com/if-youre-a-parent-make-these-changes-to-secure-your-play-store-now/",
+              "source": "Android Police"
+            },
+            {
+              "title": "4 Warning Signs A Play Store App Could Threaten Your Security",
+              "url": "https://www.engadget.com/2345432/signs-play-store-app-threatens-security/",
+              "source": "Engadget"
+            },
+            {
+              "title": "Download with care: fake mobile apps can cost you dear",
+              "url": "https://www.theguardian.com/technology/2026/dec/13/download-fake-google-play-store-apps-cost-scam-roblox-paypal-netflix",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmxBpGPkN4j0aIEi3jx0coR2RnpSdHnV97424epZZYA_J_gTnbrxjyZ3SU7Lk",
+          "imageSource": "Android Police"
+        },
+        {
+          "title": "caracol en vivo",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T05:30:00.000Z",
+          "news": []
+        },
+        {
+          "title": "el",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T05:10:00.000Z",
+          "news": [
+            {
+              "title": "El Gobierno suspende el contrato para un escudo antidrones por sospechas de corrupción",
+              "url": "https://elpais.com/america-colombia/2026-12-24/el-gobierno-suspende-el-contrato-para-un-escudo-antidrones-por-sospechas-de-corrupcion.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Suspenden millonario contrato de drones del Ejército tras alertas sobre posibles irregularidades | El Colombiano",
+              "url": "https://www.elcolombiano.com/colombia/contrato-millonario-drones-abelardo-DA45233000",
+              "source": "El Colombiano"
+            },
+            {
+              "title": "Presidente Abelardo De La Espriella se pronuncia sobre salida del Ejército de coronel por contratos de compra de drones denunciados por EL TIEMPO",
+              "url": "https://www.eltiempo.com/unidad-investigativa/presidente-abelardo-de-la-espriella-se-pronuncia-sobre-salida-del-ejercito-de-coronel-por-contratos-de-compra-de-drones-denunciados-por-el-tiempo-3611579",
+              "source": "El Tiempo"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-7ZpvE2SOP7YJfujMrEoSdAEqkBA-TuJCHXsxxW7WLS7XD1wKlKtO4rNQk8Q",
+          "imageSource": "EL PAÍS"
+        },
+        {
+          "title": "incendio",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T05:10:00.000Z",
+          "news": [
+            {
+              "title": "Video | Se reporta incendio cerca de la fábrica de Alpina, en Sopó, Cundinamarca: Bomberos, Policía y Defensa Civil atienden la emergencia",
+              "url": "https://www.eltiempo.com/bogota/video-se-reporta-incendio-cerca-a-la-fabrica-de-alpina-en-sopo-cundinamarca-bomberos-policia-y-defensa-civil-atienden-la-emergencia-3611808",
+              "source": "El Tiempo"
+            },
+            {
+              "title": "Incendio en Sopó: Abelardo De La Espriella ordenó a la UNGRD desplegar todas las capacidades para sofocarlo",
+              "url": "https://www.semana.com/nacion/regionales/articulo/incendio-en-sopo-abelardo-de-la-espriella-ordeno-a-la-ungrd-desplegar-todas-las-capacidades-para-sofocarlo/202606/",
+              "source": "Revista Semana"
+            },
+            {
+              "title": "Video | Tres incendios forestales de gran magnitud se registran en Cundinamarca",
+              "url": "https://canal1.com.co/programas/noticentro-1/cundinamarca-tres-incendios-forestales-gran-magnitud/",
+              "source": "Canal 1 En vivo"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2VeRorPDeOpR4shUGVbU9o90w4zluNHP7OYnx6a5aZUgxkm55wrsNgzFqN0w",
+          "imageSource": "El Tiempo"
+        },
+        {
+          "title": "caracol radio en vivo",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T05:10:00.000Z",
+          "news": [
+            {
+              "title": "Gustavo Petro negó haber consumido drogas durante su Gobierno y pidió a sus exfuncionarios informar si lo vieron “en mal estado”",
+              "url": "https://www.infobae.com/colombia/2026/12/24/gustavo-petro-nego-haber-consumido-drogas-durante-su-gobierno-y-pidio-a-sus-exfuncionarios-informar-si-lo-vieron-en-mal-estado/",
+              "source": "Infobae"
+            },
+            {
+              "title": "“A mí nadie me lo dijo, yo lo vi con mis ojos”: el testimonio de Angie Rodríguez que abrió el expediente contra Petro",
+              "url": "https://www.semana.com/politica/articulo/a-mi-nadie-me-lo-dijo-yo-lo-vi-con-mis-ojos-el-testimonio-de-angie-rodriguez-que-abrio-el-expediente-contra-petro/202642/",
+              "source": "Revista Semana"
+            },
+            {
+              "title": "Raúl Moreno desmiente acusaciones de Angie Rodríguez contra el expresidente Gustavo Petro",
+              "url": "https://caracol.com.co/2026/12/23/raul-moreno-responde-sobre-acusaciones-de-angie-rodriguez-contra-petro/",
+              "source": "Caracol Radio"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSu9PyLvBJwoP3mIHbhC3kupyYUg2rllfhNIiPJwnNd5nh6F_I_YkhEIya9t2s",
+          "imageSource": "Infobae"
+        },
+        {
+          "title": "ps5",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T04:50:00.000Z",
+          "news": []
+        },
+        {
+          "title": "hora",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T04:50:00.000Z",
+          "news": [
+            {
+              "title": "Así puedes seguir la ruta de Santa Claus en vivo en Nochebuena con NORAD y Google",
+              "url": "https://www.univision.com/noticias/estados-unidos/ruta-de-santa-claus-en-vivo-en-nochebuena-asi-puedes-seguirla-con-norad-y-google-en-2026",
+              "source": "Univision"
+            },
+            {
+              "title": "El ejército de Estados Unidos vigilando a Papa Noel: historia de un error convertido en tradición",
+              "url": "https://elpais.com/icon-design/arquitectura/2026-12-24/el-ejercito-de-estados-unidos-vigilando-a-papa-noel-historia-de-un-error-convertido-en-tradicion.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Papá Noel inició su recorrido por el mundo: así puede seguir en directo su viaje en trineo",
+              "url": "https://www.semana.com/tecnologia/articulo/papa-noel-inicio-su-recorrido-por-el-mundo-asi-puede-seguir-en-directo-su-viaje-en-trineo/202603/",
+              "source": "Revista Semana"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPpPT9urv2WEL0DEnFDVOPtVDdX-Pd5bO5VjBHb2JGJwIjVGkURp2L2s0Uy5U",
+          "imageSource": "Univision"
+        }
+      ]
     }
   ]
 }
