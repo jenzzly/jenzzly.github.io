@@ -1,0 +1,261 @@
+{
+  "country": "AU",
+  "date": "2026-12-25",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-25T00:26:51.740Z",
+      "items": [
+        {
+          "title": "air canada",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Air New Zealand plane hit by Air Canada aircraft while backing up",
+              "url": "https://globalnews.ca/news/12205615/air-new-zealand-plane-hit-by-air-canada-aircraft/",
+              "source": "Global News"
+            },
+            {
+              "title": "Air Canada plane hits Auckland-bound flight at Vancouver airport, forcing cancellation",
+              "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-flight-to-new-zealand-cancelled-following-contact-made-9.7474094",
+              "source": "CBC"
+            },
+            {
+              "title": "Air Canada jet sustains damage after making contact with Air New Zealand aircraft at Vancouver airport",
+              "url": "https://nationalpost.com/news/canada/air-canada-jet-hits-air-new-zealand-airplane/",
+              "source": "National Post"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1kKJiWGynf1vH8mkZHDsx6fkl-8vVoFYkOKJL6Y3G6-TLiGNzsyxo177UcVc",
+          "imageSource": "Global News"
+        },
+        {
+          "title": "iphone 15",
+          "traffic": "100+",
+          "category": "Technology",
+          "started": "2026-12-25T00:10:00.000Z",
+          "news": [
+            {
+              "title": "iPhone getting slimmer",
+              "url": "https://techpana.com/en/gadgets-apple-iphone15-design/",
+              "source": "TechPana"
+            },
+            {
+              "title": "iPhone 15 to be launched in five new models!",
+              "url": "https://techpana.com/en/gadgets-140293/",
+              "source": "TechPana"
+            },
+            {
+              "title": "Sky reveals cheaper way to buy an iPhone as smooth model now £22 in monthly deal",
+              "url": "https://www.mirror.co.uk/money/shopping-deals/sky-reveals-cheaper-way-buy-37953174",
+              "source": "The Mirror"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyTlmaFVLF06Fj-XxqU34i7X-VrkFEHgqFA-TgE5DqGDa9WNKwi7ehWOuey8k",
+          "imageSource": "TechPana"
+        },
+        {
+          "title": "holiday winter storm blackouts america",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-25T00:00:00.000Z",
+          "news": [
+            {
+              "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+              "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Tracking what's NEXT for weather in Philadelphia area as Christmas Eve storm continues",
+              "url": "https://www.cbsnews.com/philadelphia/video/tracking-whats-next-for-weather-in-philadelphia-area-as-christmas-eve-storm-continues/",
+              "source": "CBS News"
+            },
+            {
+              "title": "Heavy rain, flooding and strong winds cause Christmas Eve disruptions in Philadelphia suburbs",
+              "url": "https://6abc.com/post/heavy-rain-flooding-strong-winds-cause-christmas-eve-disruptions-philadelphia-suburbs/20193852/",
+              "source": "6abc Philadelphia"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_OzLBdfhr8CUQknEeILacdc5juZC7tNBrb-zLyVXa-ZT7yhQ5o1jEFOY0wO8",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "newcastle knights",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Shock club floated in race for Latrell Mitchell",
+              "url": "https://www.zerotackle.com/shock-club-floated-in-race-for-latrell-mitchell-262630/",
+              "source": "Zero Tackle"
+            },
+            {
+              "title": "Wayne Bennett a 'Cuddle Coach'? Rothfield on Latrell, Ponga",
+              "url": "https://lionsseries2025.rugby/wayne-bennett-cuddle-coach-latrell-mitchell-ponga-holbrook-knights/",
+              "source": "https://lionsseries2025.rugby/"
+            },
+            {
+              "title": "Newcastle Knights News Today: Can They Afford Latrell?",
+              "url": "https://lionsseries2025.rugby/newcastle-knights-news-25-december-2026/",
+              "source": "https://lionsseries2025.rugby/"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSbkWUkc6e5nMDbmrpNjMtVZz9F6uBd5ENonagFj4nSeiejRaYLaGVl8n6j_g",
+          "imageSource": "Zero Tackle"
+        },
+        {
+          "title": "sydney to hobart",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T00:00:00.000Z",
+          "news": [
+            {
+              "title": "‘Have to be the favourite now’: Sydney to Hobart forecast blows in new tip",
+              "url": "https://www.theaustralian.com.au/sport/sydney-to-hobart-latest-weather-and-news-ahead-of-boxing-day-with-new-favourite-installed/news-story/e8f80d6309385582426e9b8db1b38e23",
+              "source": "The Australian"
+            },
+            {
+              "title": "Sydney-Hobart fleet praying for Christmas miracle amid nasty weather forecast",
+              "url": "https://www.nine.com.au/sport/sydney-hobart-yacht-race-preview-weather-conditions-changing-two-metre-swell-what-start-time-favourites-for-2026-20261225-p61ogn.html",
+              "source": "Nine.com.au"
+            },
+            {
+              "title": "Chaotic conditions level the field for Sydney to Hobart",
+              "url": "https://www.canberratimes.com.au/story/9413967/chaotic-conditions-level-the-field-for-sydney-to-hobart/",
+              "source": "The Canberra Times"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqy3cjOchHhPk7QodpuyF3Xitf4xfr2F6vGi1u_zInYZiEMtxO5V_2dmHNz60",
+          "imageSource": "The Australian"
+        },
+        {
+          "title": "white christmas snowy mountains",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-24T23:50:00.000Z",
+          "news": [
+            {
+              "title": "Chicken farm owner responds to animal cruelty footage",
+              "url": "https://www.abc.net.au/news/rural/2026-12-24/queensland-chicken-farmer-responds-to-animal-cruelty-claims/107530990",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            },
+            {
+              "title": "Christmas sunshine for most of Qld but eyes on tropical low in far north",
+              "url": "https://www.abc.net.au/news/2026-12-25/christmas-day-sunshine-qld-tropical-low-far-north/107534550",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            },
+            {
+              "title": "Nullarbor travellers treated to RFDS plane landing on highway",
+              "url": "https://www.abc.net.au/news/2026-12-24/rfds-plane-makes-rare-eyre-highway-landing-eucla-sa-wa/107535088",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6oetG9-CtZhdxewu1WhMOQ9dkKpN-SrZ0fhUG5DGmFAeTHpUqc2d-vB0UOvw",
+          "imageSource": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "demar derozan",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T23:50:00.000Z",
+          "news": [
+            {
+              "title": "DeMar DeRozan reportedly removed himself from Nuggets' win over Lakers, future with team now in doubt",
+              "url": "https://sports.yahoo.com/nba/breaking-news/article/demar-derozan-reportedly-removed-himself-from-nuggets-win-over-lakers-future-with-team-now-in-doubt-232626164.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Haynes: DeRozan’s future in Denver uncertain",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/haynes-derozans-future-in-denver-uncertain",
+              "source": "NBC Sports"
+            },
+            {
+              "title": "DeMar DeRozan Reportedly Didn't Board Nuggets Plane for Warriors Trip After Rumors About Lakers Game",
+              "url": "https://bleacherreport.com/articles/25548811-demar-derozan-reportedly-didnt-board-nuggets-plane-warriors-trip-after-rumors-about-lakers-game",
+              "source": "Bleacher Report"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqsl_CasX-Pza_OEowUzbcxY24lmZ29w8yqoDetj4pskei56z82hve2HsLonM",
+          "imageSource": "Yahoo Sports"
+        },
+        {
+          "title": "max verstappen",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised",
+              "url": "https://www.planetf1.com/news/max-verstappen-formula-3-racing-jody-scheckter-george-russell",
+              "source": "PlanetF1"
+            },
+            {
+              "title": "Scheckter defends Hamilton after infamous crash with Verstappen at Silverstone",
+              "url": "https://www.gpblog.com/en/news/scheckter-defends-hamilton-after-infamous-crash-with-verstappen-at-silverstone",
+              "source": "GPblog"
+            },
+            {
+              "title": "Max Verstappen handed brutal ‘F3 driver’ verdict by legendary F1 champion",
+              "url": "https://www.motorsportweek.com/2026/12/24/max-verstappen-f3-driver-jody-scheckter/",
+              "source": "Motorsport Week"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT320AZg8jZnlWqA6h9wQWycQF_lWAndmDRREqASD2gUqJjIINjgCDEjDOWFFc",
+          "imageSource": "PlanetF1"
+        },
+        {
+          "title": "elon musk",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Elon Musk reaches settlement with Ashley St Clair after lengthy custody battle: report",
+              "url": "https://www.yahoo.com/news/us/articles/elon-musk-reaches-settlement-ashley-120600391.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Elon Musk’s ex Ashley St. Clair shares pointed lyrics after settling contentious custody battle",
+              "url": "https://pagesix.com/2026/12/24/celebrity-news/elon-musks-ex-ashley-st-clair-shares-pointed-lyrics-after-settling-custody-battle/",
+              "source": "Page Six"
+            },
+            {
+              "title": "Elon Musk and Ashley St. Clair Settle Child Custody Battle",
+              "url": "https://www.lawcommentary.com/articles/elon-musk-ashley-st-clair-child-custody-settlement",
+              "source": "Law Commentary"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRIE7oO_87IJZI43ssaicnhqCoTcSlRHgudNU631t8UDtb-jw_0raFKKt_GbnM",
+          "imageSource": "Yahoo"
+        },
+        {
+          "title": "todd murphy",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-24T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Murphy, Weatherald recalled as Aussies make four Boxing Day changes",
+              "url": "https://www.cricket.com.au/news/4627966/pat-cummins-australia-xi-boxing-day-test-mcg-konstas-weatherald-renshaw-starc-injuries-melbourne-new-zealand-tom-latham",
+              "source": "cricket.com.au"
+            },
+            {
+              "title": "Cummins and Hazlewood return for Boxing Day Test",
+              "url": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            },
+            {
+              "title": "Murphy in, stars return as four Boxing Day changes confirmed",
+              "url": "https://www.theaustralian.com.au/sport/cricket/australia-make-four-changes-for-boxing-day-test-as-pat-cummins-josh-hazlewood-return/news-story/34f1341047fa0781591cf68be941e180",
+              "source": "The Australian"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQExxUrl2Tm-awne_TxQVyoROVRyJWbPVmNNb9vHFnf0Oi9bocLQVlozzPbfV8",
+          "imageSource": "cricket.com.au"
+        }
+      ]
+    }
+  ]
+}

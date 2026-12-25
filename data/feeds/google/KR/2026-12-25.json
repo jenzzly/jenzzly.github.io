@@ -1,0 +1,261 @@
+{
+  "country": "KR",
+  "date": "2026-12-25",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-25T00:26:51.740Z",
+      "items": [
+        {
+          "title": "연기금",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T23:20:00.000Z",
+          "news": [
+            {
+              "title": "정부 기금 증시 유입 기대, 미 물가 뚫은 AI 랠리",
+              "url": "https://story.pay.naver.com/content/4309_39_C9",
+              "source": "네이버페이 머니스토리"
+            },
+            {
+              "title": "[단독] 첫돌 앞둔 기획처…미래기금 전담조직 만든다",
+              "url": "https://stock.mk.co.kr/news/view/1223567",
+              "source": "매일경제 마켓"
+            },
+            {
+              "title": "미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
+              "url": "https://www.yna.co.kr/view/AKR20261223088000002",
+              "source": "연합뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH7uo06To2mLdp8wgUv9KKo7tfwdVNigmzE_L3oivYVU0-x9cl7PBHPqswN_w",
+          "imageSource": "네이버페이 머니스토리"
+        },
+        {
+          "title": "양양군",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T23:10:00.000Z",
+          "news": [
+            {
+              "title": "오색케이블카 허가 적법…대법원, 환경단체·주민 상고 기각(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261224107051062",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "설악산 오색케이블카 핵심 인허가 대법원서 적법 확정…사업비 53% 증가·2031년 개통 목표",
+              "url": "https://www.kukinews.com/article/view/kuk202612240088",
+              "source": "쿠키뉴스"
+            },
+            {
+              "title": "설악산 오색삭도 허가 취소소송 상고 기각…양양군, 2031년 개통 추진",
+              "url": "https://news.tf.co.kr/read/national/2405309.htm",
+              "source": "더팩트"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYmHRABSa0Vre-MRnL1wdQZv4Uzhgog1URpEwur8CcNgckreuB1k6xV09HEv0",
+          "imageSource": "연합뉴스"
+        },
+        {
+          "title": "동원그룹",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T23:10:00.000Z",
+          "news": [
+            {
+              "title": "동원그룹, 임원 인사…박성순 동원로엑스 대표는 사장 승진",
+              "url": "https://www.yna.co.kr/view/AKR20261224147100030",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "영업부터 재무까지 고른 발탁…동원그룹, 신사업·미래 먹거리 대비 임원인사",
+              "url": "https://www.donga.com/news/Economy/article/all/20261224/135263490/1",
+              "source": "동아일보"
+            },
+            {
+              "title": "물류에 힘 싣는 동원그룹…정기 인사서 박성순 동원로엑스 대표 사장 승진",
+              "url": "https://m.ekn.kr/view.php?key=20261224023077984",
+              "source": "에너지경제신문"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-07imn_B9npjX-SjdRIyZnPAPP89hideS3xxmB_S7tvnJEvOToWwEnymEyXM",
+          "imageSource": "연합뉴스"
+        },
+        {
+          "title": "다윈 누녜스",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T23:00:00.000Z",
+          "news": [
+            {
+              "title": "'크리스마스 꼴찌' 맨유 살릴 구세주가 미국에 있다? 스콜스의 파격 제안 \"38세 레반도프스키 임대로 데려와\"",
+              "url": "https://www.chosun.com/sports/world-football/2026/12/24/MM3TEZTEHBSTIMBQHE2GMMBTMQ/",
+              "source": "조선일보"
+            },
+            {
+              "title": "'꼴찌' 맨유, '사우디 리그 득점 선두' 토니 영입 검토",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905798",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "‘EPL 꼴찌’ 맨유, 리버풀 출신 누녜스 영입 추진하나…포체티노가 원한다",
+              "url": "https://www.kukinews.com/article/view/kuk202612240028",
+              "source": "쿠키뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTb5cLmbeLZrj_wnlO3K6XPk5vY0r-vZ0gpx9W_1wtLNQFJSsQRuVzq8m2IhE",
+          "imageSource": "조선일보"
+        },
+        {
+          "title": "삼성역",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T23:00:00.000Z",
+          "news": [
+            {
+              "title": "“2000억 손실금, 누구 몫?”…GTX-A 삼성역 2단계 소송전 뇌관",
+              "url": "https://m.dnews.co.kr/m_home/view.jsp?idxno=202612221340496590402",
+              "source": "대한경제"
+            },
+            {
+              "title": "[서울시 팩트브리핑] 국토부는 \"서울시안과 다르다\"지만, GTX 삼성역 최종안도 결국 강판으로 기둥 감싸 축력 분담하는 방식입니다",
+              "url": "https://mediahub.seoul.go.kr/archives/2020465",
+              "source": "서울특별시"
+            },
+            {
+              "title": "서울시 “GTX 삼성역 무정차 통과 병행 가능했다” 재반박",
+              "url": "https://www.sedaily.com/article/20130462",
+              "source": "서울경제"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkXI3rW6O8bG_BzcQ5kLHb1KFiJBNTqOX5_ize8g63Mwol1iwApGivJm6Xyhg",
+          "imageSource": "대한경제"
+        },
+        {
+          "title": "류현진",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-24T23:00:00.000Z",
+          "news": [
+            {
+              "title": "다저스타디움도, 로저스센터도 프리패스...류현진 지갑 속 '특별 카드', ML 30개 구장 평생 무료 입장",
+              "url": "https://biz.chosun.com/sports/baseball/2026/12/25/HE4DEZTBMI3WIOBXMZSTQYZUMM/",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "이게 바로 RYU 위엄! 코리안 몬스터, MLB '평생 입장권' 받았다…빅리그가 평생 예우하는 류현진 '위대한 발자취'",
+              "url": "https://www.koreadaily.com/article/20261224010700786",
+              "source": "미주중앙일보"
+            },
+            {
+              "title": "MLB 복지 확실하네! 류현진이 받은 ‘황금카드’의 놀라운 정체",
+              "url": "https://www.mk.co.kr/news/sports/12242111",
+              "source": "매일경제"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRi81a3yLwTLgYFyUDvp4NjKt3GGcjvDn0bY8MW2UvtIA700J6SgvOaeg88IrY",
+          "imageSource": "Chosunbiz"
+        },
+        {
+          "title": "강진광주고속도로",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-24T22:50:00.000Z",
+          "news": [
+            {
+              "title": "강진-광주 고속도로 개통 축하 관광버스 대규모 퍼레이드",
+              "url": "https://www.yna.co.kr/view/AKR20261224133900054",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "광주∼강진 고속도로 개통...'사통팔달' 광주·전남 기대",
+              "url": "https://www.ytn.co.kr/_cs/_ln_0115_202612242118011093_005.html",
+              "source": "YTN"
+            },
+            {
+              "title": "영암군, 여행경비 최대 70% 지원…광주서 20분대",
+              "url": "https://www.etoday.co.kr/news/view/2664283",
+              "source": "이투데이"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSTJd53WHQnqIDJcyckLJanW3nPZLQ5eQO89WyS9PsSSYbmi9JlFwi-pxoURm8",
+          "imageSource": "연합뉴스"
+        },
+        {
+          "title": "이가 시비옹테크",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T22:50:00.000Z",
+          "news": [
+            {
+              "title": "여자 테니스 최강자들 한국에… 설레는 크리스마스",
+              "url": "https://www.chosun.com/international/international_general/2026/12/25/CVHWTY4MNNBFFONKMYDSAPNKTY/",
+              "source": "조선일보"
+            },
+            {
+              "title": "질문에 답하는 아리나 사발렌카",
+              "url": "https://www.yna.co.kr/view/PYH20261224144200061",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "성탄절 뜨거운 여자 테니스 축제 펼칠 별들이 떴다!",
+              "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748133",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtqw3u4VgEzFhLn7OxZ2ZCNmHCMZdGXy3a9KPUKOo_JImdnK2wbVulP4fx_Us",
+          "imageSource": "조선일보"
+        },
+        {
+          "title": "김수현",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-24T22:40:00.000Z",
+          "news": [
+            {
+              "title": "김수현 광고 일주일도 안 돼 '회생 신청'…홈플러스 모델료 두고 소송전 [지금이뉴스]",
+              "url": "https://m.ytn.co.kr/news_view.amp.php?param=0545_202612240840014437",
+              "source": "YTN"
+            },
+            {
+              "title": "김수현, 홈플러스에 광고료 10억4500만원 청구… 모델료 놓고 법정 공방",
+              "url": "https://biz.chosun.com/topics/law_firm/2026/12/24/P5U6PDLY4NBKBEDINC6DB4JC7A/",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "“광고 모델료 10억 못 받아”…김수현, 홈플러스 상대 소송 제기",
+              "url": "https://www.mk.co.kr/news/hot-issues/12242148",
+              "source": "매일경제"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQDZYMU87aiGB14QUidSbrX-T2l1HVl_FMmJhOb9yJDSqGVLocXSyIox5qr8M",
+          "imageSource": "YTN"
+        },
+        {
+          "title": "다우 존스 산업평균지수",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-24T22:40:00.000Z",
+          "news": [
+            {
+              "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261225004151072",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "뉴욕증시, 일제히 상승 마감‥반도체주 상승폭 반납",
+              "url": "https://imnews.imbc.com/news/2026/world/article/10003126_36925.html",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "반도체주 반등에 뉴욕증시 상승, 다우 5만 선 되찾아",
+              "url": "https://story.pay.naver.com/content/4306_2_C1",
+              "source": "네이버페이 머니스토리"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbaR0nO6rTlWhykPVhTCKlUcQ-HnvZbSCYDjpGEEpUlbQeTpH2IuMlo64HbZ8",
+          "imageSource": "연합뉴스"
+        }
+      ]
+    }
+  ]
+}
