@@ -72,7 +72,7 @@
     <div class="page">
       <div class="topline">
         <span id="today"></span>
-        <span>Edition: <b id="edition-name">Rwanda</b> · English</span>
+        <span class="topline-live"><i class="live-dot"></i> Live trend desk</span>
       </div>
 
       <header class="masthead">
@@ -86,45 +86,36 @@
             </svg>
           </span>
           WORLD <em>SIGNAL</em>
-          <small class="brand-sub">A WORLD IN MOTION</small>
         </a>
-        <div class="live-badge"><i class="live-dot"></i> LIVE TREND DESK <span>ON AIR</span></div>
-      </header>
 
-      <nav class="nav" aria-label="Sections">
-        <a class="${initialCategory === 'All sections' ? 'active' : ''}" href="${navHome}" data-category="All sections">HOME</a>
-        <a class="${initialCategory === 'News' ? 'active' : ''}" href="${navCategory('News')}" data-category="News">WORLD</a>
-        <a class="${initialCategory === 'Sports' ? 'active' : ''}" href="${navCategory('Sports')}" data-category="Sports">SPORT</a>
-        <a class="${initialCategory === 'Music' ? 'active' : ''}" href="${navCategory('Music')}" data-category="Music">CULTURE</a>
-        <a class="${initialCategory === 'Technology' ? 'active' : ''}" href="${navCategory('Technology')}" data-category="Technology">TECHNOLOGY</a>
-        <a href="rwanda.html">RWANDA</a>
-        <span class="nav-right">FOLLOW THE CONVERSATION</span>
-      </nav>
-
-      <section class="search-band" aria-label="Search World Signal">
-        <form class="search-form" id="search-form" role="search">
-          <span class="search-label">SEARCH THE SIGNAL</span>
+        <form class="search-form masthead-search" id="search-form" role="search">
           <input class="search-input" id="search-input" type="search"
                  placeholder="Search trends, videos and headlines…"
                  autocomplete="off" aria-label="Search loaded trends">
           <button class="search-submit" type="submit">Search</button>
           <button class="search-clear" id="search-clear" type="button" hidden>Clear</button>
         </form>
-      </section>
+      </header>
 
-      <section class="filters" aria-label="Trend filters">
-        <span class="filters-label">DISCOVER BY</span>
-        ${select('country-filter', countries, state.country)}
-        ${select('category-filter', categories, state.category)}
-        <span class="feed-window"><i class="live-dot"></i> LIVE · TRENDING NOW</span>
-        <div class="platforms" role="group" aria-label="Choose platform">
-          ${platforms.map(p => `<button class="platform" type="button" data-platform="${p}">${p}</button>`).join('')}
+      <div class="control-bar">
+        <nav class="nav" aria-label="Sections">
+          <a class="${initialCategory === 'All sections' ? 'active' : ''}" href="${navHome}" data-category="All sections">HOME</a>
+          <a class="${initialCategory === 'News' ? 'active' : ''}" href="${navCategory('News')}" data-category="News">WORLD</a>
+          <a class="${initialCategory === 'Sports' ? 'active' : ''}" href="${navCategory('Sports')}" data-category="Sports">SPORT</a>
+          <a class="${initialCategory === 'Music' ? 'active' : ''}" href="${navCategory('Music')}" data-category="Music">CULTURE</a>
+          <a class="${initialCategory === 'Technology' ? 'active' : ''}" href="${navCategory('Technology')}" data-category="Technology">TECHNOLOGY</a>
+          <a href="rwanda.html">RWANDA</a>
+        </nav>
+
+        <div class="controls">
+          ${select('country-filter', countries, state.country)}
+          <div class="platforms" role="group" aria-label="Choose platform">
+            <button class="platform" type="button" data-platform="Google Search">Google</button>
+            <button class="platform" type="button" data-platform="YouTube">YouTube</button>
+            <button class="platform" type="button" data-platform="X / Twitter" aria-label="X / Twitter">X</button>
+            <button class="platform" type="button" data-platform="Facebook">Facebook</button>
+          </div>
         </div>
-      </section>
-
-      <div class="section-kicker">
-        <span class="eyebrow">THE GLOBAL BRIEFING</span>
-        <span class="subtle">TODAY’S MOST IMPORTANT MOMENTS</span>
       </div>
 
       <section id="rwanda-scraps" class="rwanda-scraps" hidden>
@@ -243,7 +234,7 @@
     `https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg`;
 
   /* ------------------------------------------------------------------
-     Image resolution (Wikipedia fallback + low-res guard)
+     Image resolution
      ------------------------------------------------------------------ */
   const BLANK_IMG = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%221%22 height=%221%22/%3E';
   const IMAGE_CACHE_KEY = 'ws-wiki-images-v3';
@@ -457,12 +448,6 @@
 
   async function fetchXFeed(version) {
     const path = countryFeed()?.xPath || `data/feeds/x/${state.country}.json`;
-
-    if (!countryFeed()?.xPath) {
-      console.warn(
-        `Manifest xPath is empty for ${state.country}; trying direct feed file data/feeds/x/${state.country}.json`
-      );
-    }
 
     const response = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
 
@@ -972,7 +957,6 @@
       state.platform === 'YouTube' ? 'POPULAR VIDEO' :
       state.platform === 'X / Twitter' ? 'X TREND' : 'TRENDING QUERY');
 
-    setText('edition-name', name);
     setText('region-label', name);
 
     const countrySource = byId('country-source-link');
@@ -1000,12 +984,6 @@
             ? 'X API · country trends · updated on manual refresh'
             : 'Google Trends · Explore and Trending Now');
 
-    const kickerEyebrow = document.querySelector('.section-kicker .eyebrow');
-    if (kickerEyebrow) {
-      kickerEyebrow.textContent =
-        state.country === 'RW' ? 'THE RWANDA EDITION' : 'THE GLOBAL BRIEFING';
-    }
-
     setText('stream-description',
       state.platform === 'X / Twitter'
         ? `X trend topics for ${name} · select a topic to view it on X.`
@@ -1017,7 +995,6 @@
               ? 'YouTube country chart · select a video to play it here.'
               : 'Latest Google Trends snapshot · magazine cards, twelve stories at a time.');
 
-    // Keep heading structure stable: never remove #stream-heading / #stream-country from the DOM permanently.
     const streamHeading = byId('stream-heading');
     if (streamHeading) {
       if (state.platform === 'X / Twitter') {
@@ -1095,14 +1072,6 @@
     });
   }
 
-  const categoryFilter = byId('category-filter');
-  if (categoryFilter) {
-    categoryFilter.addEventListener('change', event => {
-      state.category = event.target.value;
-      render();
-    });
-  }
-
   const platformsEl = document.querySelector('.platforms');
   if (platformsEl) {
     platformsEl.addEventListener('click', event => {
@@ -1164,9 +1133,6 @@
 
         if (category === 'Technology') state.platform = 'YouTube';
 
-        const catFilter = byId('category-filter');
-        if (catFilter) catFilter.value = category;
-
         document.querySelectorAll('.nav a').forEach(item => {
           item.classList.toggle('active', item === link);
         });
@@ -1179,8 +1145,6 @@
       }
 
       state.category = link.dataset.category;
-      const catFilter = byId('category-filter');
-      if (catFilter) catFilter.value = state.category;
       render();
     });
   });
