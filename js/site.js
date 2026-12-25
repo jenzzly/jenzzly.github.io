@@ -17,11 +17,12 @@
   const ITEMS_PER_PAGE = 12;
 
   const pageParams = new URLSearchParams(location.search);
-  const initialCountry = location.pathname.endsWith('/rwanda.html')
-    ? 'RW'
-    : countries.some(([code]) => code === pageParams.get('edition'))
-      ? pageParams.get('edition')
-      : 'US';
+  const editionParam = pageParams.get('edition');
+  const hasEditionParam = countries.some(([code]) => code === editionParam);
+
+  const initialCountry = hasEditionParam
+    ? editionParam
+    : (location.pathname.endsWith('/rwanda.html') ? 'RW' : 'US');
 
   const initialCategory = categories.includes(pageParams.get('category'))
     ? pageParams.get('category')
@@ -35,7 +36,8 @@
   const state = {
     country: initialCountry,
     platform: initialCategory === 'Technology' ? 'YouTube' : 'Google Search',
-    category: initialCategory
+    category: initialCategory,
+    activeVideoId: null
   };
 
   let trendData = null;
@@ -56,6 +58,8 @@
     const el = byId(id);
     if (el) el.textContent = text;
   };
+
+  const isValidVideoId = id => /^[\w-]{11}$/.test(String(id || ''));
 
   const select = (id, options, selected) => `
     <label class="sr-only" for="${id}">${id.replaceAll('-', ' ')}</label>
@@ -99,12 +103,12 @@
 
       <div class="control-bar">
         <nav class="nav" aria-label="Sections">
-          <a class="${initialCategory === 'All sections' ? 'active' : ''}" href="${navHome}" data-category="All sections">HOME</a>
+          <a class="${initialCategory === 'All sections' && !isRwandaPage ? 'active' : ''}" href="${navHome}" data-category="All sections">HOME</a>
           <a class="${initialCategory === 'News' ? 'active' : ''}" href="${navCategory('News')}" data-category="News">WORLD</a>
           <a class="${initialCategory === 'Sports' ? 'active' : ''}" href="${navCategory('Sports')}" data-category="Sports">SPORT</a>
           <a class="${initialCategory === 'Music' ? 'active' : ''}" href="${navCategory('Music')}" data-category="Music">CULTURE</a>
           <a class="${initialCategory === 'Technology' ? 'active' : ''}" href="${navCategory('Technology')}" data-category="Technology">TECHNOLOGY</a>
-          <a href="rwanda.html">RWANDA</a>
+          <a class="${isRwandaPage ? 'active' : ''}" href="rwanda.html">RWANDA</a>
         </nav>
 
         <div class="controls">
@@ -405,6 +409,55 @@
   }
 
   /* ------------------------------------------------------------------
+     Lead player control (click right-side YouTube item -> play left)
+     ------------------------------------------------------------------ */
+  function syncActiveVideoRow() {
+    document.querySelectorAll('#trend-list .trend-row').forEach(row => {
+      row.classList.toggle(
+        'is-active-video',
+        !!state.activeVideoId && row.dataset.compactVideo === state.activeVideoId
+      );
+    });
+  }
+
+  function playLeadVideo(id, options = {}) {
+    if (!isValidVideoId(id)) return;
+
+    const hero = byId('lead-video');
+    const lead = document.querySelector('.lead');
+    if (!hero || !lead) return;
+
+    const alreadyPlayingSame =
+      state.activeVideoId === id &&
+      lead.classList.contains('is-playing') &&
+      hero.querySelector('iframe');
+
+    state.activeVideoId = id;
+    syncActiveVideoRow();
+
+    if (alreadyPlayingSame && !options.restart) return;
+
+    hero.hidden = false;
+    hero.innerHTML = `
+      <div class="featured-player">
+        <iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1"
+                title="Playing trending YouTube video"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+      </div>
+    `;
+    lead.classList.add('has-feature-video', 'is-playing');
+
+    if (options.scroll) {
+      const rect = lead.getBoundingClientRect();
+      if (rect.top < 0 || rect.bottom > window.innerHeight) {
+        lead.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+  }
+
+  /* ------------------------------------------------------------------
      Feeds
      ------------------------------------------------------------------ */
   async function fetchGoogleDay(day, version) {
@@ -492,9 +545,11 @@
       if (version !== selectionVersion) return;
 
       const video = (data.items || [])[0];
-      if (data.error || !video || !/^[-\w]{11}$/.test(video.id)) {
+      if (data.error || !video || !isValidVideoId(video.id)) {
         throw new Error(data.error || 'No popular video is available.');
       }
+
+      state.activeVideoId = video.id;
 
       hero.hidden = false;
       hero.innerHTML = `
@@ -507,6 +562,7 @@
         </button>
       `;
       lead.classList.add('has-feature-video');
+      syncActiveVideoRow();
     } catch (error) {
       if (version !== selectionVersion) return;
       console.warn('Could not load featured YouTube video:', error);
@@ -544,14 +600,25 @@
           : item.news?.[0]?.url ||
             `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
 
+      const playable = item.kind === 'video' && isValidVideoId(item.id);
+
       let photo = '';
 
       if (item.kind === 'video' && item.id) {
-        photo = `<a class="trend-photo-link" href="${esc(destination)}" target="_blank" rel="noreferrer"
-                    aria-label="Watch ${esc(item.title)}">
-                   <img loading="lazy" src="${esc(item.thumbnail || youtubeThumbnail(item.id))}"
-                        data-video-thumb="${esc(item.id)}" data-quality="0" alt="">
-                 </a>`;
+        photo = playable
+          ? `<button class="trend-photo-link trend-photo-button" type="button"
+                     data-compact-video="${esc(item.id)}"
+                     title="Play in the main player"
+                     aria-label="Play ${esc(item.title)} in the main player">
+               <img loading="lazy" src="${esc(item.thumbnail || youtubeThumbnail(item.id))}"
+                    data-video-thumb="${esc(item.id)}" data-quality="0" alt="">
+               <span class="trend-play-mini" aria-hidden="true">▶</span>
+             </button>`
+          : `<a class="trend-photo-link" href="${esc(destination)}" target="_blank" rel="noreferrer"
+                aria-label="Watch ${esc(item.title)}">
+               <img loading="lazy" src="${esc(item.thumbnail || youtubeThumbnail(item.id))}"
+                    data-video-thumb="${esc(item.id)}" data-quality="0" alt="">
+             </a>`;
       } else if (item.image && !isProbablyLowRes(item.image)) {
         photo = `<a class="trend-photo-link" href="${esc(destination)}" target="_blank" rel="noreferrer"
                     aria-label="Related article for ${esc(item.title)}">
@@ -565,17 +632,26 @@
                        aria-hidden="true"></span>`;
       }
 
+      const titleLink = playable
+        ? `<a class="trend-term-link" href="${esc(destination)}"
+              data-compact-video="${esc(item.id)}"
+              title="Play in the main player">${esc(item.title)}</a>`
+        : `<a class="trend-term-link" href="${esc(destination)}" target="_blank" rel="noreferrer">${esc(item.title)}</a>`;
+
       const status = item.kind === 'video' ? 'VIDEO'
         : item.kind === 'x' ? 'X'
         : item.kind === 'manual' ? esc(item.change || 'SIGNAL')
         : 'TREND';
 
+      const isActive = playable && state.activeVideoId === item.id;
+
       return `
-        <article class="trend-row">
+        <article class="trend-row ${playable ? 'trend-row-video' : ''} ${isActive ? 'is-active-video' : ''}"
+                 ${playable ? `data-compact-video="${esc(item.id)}"` : ''}>
           <div class="term">
             <span class="rank">${String(index + 1).padStart(2, '0')}</span>
             <span class="term-copy">
-              <strong><a class="trend-term-link" href="${esc(destination)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></strong>
+              <strong>${titleLink}</strong>
               <small>${secondary}</small>
             </span>
             ${photo}
@@ -813,6 +889,7 @@
   async function loadSelected() {
     const version = ++selectionVersion;
 
+    state.activeVideoId = null;
     loadFeaturedVideo(version);
 
     feedQueue = [];
@@ -831,43 +908,63 @@
 
     try {
       if (state.country === 'RW' && state.platform === 'Google Search') {
-        const response = await fetch('data/rwanda-notes.json', { cache: 'no-store' });
-        if (!response.ok) throw new Error('Rwanda editor notes are unavailable.');
+        let notes = null;
 
-        const notes = await response.json();
-        feedQueue = filtered((notes.items || []).map(item => ({
-          kind: 'manual',
-          ...item,
-          capturedAt: notes.capturedAt
-        })));
-
-        const scraps = byId('rwanda-scraps');
-        if (scraps) scraps.hidden = false;
-
-        const scrapsEyebrow = document.querySelector('#rwanda-scraps .eyebrow');
-        if (scrapsEyebrow) scrapsEyebrow.textContent = 'GOOGLE TRENDS · RWANDA';
-
-        const scrapsTitle = document.querySelector('#rwanda-scraps .scraps-head h2');
-        if (scrapsTitle) scrapsTitle.textContent = 'Top and rising searches';
-
-        const stamp = document.querySelector('#rwanda-scraps .manual-stamp');
-        if (stamp) stamp.textContent = (notes.timeframe || '').toUpperCase();
-
-        const scrapsDesc = document.querySelector('#rwanda-scraps .scraps-head p');
-        if (scrapsDesc) {
-          scrapsDesc.textContent =
-            `${notes.editorialNote || ''} · captured ${new Date(notes.capturedAt).toLocaleString()}`;
+        try {
+          const response = await fetch('data/rwanda-notes.json', { cache: 'no-store' });
+          if (response.ok) notes = await response.json();
+        } catch (error) {
+          console.warn('Rwanda notes unavailable, falling back to Google feed:', error);
         }
 
-        const notesEl = byId('rwanda-notes');
-        if (notesEl) {
-          notesEl.innerHTML = (notes.editorNotes || []).map(item => `
-            <article class="scrap">
-              <span>EDITOR’S READ · ${esc(item.category)}</span>
-              <h3>${esc(item.title)}</h3>
-              <p>${esc(item.body)}</p>
-            </article>
-          `).join('');
+        const notesItems = (notes?.items || []).map(item => ({
+          kind: 'manual',
+          ...item,
+          capturedAt: notes?.capturedAt || new Date().toISOString()
+        }));
+
+        if (notesItems.length) {
+          feedQueue = filtered(notesItems);
+
+          const scraps = byId('rwanda-scraps');
+          if (scraps) scraps.hidden = false;
+
+          const scrapsEyebrow = document.querySelector('#rwanda-scraps .eyebrow');
+          if (scrapsEyebrow) scrapsEyebrow.textContent = 'GOOGLE TRENDS · RWANDA';
+
+          const scrapsTitle = document.querySelector('#rwanda-scraps .scraps-head h2');
+          if (scrapsTitle) scrapsTitle.textContent = 'Top and rising searches';
+
+          const stamp = document.querySelector('#rwanda-scraps .manual-stamp');
+          if (stamp) stamp.textContent = (notes?.timeframe || '').toUpperCase();
+
+          const scrapsDesc = document.querySelector('#rwanda-scraps .scraps-head p');
+          if (scrapsDesc) {
+            const captured = notes?.capturedAt
+              ? new Date(notes.capturedAt).toLocaleString()
+              : 'recently';
+            scrapsDesc.textContent = `${notes?.editorialNote || ''} · captured ${captured}`;
+          }
+
+          const notesEl = byId('rwanda-notes');
+          if (notesEl) {
+            notesEl.innerHTML = (notes?.editorNotes || []).map(item => `
+              <article class="scrap">
+                <span>EDITOR’S READ · ${esc(item.category || 'RWANDA')}</span>
+                <h3>${esc(item.title || '')}</h3>
+                <p>${esc(item.body || '')}</p>
+              </article>
+            `).join('');
+          }
+        } else {
+          const scraps = byId('rwanda-scraps');
+          if (scraps) scraps.hidden = true;
+
+          if (!googleDays.length) {
+            throw new Error(feed?.googleError || 'No Google Trends history has been published yet for Rwanda.');
+          }
+
+          feedQueue = await fetchGoogleDay(googleDays[0], version);
         }
       } else if (state.platform === 'Google Search') {
         const scraps = byId('rwanda-scraps');
@@ -1152,6 +1249,23 @@
   const refreshBtn = byId('refresh-trends');
   if (refreshBtn) refreshBtn.addEventListener('click', loadTrends);
 
+  /* Right compact list: clicking a YouTube item plays it in the left lead player */
+  const trendListEl = byId('trend-list');
+  if (trendListEl) {
+    trendListEl.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+      const trigger = event.target.closest('[data-compact-video]');
+      if (!trigger) return;
+
+      const id = trigger.dataset.compactVideo;
+      if (!isValidVideoId(id)) return;
+
+      event.preventDefault();
+      playLeadVideo(id, { scroll: true });
+    });
+  }
+
   const leadEl = document.querySelector('.lead');
   if (leadEl) {
     leadEl.addEventListener('click', event => {
@@ -1159,21 +1273,9 @@
       if (!button) return;
 
       const id = button.dataset.featureVideo;
-      if (!/^[\w-]{11}$/.test(id)) return;
+      if (!isValidVideoId(id)) return;
 
-      const hero = byId('lead-video');
-      if (hero) {
-        hero.innerHTML = `
-          <div class="featured-player">
-            <iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1"
-                    title="Top trending YouTube video"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen></iframe>
-          </div>
-        `;
-      }
-      leadEl.classList.add('is-playing');
+      playLeadVideo(id);
     });
   }
 
@@ -1211,7 +1313,7 @@
       if (!button) return;
 
       const id = button.dataset.playVideo;
-      if (!/^[\w-]{11}$/.test(id)) return;
+      if (!isValidVideoId(id)) return;
 
       const card = button.closest('.video-card');
       if (!card) return;
