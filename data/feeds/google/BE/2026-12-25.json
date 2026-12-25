@@ -488,6 +488,256 @@
           "imageSource": "Le Soir"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-25T14:24:58.897Z",
+      "items": [
+        {
+          "title": "finlande",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:50:00.000Z",
+          "news": [
+            {
+              "title": "“Une nouvelle provocation irresponsable”: l’engin volant abattu en Finlande était “probablement” un missile russe chargé d’explosifs",
+              "url": "https://www.7sur7.be/monde/une-nouvelle-provocation-irresponsable-lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-charge-dexplosifs~a9482285/",
+              "source": "7sur7.be"
+            },
+            {
+              "title": "Finlande : un missile russe abattu après une intrusion",
+              "url": "https://www.rtl.be/actu/monde/europe/finlande-le-chef-de-lotan-denonce-un-nouvel-incident-dangereux-une-nouvelle/2026-12-25/article/811026",
+              "source": "RTL Info"
+            },
+            {
+              "title": "Intrusion de drones dans l'espace aérien européen - La Finlande convoque l'ambassadeur russe après une violation de son espace aérien",
+              "url": "https://www.lalibre.be/dernieres-depeches/2026/12/25/intrusion-de-drones-dans-lespace-aerien-europeen-la-finlande-convoque-lambassadeur-russe-apres-une-violation-de-son-espace-aerien-ZJWLIVPRRBECFD45JGM2LL3RUY/",
+              "source": "La Libre.be"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR161x67luMK61_mpxY8kWapLvgt3UOwDWpnkGD7_Nuhz4LR4DMsqlBcf6gu6w",
+          "imageSource": "7sur7.be"
+        },
+        {
+          "title": "feu",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Un four déclenche un départ de feu dans une maison de Tréméven : les pompiers interviennent, les habitants accueillis chez une voisine",
+              "url": "https://www.ouest-france.fr/faits-divers/incendie/un-four-declenche-un-depart-de-feu-dans-une-maison-de-tremeven-les-pompiers-interviennent-les-habitants-accueillis-chez-une-voisine-96bff7dc-004f-11f2-a58a-82dd8596aa49",
+              "source": "Ouest-France"
+            },
+            {
+              "title": "Un four déclenche un départ de feu dans une maison de Tréméven : les pompiers interviennent, les habitants accueillis chez une voisine",
+              "url": "https://guingamp.maville.com/actu/actudet_-un-four-declenche-un-depart-de-feu-dans-une-maison-de-tremeven-les-pompiers-interviennent-les-habitants-accueillis-chez-une-voisine_dep-7626221_actu.Htm",
+              "source": "maville.com"
+            },
+            {
+              "title": "Un four déclenche un départ de feu dans une maison de Tréméven : les pompiers interviennent, les habitants accueillis chez une voisine",
+              "url": "https://brest.maville.com/actu/actudet_-un-four-declenche-un-depart-de-feu-dans-une-maison-de-tremeven-les-pompiers-interviennent-les-habitants-accueillis-chez-une-voisine_dep-7626221_actu.Htm",
+              "source": "maville.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcoGyWCF39imypjm4xcU47zIuLD88tR68kqT5CcV6SxLnqMaunHV_jK5zjsDU",
+          "imageSource": "Ouest-France"
+        },
+        {
+          "title": "reine camilla",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:40:00.000Z",
+          "news": [
+            {
+              "title": "“Elle est très déçue”: la reine Camilla contrainte de faire une croix sur l’office de Noël",
+              "url": "https://www.7sur7.be/cinema/elle-est-tres-decue-la-reine-camilla-contrainte-de-faire-une-croix-sur-loffice-de-noel~a504c9c7/",
+              "source": "7sur7.be"
+            },
+            {
+              "title": "Élégante et rétro, Kate Middleton rayonne auprès de William et de leurs enfants à la messe de Noël à Sandringham",
+              "url": "https://www.parismatch.be/actualites/people/2026/12/25/sortie-de-noel-remarquable-pour-kate-middleton-la-princesse-de-galles-rayonnante-apres-la-messe-a-sandringham-parmi-les-autres-windsor-photos-O6OBYFMCONEUNG6OUUB62DTOZI/",
+              "source": "parismatch.be"
+            },
+            {
+              "title": "Sandringham : le Noël des Windsor comme si vous y étiez",
+              "url": "https://www.pointdevue.fr/royal/royaume-uni/sandringham-le-noel-des-windsor-comme-si-vous-y-etiez",
+              "source": "Point de Vue"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHzcFOU4y9TpdX0VNeTZPvrJECVX3LxTUW0mAJzAlksgkXz0V1zVJ2fsvc-dU",
+          "imageSource": "7sur7.be"
+        },
+        {
+          "title": "prins",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:30:00.000Z",
+          "news": [
+            {
+              "title": "Alle ogen op koning Charles, prins William en prinses Kate. Maar vooral de afwezigen vallen op",
+              "url": "https://www.hln.be/royalty/alle-ogen-op-koning-charles-prins-william-en-prinses-kate-maar-vooral-de-afwezigen-vallen-op~a567e5a3/",
+              "source": "HLN"
+            },
+            {
+              "title": "Britse koningin Camilla moet traditionele kerstdienst in Sandringham missen vanwege griep",
+              "url": "https://www.telegraaf.nl/entertainment/royals/britse-koningin-camilla-moet-traditionele-kerstdienst-in-sandringham-missen-vanwege-griep/166740498.html",
+              "source": "De Telegraaf"
+            },
+            {
+              "title": "Britse koninklijke familie bijeen voor traditionele kerstdienst",
+              "url": "https://www.rtl.nl/boulevard/entertainment/artikel/5672551/britse-koninklijke-familie-bijeen-voor-traditionele",
+              "source": "RTL.nl"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQayeANo1lw3ezfneQlCNCp01XKDdpvqihflOv6zOP47yuN8g9hrbc7D5Pk41E",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "kevin de bruyne",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-25T13:20:00.000Z",
+          "news": [
+            {
+              "title": "De Bruyne already begins new chapter away from Napoli",
+              "url": "https://football-italia.net/de-bruyne-new-chapter-away-from-napoli/",
+              "source": "Football Italia"
+            },
+            {
+              "title": "Kevin De Bruyne's Napoli Struggles Spark Debate as PSV Close In on Belgian Midfielder",
+              "url": "https://sports.yahoo.com/soccer/articles/kevin-bruynes-napoli-struggles-spark-083012710.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Kevin De Bruyne: latest matches, goals and ratings",
+              "url": "https://www.tufutbolero.com/en/player/kevin-de-bruyne-629",
+              "source": "Tu Futbolero"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6SRUG0rlE0qoCUzK0Rrazl8ppzIC4WIHfZ1RGoihTu6oOzzqOZBycf7aTBVU",
+          "imageSource": "Football Italia"
+        },
+        {
+          "title": "halles de saint-géry",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T13:10:00.000Z",
+          "news": [
+            {
+              "title": "Un incendie à Bruxelles entraîne l’évacuation de plusieurs personnes vers l’hôpital",
+              "url": "https://www.lesoir.be/790267/article/2026-12-25/un-incendie-bruxelles-entraine-levacuation-de-plusieurs-personnes-vers-lhopital",
+              "source": "Le Soir"
+            },
+            {
+              "title": "Incendie dans le centre de Bruxelles : 14 personnes évacuées près des Halles Saint-Géry",
+              "url": "https://bx1.be/categories/news/incendie-dans-le-centre-de-bruxelles-plusieurs-personnes-evacuees-pres-des-halles-saint-gery/",
+              "source": "BX1"
+            },
+            {
+              "title": "Incendie rue Jules Van Praet, en plein cœur de Bruxelles : 14 personnes évacuées",
+              "url": "https://www.dhnet.be/regions/bruxelles/2026/12/25/incendie-rue-jules-van-praet-en-plein-coeur-de-bruxelles-YGW5426XQFEFLKAJ3T4R2ZD5QQ/",
+              "source": "DHnet"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3Df8PngSv5_Vi-zLvFkwP3_SNbWSToahNokptprXEBc-p-iFFTdX8U_EfDwA",
+          "imageSource": "Le Soir"
+        },
+        {
+          "title": "karel snoeckx",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:10:00.000Z",
+          "news": [
+            {
+              "title": "Ex-profvoetballer Karel Snoeckx (53) belandde na verkeersagressie in coma: “Met ons kleindochtertje zijn we zó blij, al doet haar vasthouden soms pijn”",
+              "url": "https://www.hln.be/retie/ex-profvoetballer-karel-snoeckx-53-belandde-na-verkeersagressie-in-coma-met-ons-kleindochtertje-zijn-we-zo-blij-al-doet-haar-vasthouden-soms-pijn~ac8bd510/",
+              "source": "HLN"
+            },
+            {
+              "title": "Karel Snoeckx na zware verkeersagressie: \"Dan moet ik haar troosten\"",
+              "url": "https://www.voetbalnieuws.be/offside/942639/karel-snoeckx-na-zware-verkeersagressie-dan-moet-ik-haar-troosten",
+              "source": "VoetbalNieuws.be"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTo9qUzHMbhsdOz8kaHU2hqNNUEpHkiArKz5HUSfG3yedjQJQupMpywiAqqfKo",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "france",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:00:00.000Z",
+          "news": [
+            {
+              "title": "Immigration : pourquoi la France détrône l’Allemagne et devient la première destination des demandeurs d’asile en Europe",
+              "url": "https://www.lepoint.fr/societe/la-france-premiere-destination-des-demandeurs-dasile-en-europe-en-2026-EYYMCAFQ6BFOBDC7JOWTKSAPNA/",
+              "source": "Le Point"
+            },
+            {
+              "title": "Immigration : la France ordonne le plus d’OQTF au sein de l’UE, mais exécute peu",
+              "url": "https://contrepoints.org/immigration-la-france-ordonne-le-plus-doqtf-au-sein-de-lue-mais-execute-peu/",
+              "source": "Contrepoints"
+            },
+            {
+              "title": "Asile : comment la France a supplanté l’Allemagne en Europe",
+              "url": "https://www.valeursactuelles.com/clubvaleurs/societe/asile-comment-la-france-a-supplante-lallemagne-en-europe",
+              "source": "Valeurs actuelles"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx-5p6i5iCGZcBAJAtfw_tdWWkwQxQOo6v9u6--RYsV1WKmTA9ay7SA6oxo-4",
+          "imageSource": "Le Point"
+        },
+        {
+          "title": "camilla parker bowles",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T12:50:00.000Z",
+          "news": [
+            {
+              "title": "Middlewick House in Corsham was home to Andrew and Camilla Parker Bowles in the 1980s before Pink Floyd drummer Nick Mason bought the Grade II listed Wiltshire house in 1995",
+              "url": "https://britishheritage.com/history/middlewick-house-corsham-nick-mason-parker-bowles/",
+              "source": "British Heritage Travel"
+            },
+            {
+              "title": "Camilla misses traditional service at Sandringham due to flu",
+              "url": "https://www.bbc.com/news/articles/crz66j8wze87o",
+              "source": "BBC"
+            },
+            {
+              "title": "Prince William and Kate Middleton enjoy Christmas Day with royal family as Harry and Meghan return to US",
+              "url": "https://pagesix.com/2026/12/25/royal-family/prince-william-kate-middleton-enjoy-christmas-with-royal-family-as-harry-meghan-return-to-us/",
+              "source": "Page Six"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjxC8WJrPfb9Qm-lQZMqIY8rkvcmCpx3qAvWhVsgZEPHXQDf17HzNozK5YAMA",
+          "imageSource": "British Heritage Travel"
+        },
+        {
+          "title": "japan",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-25T12:20:00.000Z",
+          "news": [
+            {
+              "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+              "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Japan to boost support for US military bases by 50%",
+              "url": "https://www.cnn.com/2026/12/24/asia/japan-us-bases-spending-intl-hnk-ml",
+              "source": "CNN"
+            },
+            {
+              "title": "Japan agrees record $10 bln in US troop hosting payment",
+              "url": "https://www.reuters.com/world/japan-agrees-record-10-bln-us-troop-hosting-payment-2026-12-25/",
+              "source": "Reuters"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuFaDUsLhyINPefj9WK437M-6lqjK7GSpYJ4dmGcT7UHHy4F1GRuF78oTEcpQ",
+          "imageSource": "The New York Times"
+        }
+      ]
     }
   ]
 }

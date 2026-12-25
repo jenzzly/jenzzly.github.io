@@ -511,6 +511,261 @@
           "imageSource": "ABC"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-25T14:24:58.897Z",
+      "items": [
+        {
+          "title": "programacion tv",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-25T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Qué ver esta Nochebuena en TV: la guía de programación de todas las cadenas para el 24 de diciembre",
+              "url": "https://www.eldiario.es/vertele/noticias/que-ver-nochebuena-tv-guia-programacion-cadenas-24-diciembre-la-1-la-2-antena-3-cuatro-telecinco-lasexta-la-septima_1_13745247.html",
+              "source": "elDiario.es"
+            },
+            {
+              "title": "Programación de TV hoy, día de Navidad: qué echan hoy, películas y especiales",
+              "url": "https://okdiario.com/cool/television/programacion-tv-hoy-dia-navidad-que-echan-hoy-peliculas-especiales-21466304",
+              "source": "OkDiario"
+            },
+            {
+              "title": "RTVE repite con sus clásicos frente a una apuesta más contenida de las televisiones privadas",
+              "url": "https://www.canarias7.es/revista-c7/tv/rtve-repite-clasicos-frente-apuesta-contenida-televisiones-20261224000330-ntrc.html",
+              "source": "Canarias7"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8-gJ2QGRqUwICmM38wisdSjT7TCfzLhSNGYpd-inRAtKDNXNZzEpKm1DPBVQ",
+          "imageSource": "elDiario.es"
+        },
+        {
+          "title": "inteligencia artificial",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Trump asegura que promulgará la ley de chips a pesar de la oposición de China",
+              "url": "https://www.elmundo.es/economia/2026/12/24/6b2d66a7e9cf4a4e218b4594.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
+              "url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Trump sostiene que el proyecto aprobado por el Congreso para combatir el contrabando de chips podría perjudicar la economía",
+              "url": "https://cnnespanol.cnn.com/2026/12/23/eeuu/trump-critica-proyecto-ley-contrabando-chips-china-trax",
+              "source": "CNN en Español"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5W_1clB1XwdDYAUrA3XDsdlH_U6IkgmXuxB8fE-ipt0ce0MRb3VKkEjiQimY",
+          "imageSource": "El Mundo"
+        },
+        {
+          "title": "vinicius",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T14:10:00.000Z",
+          "news": [
+            {
+              "title": "Bombazo Vinicius: ¡el Madrid abre la puerta a una cesión!",
+              "url": "https://www.sport.es/es/noticias/real-madrid/bombazo-vinicius-madrid-abre-puerta-137823308",
+              "source": "SPORT"
+            },
+            {
+              "title": "El Arsenal vuelve a por Vinícius Júnior… ¡y el Real Madrid se lo piensa!",
+              "url": "https://www.fichajes.com/a9046432214284664452-el-arsenal-vuelve-a-por-vinicius-junior-y-el-real-madrid-se-lo-piensa",
+              "source": "Fichajes.com"
+            },
+            {
+              "title": "Un histórico jugador del Arsenal pide fichar ya a Vinicius: «Sería un golpe increíble, podemos ganar la Cha...",
+              "url": "https://okdiario.com/diariomadridista/real-madrid/historico-jugador-del-arsenal-pide-fichar-ya-vinicius-seria-golpe-increible-podemos-ganar-champions-21468974",
+              "source": "OkDiario"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXCcXaTTiXoW5HregqNERtK9dQQv4I9q00AuBGRjCNDbuynQKTH9TWrBWtoNE",
+          "imageSource": "SPORT"
+        },
+        {
+          "title": "boxing day",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T14:10:00.000Z",
+          "news": [
+            {
+              "title": "3min pizza hack that ‘genuinely delivers’",
+              "url": "https://www.news.com.au/checkout/sales-and-deals/shopping-events/boxing-day/boxing-day-sale-2026-best-team-approved-deals/news-story/baecf7f907b8d80f9c85e79394eda484",
+              "source": "News.com.au"
+            },
+            {
+              "title": "The best Boxing Day sales to shop in 2026",
+              "url": "https://www.smh.com.au/lifestyle/life-and-relationships/the-best-boxing-day-sales-to-shop-in-2026-20261225-p61kzp.html",
+              "source": "SMH.com.au"
+            },
+            {
+              "title": "The Best Boxing Day Deals in Canada",
+              "url": "https://fashionmagazine.com/style/best-boxing-day-deals/",
+              "source": "FASHION Magazine"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOfBTnYcDa5B3mq820jm_9B9XbFnUL7gAKkhB98iF-V0Pw7j6WsjV52Br9PiI",
+          "imageSource": "News.com.au"
+        },
+        {
+          "title": "deuda pública",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Sánchez deja deberes a Feijóo: los intereses de la deuda hasta 2031 suponen el 50% del gasto en Sanidad",
+              "url": "https://okdiario.com/economia/cuentas-publicas/sanchez-deja-deberes-feijoo-intereses-deuda-igualaran-2031-mitad-todo-gasto-sanidad-21462396",
+              "source": "OkDiario"
+            },
+            {
+              "title": "Pilar García de la Granja, analista económica: \"El equipo económico de Feijóo va a tener que bajar impuestos y mejorar la productividad; también tendrá que reducir el absentismo laboral\"",
+              "url": "https://www.cope.es/programas/herrera-en-cope/economia-de-bolsillo/noticias/pilar-garcia-granja-analista-economica-equipo-economico-feijoo-bajar-impuestos-mejorar-productividad-tendra-reducir-absentismo-laboral-20261224_3499702.html",
+              "source": "COPE"
+            },
+            {
+              "title": "La factura de los intereses y el menor crecimiento amenazan con frenar la reducción de la deuda española",
+              "url": "https://www.heraldo.es/noticias/economia/2026/12/24/factura-los-intereses-menor-crecimiento-amenazan-con-frenar-reduccion-deuda-espanola-2079725.html",
+              "source": "Heraldo de Aragón"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRzUR_ILIaupONjCFp0xDpNoKCe6KEx2LDE8WWR6PeLNJWD_pArHX-HSDX1T0",
+          "imageSource": "OkDiario"
+        },
+        {
+          "title": "cocinero",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Ferran Adrià, 64 años, sobre su mili: «Yo soy cocinero gracias al servicio militar. Allí hacíamos una tortilla de patatas para 3.000 personas»",
+              "url": "https://www.abc.es/espana/cataluna/ferran-adria-anos-sobre-mili-haciamos-tortilla-20261225130000-nt.html",
+              "source": "ABC"
+            },
+            {
+              "title": "Ferran Adrià: «Soy cocinero gracias al servicio militar. En aquella época se comía bien en la mili. Hacíamos una tortilla de patatas para 3.000 personas»",
+              "url": "https://www.vitonica.com/profesional/ferran-adria-soy-cocinero-gracias-al-servicio-militar-aquella-epoca-se-comia-bien-mili-haciamos-tortilla-patatas-para-3-000-personas",
+              "source": "Vitónica"
+            },
+            {
+              "title": "Muere Jesús Sanabria, el cocinero que impulsó el Campo Grande y la Taberna Pradera: «Un hombre bueno»",
+              "url": "https://www.elnortedecastilla.es/valladolid/muere-jesus-sanabria-cocinero-impulso-campo-grande-20261224164431-nt.html",
+              "source": "El Norte de Castilla"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYkjWmwqt7SMwVrYj8CZepLtPRMdUswhHxr4hUTgEAUvgmL109zr5Vl5g1gX4",
+          "imageSource": "ABC"
+        },
+        {
+          "title": "telde",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Faina Cruz Déniz, primera mujer en la escala de mandos de la Policía Local de Telde: \"Estoy orgullosa por mí y por lo que puede representar para otras mujeres\"",
+              "url": "https://www.eldiario.es/canariasahora/sociedad/faina-cruz-deniz-primera-mujer-escala-mandos-policia-local-telde-orgullosa-representar-mujeres_1_13758984.html",
+              "source": "elDiario.es"
+            },
+            {
+              "title": "El PP de Telde destaca el paso histórico de Faina Cruz en la Policía Local",
+              "url": "https://teldeactualidad.com/art/187218/faina-cruz-primera-mujer-oficial-policia-local-telde",
+              "source": "Telde Actualidad"
+            },
+            {
+              "title": "Once agentes de la Policía Local de Telde ascienden a oficiales tras veinte años sin promociones internas",
+              "url": "https://www.telde.es/once-agentes-de-la-policia-local-de-telde-ascienden-a-oficiales-tras-veinte-anos-sin-promociones-internas/",
+              "source": "Ayuntamiento de Telde"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSc_IkJIDAKByeVK7YB9LvkY2Zkz8r86ql-Ab0hTm1164eP4CO1p4pBY0nf7is",
+          "imageSource": "elDiario.es"
+        },
+        {
+          "title": "dark matter",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:30:00.000Z",
+          "news": [
+            {
+              "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
+              "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
+              "source": "Deadline"
+            },
+            {
+              "title": "Star City, Sugar Among 4 TV Shows Canceled At Apple TV (Report)",
+              "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/",
+              "source": "TVLine"
+            },
+            {
+              "title": "‘Xo, Kitty’ Canceled at Netflix After Three Seasons; Won’t Return for Season 4 or Movie",
+              "url": "https://www.imdb.com/news/ni66166719/?ref_=int_nwr_2",
+              "source": "IMDb"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0puvdNBtxlXLTl1HffFvse1dxiWFYyPrmtPL9FDEaw_MQYklXHGRD-7E4eJ8",
+          "imageSource": "Deadline"
+        },
+        {
+          "title": "dirección general de tráfico",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-25T13:20:00.000Z",
+          "news": [
+            {
+              "title": "El ciberataque obliga a la DGT a ampliar los plazos para multas, matriculaciones y renovaciones de permisos",
+              "url": "https://www.lavozdegalicia.es/noticia/galicia/2026/12/24/ciberataque-obliga-dgt-ampliar-plazos-multas-matriculaciones-renovaciones-permisos/00031798139591246568612.htm",
+              "source": "La Voz de Galicia"
+            },
+            {
+              "title": "Arnaldo, presidente de AEA, a los conductores tras el ataque a la DGT: \"Deben ignorar cualquier multa que les llegue por correo electrónico\"",
+              "url": "https://www.cope.es/programas/mediodia-cope/noticias/arnaldo-presidente-aea-conductores-ataque-dgt-deben-ignorar-multa-les-llegue-correo-electronico-20261225_3500120.html",
+              "source": "COPE"
+            },
+            {
+              "title": "El ciberataque a la DGT paraliza las matriculaciones",
+              "url": "https://www.atresplayer.com/antena3/noticias/noticias-1/clips/ciberataque-dgt-paraliza-matriculaciones_6b2d2a04712fdb0007ebb4cd/",
+              "source": "atresplayer"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfEP-57N_BPUjYrgRD4doqzaA1-3nw3AuNangmaHy7IsmoIgEx-HsJ9DgPT_U",
+          "imageSource": "La Voz de Galicia"
+        },
+        {
+          "title": "navidad lotería",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:10:00.000Z",
+          "news": [
+            {
+              "title": "Comprobar Lotería de Navidad 2026: los números premiados del sorteo, la pedrea y la última hora en directo",
+              "url": "https://www.lavanguardia.com/loterias/20261222/11714688/loteria-navidad-2026-el-gordo-comprobar-numeros-en-directo.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "Lista oficial de la Lotería de Navidad 2026: premios y pedreas",
+              "url": "https://elpais.com/loteria-de-navidad/2026-12-22/lista-oficial-de-la-loteria-de-navidad-premios-y-pedreas.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Aranda celebra los 808 millones del Gordo",
+              "url": "https://www.atresplayer.com/lasexta/noticias/noticias-1/clips/aranda-celebra-los-808-millones-del-gordo_6b2bd6d19a8bb0e4dac2d90c/",
+              "source": "atresplayer"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvIsdi3BWhpPkOq-Oci3O9smvBq1RURbfNxdURU3TK12sPbam7v2t1DLuvdgY",
+          "imageSource": "La Vanguardia"
+        }
+      ]
     }
   ]
 }

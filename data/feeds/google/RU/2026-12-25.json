@@ -493,6 +493,261 @@
           "imageSource": "VladNews"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-25T14:24:58.897Z",
+      "items": [
+        {
+          "title": "лада",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T14:10:00.000Z",
+          "news": [
+            {
+              "title": "«АвтоВАЗ» объявил о снижении цен на Lada Largus в январе",
+              "url": "https://expert.ru/news/avtovaz-obyavil-o-snizhenii-tsen-na-lada-largus-v-yanvare",
+              "source": "Эксперт"
+            },
+            {
+              "title": "«Подарок» под елку: АвтоВАЗ с 1 января поднимет цены почти на всю линейку Lada",
+              "url": "https://www.ixbt.com/news/2026/12/25/podarok-pod-elku-avtovaz-s-1-ianvaria-podnimet-ceny-pocti-na-vsiu-lineiku-lada.html",
+              "source": "iXBT.com"
+            },
+            {
+              "title": "\"Автоваз\" в январе 2027 года повысит цены на LADA в среднем на 1%",
+              "url": "https://www.finam.ru/publications/item/avtovaz-v-yanvare-2027-goda-povysit-tseny-na-lada-v-srednem-na-1-20261225-1222/",
+              "source": "Финам"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHrchV5jkD_0GPJNARA5x95W1uv5LqLfbzSnFRtTpBJtwqWBIveM-sveehFMU",
+          "imageSource": "Эксперт"
+        },
+        {
+          "title": "26 декабря",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:50:00.000Z",
+          "news": [
+            {
+              "title": "Гороскоп на 26 декабря 2026 года для всех знаков зодиака",
+              "url": "https://ysia.ru/goroskop-na-26-dekabrya-2026-goda-dlya-vseh-znakov-zodiaka/",
+              "source": "ЯСИА"
+            },
+            {
+              "title": "Гороскоп на выходные 26 и 27 декабря для жителей Нижнего Новгорода",
+              "url": "https://www.opennov.ru/articles/obshchestvo/goroskop-na-vykhodnye-26-i-27-dekabrya-dlya-zhiteley-nizhnego-novgoroda.html",
+              "source": "Открытый Нижний"
+            },
+            {
+              "title": "Планы могут рухнуть в один момент: гороскоп на 26 декабря для всех знаков зодиака",
+              "url": "https://peterburg2.ru/news/goroskop-na-26-dekabrya-udachnye-shansy-smenyatsya-emocionalnym-napryazheniem-263549.html",
+              "source": "Peterburg2.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNLe58DL8tvCjx8eMnm0W4PT2ztXf6DbZazCATAhh1FaN4HMvmGvhntiTk1F8",
+          "imageSource": "ЯСИА"
+        },
+        {
+          "title": "акрон",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:50:00.000Z",
+          "news": [
+            {
+              "title": "«Акрон» объявил о назначении нового главного тренера",
+              "url": "https://www.championat.ru/football/news-6754082-akron-obyavil-o-naznachenii-novogo-glavnogo-trenera.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Артем Булойчик назначен на пост главного тренера «Акрона»",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Russia/premier_league/spbnews_NI2399484_Artem_Bulojchik_naznachen_na_post_glavnogo_trenera_Akrona",
+              "source": "Sportbox"
+            },
+            {
+              "title": "Гендиректор «Акрона»: «Не выбрасываем белый флаг и готовы бороться за место в РПЛ. Булойчик — подходящий для этого вариант»",
+              "url": "https://matchtv.ru/football/matchtvnews_NI2399501_Gendirektor_Akrona_Ne_vybrasyvajem_belyj_flag_i_gotovy_borotsa_za_mesto_v_RPL_Bulojchik__podkhodashhij_dla_etogo_variant",
+              "source": "Матч ТВ"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTX1IbS4dkKBYzqXZRuAxH-aoj9_kGdIW-pkX3qOOHLKwMJhmklAmJwttqt8fc",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "перемирие",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-25T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Трамп назвал перемирие между Россией и Украиной шагом к урегулированию конфликта",
+              "url": "https://www.forbes.ru/society/575235-tramp-nazval-peremirie-mezdu-rossiej-i-ukrainoj-sagom-k-uregulirovaniu-konflikta",
+              "source": "Forbes.ru"
+            },
+            {
+              "title": "«Мы постоянно в боевой готовности». Как в прифронтовых Сумах в первый день перемирия готовились встретить Рождество",
+              "url": "https://www.bbc.com/russian/articles/cq4ggm4m7y0lo",
+              "source": "BBC"
+            },
+            {
+              "title": "Путин: прекращение огня в целом соблюдается. России никто не предлагал объединить три коротких перемирия в единое",
+              "url": "https://meduza.io/news/2026/12/24/putin-prekraschenie-ognya-v-tselom-soblyudaetsya-rossii-nikto-ne-predlagal-ob-edinit-tri-korotkih-peremiriya-v-edinoe",
+              "source": "Meduza"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCQnEX071lkYt-zGNvpQgQeURMYdbCV_9vT-qxiL_rvYadzzmml9I2CFcnDgo",
+          "imageSource": "Forbes.ru"
+        },
+        {
+          "title": "металлург мг – авангард",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-25T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Ежедневный экспресс: играем коэффициент 3,68 25.12.2026",
+              "url": "https://bookmaker-ratings.ru/tips/ezhednevnyy-ekspress-igraem-koefficient-3-68-2/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "Металлург — Авангард: прогноз (кэф 2.16) на 25 декабря 2026",
+              "url": "https://stavka.tv/matches/ice-hockey/25-12-2026-metallurg-magnitogorsk-avangard-omsk",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "Прогноз на матч Металлург – Авангард. Магнитогорцы продолжат падение",
+              "url": "https://metaratings.ru/prognozy/hokkey/metallurg-avangard-prognoz-na-match-khl-25-dekabrya-2026-goda/",
+              "source": "Metaratings"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwOsHuPuszhLaLAsHNrzIMhbCz_kLfnQe3NFWmqwMVzLX9U_RYEmb1v36uKLs",
+          "imageSource": "Рейтинг Букмекеров"
+        },
+        {
+          "title": "президент ссср",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:40:00.000Z",
+          "news": [
+            {
+              "title": "Фото. Последние советские: что стало с лидерами союзных республик",
+              "url": "https://www.vedomosti.ru/politics/galleries/2026/12/25/1423758-liderami-soyuznih-respublik",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Как Горбачев продал СССР: ГКЧП, амбиции Раисы, уход из Германии",
+              "url": "https://news.ru/russia/kak-gorbachev-prodal-sssr-gkchp-ambicii-raisy-uhod-iz-germanii",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "Тридцать пять лет без СССР: страна, которую мы потеряли, и мир, который уже не стал прежним",
+              "url": "https://www.pravda.ru/society/2466736-ussr-collapse-35-years-later-consequences/",
+              "source": "Правда.Ру"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7cE6oXCwfy1sJQEMzN94UHGDXWU_W3cydX_zBMobve1014oDOd3qYEMT7ONE",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "сочи погода",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T13:30:00.000Z",
+          "news": [
+            {
+              "title": "В Сочи побит температурный рекорд почти столетней давности",
+              "url": "https://ura.news/news/1053156371",
+              "source": "URA.RU"
+            },
+            {
+              "title": "В Сочи побит температурный рекорд декабря за 96 лет",
+              "url": "https://pogoda.mail.ru/news/73612960/",
+              "source": "Погода Mail"
+            },
+            {
+              "title": "В Сочи 25 декабря побит 97-летний рекорд тепла. В Лазаревском районе было еще жарче — почти +28 °C",
+              "url": "https://www.yuga.ru/news/485315-v-sochi-25-dekabrya-pobit-97-letnij-rekord-tepla-v-lazarevskom-rajone-bylo-eshhe-zharche-pochti-28-c/",
+              "source": "Юга.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaDWWL6AUErpU-ZkUK5-EekLn89XgcoLqcp26p1jkANy8dAfVJPiDmnX1YETA",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "harry potter",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T13:20:00.000Z",
+          "news": [
+            {
+              "title": "‘Harry Potter’ Is Back. What’s a Parent to Do?",
+              "url": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+              "source": "The Guardian"
+            },
+            {
+              "title": "The Surprising Thing About the New ‘Harry Potter’ Series",
+              "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918/",
+              "source": "The Atlantic"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnD3cLu7ZA7cxMTwxCycPXyhUApvq7uItk0Z-E1h4z13Pw88M8vB5btPmNAng",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "юра борисов",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T13:10:00.000Z",
+          "news": [
+            {
+              "title": "Юра Борисов в фильме «Искусственный» об OpenAI и правда великолепен",
+              "url": "https://meduza.io/feature/2026/12/24/rabota-yury-borisova-v-filme-iskusstvennyy-ob-openai-i-pravda-velikolepna",
+              "source": "Meduza"
+            },
+            {
+              "title": "Юра Борисов: «Искусственный интеллект не может чувствовать боль. Это уникальная способность человека — и отличие!»",
+              "url": "https://m.sobaka.ru/entertainment/cinema/225539",
+              "source": "Собака.ru — Журнал о людях в Петербурге"
+            },
+            {
+              "title": "Amazon отказалась от фильма с Юрой Борисовым \"Искусственный интеллект\" после просмотра",
+              "url": "https://www.kinonews.ru/news_144857/",
+              "source": "KinoNews.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQEZtaIbK8up2SJ3rE9pc5y9Vm11KOssvJJ25Anb0XKJpn8lmYkMZKpHXnP540",
+          "imageSource": "Meduza"
+        },
+        {
+          "title": "николай маликов",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T13:00:00.000Z",
+          "news": [
+            {
+              "title": "Умер актер Николай Маликов, известный по «Чародеям»",
+              "url": "https://www.fontanka.ru/2026/12/25/76858713/",
+              "source": "ФОНТАНКА.ру"
+            },
+            {
+              "title": "Не стало актера из фильмов «Чародеи» и «Вокзал для двоих»",
+              "url": "https://news.ru/culture/ne-stalo-aktera-iz-filmov-charodei-i-vokzal-dlya-dvoih",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "ТАСС: названа причина смерти актера Маликова из фильма «Чародеи»",
+              "url": "https://kino.mail.ru/news/149125-tass-nazvana-prichina-smerti-aktera-malikova-iz-filma-charodei/",
+              "source": "Кино Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUlpMCYh3Re6mN4lpTVRAdPp4Dj3aQsnJt2sV8_s1Eq4d6MyIdTERZcLjbJvE",
+          "imageSource": "ФОНТАНКА.ру"
+        }
+      ]
     }
   ]
 }

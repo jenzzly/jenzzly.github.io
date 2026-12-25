@@ -511,6 +511,256 @@
           "imageSource": "BBC"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-25T14:24:58.897Z",
+      "items": [
+        {
+          "title": "toll",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T14:10:00.000Z",
+          "news": [
+            {
+              "title": "The moment South African motorists won a major victory against toll roads",
+              "url": "https://topauto.co.za/features/170335/the-moment-south-african-motorists-won-a-major-victory-against-toll-roads/",
+              "source": "TopAuto.co.za"
+            },
+            {
+              "title": "Cabinet decision to scrap e-toll debt welcomed",
+              "url": "https://capeargus.co.za/capetimes/news/2026-06-09-cabinet-decision-to-scrap-e-toll-debt-welcomed/",
+              "source": "Cape Argus"
+            },
+            {
+              "title": "KZN coastline braces for stormy Christmas Eve",
+              "url": "https://www.enca.com/news-top-stories-videos-weather/kzn-coastline-braces-stormy-christmas-eve",
+              "source": "eNCA"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5WWdzv-sny4jCxRi91k2HqTOAyUfcTxWC8l7ax9WI4eERYr1ZXohc5mjxreQ",
+          "imageSource": "TopAuto.co.za"
+        },
+        {
+          "title": "thapelo morena",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Official: Mngqithi Joins Zimbabwean Champions",
+              "url": "https://www.soccerladuma.co.za/psl/sa-players-abroad/mngqithi-appointed-hardrock-fc-head-coach",
+              "source": "Soccer Laduma"
+            },
+            {
+              "title": "The SA coach set to join Mngqithi in Zimbabwe",
+              "url": "https://www.kickoff.com/psl/golden-arrows/mngqithi-to-bring-south-african-coach-to-new-side",
+              "source": "KickOff"
+            },
+            {
+              "title": "Mngqithi joins Zimbabwean champions after Yanga exit",
+              "url": "https://www.citizen.co.za/sport/soccer/mngqithi-joins-zimbabwean-champions-after-yanga-exit/",
+              "source": "The Citizen"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3l_-cYh2fe1PnoA3F78uI3PhYQiFpOMj4r6oozvN_3QyZPZ9le8hM1O72hOg",
+          "imageSource": "Soccer Laduma"
+        },
+        {
+          "title": "daily lotto results for today",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T14:00:00.000Z",
+          "news": [
+            {
+              "title": "Here are the Daily Lotto results",
+              "url": "https://www.news24.com/lottery/results/here-are-the-daily-lotto-results-20261224/",
+              "source": "News24"
+            },
+            {
+              "title": "Lotto and Lotto Plus results: Saturday, 19 December 2026",
+              "url": "https://www.citizen.co.za/lotto/lotto-and-lotto-plus-results-19-december-2026/",
+              "source": "The Citizen"
+            },
+            {
+              "title": "The Lotto and Lotto Plus 1 and Lotto 5 Max results for Wednesday, 23 December 2026",
+              "url": "https://www.thesouthafrican.com/lotto-results/lotto/the-lotto-and-lotto-plus-1-and-lotto-5-max-results-for-wednesday-23-december-2026/",
+              "source": "The South African"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRvqkb84HHPKchr9aAWmNl_rnM-ikqL9mLmwQKwtPOopkTaXG8fhGb-8NZ_qyU",
+          "imageSource": "News24"
+        },
+        {
+          "title": "benni mccarthy durban city talks",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T13:20:00.000Z",
+          "news": [
+            {
+              "title": "Forget Kaizer Chiefs! Benni McCarthy’s potential PSL club make contact",
+              "url": "https://www.afrik-foot.com/en-za/forget-chiefs-club-approach-benni-mccarthy",
+              "source": "Afrik-Foot"
+            },
+            {
+              "title": "EXCLUSIVE: Durban City in talks with Benni McCarthy",
+              "url": "https://farpost.co.za/2026/12/25/exclusive-durban-city-in-talks-with-benni-mccarthy/",
+              "source": "FARPost ZA"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5wuujgTZ-gSE2lXL0T5zknJ6xoL10Gmx-M_EqHd30DJ5b5novHqELE_GCC2Y",
+          "imageSource": "Afrik-Foot"
+        },
+        {
+          "title": "israel",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:00:00.000Z",
+          "news": [
+            {
+              "title": "Israel finds its military most likely killed captive soldier in Gaza",
+              "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "IDF: Tamir Nimrodi was abducted alive on Oct. 7, killed 2 days later in Israeli strike",
+              "url": "https://www.timesofisrael.com/tamir-nimrodi-abducted-alive-on-oct-7-killed-2-days-later-in-israeli-strike-idf-confirms/",
+              "source": "The Times of Israel"
+            },
+            {
+              "title": "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+              "url": "https://www.middleeastmonitor.com/20261225-israeli-army-investigation-finds-captive-soldier-likely-killed-by-israeli-airstrike-in-gaza/",
+              "source": "Middle East Monitor"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLc5KQVl3ICyS2u83DnwLAjYhNglYiHIVK5equ5pw7ThEUFsnmjMO9gl5u7nM",
+          "imageSource": "Al Jazeera"
+        },
+        {
+          "title": "iraq",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T13:00:00.000Z",
+          "news": [
+            {
+              "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+              "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Iran vows 'decisive and harsh response' after attack in Iraq",
+              "url": "https://www.ewn.co.za/iran-vows-decisive-and-harsh-response-after-attack-in-iraq/",
+              "source": "EWN"
+            },
+            {
+              "title": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
+              "url": "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
+              "source": "The Washington Post"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSpvK4YBcqdM8d62tnyiCul7hjW3brcIxT27UF--LF0cTXlTl45zelQhqa9yS0",
+          "imageSource": "Al Jazeera"
+        },
+        {
+          "title": "olwethu makhanya",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T12:20:00.000Z",
+          "news": [
+            {
+              "title": "Makhanya: Messi didn't like that",
+              "url": "https://www.kickoff.com/psl/sa-players-abroad/olwethu-makhanya-speaks-on-clash-with-lionel-messi",
+              "source": "KickOff"
+            },
+            {
+              "title": "Makhanya ‘Highly Tipped’ For R452m Switch",
+              "url": "https://www.soccerladuma.co.za/psl/sa-players-abroad/bologna-prepare-20m-r452m-move-for-rangers-defender-olwethu-makhanya",
+              "source": "Soccer Laduma"
+            },
+            {
+              "title": "Bafana Bafana star Olwethu Makhanya told there's 'no chance' Rangers will sell in January",
+              "url": "https://www.goal.com/en-za/news/bafana-bafana-star-olwethu-makhanya-told-there-s-no-chance-rangers-will-sell-in-january/blt92f4a53b0a1979ba",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTt0jfUpdDdsmf6SRJpJCjHMcjROQAvrFhyvDuLPSPrxOApyjOZQxLjE2sPR6g",
+          "imageSource": "KickOff"
+        },
+        {
+          "title": "businesstech",
+          "traffic": "5000+",
+          "category": "Technology",
+          "started": "2026-12-25T12:00:00.000Z",
+          "news": [
+            {
+              "title": "Diesel ban in South Africa still coming",
+              "url": "https://businesstech.co.za/news/motoring/889031/diesel-ban-in-south-africa-still-coming-2/",
+              "source": "BusinessTech"
+            },
+            {
+              "title": "South Africa facing a major roadblock",
+              "url": "https://businesstech.co.za/news/trending/889342/south-africa-facing-a-major-roadblock/",
+              "source": "BusinessTech"
+            },
+            {
+              "title": "Stears African Macroeconomic Outlook 2027",
+              "url": "https://stears.co/reports/stears-african-macroeconomic-outlook-2027",
+              "source": "Stears' data"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoLlP13gFUWhON59aagXYs4Us_qplWi51AauK_LVt14y2yzjDU94GqrInkDXQ",
+          "imageSource": "BusinessTech"
+        },
+        {
+          "title": "seychelles south africa contraband probe",
+          "traffic": "500+",
+          "category": "Music",
+          "started": "2026-12-25T12:00:00.000Z",
+          "news": [
+            {
+              "title": "How to protect your luggage when travelling after Seychelles airport incidents",
+              "url": "https://www.timeslive.co.za/news/south-africa/2026-12-24-how-to-protect-your-luggage-when-travelling-after-seychelles-airport-incidents/",
+              "source": "TimesLIVE"
+            },
+            {
+              "title": "Seychelles, South Africa investigate suspected contraband bag incidents",
+              "url": "https://www.enca.com/news-top-stories/seychelles-south-africa-investigate-suspected-contraband-bag-incidents",
+              "source": "eNCA"
+            },
+            {
+              "title": "Seychelles releases South Africans detained over contraband bags",
+              "url": "https://www.sabcnews.com/sabcnews/seychelles-releases-south-africans-detained-over-contraband-bags/",
+              "source": "SABC News"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRk24Rp0__0sY4jOeAEp9ITC_ouw7dSqm0zf96sdO21XKM2xlRDo_naPr1lMi0",
+          "imageSource": "TimesLIVE"
+        },
+        {
+          "title": "drunk driving",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T11:50:00.000Z",
+          "news": [
+            {
+              "title": "KZN cracks down on reckless motorists this festive season",
+              "url": "https://www.enca.com/news-top-stories-videos/kzn-cracks-down-reckless-motorists-festive-season",
+              "source": "eNCA"
+            },
+            {
+              "title": "Christmas Eve roadblocks contribute to 22 drunk driving arrests, Durban",
+              "url": "https://www.arrivealive.co.za/news.aspx?s=1&i=79583&name=christmas-eve-roadblocks-contribute-to-22-drunk-driving-arrests-durban",
+              "source": "Arrive Alive"
+            },
+            {
+              "title": "Over 24,000 arrested in KZN festive season operations as acting top cop hits hotspots",
+              "url": "https://www.ewn.co.za/over-24-000-arrested-in-kzn-festive-season-operations-as-acting-top-cop-hits-hotspots/",
+              "source": "EWN"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZieczufi0TwKYygmj9YGYLjzlzzMatFpvPgQTPZODClS4Oxk2eW4SLXvTwLw",
+          "imageSource": "eNCA"
+        }
+      ]
     }
   ]
 }
