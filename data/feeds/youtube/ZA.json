@@ -1,6 +1,6 @@
 {
   "country": "ZA",
-  "updatedAt": "2026-12-25T19:58:22.447Z",
+  "updatedAt": "2026-12-25T23:41:57.203Z",
   "items": [
     {
       "id": "_IuF9UgVpDg",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2026-12-11T22:03:44Z",
       "thumbnail": "https://i.ytimg.com/vi/_IuF9UgVpDg/maxresdefault.jpg",
-      "views": 2087414,
+      "views": 2161786,
       "url": "https://www.youtube.com/watch?v=_IuF9UgVpDg"
     },
     {
@@ -19,7 +19,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-22T14:07:52Z",
       "thumbnail": "https://i.ytimg.com/vi/nij2SeF120M/maxresdefault.jpg",
-      "views": 16176442,
+      "views": 16319945,
       "url": "https://www.youtube.com/watch?v=nij2SeF120M"
     },
     {
@@ -29,7 +29,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T06:15:53Z",
       "thumbnail": "https://i.ytimg.com/vi/1duwogQKvPc/maxresdefault.jpg",
-      "views": 3545320,
+      "views": 3606716,
       "url": "https://www.youtube.com/watch?v=1duwogQKvPc"
     },
     {
@@ -39,7 +39,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:03:31Z",
       "thumbnail": "https://i.ytimg.com/vi/p3BdxTieAHE/maxresdefault.jpg",
-      "views": 625719,
+      "views": 640890,
       "url": "https://www.youtube.com/watch?v=p3BdxTieAHE"
     },
     {
@@ -49,7 +49,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-14T17:00:32Z",
       "thumbnail": "https://i.ytimg.com/vi/xzusELQ8lJU/maxresdefault.jpg",
-      "views": 21280187,
+      "views": 21358014,
       "url": "https://www.youtube.com/watch?v=xzusELQ8lJU"
     },
     {
@@ -59,7 +59,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-18T20:59:59Z",
       "thumbnail": "https://i.ytimg.com/vi/y8ZDtmZK56M/maxresdefault.jpg",
-      "views": 12902140,
+      "views": 12976946,
       "url": "https://www.youtube.com/watch?v=y8ZDtmZK56M"
     },
     {
@@ -69,7 +69,7 @@
       "category": "Music",
       "publishedAt": "2026-12-09T16:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/0OM3bbHfiEo/maxresdefault.jpg",
-      "views": 4054821,
+      "views": 4140987,
       "url": "https://www.youtube.com/watch?v=0OM3bbHfiEo"
     },
     {
@@ -79,7 +79,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-16T17:45:21Z",
       "thumbnail": "https://i.ytimg.com/vi/7DfO5rxmTr0/maxresdefault.jpg",
-      "views": 419098,
+      "views": 422781,
       "url": "https://www.youtube.com/watch?v=7DfO5rxmTr0"
     },
     {
@@ -89,28 +89,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-23T11:54:51Z",
       "thumbnail": "https://i.ytimg.com/vi/Fs-sQUAFI5g/maxresdefault.jpg",
-      "views": 2615366,
+      "views": 2678860,
       "url": "https://www.youtube.com/watch?v=Fs-sQUAFI5g"
-    },
-    {
-      "id": "PSeTpn7SlLc",
-      "title": "NGINETHEMBA (Remix)",
-      "channel": "Kuhle Dzanibe - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T19:33:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/PSeTpn7SlLc/maxresdefault.jpg",
-      "views": 291419,
-      "url": "https://www.youtube.com/watch?v=PSeTpn7SlLc"
-    },
-    {
-      "id": "y5Bs4Wzvc2U",
-      "title": "SIDEMEN AMONG US DOOMSDAY",
-      "channel": "MoreSidemen",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T21:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/y5Bs4Wzvc2U/maxresdefault.jpg",
-      "views": 3136511,
-      "url": "https://www.youtube.com/watch?v=y5Bs4Wzvc2U"
     },
     {
       "id": "lpNOlJ54eHk",
@@ -119,8 +99,28 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-20T14:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/lpNOlJ54eHk/maxresdefault.jpg",
-      "views": 181842,
+      "views": 209603,
       "url": "https://www.youtube.com/watch?v=lpNOlJ54eHk"
+    },
+    {
+      "id": "y5Bs4Wzvc2U",
+      "title": "SIDEMEN AMONG US DOOMSDAY",
+      "channel": "MoreSidemen",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T21:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/y5Bs4Wzvc2U/maxresdefault.jpg",
+      "views": 3259128,
+      "url": "https://www.youtube.com/watch?v=y5Bs4Wzvc2U"
+    },
+    {
+      "id": "PSeTpn7SlLc",
+      "title": "NGINETHEMBA (Remix)",
+      "channel": "Kuhle Dzanibe - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T19:33:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/PSeTpn7SlLc/maxresdefault.jpg",
+      "views": 300000,
+      "url": "https://www.youtube.com/watch?v=PSeTpn7SlLc"
     },
     {
       "id": "rBjLDG8oLBM",
@@ -129,7 +129,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-19T22:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/rBjLDG8oLBM/maxresdefault.jpg",
-      "views": 1727970,
+      "views": 1797181,
       "url": "https://www.youtube.com/watch?v=rBjLDG8oLBM"
     },
     {
@@ -139,7 +139,7 @@
       "category": "Music",
       "publishedAt": "2026-12-18T08:26:02Z",
       "thumbnail": "https://i.ytimg.com/vi/q513aYues8A/maxresdefault.jpg",
-      "views": 506385,
+      "views": 512576,
       "url": "https://www.youtube.com/watch?v=q513aYues8A"
     },
     {
@@ -149,7 +149,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-18T20:32:15Z",
       "thumbnail": "https://i.ytimg.com/vi/9wOPdhsRvsA/maxresdefault.jpg",
-      "views": 4595280,
+      "views": 4627095,
       "url": "https://www.youtube.com/watch?v=9wOPdhsRvsA"
     },
     {
@@ -159,7 +159,7 @@
       "category": "Music",
       "publishedAt": "2026-12-22T14:15:05Z",
       "thumbnail": "https://i.ytimg.com/vi/NJI21Rwx64Y/maxresdefault.jpg",
-      "views": 5140106,
+      "views": 5191467,
       "url": "https://www.youtube.com/watch?v=NJI21Rwx64Y"
     },
     {
@@ -169,7 +169,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T13:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/RQsxTi9wxIw/maxresdefault.jpg",
-      "views": 1268647,
+      "views": 1280171,
       "url": "https://www.youtube.com/watch?v=RQsxTi9wxIw"
     },
     {
@@ -179,7 +179,7 @@
       "category": "Music",
       "publishedAt": "2026-12-18T14:04:35Z",
       "thumbnail": "https://i.ytimg.com/vi/SSUh7mQFY0I/maxresdefault.jpg",
-      "views": 195177,
+      "views": 202897,
       "url": "https://www.youtube.com/watch?v=SSUh7mQFY0I"
     },
     {
@@ -189,7 +189,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T14:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/eiLfb3NidC0/maxresdefault.jpg",
-      "views": 626734,
+      "views": 648023,
       "url": "https://www.youtube.com/watch?v=eiLfb3NidC0"
     },
     {
@@ -199,7 +199,7 @@
       "category": "Music",
       "publishedAt": "2026-12-11T10:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/a1TBfQjHEHA/maxresdefault.jpg",
-      "views": 1163247,
+      "views": 1182973,
       "url": "https://www.youtube.com/watch?v=a1TBfQjHEHA"
     },
     {
@@ -209,7 +209,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-23T15:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/JIiqOrCyhFs/maxresdefault.jpg",
-      "views": 1025071,
+      "views": 1049241,
       "url": "https://www.youtube.com/watch?v=JIiqOrCyhFs"
     },
     {
@@ -219,7 +219,7 @@
       "category": "Music",
       "publishedAt": "2026-12-10T05:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/eBcz-mOpo1I/maxresdefault.jpg",
-      "views": 1426156,
+      "views": 1471125,
       "url": "https://www.youtube.com/watch?v=eBcz-mOpo1I"
     },
     {
@@ -229,7 +229,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T16:23:08Z",
       "thumbnail": "https://i.ytimg.com/vi/JeC8e9I9vyI/maxresdefault.jpg",
-      "views": 921964,
+      "views": 932563,
       "url": "https://www.youtube.com/watch?v=JeC8e9I9vyI"
     },
     {
@@ -239,7 +239,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-15T13:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/gJBB3orYSWc/maxresdefault.jpg",
-      "views": 367813,
+      "views": 375189,
       "url": "https://www.youtube.com/watch?v=gJBB3orYSWc"
     },
     {
@@ -249,28 +249,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-20T23:36:11Z",
       "thumbnail": "https://i.ytimg.com/vi/gXfuLyS5NdM/maxresdefault.jpg",
-      "views": 6225252,
+      "views": 6255439,
       "url": "https://www.youtube.com/watch?v=gXfuLyS5NdM"
-    },
-    {
-      "id": "rtlobxQPWkc",
-      "title": "Gets Getsa",
-      "channel": "Drift Beats - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-16T12:15:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/rtlobxQPWkc/maxresdefault.jpg",
-      "views": 225748,
-      "url": "https://www.youtube.com/watch?v=rtlobxQPWkc"
-    },
-    {
-      "id": "7bSzXovlPKI",
-      "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
-      "channel": "Techy Plays",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T15:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/7bSzXovlPKI/maxresdefault.jpg",
-      "views": 728176,
-      "url": "https://www.youtube.com/watch?v=7bSzXovlPKI"
     },
     {
       "id": "iB9akTOC_-Q",
@@ -279,8 +259,28 @@
       "category": "Music",
       "publishedAt": "2026-12-22T09:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/iB9akTOC_-Q/maxresdefault.jpg",
-      "views": 678371,
+      "views": 732234,
       "url": "https://www.youtube.com/watch?v=iB9akTOC_-Q"
+    },
+    {
+      "id": "7bSzXovlPKI",
+      "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
+      "channel": "Techy Plays",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T15:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/7bSzXovlPKI/maxresdefault.jpg",
+      "views": 737752,
+      "url": "https://www.youtube.com/watch?v=7bSzXovlPKI"
+    },
+    {
+      "id": "rtlobxQPWkc",
+      "title": "Gets Getsa",
+      "channel": "Drift Beats - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T12:15:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/rtlobxQPWkc/maxresdefault.jpg",
+      "views": 234970,
+      "url": "https://www.youtube.com/watch?v=rtlobxQPWkc"
     },
     {
       "id": "lD4hM0P7hBI",
@@ -289,28 +289,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-21T17:30:08Z",
       "thumbnail": "https://i.ytimg.com/vi/lD4hM0P7hBI/maxresdefault.jpg",
-      "views": 7420965,
+      "views": 7491609,
       "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI"
-    },
-    {
-      "id": "vHwoe-bN6VU",
-      "title": "Sgijimane",
-      "channel": "Mellow & Sleazy - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T22:02:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/vHwoe-bN6VU/maxresdefault.jpg",
-      "views": 212516,
-      "url": "https://www.youtube.com/watch?v=vHwoe-bN6VU"
-    },
-    {
-      "id": "vKhEwAI9WzY",
-      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-      "channel": "Gamer Robot",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T03:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
-      "views": 7421591,
-      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
     },
     {
       "id": "ZNirY6o6x4Y",
@@ -319,8 +299,28 @@
       "category": "Music",
       "publishedAt": "2026-12-23T10:04:00Z",
       "thumbnail": "https://i.ytimg.com/vi/ZNirY6o6x4Y/maxresdefault.jpg",
-      "views": 59987,
+      "views": 62754,
       "url": "https://www.youtube.com/watch?v=ZNirY6o6x4Y"
+    },
+    {
+      "id": "vKhEwAI9WzY",
+      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+      "channel": "Gamer Robot",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T03:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
+      "views": 7447778,
+      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
+    },
+    {
+      "id": "vHwoe-bN6VU",
+      "title": "Sgijimane",
+      "channel": "Mellow & Sleazy - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T22:02:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/vHwoe-bN6VU/maxresdefault.jpg",
+      "views": 216462,
+      "url": "https://www.youtube.com/watch?v=vHwoe-bN6VU"
     },
     {
       "id": "LSKR1NUtAM4",
@@ -329,7 +329,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-19T17:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/maxresdefault.jpg",
-      "views": 41502069,
+      "views": 41839862,
       "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
     },
     {
@@ -339,7 +339,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:04:36Z",
       "thumbnail": "https://i.ytimg.com/vi/RLw5aMVauu0/maxresdefault.jpg",
-      "views": 357615,
+      "views": 363859,
       "url": "https://www.youtube.com/watch?v=RLw5aMVauu0"
     },
     {
@@ -349,18 +349,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T00:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/O4N3OUXfAkM/maxresdefault.jpg",
-      "views": 960813,
+      "views": 971364,
       "url": "https://www.youtube.com/watch?v=O4N3OUXfAkM"
     },
     {
-      "id": "SyGKgJ5LRyE",
-      "title": "Uyangithanda (feat. Nzuzo)",
-      "channel": "Phangandawo - Topic",
+      "id": "gLgRIIo-jBc",
+      "title": "Ezulwini Kulawula Wena",
+      "channel": "MusicaAfrika",
       "category": "Music",
-      "publishedAt": "2026-12-17T00:49:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/SyGKgJ5LRyE/maxresdefault.jpg",
-      "views": 200720,
-      "url": "https://www.youtube.com/watch?v=SyGKgJ5LRyE"
+      "publishedAt": "2026-12-21T15:24:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/gLgRIIo-jBc/maxresdefault.jpg",
+      "views": 123970,
+      "url": "https://www.youtube.com/watch?v=gLgRIIo-jBc"
     },
     {
       "id": "0LKR3PuO3NQ",
@@ -369,8 +369,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T22:33:09Z",
       "thumbnail": "https://i.ytimg.com/vi/0LKR3PuO3NQ/maxresdefault.jpg",
-      "views": 3275655,
+      "views": 3338887,
       "url": "https://www.youtube.com/watch?v=0LKR3PuO3NQ"
+    },
+    {
+      "id": "SyGKgJ5LRyE",
+      "title": "Uyangithanda (feat. Nzuzo)",
+      "channel": "Phangandawo - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T00:49:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/SyGKgJ5LRyE/maxresdefault.jpg",
+      "views": 204984,
+      "url": "https://www.youtube.com/watch?v=SyGKgJ5LRyE"
+    },
+    {
+      "id": "tZZOtywyAdc",
+      "title": "I Busted 53 Myths in GTA 6",
+      "channel": "Caylus  ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T23:07:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/tZZOtywyAdc/maxresdefault.jpg",
+      "views": 443486,
+      "url": "https://www.youtube.com/watch?v=tZZOtywyAdc"
     },
     {
       "id": "GiQ8O2nYdZs",
@@ -379,7 +399,7 @@
       "category": "Music",
       "publishedAt": "2026-11-30T18:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/GiQ8O2nYdZs/maxresdefault.jpg",
-      "views": 7289395,
+      "views": 7422706,
       "url": "https://www.youtube.com/watch?v=GiQ8O2nYdZs"
     },
     {
@@ -389,28 +409,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-11T18:15:49Z",
       "thumbnail": "https://i.ytimg.com/vi/FZcTjE_PdBU/maxresdefault.jpg",
-      "views": 13025216,
+      "views": 13056620,
       "url": "https://www.youtube.com/watch?v=FZcTjE_PdBU"
-    },
-    {
-      "id": "gLgRIIo-jBc",
-      "title": "Ezulwini Kulawula Wena",
-      "channel": "MusicaAfrika",
-      "category": "Music",
-      "publishedAt": "2026-12-21T15:24:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/gLgRIIo-jBc/maxresdefault.jpg",
-      "views": 114830,
-      "url": "https://www.youtube.com/watch?v=gLgRIIo-jBc"
-    },
-    {
-      "id": "9AJPD33mZb0",
-      "title": "my Last World Cup...",
-      "channel": "MoreS2G",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T17:52:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/9AJPD33mZb0/maxresdefault.jpg",
-      "views": 470440,
-      "url": "https://www.youtube.com/watch?v=9AJPD33mZb0"
     },
     {
       "id": "a619FTIglFo",
@@ -419,18 +419,18 @@
       "category": "Music",
       "publishedAt": "2026-12-16T03:53:46Z",
       "thumbnail": "https://i.ytimg.com/vi/a619FTIglFo/maxresdefault.jpg",
-      "views": 231306,
+      "views": 238045,
       "url": "https://www.youtube.com/watch?v=a619FTIglFo"
     },
     {
-      "id": "N5MUc0ek0d0",
-      "title": "I Became a TEACHER in Roblox...",
-      "channel": "More Techy",
+      "id": "9AJPD33mZb0",
+      "title": "my Last World Cup...",
+      "channel": "MoreS2G",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T17:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/N5MUc0ek0d0/maxresdefault.jpg",
-      "views": 564254,
-      "url": "https://www.youtube.com/watch?v=N5MUc0ek0d0"
+      "publishedAt": "2026-12-23T17:52:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/9AJPD33mZb0/maxresdefault.jpg",
+      "views": 478843,
+      "url": "https://www.youtube.com/watch?v=9AJPD33mZb0"
     },
     {
       "id": "6hOdnQeIovM",
@@ -439,88 +439,8 @@
       "category": "Music",
       "publishedAt": "2026-12-14T08:00:32Z",
       "thumbnail": "https://i.ytimg.com/vi/6hOdnQeIovM/maxresdefault.jpg",
-      "views": 1877473,
+      "views": 1941913,
       "url": "https://www.youtube.com/watch?v=6hOdnQeIovM"
-    },
-    {
-      "id": "tZZOtywyAdc",
-      "title": "I Busted 53 Myths in GTA 6",
-      "channel": "Caylus  ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T23:07:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/tZZOtywyAdc/maxresdefault.jpg",
-      "views": 396307,
-      "url": "https://www.youtube.com/watch?v=tZZOtywyAdc"
-    },
-    {
-      "id": "DgEmRHl6NDI",
-      "title": "Danya Devs ft. Empro - Amaqhawe (Official music video)",
-      "channel": "Danya Devs",
-      "category": "Music",
-      "publishedAt": "2026-12-19T14:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/DgEmRHl6NDI/maxresdefault.jpg",
-      "views": 442288,
-      "url": "https://www.youtube.com/watch?v=DgEmRHl6NDI"
-    },
-    {
-      "id": "xaNsmsON4fM",
-      "title": "7 Days DOG Sitting With Moody! (Roblox)",
-      "channel": "Cutie The Bunny",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T14:15:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/xaNsmsON4fM/maxresdefault.jpg",
-      "views": 402015,
-      "url": "https://www.youtube.com/watch?v=xaNsmsON4fM"
-    },
-    {
-      "id": "Nx5XLS8S_B8",
-      "title": "Speed Run, Nasty C & FLVME - Down The Road (Argga Boom!)",
-      "channel": "Nasty_C",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-14T15:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/Nx5XLS8S_B8/maxresdefault.jpg",
-      "views": 729506,
-      "url": "https://www.youtube.com/watch?v=Nx5XLS8S_B8"
-    },
-    {
-      "id": "8fcSB-bTfLM",
-      "title": "2 vs 1,000,000 Player Manhunt in GTA 5..",
-      "channel": "Waffloos",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T14:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/8fcSB-bTfLM/maxresdefault.jpg",
-      "views": 316770,
-      "url": "https://www.youtube.com/watch?v=8fcSB-bTfLM"
-    },
-    {
-      "id": "HsJEpOH20SU",
-      "title": "O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
-      "channel": "Gaelic Whispers",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-14T09:17:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/HsJEpOH20SU/maxresdefault.jpg",
-      "views": 4215464,
-      "url": "https://www.youtube.com/watch?v=HsJEpOH20SU"
-    },
-    {
-      "id": "jm-RD3kQO1g",
-      "title": "Can You Keep DINOSAUR as a Pet?",
-      "channel": "EYstreem",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T01:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/jm-RD3kQO1g/maxresdefault.jpg",
-      "views": 495294,
-      "url": "https://www.youtube.com/watch?v=jm-RD3kQO1g"
-    },
-    {
-      "id": "QUgMZgcpq2o",
-      "title": "Uyinkinga owami",
-      "channel": "Smakahle - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:04:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/QUgMZgcpq2o/maxresdefault.jpg",
-      "views": 104542,
-      "url": "https://www.youtube.com/watch?v=QUgMZgcpq2o"
     },
     {
       "id": "ptypdwROedI",
@@ -529,8 +449,88 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T19:04:14Z",
       "thumbnail": "https://i.ytimg.com/vi/ptypdwROedI/maxresdefault.jpg",
-      "views": 412828,
+      "views": 445413,
       "url": "https://www.youtube.com/watch?v=ptypdwROedI"
+    },
+    {
+      "id": "DgEmRHl6NDI",
+      "title": "Danya Devs ft. Empro - Amaqhawe (Official music video)",
+      "channel": "Danya Devs",
+      "category": "Music",
+      "publishedAt": "2026-12-19T14:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/DgEmRHl6NDI/maxresdefault.jpg",
+      "views": 448668,
+      "url": "https://www.youtube.com/watch?v=DgEmRHl6NDI"
+    },
+    {
+      "id": "N5MUc0ek0d0",
+      "title": "I Became a TEACHER in Roblox...",
+      "channel": "More Techy",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T17:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/N5MUc0ek0d0/maxresdefault.jpg",
+      "views": 569116,
+      "url": "https://www.youtube.com/watch?v=N5MUc0ek0d0"
+    },
+    {
+      "id": "Nx5XLS8S_B8",
+      "title": "Speed Run, Nasty C & FLVME - Down The Road (Argga Boom!)",
+      "channel": "Nasty_C",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-14T15:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/Nx5XLS8S_B8/maxresdefault.jpg",
+      "views": 733218,
+      "url": "https://www.youtube.com/watch?v=Nx5XLS8S_B8"
+    },
+    {
+      "id": "jm-RD3kQO1g",
+      "title": "Can You Keep DINOSAUR as a Pet?",
+      "channel": "EYstreem",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T01:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/jm-RD3kQO1g/maxresdefault.jpg",
+      "views": 551952,
+      "url": "https://www.youtube.com/watch?v=jm-RD3kQO1g"
+    },
+    {
+      "id": "HsJEpOH20SU",
+      "title": "O Holy Night 🎄 | Beautiful Irish Celtic Christmas Carol | Gaelic Whispers",
+      "channel": "Gaelic Whispers",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-14T09:17:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/HsJEpOH20SU/maxresdefault.jpg",
+      "views": 4362552,
+      "url": "https://www.youtube.com/watch?v=HsJEpOH20SU"
+    },
+    {
+      "id": "xaNsmsON4fM",
+      "title": "7 Days DOG Sitting With Moody! (Roblox)",
+      "channel": "Cutie The Bunny",
+      "category": "Gaming",
+      "publishedAt": "2026-12-19T14:15:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/xaNsmsON4fM/maxresdefault.jpg",
+      "views": 536223,
+      "url": "https://www.youtube.com/watch?v=xaNsmsON4fM"
+    },
+    {
+      "id": "QUgMZgcpq2o",
+      "title": "Uyinkinga owami",
+      "channel": "Smakahle - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:04:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/QUgMZgcpq2o/maxresdefault.jpg",
+      "views": 108399,
+      "url": "https://www.youtube.com/watch?v=QUgMZgcpq2o"
+    },
+    {
+      "id": "8fcSB-bTfLM",
+      "title": "2 vs 1,000,000 Player Manhunt in GTA 5..",
+      "channel": "Waffloos",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T14:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/8fcSB-bTfLM/maxresdefault.jpg",
+      "views": 322098,
+      "url": "https://www.youtube.com/watch?v=8fcSB-bTfLM"
     },
     {
       "id": "1mHIXVNwk00",
@@ -539,28 +539,8 @@
       "category": "Music",
       "publishedAt": "2026-12-10T22:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/1mHIXVNwk00/maxresdefault.jpg",
-      "views": 628133,
+      "views": 640158,
       "url": "https://www.youtube.com/watch?v=1mHIXVNwk00"
-    },
-    {
-      "id": "SZQ571WLAXU",
-      "title": "Chasing My Monkey Friends Around as a Monkey",
-      "channel": "SMii7Y",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T20:13:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/SZQ571WLAXU/maxresdefault.jpg",
-      "views": 2399721,
-      "url": "https://www.youtube.com/watch?v=SZQ571WLAXU"
-    },
-    {
-      "id": "2GBDpqt18ik",
-      "title": "Umdubulo",
-      "channel": "Mulest Vankay - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-08T10:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/2GBDpqt18ik/maxresdefault.jpg",
-      "views": 1036904,
-      "url": "https://www.youtube.com/watch?v=2GBDpqt18ik"
     },
     {
       "id": "JJ7nkOP1doE",
@@ -569,8 +549,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T23:37:18Z",
       "thumbnail": "https://i.ytimg.com/vi/JJ7nkOP1doE/maxresdefault.jpg",
-      "views": 287182,
+      "views": 317239,
       "url": "https://www.youtube.com/watch?v=JJ7nkOP1doE"
+    },
+    {
+      "id": "2GBDpqt18ik",
+      "title": "Umdubulo",
+      "channel": "Mulest Vankay - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-08T10:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/2GBDpqt18ik/maxresdefault.jpg",
+      "views": 1051366,
+      "url": "https://www.youtube.com/watch?v=2GBDpqt18ik"
+    },
+    {
+      "id": "SZQ571WLAXU",
+      "title": "Chasing My Monkey Friends Around as a Monkey",
+      "channel": "SMii7Y",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T20:13:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/SZQ571WLAXU/maxresdefault.jpg",
+      "views": 2456391,
+      "url": "https://www.youtube.com/watch?v=SZQ571WLAXU"
     },
     {
       "id": "d0KCmfCi4_k",
@@ -579,7 +579,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-11T16:15:45Z",
       "thumbnail": "https://i.ytimg.com/vi/d0KCmfCi4_k/maxresdefault.jpg",
-      "views": 940769,
+      "views": 956969,
       "url": "https://www.youtube.com/watch?v=d0KCmfCi4_k"
     },
     {
@@ -589,28 +589,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-17T16:21:38Z",
       "thumbnail": "https://i.ytimg.com/vi/HPxNEHxmyLs/maxresdefault.jpg",
-      "views": 2217406,
+      "views": 2234272,
       "url": "https://www.youtube.com/watch?v=HPxNEHxmyLs"
-    },
-    {
-      "id": "HRuf13te3gU",
-      "title": "My wallpaper feat Ayarhkay",
-      "channel": "Nzuzoh - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-02T15:20:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/HRuf13te3gU/maxresdefault.jpg",
-      "views": 135752,
-      "url": "https://www.youtube.com/watch?v=HRuf13te3gU"
-    },
-    {
-      "id": "vjpC417t0Xo",
-      "title": "Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?",
-      "channel": "Forge Labs",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T15:02:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/vjpC417t0Xo/maxresdefault.jpg",
-      "views": 2417223,
-      "url": "https://www.youtube.com/watch?v=vjpC417t0Xo"
     },
     {
       "id": "YWWkK3aF3dc",
@@ -619,18 +599,38 @@
       "category": "Music",
       "publishedAt": "2026-12-22T20:07:00Z",
       "thumbnail": "https://i.ytimg.com/vi/YWWkK3aF3dc/maxresdefault.jpg",
-      "views": 40274,
+      "views": 45290,
       "url": "https://www.youtube.com/watch?v=YWWkK3aF3dc"
     },
     {
-      "id": "c9LUJVWLmMo",
-      "title": "MY CRUSH REFUSED TO GO TO THE PROM, SHE DIDIN'T KNOW I AM THE PRINCE❤️",
-      "channel": "Dino Rants",
+      "id": "vjpC417t0Xo",
+      "title": "Who Can Survive Alaska the Longest in ULTRA REALISTIC Minecraft?",
+      "channel": "Forge Labs",
       "category": "Gaming",
-      "publishedAt": "2026-12-24T14:18:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/c9LUJVWLmMo/maxresdefault.jpg",
-      "views": 552765,
-      "url": "https://www.youtube.com/watch?v=c9LUJVWLmMo"
+      "publishedAt": "2026-12-19T15:02:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/vjpC417t0Xo/maxresdefault.jpg",
+      "views": 2439103,
+      "url": "https://www.youtube.com/watch?v=vjpC417t0Xo"
+    },
+    {
+      "id": "HRuf13te3gU",
+      "title": "My wallpaper feat Ayarhkay",
+      "channel": "Nzuzoh - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-02T15:20:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/HRuf13te3gU/maxresdefault.jpg",
+      "views": 138686,
+      "url": "https://www.youtube.com/watch?v=HRuf13te3gU"
+    },
+    {
+      "id": "EGe57J-r2hE",
+      "title": "Amalanga Awafani: 25 December 2026 | Episode 155 | Session 2 | Today Full Episode | #amalangaawafani",
+      "channel": "Ramesh Singh",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-25T17:10:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/EGe57J-r2hE/maxresdefault.jpg",
+      "views": 13725,
+      "url": "https://www.youtube.com/watch?v=EGe57J-r2hE"
     },
     {
       "id": "KnHbmz9alQc",
@@ -639,8 +639,28 @@
       "category": "Music",
       "publishedAt": "2026-12-20T22:04:41Z",
       "thumbnail": "https://i.ytimg.com/vi/KnHbmz9alQc/maxresdefault.jpg",
-      "views": 63676,
+      "views": 67572,
       "url": "https://www.youtube.com/watch?v=KnHbmz9alQc"
+    },
+    {
+      "id": "c9LUJVWLmMo",
+      "title": "MY CRUSH REFUSED TO GO TO THE PROM, SHE DIDIN'T KNOW I AM THE PRINCE❤️",
+      "channel": "Dino Rants",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T14:18:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/c9LUJVWLmMo/maxresdefault.jpg",
+      "views": 570807,
+      "url": "https://www.youtube.com/watch?v=c9LUJVWLmMo"
+    },
+    {
+      "id": "EucfdEN5IYU",
+      "title": "Badlala ngathi (feat. Nzuzo & Vivi)",
+      "channel": "Mayonnaise Cebisah - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T22:32:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/EucfdEN5IYU/maxresdefault.jpg",
+      "views": 134138,
+      "url": "https://www.youtube.com/watch?v=EucfdEN5IYU"
     },
     {
       "id": "su9pGLsvBYg",
@@ -649,7 +669,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T15:35:17Z",
       "thumbnail": "https://i.ytimg.com/vi/su9pGLsvBYg/maxresdefault.jpg",
-      "views": 1970809,
+      "views": 2000820,
       "url": "https://www.youtube.com/watch?v=su9pGLsvBYg"
     },
     {
@@ -659,7 +679,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:02:52Z",
       "thumbnail": "https://i.ytimg.com/vi/VJQHSXX-khw/maxresdefault.jpg",
-      "views": 116233,
+      "views": 118714,
       "url": "https://www.youtube.com/watch?v=VJQHSXX-khw"
     },
     {
@@ -669,7 +689,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-18T15:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/-sGBeJfB8MU/maxresdefault.jpg",
-      "views": 14927957,
+      "views": 15014299,
       "url": "https://www.youtube.com/watch?v=-sGBeJfB8MU"
     },
     {
@@ -679,7 +699,7 @@
       "category": "Music",
       "publishedAt": "2026-12-10T10:04:46Z",
       "thumbnail": "https://i.ytimg.com/vi/LYtoBX6kPxQ/maxresdefault.jpg",
-      "views": 565420,
+      "views": 573863,
       "url": "https://www.youtube.com/watch?v=LYtoBX6kPxQ"
     },
     {
@@ -689,28 +709,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T08:05:36Z",
       "thumbnail": "https://i.ytimg.com/vi/gJpOpYnxREI/maxresdefault.jpg",
-      "views": 6532089,
+      "views": 6897221,
       "url": "https://www.youtube.com/watch?v=gJpOpYnxREI"
-    },
-    {
-      "id": "EucfdEN5IYU",
-      "title": "Badlala ngathi (feat. Nzuzo & Vivi)",
-      "channel": "Mayonnaise Cebisah - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-16T22:32:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/EucfdEN5IYU/maxresdefault.jpg",
-      "views": 129633,
-      "url": "https://www.youtube.com/watch?v=EucfdEN5IYU"
-    },
-    {
-      "id": "lU4T7kBpYC8",
-      "title": "Ruining a youtuber SMP with an AI Data Center",
-      "channel": "JudeLow",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T19:27:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/lU4T7kBpYC8/maxresdefault.jpg",
-      "views": 3110829,
-      "url": "https://www.youtube.com/watch?v=lU4T7kBpYC8"
     },
     {
       "id": "6IKMgz3ZY0w",
@@ -719,18 +719,18 @@
       "category": "Music",
       "publishedAt": "2026-12-10T10:02:41Z",
       "thumbnail": "https://i.ytimg.com/vi/6IKMgz3ZY0w/maxresdefault.jpg",
-      "views": 710428,
+      "views": 734128,
       "url": "https://www.youtube.com/watch?v=6IKMgz3ZY0w"
     },
     {
-      "id": "gVLtRfd6Vcg",
-      "title": "🔴 BLOX FRUITS VENOM REWORK UPDATE 31 OFFICIAL COUNTDOWN!",
-      "channel": "Kitt Gaming",
+      "id": "x2JirJDcIMQ",
+      "title": "Getting EVERY Fruit Skin in Blox Fruits Update 31!",
+      "channel": "WinterKloudz",
       "category": "Gaming",
-      "publishedAt": "2026-12-24T17:56:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/gVLtRfd6Vcg/maxresdefault.jpg",
-      "views": 1628215,
-      "url": "https://www.youtube.com/watch?v=gVLtRfd6Vcg"
+      "publishedAt": "2026-12-25T01:30:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/x2JirJDcIMQ/maxresdefault.jpg",
+      "views": 465451,
+      "url": "https://www.youtube.com/watch?v=x2JirJDcIMQ"
     },
     {
       "id": "wJ6Ku_5YIzY",
@@ -739,18 +739,18 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:02:09Z",
       "thumbnail": "https://i.ytimg.com/vi/wJ6Ku_5YIzY/maxresdefault.jpg",
-      "views": 128673,
+      "views": 131743,
       "url": "https://www.youtube.com/watch?v=wJ6Ku_5YIzY"
     },
     {
-      "id": "7vgKEI22HvA",
-      "title": "Terrifying Zombie Attack! 😱 Ambulance & Police Rescue Mission | Sakura Game",
-      "channel": "SukaraWorld🥰",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-24T07:42:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/7vgKEI22HvA/maxresdefault.jpg",
-      "views": 2070117,
-      "url": "https://www.youtube.com/watch?v=7vgKEI22HvA"
+      "id": "lU4T7kBpYC8",
+      "title": "Ruining a youtuber SMP with an AI Data Center",
+      "channel": "JudeLow",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T19:27:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/lU4T7kBpYC8/maxresdefault.jpg",
+      "views": 3239058,
+      "url": "https://www.youtube.com/watch?v=lU4T7kBpYC8"
     },
     {
       "id": "14QdQHHc7B0",
@@ -759,18 +759,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-11-27T12:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/14QdQHHc7B0/sddefault.jpg",
-      "views": 1260371,
+      "views": 1294961,
       "url": "https://www.youtube.com/watch?v=14QdQHHc7B0"
     },
     {
-      "id": "sYX7XPBrF_8",
-      "title": "I DRANK ALL the WATER in the OCEAN in Minecraft!",
-      "channel": "PrestonPlayz",
+      "id": "gVLtRfd6Vcg",
+      "title": "🔴 BLOX FRUITS VENOM REWORK UPDATE 31 OFFICIAL COUNTDOWN!",
+      "channel": "Kitt Gaming",
       "category": "Gaming",
-      "publishedAt": "2026-12-19T15:15:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/sYX7XPBrF_8/maxresdefault.jpg",
-      "views": 2050632,
-      "url": "https://www.youtube.com/watch?v=sYX7XPBrF_8"
+      "publishedAt": "2026-12-24T17:56:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/gVLtRfd6Vcg/maxresdefault.jpg",
+      "views": 1629123,
+      "url": "https://www.youtube.com/watch?v=gVLtRfd6Vcg"
     },
     {
       "id": "ZsMrLTZ9kNI",
@@ -779,18 +779,18 @@
       "category": "Music",
       "publishedAt": "2026-12-10T15:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/ZsMrLTZ9kNI/maxresdefault.jpg",
-      "views": 748481,
+      "views": 763480,
       "url": "https://www.youtube.com/watch?v=ZsMrLTZ9kNI"
     },
     {
-      "id": "0s1UldMXv4Y",
-      "title": "My $10,000 Football Shirt Collection Decides My Team",
-      "channel": "More Chuff",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T15:30:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/0s1UldMXv4Y/maxresdefault.jpg",
-      "views": 286461,
-      "url": "https://www.youtube.com/watch?v=0s1UldMXv4Y"
+      "id": "7vgKEI22HvA",
+      "title": "Terrifying Zombie Attack! 😱 Ambulance & Police Rescue Mission | Sakura Game",
+      "channel": "SukaraWorld🥰",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-24T07:42:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/7vgKEI22HvA/maxresdefault.jpg",
+      "views": 2078818,
+      "url": "https://www.youtube.com/watch?v=7vgKEI22HvA"
     },
     {
       "id": "T_3uCIZzD2Q",
@@ -799,108 +799,8 @@
       "category": "Music",
       "publishedAt": "2026-12-09T22:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/T_3uCIZzD2Q/maxresdefault.jpg",
-      "views": 588241,
+      "views": 596412,
       "url": "https://www.youtube.com/watch?v=T_3uCIZzD2Q"
-    },
-    {
-      "id": "rbisXVgQUMc",
-      "title": "THIS MONSTER THINKS HE'S ME..",
-      "channel": "Tyler & Snowi",
-      "category": "Gaming",
-      "publishedAt": "2026-12-20T16:42:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/rbisXVgQUMc/maxresdefault.jpg",
-      "views": 1462372,
-      "url": "https://www.youtube.com/watch?v=rbisXVgQUMc"
-    },
-    {
-      "id": "bSXJ6-s289M",
-      "title": "Old Soul and Danni - Never Give Up on Your Children Feat. Ma'Dear (Official Music Video)",
-      "channel": "Old Soul and Danni",
-      "category": "Music",
-      "publishedAt": "2026-12-14T01:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/bSXJ6-s289M/maxresdefault.jpg",
-      "views": 744071,
-      "url": "https://www.youtube.com/watch?v=bSXJ6-s289M"
-    },
-    {
-      "id": "8VUcH4flGz4",
-      "title": "they remember you.. (Roblox)",
-      "channel": "eXn",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T12:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/8VUcH4flGz4/maxresdefault.jpg",
-      "views": 615398,
-      "url": "https://www.youtube.com/watch?v=8VUcH4flGz4"
-    },
-    {
-      "id": "gW8XS2hky0M",
-      "title": "W4DE, Royal MusiQ - TEZE (Lyrics)",
-      "channel": "7clouds Amapiano",
-      "category": "Music",
-      "publishedAt": "2026-12-11T08:54:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/gW8XS2hky0M/maxresdefault.jpg",
-      "views": 735667,
-      "url": "https://www.youtube.com/watch?v=gW8XS2hky0M"
-    },
-    {
-      "id": "DAj0tt1Dmz0",
-      "title": "JJ and Mikey: Which NOOB vs PRO vs HACKER PHONE Is the Most POWERFUL in Minecraft ?!",
-      "channel": "Mikey Build",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T11:43:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/DAj0tt1Dmz0/maxresdefault.jpg",
-      "views": 357909,
-      "url": "https://www.youtube.com/watch?v=DAj0tt1Dmz0"
-    },
-    {
-      "id": "ZvWQbm07a0I",
-      "title": "Asoze Ndixole Mna (Gwijo)",
-      "channel": "Gwijo Gang - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-06T10:05:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZvWQbm07a0I/maxresdefault.jpg",
-      "views": 444077,
-      "url": "https://www.youtube.com/watch?v=ZvWQbm07a0I"
-    },
-    {
-      "id": "-l5IdXpkD-4",
-      "title": "I Got Possessed in Minecraft",
-      "channel": "ManePear",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T12:01:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/-l5IdXpkD-4/maxresdefault.jpg",
-      "views": 1339231,
-      "url": "https://www.youtube.com/watch?v=-l5IdXpkD-4"
-    },
-    {
-      "id": "qt7-DqswSGI",
-      "title": "Ntambama",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T22:02:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/qt7-DqswSGI/maxresdefault.jpg",
-      "views": 148101,
-      "url": "https://www.youtube.com/watch?v=qt7-DqswSGI"
-    },
-    {
-      "id": "PKeIQbFH0Ko",
-      "title": "Minecraft Mob Cards: THE MOVIE",
-      "channel": "Salt",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T16:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/PKeIQbFH0Ko/maxresdefault.jpg",
-      "views": 762623,
-      "url": "https://www.youtube.com/watch?v=PKeIQbFH0Ko"
-    },
-    {
-      "id": "TP4PPSB-2yg",
-      "title": "Thatohatsi, Sjava, ShaunMusiQ -  Ama hem hem (Official Audio)",
-      "channel": "Thatohatsi_",
-      "category": "Music",
-      "publishedAt": "2026-12-03T22:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/TP4PPSB-2yg/maxresdefault.jpg",
-      "views": 1945427,
-      "url": "https://www.youtube.com/watch?v=TP4PPSB-2yg"
     },
     {
       "id": "MjadgkqoWzs",
@@ -909,38 +809,58 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T18:40:30Z",
       "thumbnail": "https://i.ytimg.com/vi/MjadgkqoWzs/maxresdefault.jpg",
-      "views": 2210934,
+      "views": 2400736,
       "url": "https://www.youtube.com/watch?v=MjadgkqoWzs"
     },
     {
-      "id": "Q0OmqicxbPU",
-      "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
-      "channel": "Michael Bublé",
+      "id": "bSXJ6-s289M",
+      "title": "Old Soul and Danni - Never Give Up on Your Children Feat. Ma'Dear (Official Music Video)",
+      "channel": "Old Soul and Danni",
       "category": "Music",
-      "publishedAt": "2026-12-18T16:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q0OmqicxbPU/maxresdefault.jpg",
-      "views": 893212,
-      "url": "https://www.youtube.com/watch?v=Q0OmqicxbPU"
+      "publishedAt": "2026-12-14T01:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/bSXJ6-s289M/maxresdefault.jpg",
+      "views": 760328,
+      "url": "https://www.youtube.com/watch?v=bSXJ6-s289M"
     },
     {
-      "id": "EblJSEPg7nE",
-      "title": "POOR BOYS vs RICH GIRLS on ONE CHUNK!",
-      "channel": "Dash",
+      "id": "sYX7XPBrF_8",
+      "title": "I DRANK ALL the WATER in the OCEAN in Minecraft!",
+      "channel": "PrestonPlayz",
       "category": "Gaming",
-      "publishedAt": "2026-12-24T14:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/EblJSEPg7nE/maxresdefault.jpg",
-      "views": 271587,
-      "url": "https://www.youtube.com/watch?v=EblJSEPg7nE"
+      "publishedAt": "2026-12-19T15:15:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/sYX7XPBrF_8/maxresdefault.jpg",
+      "views": 2076293,
+      "url": "https://www.youtube.com/watch?v=sYX7XPBrF_8"
     },
     {
-      "id": "2SQCiZPkL7g",
-      "title": "Ma'tafula",
-      "channel": "ZinedinexSguche - Topic",
+      "id": "gW8XS2hky0M",
+      "title": "W4DE, Royal MusiQ - TEZE (Lyrics)",
+      "channel": "7clouds Amapiano",
       "category": "Music",
-      "publishedAt": "2026-12-10T10:02:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/2SQCiZPkL7g/maxresdefault.jpg",
-      "views": 432384,
-      "url": "https://www.youtube.com/watch?v=2SQCiZPkL7g"
+      "publishedAt": "2026-12-11T08:54:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/gW8XS2hky0M/maxresdefault.jpg",
+      "views": 755578,
+      "url": "https://www.youtube.com/watch?v=gW8XS2hky0M"
+    },
+    {
+      "id": "0s1UldMXv4Y",
+      "title": "My $10,000 Football Shirt Collection Decides My Team",
+      "channel": "More Chuff",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T15:30:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/0s1UldMXv4Y/maxresdefault.jpg",
+      "views": 293477,
+      "url": "https://www.youtube.com/watch?v=0s1UldMXv4Y"
+    },
+    {
+      "id": "ZvWQbm07a0I",
+      "title": "Asoze Ndixole Mna (Gwijo)",
+      "channel": "Gwijo Gang - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-06T10:05:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZvWQbm07a0I/maxresdefault.jpg",
+      "views": 451953,
+      "url": "https://www.youtube.com/watch?v=ZvWQbm07a0I"
     },
     {
       "id": "yM7va9G5_5Y",
@@ -949,28 +869,68 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-24T00:16:45Z",
       "thumbnail": "https://i.ytimg.com/vi/yM7va9G5_5Y/maxresdefault.jpg",
-      "views": 1582209,
+      "views": 1769364,
       "url": "https://www.youtube.com/watch?v=yM7va9G5_5Y"
     },
     {
-      "id": "BGLcUUef4lY",
-      "title": "kana Kwaedza official video :Lanko mutokonyo ft indica the baddest produced by shettoh ",
-      "channel": "Lanko Mutokonyo",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-21T18:27:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/BGLcUUef4lY/maxresdefault.jpg",
-      "views": 221855,
-      "url": "https://www.youtube.com/watch?v=BGLcUUef4lY"
+      "id": "Q0OmqicxbPU",
+      "title": "Michael Bublé - Silent Night | Live at the Vatican (2025)",
+      "channel": "Michael Bublé",
+      "category": "Music",
+      "publishedAt": "2026-12-18T16:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q0OmqicxbPU/maxresdefault.jpg",
+      "views": 975622,
+      "url": "https://www.youtube.com/watch?v=Q0OmqicxbPU"
     },
     {
-      "id": "pKlY_JDgviI",
-      "title": "Fat Chance We Actually Beat This Game",
-      "channel": "SMii7Yplus",
+      "id": "rbisXVgQUMc",
+      "title": "THIS MONSTER THINKS HE'S ME..",
+      "channel": "Tyler & Snowi",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T20:13:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/pKlY_JDgviI/maxresdefault.jpg",
-      "views": 2409772,
-      "url": "https://www.youtube.com/watch?v=pKlY_JDgviI"
+      "publishedAt": "2026-12-20T16:42:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/rbisXVgQUMc/maxresdefault.jpg",
+      "views": 1467224,
+      "url": "https://www.youtube.com/watch?v=rbisXVgQUMc"
+    },
+    {
+      "id": "qt7-DqswSGI",
+      "title": "Ntambama",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T22:02:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/qt7-DqswSGI/maxresdefault.jpg",
+      "views": 150540,
+      "url": "https://www.youtube.com/watch?v=qt7-DqswSGI"
+    },
+    {
+      "id": "8VUcH4flGz4",
+      "title": "they remember you.. (Roblox)",
+      "channel": "eXn",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T12:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/8VUcH4flGz4/maxresdefault.jpg",
+      "views": 638154,
+      "url": "https://www.youtube.com/watch?v=8VUcH4flGz4"
+    },
+    {
+      "id": "TP4PPSB-2yg",
+      "title": "Thatohatsi, Sjava, ShaunMusiQ -  Ama hem hem (Official Audio)",
+      "channel": "Thatohatsi_",
+      "category": "Music",
+      "publishedAt": "2026-12-03T22:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/TP4PPSB-2yg/maxresdefault.jpg",
+      "views": 1971631,
+      "url": "https://www.youtube.com/watch?v=TP4PPSB-2yg"
+    },
+    {
+      "id": "DAj0tt1Dmz0",
+      "title": "JJ and Mikey: Which NOOB vs PRO vs HACKER PHONE Is the Most POWERFUL in Minecraft ?!",
+      "channel": "Mikey Build",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T11:43:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/DAj0tt1Dmz0/maxresdefault.jpg",
+      "views": 362639,
+      "url": "https://www.youtube.com/watch?v=DAj0tt1Dmz0"
     },
     {
       "id": "XWiIkSsPWyc",
@@ -979,8 +939,88 @@
       "category": "Music",
       "publishedAt": "2026-12-03T22:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/XWiIkSsPWyc/maxresdefault.jpg",
-      "views": 106663,
+      "views": 114180,
       "url": "https://www.youtube.com/watch?v=XWiIkSsPWyc"
+    },
+    {
+      "id": "-l5IdXpkD-4",
+      "title": "I Got Possessed in Minecraft",
+      "channel": "ManePear",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T12:01:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/-l5IdXpkD-4/maxresdefault.jpg",
+      "views": 1391082,
+      "url": "https://www.youtube.com/watch?v=-l5IdXpkD-4"
+    },
+    {
+      "id": "2SQCiZPkL7g",
+      "title": "Ma'tafula",
+      "channel": "ZinedinexSguche - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-10T10:02:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/2SQCiZPkL7g/maxresdefault.jpg",
+      "views": 436970,
+      "url": "https://www.youtube.com/watch?v=2SQCiZPkL7g"
+    },
+    {
+      "id": "PKeIQbFH0Ko",
+      "title": "Minecraft Mob Cards: THE MOVIE",
+      "channel": "Salt",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T16:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/PKeIQbFH0Ko/maxresdefault.jpg",
+      "views": 775164,
+      "url": "https://www.youtube.com/watch?v=PKeIQbFH0Ko"
+    },
+    {
+      "id": "BGLcUUef4lY",
+      "title": "kana Kwaedza official video :Lanko mutokonyo ft indica the baddest produced by shettoh ",
+      "channel": "Lanko Mutokonyo",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-21T18:27:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/BGLcUUef4lY/maxresdefault.jpg",
+      "views": 228806,
+      "url": "https://www.youtube.com/watch?v=BGLcUUef4lY"
+    },
+    {
+      "id": "EblJSEPg7nE",
+      "title": "POOR BOYS vs RICH GIRLS on ONE CHUNK!",
+      "channel": "Dash",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T14:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/EblJSEPg7nE/maxresdefault.jpg",
+      "views": 279236,
+      "url": "https://www.youtube.com/watch?v=EblJSEPg7nE"
+    },
+    {
+      "id": "y_m8H8_bSAk",
+      "title": "Askies I'm Sorry",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T01:36:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/y_m8H8_bSAk/maxresdefault.jpg",
+      "views": 40812,
+      "url": "https://www.youtube.com/watch?v=y_m8H8_bSAk"
+    },
+    {
+      "id": "pKlY_JDgviI",
+      "title": "Fat Chance We Actually Beat This Game",
+      "channel": "SMii7Yplus",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T20:13:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/pKlY_JDgviI/maxresdefault.jpg",
+      "views": 2428006,
+      "url": "https://www.youtube.com/watch?v=pKlY_JDgviI"
+    },
+    {
+      "id": "-JuCALZlUs4",
+      "title": "Morena Melody (MusicaAfrika)",
+      "channel": "Leon Ou Music Studio - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-19T10:16:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/-JuCALZlUs4/maxresdefault.jpg",
+      "views": 83564,
+      "url": "https://www.youtube.com/watch?v=-JuCALZlUs4"
     },
     {
       "id": "N41FlE3yeG4",
@@ -989,7 +1029,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T19:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/N41FlE3yeG4/maxresdefault.jpg",
-      "views": 702069,
+      "views": 729483,
       "url": "https://www.youtube.com/watch?v=N41FlE3yeG4"
     },
     {
@@ -999,7 +1039,7 @@
       "category": "Music",
       "publishedAt": "2026-12-13T13:44:13Z",
       "thumbnail": "https://i.ytimg.com/vi/sIBDh1lX4WY/maxresdefault.jpg",
-      "views": 274370,
+      "views": 278140,
       "url": "https://www.youtube.com/watch?v=sIBDh1lX4WY"
     },
     {
@@ -1009,28 +1049,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T20:10:55Z",
       "thumbnail": "https://i.ytimg.com/vi/qTLFigImcMw/maxresdefault.jpg",
-      "views": 923301,
+      "views": 963678,
       "url": "https://www.youtube.com/watch?v=qTLFigImcMw"
-    },
-    {
-      "id": "-JuCALZlUs4",
-      "title": "Morena Melody (MusicaAfrika)",
-      "channel": "Leon Ou Music Studio - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-19T10:16:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/-JuCALZlUs4/maxresdefault.jpg",
-      "views": 80754,
-      "url": "https://www.youtube.com/watch?v=-JuCALZlUs4"
-    },
-    {
-      "id": "uep8xgT60ks",
-      "title": "I'M A MUSHROOM | Mycelarium",
-      "channel": "Markiplier",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T17:17:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/uep8xgT60ks/maxresdefault.jpg",
-      "views": 3692805,
-      "url": "https://www.youtube.com/watch?v=uep8xgT60ks"
     },
     {
       "id": "LlqwkIw5yMw",
@@ -1039,18 +1059,18 @@
       "category": "Music",
       "publishedAt": "2026-12-15T10:01:04Z",
       "thumbnail": "https://i.ytimg.com/vi/LlqwkIw5yMw/maxresdefault.jpg",
-      "views": 160792,
+      "views": 162788,
       "url": "https://www.youtube.com/watch?v=LlqwkIw5yMw"
     },
     {
-      "id": "x2JirJDcIMQ",
-      "title": "Getting EVERY Fruit Skin in Blox Fruits Update 31!",
-      "channel": "WinterKloudz",
+      "id": "uep8xgT60ks",
+      "title": "I'M A MUSHROOM | Mycelarium",
+      "channel": "Markiplier",
       "category": "Gaming",
-      "publishedAt": "2026-12-25T01:30:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/x2JirJDcIMQ/maxresdefault.jpg",
-      "views": 417648,
-      "url": "https://www.youtube.com/watch?v=x2JirJDcIMQ"
+      "publishedAt": "2026-12-21T17:17:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/uep8xgT60ks/maxresdefault.jpg",
+      "views": 3730090,
+      "url": "https://www.youtube.com/watch?v=uep8xgT60ks"
     },
     {
       "id": "QXq9rbfJMgs",
@@ -1059,18 +1079,18 @@
       "category": "Music",
       "publishedAt": "2026-12-15T10:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/QXq9rbfJMgs/maxresdefault.jpg",
-      "views": 328084,
+      "views": 330147,
       "url": "https://www.youtube.com/watch?v=QXq9rbfJMgs"
     },
     {
-      "id": "nNTF4EJYb8c",
-      "title": "If your car STOPS - then you EXPLODE!",
-      "channel": "Goosiest",
+      "id": "T3wwmrFW8UU",
+      "title": "Venom Rework Update Was NOT What You Think...",
+      "channel": "MeEnyu",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T17:03:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/nNTF4EJYb8c/maxresdefault.jpg",
-      "views": 240797,
-      "url": "https://www.youtube.com/watch?v=nNTF4EJYb8c"
+      "publishedAt": "2026-12-25T13:14:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/T3wwmrFW8UU/maxresdefault.jpg",
+      "views": 310509,
+      "url": "https://www.youtube.com/watch?v=T3wwmrFW8UU"
     },
     {
       "id": "NxW1TZXQVoE",
@@ -1079,18 +1099,18 @@
       "category": "Music",
       "publishedAt": "2026-12-12T15:56:48Z",
       "thumbnail": "https://i.ytimg.com/vi/NxW1TZXQVoE/maxresdefault.jpg",
-      "views": 226732,
+      "views": 231053,
       "url": "https://www.youtube.com/watch?v=NxW1TZXQVoE"
     },
     {
-      "id": "PVNh-lXf0zc",
-      "title": "I Robbed GTA 6’s Secret BILLIONAIRE CULT UNDETECTED",
-      "channel": "Shady",
+      "id": "nNTF4EJYb8c",
+      "title": "If your car STOPS - then you EXPLODE!",
+      "channel": "Goosiest",
       "category": "Gaming",
-      "publishedAt": "2026-12-21T16:03:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/PVNh-lXf0zc/maxresdefault.jpg",
-      "views": 2279712,
-      "url": "https://www.youtube.com/watch?v=PVNh-lXf0zc"
+      "publishedAt": "2026-12-22T17:03:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/nNTF4EJYb8c/maxresdefault.jpg",
+      "views": 242852,
+      "url": "https://www.youtube.com/watch?v=nNTF4EJYb8c"
     },
     {
       "id": "1eX7y6E0A_M",
@@ -1099,8 +1119,28 @@
       "category": "Music",
       "publishedAt": "2026-12-03T09:12:36Z",
       "thumbnail": "https://i.ytimg.com/vi/1eX7y6E0A_M/maxresdefault.jpg",
-      "views": 404086,
+      "views": 411053,
       "url": "https://www.youtube.com/watch?v=1eX7y6E0A_M"
+    },
+    {
+      "id": "PVNh-lXf0zc",
+      "title": "I Robbed GTA 6’s Secret BILLIONAIRE CULT UNDETECTED",
+      "channel": "Shady",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T16:03:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/PVNh-lXf0zc/maxresdefault.jpg",
+      "views": 2334106,
+      "url": "https://www.youtube.com/watch?v=PVNh-lXf0zc"
+    },
+    {
+      "id": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "channel": "Travis Scott",
+      "category": "Movies",
+      "publishedAt": "2026-12-23T20:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
+      "views": 7514373,
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
     },
     {
       "id": "srL-peBTZB8",
@@ -1109,7 +1149,7 @@
       "category": "Music",
       "publishedAt": "2026-12-24T10:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/srL-peBTZB8/maxresdefault.jpg",
-      "views": 2141106,
+      "views": 2251170,
       "url": "https://www.youtube.com/watch?v=srL-peBTZB8"
     },
     {
@@ -1119,7 +1159,7 @@
       "category": "Music",
       "publishedAt": "2026-12-08T11:59:24Z",
       "thumbnail": "https://i.ytimg.com/vi/a4CAf0jRHsI/maxresdefault.jpg",
-      "views": 224294,
+      "views": 229046,
       "url": "https://www.youtube.com/watch?v=a4CAf0jRHsI"
     },
     {
@@ -1129,28 +1169,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-14T22:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/pDRFvVbc0Kw/maxresdefault.jpg",
-      "views": 1975187,
+      "views": 1992826,
       "url": "https://www.youtube.com/watch?v=pDRFvVbc0Kw"
-    },
-    {
-      "id": "y_m8H8_bSAk",
-      "title": "Askies I'm Sorry",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T01:36:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/y_m8H8_bSAk/maxresdefault.jpg",
-      "views": 35749,
-      "url": "https://www.youtube.com/watch?v=y_m8H8_bSAk"
-    },
-    {
-      "id": "2r05Ktqqyv8",
-      "title": "My CRUSH Tried To SAVE ME Without KNOWING I BREATHE Under WATER",
-      "channel": "Fraby",
-      "category": "Gaming",
-      "publishedAt": "2026-12-15T01:34:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/2r05Ktqqyv8/maxresdefault.jpg",
-      "views": 3041087,
-      "url": "https://www.youtube.com/watch?v=2r05Ktqqyv8"
     },
     {
       "id": "1LBBPx-FCnA",
@@ -1159,8 +1179,28 @@
       "category": "Music",
       "publishedAt": "2026-12-18T09:32:14Z",
       "thumbnail": "https://i.ytimg.com/vi/1LBBPx-FCnA/maxresdefault.jpg",
-      "views": 248816,
+      "views": 261443,
       "url": "https://www.youtube.com/watch?v=1LBBPx-FCnA"
+    },
+    {
+      "id": "2r05Ktqqyv8",
+      "title": "My CRUSH Tried To SAVE ME Without KNOWING I BREATHE Under WATER",
+      "channel": "Fraby",
+      "category": "Gaming",
+      "publishedAt": "2026-12-15T01:34:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/2r05Ktqqyv8/maxresdefault.jpg",
+      "views": 3049520,
+      "url": "https://www.youtube.com/watch?v=2r05Ktqqyv8"
+    },
+    {
+      "id": "yx6Z5OI_Pdw",
+      "title": "Thanda Kanjani",
+      "channel": "Predope the vocalist - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-24T22:02:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/yx6Z5OI_Pdw/maxresdefault.jpg",
+      "views": 32939,
+      "url": "https://www.youtube.com/watch?v=yx6Z5OI_Pdw"
     },
     {
       "id": "XbNyc7Azh7A",
@@ -1169,7 +1209,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-07T14:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/XbNyc7Azh7A/maxresdefault.jpg",
-      "views": 13097021,
+      "views": 13125661,
       "url": "https://www.youtube.com/watch?v=XbNyc7Azh7A"
     },
     {
@@ -1179,7 +1219,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:04:03Z",
       "thumbnail": "https://i.ytimg.com/vi/A1IP6Rpfu1Q/maxresdefault.jpg",
-      "views": 103002,
+      "views": 104862,
       "url": "https://www.youtube.com/watch?v=A1IP6Rpfu1Q"
     },
     {
@@ -1189,7 +1229,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T18:00:20Z",
       "thumbnail": "https://i.ytimg.com/vi/rq5s_i5R9hg/maxresdefault.jpg",
-      "views": 160794,
+      "views": 162730,
       "url": "https://www.youtube.com/watch?v=rq5s_i5R9hg"
     },
     {
@@ -1199,7 +1239,7 @@
       "category": "Music",
       "publishedAt": "2026-12-10T22:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/_tp0IFLf-8M/maxresdefault.jpg",
-      "views": 486507,
+      "views": 492215,
       "url": "https://www.youtube.com/watch?v=_tp0IFLf-8M"
     },
     {
@@ -1209,28 +1249,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-12T13:00:35Z",
       "thumbnail": "https://i.ytimg.com/vi/bruhoklHHEg/maxresdefault.jpg",
-      "views": 3036990,
+      "views": 3044127,
       "url": "https://www.youtube.com/watch?v=bruhoklHHEg"
-    },
-    {
-      "id": "vpx3xSFXfSo",
-      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-      "channel": "Travis Scott",
-      "category": "Movies",
-      "publishedAt": "2026-12-23T20:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
-      "views": 7005406,
-      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
-    },
-    {
-      "id": "P5PKDdpOcOE",
-      "title": "Can 11 Goalkeepers Win the World Cup?",
-      "channel": "Pazjor",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T16:30:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/P5PKDdpOcOE/maxresdefault.jpg",
-      "views": 253251,
-      "url": "https://www.youtube.com/watch?v=P5PKDdpOcOE"
     },
     {
       "id": "sJgeywn_SVc",
@@ -1239,38 +1259,58 @@
       "category": "Music",
       "publishedAt": "2026-12-17T21:28:36Z",
       "thumbnail": "https://i.ytimg.com/vi/sJgeywn_SVc/maxresdefault.jpg",
-      "views": 99011,
+      "views": 101920,
       "url": "https://www.youtube.com/watch?v=sJgeywn_SVc"
     },
     {
-      "id": "M4PyhPgvF10",
-      "title": "I Don't Care About Venom Rework Anymore..",
-      "channel": "MeEnyu",
+      "id": "ByvpaGnAF28",
+      "title": "I Joined a Christmas Minecraft SMP",
+      "channel": "Freshlol",
       "category": "Gaming",
-      "publishedAt": "2026-12-22T14:13:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/M4PyhPgvF10/maxresdefault.jpg",
-      "views": 1285363,
-      "url": "https://www.youtube.com/watch?v=M4PyhPgvF10"
+      "publishedAt": "2026-12-25T14:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/ByvpaGnAF28/maxresdefault.jpg",
+      "views": 278828,
+      "url": "https://www.youtube.com/watch?v=ByvpaGnAF28"
     },
     {
-      "id": "yx6Z5OI_Pdw",
-      "title": "Thanda Kanjani",
-      "channel": "Predope the vocalist - Topic",
+      "id": "eljMRLGBzTc",
+      "title": "Jol Saam Die Pretties",
+      "channel": "Release - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-24T22:02:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/yx6Z5OI_Pdw/maxresdefault.jpg",
-      "views": 27821,
-      "url": "https://www.youtube.com/watch?v=yx6Z5OI_Pdw"
+      "publishedAt": "2026-12-24T10:04:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/eljMRLGBzTc/maxresdefault.jpg",
+      "views": 20682,
+      "url": "https://www.youtube.com/watch?v=eljMRLGBzTc"
     },
     {
-      "id": "RWgDhc8HnNo",
-      "title": "I MARRIED My EX GIRLFRIEND In LIFETOGETHER RP... She Was MAD!",
-      "channel": "AyeYahZee",
+      "id": "P5PKDdpOcOE",
+      "title": "Can 11 Goalkeepers Win the World Cup?",
+      "channel": "Pazjor",
       "category": "Gaming",
-      "publishedAt": "2026-12-24T19:45:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/RWgDhc8HnNo/maxresdefault.jpg",
-      "views": 49325,
-      "url": "https://www.youtube.com/watch?v=RWgDhc8HnNo"
+      "publishedAt": "2026-12-24T16:30:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/P5PKDdpOcOE/maxresdefault.jpg",
+      "views": 274801,
+      "url": "https://www.youtube.com/watch?v=P5PKDdpOcOE"
+    },
+    {
+      "id": "ATA2tpk1tSE",
+      "title": "Awuhlabe Kabili",
+      "channel": "LIMIT NALA - Topic",
+      "category": "Music",
+      "publishedAt": "2026-11-26T16:01:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/ATA2tpk1tSE/maxresdefault.jpg",
+      "views": 24879,
+      "url": "https://www.youtube.com/watch?v=ATA2tpk1tSE"
+    },
+    {
+      "id": "FNn3ZsfVqvo",
+      "title": "JJ and Mikey vs Friends: Which MOON WOKE UP GO-KART Is the FASTEST in Minecraft ?!",
+      "channel": "JJ RICH",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T14:36:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/FNn3ZsfVqvo/maxresdefault.jpg",
+      "views": 127448,
+      "url": "https://www.youtube.com/watch?v=FNn3ZsfVqvo"
     },
     {
       "id": "mSeXTKI8Dzs",
@@ -1279,8 +1319,28 @@
       "category": "Music",
       "publishedAt": "2026-12-14T22:33:34Z",
       "thumbnail": "https://i.ytimg.com/vi/mSeXTKI8Dzs/maxresdefault.jpg",
-      "views": 9095104,
+      "views": 9180734,
       "url": "https://www.youtube.com/watch?v=mSeXTKI8Dzs"
+    },
+    {
+      "id": "RWgDhc8HnNo",
+      "title": "I MARRIED My EX GIRLFRIEND In LIFETOGETHER RP... She Was MAD!",
+      "channel": "AyeYahZee",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T19:45:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/RWgDhc8HnNo/maxresdefault.jpg",
+      "views": 55329,
+      "url": "https://www.youtube.com/watch?v=RWgDhc8HnNo"
+    },
+    {
+      "id": "AZSWXpfd7HY",
+      "title": "Tony Dayimane - Ingilosi freestyle (Official Music Video)",
+      "channel": "Tony Dayimane",
+      "category": "Music",
+      "publishedAt": "2026-12-24T16:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/AZSWXpfd7HY/maxresdefault.jpg",
+      "views": 40987,
+      "url": "https://www.youtube.com/watch?v=AZSWXpfd7HY"
     },
     {
       "id": "bI4Xcqipme0",
@@ -1289,7 +1349,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T15:01:38Z",
       "thumbnail": "https://i.ytimg.com/vi/bI4Xcqipme0/maxresdefault.jpg",
-      "views": 497923,
+      "views": 522222,
       "url": "https://www.youtube.com/watch?v=bI4Xcqipme0"
     },
     {
@@ -1299,7 +1359,7 @@
       "category": "Music",
       "publishedAt": "2026-12-10T10:02:39Z",
       "thumbnail": "https://i.ytimg.com/vi/C_dN6nGWbZs/maxresdefault.jpg",
-      "views": 227956,
+      "views": 230348,
       "url": "https://www.youtube.com/watch?v=C_dN6nGWbZs"
     },
     {
@@ -1309,7 +1369,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-13T23:08:43Z",
       "thumbnail": "https://i.ytimg.com/vi/22PBkXFQcuU/maxresdefault.jpg",
-      "views": 1570172,
+      "views": 1577311,
       "url": "https://www.youtube.com/watch?v=22PBkXFQcuU"
     },
     {
@@ -1319,28 +1379,8 @@
       "category": "Music",
       "publishedAt": "2026-12-22T10:14:18Z",
       "thumbnail": "https://i.ytimg.com/vi/6DCAez3Vxr4/maxresdefault.jpg",
-      "views": 32941,
+      "views": 34918,
       "url": "https://www.youtube.com/watch?v=6DCAez3Vxr4"
-    },
-    {
-      "id": "eljMRLGBzTc",
-      "title": "Jol Saam Die Pretties",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-24T10:04:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/eljMRLGBzTc/maxresdefault.jpg",
-      "views": 18028,
-      "url": "https://www.youtube.com/watch?v=eljMRLGBzTc"
-    },
-    {
-      "id": "Kyhr9mNSQUk",
-      "title": "Animation vs. Sonic",
-      "channel": "Alan Becker",
-      "category": "Movies",
-      "publishedAt": "2026-12-12T13:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/Kyhr9mNSQUk/maxresdefault.jpg",
-      "views": 14410876,
-      "url": "https://www.youtube.com/watch?v=Kyhr9mNSQUk"
     },
     {
       "id": "9o1IlR3d9Us",
@@ -1349,158 +1389,18 @@
       "category": "Music",
       "publishedAt": "2026-12-17T10:04:43Z",
       "thumbnail": "https://i.ytimg.com/vi/9o1IlR3d9Us/maxresdefault.jpg",
-      "views": 89530,
+      "views": 94200,
       "url": "https://www.youtube.com/watch?v=9o1IlR3d9Us"
     },
     {
-      "id": "weVe5fwlYi4",
-      "title": "What If Everyone Abandoned You Except the Villain?",
-      "channel": "Kokishin",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-23T07:42:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/weVe5fwlYi4/maxresdefault.jpg",
-      "views": 987740,
-      "url": "https://www.youtube.com/watch?v=weVe5fwlYi4"
-    },
-    {
-      "id": "ATA2tpk1tSE",
-      "title": "Awuhlabe Kabili",
-      "channel": "LIMIT NALA - Topic",
-      "category": "Music",
-      "publishedAt": "2026-11-26T16:01:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/ATA2tpk1tSE/maxresdefault.jpg",
-      "views": 21854,
-      "url": "https://www.youtube.com/watch?v=ATA2tpk1tSE"
-    },
-    {
-      "id": "dGuYlNPUUDE",
-      "title": "GTA 5 but EVERYTHING I Write SANTA GIVES ME!",
-      "channel": "Nought",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T19:15:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/dGuYlNPUUDE/maxresdefault.jpg",
-      "views": 90147,
-      "url": "https://www.youtube.com/watch?v=dGuYlNPUUDE"
-    },
-    {
-      "id": "f77Nl-r0Tg8",
-      "title": "Hulle Weet Nie Wat Ons Weet Nie",
-      "channel": "Gerrie_ZA - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-14T10:02:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/f77Nl-r0Tg8/maxresdefault.jpg",
-      "views": 64057,
-      "url": "https://www.youtube.com/watch?v=f77Nl-r0Tg8"
-    },
-    {
-      "id": "VsqhH-PJLEA",
-      "title": "I Opened The WORST School in Gilla",
-      "channel": "Slat",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T17:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/VsqhH-PJLEA/maxresdefault.jpg",
-      "views": 2525347,
-      "url": "https://www.youtube.com/watch?v=VsqhH-PJLEA"
-    },
-    {
-      "id": "5JXWBwwPW4c",
-      "title": "Babalwa M - uMongameli (Official Visualizer)",
-      "channel": "Babalwa M",
-      "category": "Music",
-      "publishedAt": "2026-12-10T22:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/5JXWBwwPW4c/maxresdefault.jpg",
-      "views": 293627,
-      "url": "https://www.youtube.com/watch?v=5JXWBwwPW4c"
-    },
-    {
-      "id": "mL-dLrTYUm4",
-      "title": "He Stole My #1 Leaderboards… I used ADMIN to get it back",
-      "channel": "Koopekool",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T15:30:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/mL-dLrTYUm4/maxresdefault.jpg",
-      "views": 375769,
-      "url": "https://www.youtube.com/watch?v=mL-dLrTYUm4"
-    },
-    {
-      "id": "AZSWXpfd7HY",
-      "title": "Tony Dayimane - Ingilosi freestyle (Official Music Video)",
-      "channel": "Tony Dayimane",
-      "category": "Music",
-      "publishedAt": "2026-12-24T16:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/AZSWXpfd7HY/maxresdefault.jpg",
-      "views": 36834,
-      "url": "https://www.youtube.com/watch?v=AZSWXpfd7HY"
-    },
-    {
-      "id": "rRcSULCJcAI",
-      "title": "I Explored Beyond the Minecraft Nether",
-      "channel": "Wemmbu",
-      "category": "Gaming",
-      "publishedAt": "2026-12-05T14:20:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/rRcSULCJcAI/maxresdefault.jpg",
-      "views": 17130310,
-      "url": "https://www.youtube.com/watch?v=rRcSULCJcAI"
-    },
-    {
-      "id": "HWVF5TjFNVY",
-      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
-      "channel": "Creative Chaos",
-      "category": "Music",
-      "publishedAt": "2026-12-12T14:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/HWVF5TjFNVY/maxresdefault.jpg",
-      "views": 3864604,
-      "url": "https://www.youtube.com/watch?v=HWVF5TjFNVY"
-    },
-    {
-      "id": "Q8MtbjgCkc8",
-      "title": "Mikey Kicked SICK JJ off the House in Minecraft - Maizen",
-      "channel": "Mikey & JJ - Minecraft",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T14:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q8MtbjgCkc8/maxresdefault.jpg",
-      "views": 334081,
-      "url": "https://www.youtube.com/watch?v=Q8MtbjgCkc8"
-    },
-    {
-      "id": "wje-x_D0m3I",
-      "title": "Hey Bruh",
-      "channel": "Aries Cooper - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-10T10:03:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/wje-x_D0m3I/maxresdefault.jpg",
-      "views": 285881,
-      "url": "https://www.youtube.com/watch?v=wje-x_D0m3I"
-    },
-    {
-      "id": "Ex6voZc-T8g",
-      "title": "Solving the M4TCHB0X Mystery 2",
-      "channel": "Wifies",
-      "category": "Gaming",
-      "publishedAt": "2026-12-21T01:45:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ex6voZc-T8g/maxresdefault.jpg",
-      "views": 4022219,
-      "url": "https://www.youtube.com/watch?v=Ex6voZc-T8g"
-    },
-    {
-      "id": "C7fCSkrRDXo",
-      "title": "Stop Your Fussin (Cover Remix)",
-      "channel": "Twinbeats - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:04:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/C7fCSkrRDXo/maxresdefault.jpg",
-      "views": 113435,
-      "url": "https://www.youtube.com/watch?v=C7fCSkrRDXo"
-    },
-    {
-      "id": "66TiJusLeTc",
-      "title": "ROBLOX THROW EGG INTO SPACE",
-      "channel": "CashBlox",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T12:15:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/66TiJusLeTc/maxresdefault.jpg",
-      "views": 279607,
-      "url": "https://www.youtube.com/watch?v=66TiJusLeTc"
+      "id": "Kyhr9mNSQUk",
+      "title": "Animation vs. Sonic",
+      "channel": "Alan Becker",
+      "category": "Movies",
+      "publishedAt": "2026-12-12T13:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/Kyhr9mNSQUk/maxresdefault.jpg",
+      "views": 14465965,
+      "url": "https://www.youtube.com/watch?v=Kyhr9mNSQUk"
     },
     {
       "id": "1SiAa3bDTvA",
@@ -1509,18 +1409,58 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-24T08:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/1SiAa3bDTvA/maxresdefault.jpg",
-      "views": 61274,
+      "views": 67853,
       "url": "https://www.youtube.com/watch?v=1SiAa3bDTvA"
     },
     {
-      "id": "G69IbTAQc6E",
-      "title": "I Hunted All 1,242 Minecraft Advancements",
-      "channel": "MinuteTech",
+      "id": "weVe5fwlYi4",
+      "title": "What If Everyone Abandoned You Except the Villain?",
+      "channel": "Kokishin",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-23T07:42:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/weVe5fwlYi4/maxresdefault.jpg",
+      "views": 1024230,
+      "url": "https://www.youtube.com/watch?v=weVe5fwlYi4"
+    },
+    {
+      "id": "f77Nl-r0Tg8",
+      "title": "Hulle Weet Nie Wat Ons Weet Nie",
+      "channel": "Gerrie_ZA - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-14T10:02:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/f77Nl-r0Tg8/maxresdefault.jpg",
+      "views": 65206,
+      "url": "https://www.youtube.com/watch?v=f77Nl-r0Tg8"
+    },
+    {
+      "id": "dGuYlNPUUDE",
+      "title": "GTA 5 but EVERYTHING I Write SANTA GIVES ME!",
+      "channel": "Nought",
       "category": "Gaming",
-      "publishedAt": "2026-12-23T20:30:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/G69IbTAQc6E/maxresdefault.jpg",
-      "views": 1158317,
-      "url": "https://www.youtube.com/watch?v=G69IbTAQc6E"
+      "publishedAt": "2026-12-23T19:15:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/dGuYlNPUUDE/maxresdefault.jpg",
+      "views": 92296,
+      "url": "https://www.youtube.com/watch?v=dGuYlNPUUDE"
+    },
+    {
+      "id": "5JXWBwwPW4c",
+      "title": "Babalwa M - uMongameli (Official Visualizer)",
+      "channel": "Babalwa M",
+      "category": "Music",
+      "publishedAt": "2026-12-10T22:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/5JXWBwwPW4c/maxresdefault.jpg",
+      "views": 296109,
+      "url": "https://www.youtube.com/watch?v=5JXWBwwPW4c"
+    },
+    {
+      "id": "VsqhH-PJLEA",
+      "title": "I Opened The WORST School in Gilla",
+      "channel": "Slat",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T17:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/VsqhH-PJLEA/maxresdefault.jpg",
+      "views": 2573441,
+      "url": "https://www.youtube.com/watch?v=VsqhH-PJLEA"
     },
     {
       "id": "E1ciBexPMFU",
@@ -1529,38 +1469,98 @@
       "category": "Music",
       "publishedAt": "2026-12-19T10:01:39Z",
       "thumbnail": "https://i.ytimg.com/vi/E1ciBexPMFU/maxresdefault.jpg",
-      "views": 47161,
+      "views": 50275,
       "url": "https://www.youtube.com/watch?v=E1ciBexPMFU"
     },
     {
-      "id": "M5ANf1s7uiE",
-      "title": "BACON Snucks Into Only GIRL BOSSES Pool Party!",
-      "channel": "Zoomy",
+      "id": "mL-dLrTYUm4",
+      "title": "He Stole My #1 Leaderboards… I used ADMIN to get it back",
+      "channel": "Koopekool",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T11:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/M5ANf1s7uiE/maxresdefault.jpg",
-      "views": 1903284,
-      "url": "https://www.youtube.com/watch?v=M5ANf1s7uiE"
+      "publishedAt": "2026-12-24T15:30:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/mL-dLrTYUm4/maxresdefault.jpg",
+      "views": 394993,
+      "url": "https://www.youtube.com/watch?v=mL-dLrTYUm4"
     },
     {
-      "id": "c3-ON172KtY",
-      "title": "Juan Boucher - Versoekings (Amptelike Musiekvideo)",
-      "channel": "REAL MUSIC - VONK MUSIEK",
+      "id": "HWVF5TjFNVY",
+      "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
+      "channel": "Creative Chaos",
       "category": "Music",
-      "publishedAt": "2026-12-17T16:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/c3-ON172KtY/maxresdefault.jpg",
-      "views": 74981,
-      "url": "https://www.youtube.com/watch?v=c3-ON172KtY"
+      "publishedAt": "2026-12-12T14:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/HWVF5TjFNVY/maxresdefault.jpg",
+      "views": 4028660,
+      "url": "https://www.youtube.com/watch?v=HWVF5TjFNVY"
     },
     {
-      "id": "NhhlXvIwSwg",
-      "title": "Slowly Corrupting My Friend's GTA 5 Until He Notices...",
-      "channel": "Daaash",
+      "id": "rRcSULCJcAI",
+      "title": "I Explored Beyond the Minecraft Nether",
+      "channel": "Wemmbu",
       "category": "Gaming",
-      "publishedAt": "2026-12-24T14:53:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/NhhlXvIwSwg/maxresdefault.jpg",
-      "views": 193270,
-      "url": "https://www.youtube.com/watch?v=NhhlXvIwSwg"
+      "publishedAt": "2026-12-05T14:20:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/rRcSULCJcAI/maxresdefault.jpg",
+      "views": 17162275,
+      "url": "https://www.youtube.com/watch?v=rRcSULCJcAI"
+    },
+    {
+      "id": "wje-x_D0m3I",
+      "title": "Hey Bruh",
+      "channel": "Aries Cooper - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-10T10:03:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/wje-x_D0m3I/maxresdefault.jpg",
+      "views": 290958,
+      "url": "https://www.youtube.com/watch?v=wje-x_D0m3I"
+    },
+    {
+      "id": "Q8MtbjgCkc8",
+      "title": "Mikey Kicked SICK JJ off the House in Minecraft - Maizen",
+      "channel": "Mikey & JJ - Minecraft",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T14:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q8MtbjgCkc8/maxresdefault.jpg",
+      "views": 335745,
+      "url": "https://www.youtube.com/watch?v=Q8MtbjgCkc8"
+    },
+    {
+      "id": "C7fCSkrRDXo",
+      "title": "Stop Your Fussin (Cover Remix)",
+      "channel": "Twinbeats - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:04:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/C7fCSkrRDXo/maxresdefault.jpg",
+      "views": 114854,
+      "url": "https://www.youtube.com/watch?v=C7fCSkrRDXo"
+    },
+    {
+      "id": "Ex6voZc-T8g",
+      "title": "Solving the M4TCHB0X Mystery 2",
+      "channel": "Wifies",
+      "category": "Gaming",
+      "publishedAt": "2026-12-21T01:45:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ex6voZc-T8g/maxresdefault.jpg",
+      "views": 4056591,
+      "url": "https://www.youtube.com/watch?v=Ex6voZc-T8g"
+    },
+    {
+      "id": "JGejhZJo71w",
+      "title": "Rude Kid Venda - OOTD (Official Music Video) feat.. Various Artists ",
+      "channel": "Rude Kid Venda",
+      "category": "Music",
+      "publishedAt": "2026-12-25T08:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/JGejhZJo71w/maxresdefault.jpg",
+      "views": 21484,
+      "url": "https://www.youtube.com/watch?v=JGejhZJo71w"
+    },
+    {
+      "id": "Cu2Le1GsOzM",
+      "title": "Krillion But Every Plankton = Punishment",
+      "channel": "Joe Bart Games",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T13:42:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/Cu2Le1GsOzM/maxresdefault.jpg",
+      "views": 698844,
+      "url": "https://www.youtube.com/watch?v=Cu2Le1GsOzM"
     },
     {
       "id": "05k84fNAGuk",
@@ -1569,8 +1569,38 @@
       "category": "Music",
       "publishedAt": "2026-12-14T11:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/05k84fNAGuk/maxresdefault.jpg",
-      "views": 140329,
+      "views": 144299,
       "url": "https://www.youtube.com/watch?v=05k84fNAGuk"
+    },
+    {
+      "id": "E1Jw2I3OWRM",
+      "title": "JJ Shapeshifts Into ALL KEYS O ALGO To PRANK Mikey, Banana Kid and Carrie in Minecraft - Maizen",
+      "channel": "Mikey Chilly",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T10:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/E1Jw2I3OWRM/maxresdefault.jpg",
+      "views": 171345,
+      "url": "https://www.youtube.com/watch?v=E1Jw2I3OWRM"
+    },
+    {
+      "id": "c3-ON172KtY",
+      "title": "Juan Boucher - Versoekings (Amptelike Musiekvideo)",
+      "channel": "REAL MUSIC - VONK MUSIEK",
+      "category": "Music",
+      "publishedAt": "2026-12-17T16:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/c3-ON172KtY/maxresdefault.jpg",
+      "views": 76015,
+      "url": "https://www.youtube.com/watch?v=c3-ON172KtY"
+    },
+    {
+      "id": "66TiJusLeTc",
+      "title": "ROBLOX THROW EGG INTO SPACE",
+      "channel": "CashBlox",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-24T12:15:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/66TiJusLeTc/maxresdefault.jpg",
+      "views": 288310,
+      "url": "https://www.youtube.com/watch?v=66TiJusLeTc"
     },
     {
       "id": "sent_7BsKn0",
@@ -1579,18 +1609,28 @@
       "category": "Music",
       "publishedAt": "2026-12-19T07:27:10Z",
       "thumbnail": "https://i.ytimg.com/vi/sent_7BsKn0/maxresdefault.jpg",
-      "views": 46025,
+      "views": 47269,
       "url": "https://www.youtube.com/watch?v=sent_7BsKn0"
     },
     {
-      "id": "xwPgWT-bgLE",
-      "title": "Happier",
-      "channel": "Marshmello - Topic",
+      "id": "cRaGRiLXV58",
+      "title": "G-Jealous – Luqale Sakudlala (feat. KaMaphanga) | Official Music Video 2026",
+      "channel": "G-Jealous",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-07T13:30:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/cRaGRiLXV58/maxresdefault.jpg",
+      "views": 39858,
+      "url": "https://www.youtube.com/watch?v=cRaGRiLXV58"
+    },
+    {
+      "id": "CSDzOBqNBQ8",
+      "title": "Ngisebenzel' ikhaya",
+      "channel": "uSmakahle - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-22T09:08:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/xwPgWT-bgLE/maxresdefault.jpg",
-      "views": 1335042,
-      "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE"
+      "publishedAt": "2026-12-25T08:24:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/CSDzOBqNBQ8/maxresdefault.jpg",
+      "views": 13927,
+      "url": "https://www.youtube.com/watch?v=CSDzOBqNBQ8"
     },
     {
       "id": "wP6jKbwYo0s",
@@ -1599,8 +1639,28 @@
       "category": "Music",
       "publishedAt": "2026-12-10T10:02:44Z",
       "thumbnail": "https://i.ytimg.com/vi/wP6jKbwYo0s/maxresdefault.jpg",
-      "views": 290675,
+      "views": 295312,
       "url": "https://www.youtube.com/watch?v=wP6jKbwYo0s"
+    },
+    {
+      "id": "xwPgWT-bgLE",
+      "title": "Happier",
+      "channel": "Marshmello - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T09:08:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/xwPgWT-bgLE/maxresdefault.jpg",
+      "views": 1368202,
+      "url": "https://www.youtube.com/watch?v=xwPgWT-bgLE"
+    },
+    {
+      "id": "x7MJHOxHxXI",
+      "title": "W4DE - TEZE ft. Royal MusiQ (Lyrics)",
+      "channel": "life + lyrics",
+      "category": "Music",
+      "publishedAt": "2026-12-21T18:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/x7MJHOxHxXI/maxresdefault.jpg",
+      "views": 72590,
+      "url": "https://www.youtube.com/watch?v=x7MJHOxHxXI"
     },
     {
       "id": "NtvF_KPUU-Y",
@@ -1609,38 +1669,8 @@
       "category": "Music",
       "publishedAt": "2026-12-17T18:52:53Z",
       "thumbnail": "https://i.ytimg.com/vi/NtvF_KPUU-Y/maxresdefault.jpg",
-      "views": 5243869,
+      "views": 5344236,
       "url": "https://www.youtube.com/watch?v=NtvF_KPUU-Y"
-    },
-    {
-      "id": "5geeXDB9eG0",
-      "title": "Come Outside (Yes)",
-      "channel": "KindlyNxsh - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-10T10:03:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/5geeXDB9eG0/maxresdefault.jpg",
-      "views": 377786,
-      "url": "https://www.youtube.com/watch?v=5geeXDB9eG0"
-    },
-    {
-      "id": "4Hf_3b9_vi4",
-      "title": "Last Christmas",
-      "channel": "Wham! - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-10T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/4Hf_3b9_vi4/maxresdefault.jpg",
-      "views": 2327720,
-      "url": "https://www.youtube.com/watch?v=4Hf_3b9_vi4"
-    },
-    {
-      "id": "ruAQxiUgSMQ",
-      "title": "Tman Xpress, Mellow & Sleazy - Remember (Lyric Video)",
-      "channel": "Eternity Music",
-      "category": "Music",
-      "publishedAt": "2026-12-14T09:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/ruAQxiUgSMQ/maxresdefault.jpg",
-      "views": 107377,
-      "url": "https://www.youtube.com/watch?v=ruAQxiUgSMQ"
     },
     {
       "id": "vlRfgdNJ244",
@@ -1649,7 +1679,7 @@
       "category": "Music",
       "publishedAt": "2026-12-03T10:05:07Z",
       "thumbnail": "https://i.ytimg.com/vi/vlRfgdNJ244/maxresdefault.jpg",
-      "views": 35211,
+      "views": 36597,
       "url": "https://www.youtube.com/watch?v=vlRfgdNJ244"
     },
     {
@@ -1659,8 +1689,48 @@
       "category": "Music",
       "publishedAt": "2026-12-22T10:01:31Z",
       "thumbnail": "https://i.ytimg.com/vi/PqoqJSSA0b4/maxresdefault.jpg",
-      "views": 25320,
+      "views": 27177,
       "url": "https://www.youtube.com/watch?v=PqoqJSSA0b4"
+    },
+    {
+      "id": "8UATVGcot1o",
+      "title": "Punch (feat. TIS RSA)",
+      "channel": "MABAYA_ASAMBENI - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-18T18:17:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/8UATVGcot1o/maxresdefault.jpg",
+      "views": 27342,
+      "url": "https://www.youtube.com/watch?v=8UATVGcot1o"
+    },
+    {
+      "id": "5geeXDB9eG0",
+      "title": "Come Outside (Yes)",
+      "channel": "KindlyNxsh - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-10T10:03:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/5geeXDB9eG0/maxresdefault.jpg",
+      "views": 379483,
+      "url": "https://www.youtube.com/watch?v=5geeXDB9eG0"
+    },
+    {
+      "id": "4Hf_3b9_vi4",
+      "title": "Last Christmas",
+      "channel": "Wham! - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-10T10:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/4Hf_3b9_vi4/maxresdefault.jpg",
+      "views": 2361322,
+      "url": "https://www.youtube.com/watch?v=4Hf_3b9_vi4"
+    },
+    {
+      "id": "ruAQxiUgSMQ",
+      "title": "Tman Xpress, Mellow & Sleazy - Remember (Lyric Video)",
+      "channel": "Eternity Music",
+      "category": "Music",
+      "publishedAt": "2026-12-14T09:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/ruAQxiUgSMQ/maxresdefault.jpg",
+      "views": 107735,
+      "url": "https://www.youtube.com/watch?v=ruAQxiUgSMQ"
     },
     {
       "id": "clwwdj5liuY",
@@ -1669,8 +1739,18 @@
       "category": "Music",
       "publishedAt": "2026-12-10T22:03:53Z",
       "thumbnail": "https://i.ytimg.com/vi/clwwdj5liuY/maxresdefault.jpg",
-      "views": 275335,
+      "views": 277629,
       "url": "https://www.youtube.com/watch?v=clwwdj5liuY"
+    },
+    {
+      "id": "j0Zjh70liWU",
+      "title": "Boots Via Sgidongo (feat. D33CEE & Mission)",
+      "channel": "Shaun 012 - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:04:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/j0Zjh70liWU/maxresdefault.jpg",
+      "views": 56349,
+      "url": "https://www.youtube.com/watch?v=j0Zjh70liWU"
     },
     {
       "id": "5ZhjZtDu8Bs",
@@ -1679,8 +1759,28 @@
       "category": "Music",
       "publishedAt": "2026-12-08T12:23:01Z",
       "thumbnail": "https://i.ytimg.com/vi/5ZhjZtDu8Bs/maxresdefault.jpg",
-      "views": 61929,
+      "views": 63259,
       "url": "https://www.youtube.com/watch?v=5ZhjZtDu8Bs"
+    },
+    {
+      "id": "REgqoEejuhU",
+      "title": "Grootman Approves",
+      "channel": "Yxngrabi - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-18T21:23:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/REgqoEejuhU/maxresdefault.jpg",
+      "views": 26081,
+      "url": "https://www.youtube.com/watch?v=REgqoEejuhU"
+    },
+    {
+      "id": "PiREZQAFO2g",
+      "title": "Abuti Weh",
+      "channel": "Dendofela - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-15T10:01:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/PiREZQAFO2g/maxresdefault.jpg",
+      "views": 86340,
+      "url": "https://www.youtube.com/watch?v=PiREZQAFO2g"
     },
     {
       "id": "tLxsvTdSXS8",
@@ -1689,7 +1789,7 @@
       "category": "Music",
       "publishedAt": "2026-12-10T22:02:41Z",
       "thumbnail": "https://i.ytimg.com/vi/tLxsvTdSXS8/maxresdefault.jpg",
-      "views": 207088,
+      "views": 209357,
       "url": "https://www.youtube.com/watch?v=tLxsvTdSXS8"
     },
     {
@@ -1699,28 +1799,8 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T23:52:25Z",
       "thumbnail": "https://i.ytimg.com/vi/-u5rvIy4paQ/maxresdefault.jpg",
-      "views": 691122,
+      "views": 759566,
       "url": "https://www.youtube.com/watch?v=-u5rvIy4paQ"
-    },
-    {
-      "id": "j0Zjh70liWU",
-      "title": "Boots Via Sgidongo (feat. D33CEE & Mission)",
-      "channel": "Shaun 012 - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:04:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/j0Zjh70liWU/maxresdefault.jpg",
-      "views": 54998,
-      "url": "https://www.youtube.com/watch?v=j0Zjh70liWU"
-    },
-    {
-      "id": "PiREZQAFO2g",
-      "title": "Abuti Weh",
-      "channel": "Dendofela - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-15T10:01:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/PiREZQAFO2g/maxresdefault.jpg",
-      "views": 83990,
-      "url": "https://www.youtube.com/watch?v=PiREZQAFO2g"
     },
     {
       "id": "Fu8HvqpAkyc",
@@ -1729,38 +1809,8 @@
       "category": "Music",
       "publishedAt": "2026-12-03T18:15:58Z",
       "thumbnail": "https://i.ytimg.com/vi/Fu8HvqpAkyc/maxresdefault.jpg",
-      "views": 2619628,
+      "views": 2673620,
       "url": "https://www.youtube.com/watch?v=Fu8HvqpAkyc"
-    },
-    {
-      "id": "JGejhZJo71w",
-      "title": "Rude Kid Venda - OOTD (Official Music Video) feat.. Various Artists ",
-      "channel": "Rude Kid Venda",
-      "category": "Music",
-      "publishedAt": "2026-12-25T08:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/JGejhZJo71w/maxresdefault.jpg",
-      "views": 16927,
-      "url": "https://www.youtube.com/watch?v=JGejhZJo71w"
-    },
-    {
-      "id": "REgqoEejuhU",
-      "title": "Grootman Approves",
-      "channel": "Yxngrabi - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-18T21:23:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/REgqoEejuhU/maxresdefault.jpg",
-      "views": 24601,
-      "url": "https://www.youtube.com/watch?v=REgqoEejuhU"
-    },
-    {
-      "id": "x7MJHOxHxXI",
-      "title": "W4DE - TEZE ft. Royal MusiQ (Lyrics)",
-      "channel": "life + lyrics",
-      "category": "Music",
-      "publishedAt": "2026-12-21T18:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/x7MJHOxHxXI/maxresdefault.jpg",
-      "views": 62761,
-      "url": "https://www.youtube.com/watch?v=x7MJHOxHxXI"
     },
     {
       "id": "zOI6-LjEKxM",
@@ -1769,8 +1819,18 @@
       "category": "Music",
       "publishedAt": "2026-12-23T10:03:40Z",
       "thumbnail": "https://i.ytimg.com/vi/zOI6-LjEKxM/maxresdefault.jpg",
-      "views": 20063,
+      "views": 21081,
       "url": "https://www.youtube.com/watch?v=zOI6-LjEKxM"
+    },
+    {
+      "id": "FzsmdwnpGsM",
+      "title": "Ingelosi",
+      "channel": "Da Gifto - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-09T16:25:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/FzsmdwnpGsM/maxresdefault.jpg",
+      "views": 62471,
+      "url": "https://www.youtube.com/watch?v=FzsmdwnpGsM"
     },
     {
       "id": "nsgs5gGuk5o",
@@ -1779,7 +1839,7 @@
       "category": "Music",
       "publishedAt": "2026-12-05T16:56:06Z",
       "thumbnail": "https://i.ytimg.com/vi/nsgs5gGuk5o/maxresdefault.jpg",
-      "views": 411427,
+      "views": 429699,
       "url": "https://www.youtube.com/watch?v=nsgs5gGuk5o"
     },
     {
@@ -1789,7 +1849,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-22T11:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/duZvI9vwzjM/maxresdefault.jpg",
-      "views": 160463,
+      "views": 166462,
       "url": "https://www.youtube.com/watch?v=duZvI9vwzjM"
     },
     {
@@ -1799,28 +1859,8 @@
       "category": "Music",
       "publishedAt": "2026-12-23T04:08:00Z",
       "thumbnail": "https://i.ytimg.com/vi/_DgijsBhrMo/maxresdefault.jpg",
-      "views": 66917,
+      "views": 66939,
       "url": "https://www.youtube.com/watch?v=_DgijsBhrMo"
-    },
-    {
-      "id": "FzsmdwnpGsM",
-      "title": "Ingelosi",
-      "channel": "Da Gifto - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-09T16:25:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/FzsmdwnpGsM/maxresdefault.jpg",
-      "views": 60142,
-      "url": "https://www.youtube.com/watch?v=FzsmdwnpGsM"
-    },
-    {
-      "id": "8UATVGcot1o",
-      "title": "Punch (feat. TIS RSA)",
-      "channel": "MABAYA_ASAMBENI - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-18T18:17:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/8UATVGcot1o/maxresdefault.jpg",
-      "views": 24962,
-      "url": "https://www.youtube.com/watch?v=8UATVGcot1o"
     },
     {
       "id": "Si4HHVEej68",
@@ -1829,7 +1869,7 @@
       "category": "Music",
       "publishedAt": "2026-12-03T11:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/Si4HHVEej68/maxresdefault.jpg",
-      "views": 1272858,
+      "views": 1287233,
       "url": "https://www.youtube.com/watch?v=Si4HHVEej68"
     },
     {
@@ -1839,18 +1879,18 @@
       "category": "Music",
       "publishedAt": "2026-12-18T10:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/-J8oaM6i274/maxresdefault.jpg",
-      "views": 100523,
+      "views": 106149,
       "url": "https://www.youtube.com/watch?v=-J8oaM6i274"
     },
     {
-      "id": "cRaGRiLXV58",
-      "title": "G-Jealous – Luqale Sakudlala (feat. KaMaphanga) | Official Music Video 2026",
-      "channel": "G-Jealous",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-07T13:30:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/cRaGRiLXV58/maxresdefault.jpg",
-      "views": 35742,
-      "url": "https://www.youtube.com/watch?v=cRaGRiLXV58"
+      "id": "1ZSMMK9Qpv8",
+      "title": "DJ Lag - No No No ft. Thobeka & Glisten (Music Video)",
+      "channel": "DJ LAG",
+      "category": "Music",
+      "publishedAt": "2026-12-18T14:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/1ZSMMK9Qpv8/maxresdefault.jpg",
+      "views": 87715,
+      "url": "https://www.youtube.com/watch?v=1ZSMMK9Qpv8"
     },
     {
       "id": "TRNYOs0LEbQ",
@@ -1859,8 +1899,28 @@
       "category": "Music",
       "publishedAt": "2026-12-04T20:29:28Z",
       "thumbnail": "https://i.ytimg.com/vi/TRNYOs0LEbQ/maxresdefault.jpg",
-      "views": 790816,
+      "views": 803913,
       "url": "https://www.youtube.com/watch?v=TRNYOs0LEbQ"
+    },
+    {
+      "id": "hszft1Y5atQ",
+      "title": "Meek Mill - AK47 (Official Video)",
+      "channel": "Meek Mill",
+      "category": "Music",
+      "publishedAt": "2026-12-25T05:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/hszft1Y5atQ/maxresdefault.jpg",
+      "views": 390574,
+      "url": "https://www.youtube.com/watch?v=hszft1Y5atQ"
+    },
+    {
+      "id": "r6sqb4XjWNc",
+      "title": "Smongi Di Baddie (Official Music Video) - PLXYBOII_017, Dolly Ditebogo, Janesh & CRIIMORA B.K.Z",
+      "channel": "Dolly Ditebogo",
+      "category": "Music",
+      "publishedAt": "2026-12-07T16:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/r6sqb4XjWNc/maxresdefault.jpg",
+      "views": 523872,
+      "url": "https://www.youtube.com/watch?v=r6sqb4XjWNc"
     },
     {
       "id": "rQVi2szqtZ8",
@@ -1869,7 +1929,7 @@
       "category": "Music",
       "publishedAt": "2026-12-02T12:45:21Z",
       "thumbnail": "https://i.ytimg.com/vi/rQVi2szqtZ8/maxresdefault.jpg",
-      "views": 749982,
+      "views": 763539,
       "url": "https://www.youtube.com/watch?v=rQVi2szqtZ8"
     },
     {
@@ -1879,7 +1939,7 @@
       "category": "Music",
       "publishedAt": "2026-12-11T01:02:28Z",
       "thumbnail": "https://i.ytimg.com/vi/blDM9VPweVc/maxresdefault.jpg",
-      "views": 433475,
+      "views": 434925,
       "url": "https://www.youtube.com/watch?v=blDM9VPweVc"
     },
     {
@@ -1889,38 +1949,8 @@
       "category": "Music",
       "publishedAt": "2026-12-18T10:03:38Z",
       "thumbnail": "https://i.ytimg.com/vi/JVV5tY8gA1E/maxresdefault.jpg",
-      "views": 22465,
+      "views": 23083,
       "url": "https://www.youtube.com/watch?v=JVV5tY8gA1E"
-    },
-    {
-      "id": "r6sqb4XjWNc",
-      "title": "Smongi Di Baddie (Official Music Video) - PLXYBOII_017, Dolly Ditebogo, Janesh & CRIIMORA B.K.Z",
-      "channel": "Dolly Ditebogo",
-      "category": "Music",
-      "publishedAt": "2026-12-07T16:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/r6sqb4XjWNc/maxresdefault.jpg",
-      "views": 518871,
-      "url": "https://www.youtube.com/watch?v=r6sqb4XjWNc"
-    },
-    {
-      "id": "1ZSMMK9Qpv8",
-      "title": "DJ Lag - No No No ft. Thobeka & Glisten (Music Video)",
-      "channel": "DJ LAG",
-      "category": "Music",
-      "publishedAt": "2026-12-18T14:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/1ZSMMK9Qpv8/maxresdefault.jpg",
-      "views": 83447,
-      "url": "https://www.youtube.com/watch?v=1ZSMMK9Qpv8"
-    },
-    {
-      "id": "uSMa6fEdwfE",
-      "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
-      "channel": "AWINmusic",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-02T14:45:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/uSMa6fEdwfE/maxresdefault.jpg",
-      "views": 1044834,
-      "url": "https://www.youtube.com/watch?v=uSMa6fEdwfE"
     },
     {
       "id": "-sa-mKsFukI",
@@ -1929,68 +1959,38 @@
       "category": "Music",
       "publishedAt": "2026-12-08T17:12:55Z",
       "thumbnail": "https://i.ytimg.com/vi/-sa-mKsFukI/maxresdefault.jpg",
-      "views": 541383,
+      "views": 548353,
       "url": "https://www.youtube.com/watch?v=-sa-mKsFukI"
     },
     {
-      "id": "CSDzOBqNBQ8",
-      "title": "Ngisebenzel' ikhaya",
-      "channel": "uSmakahle - Topic",
+      "id": "UPf26YcifMI",
+      "title": "Jy's N Hele Probleem",
+      "channel": "STERREVELD - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-25T08:24:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/CSDzOBqNBQ8/maxresdefault.jpg",
-      "views": 8897,
-      "url": "https://www.youtube.com/watch?v=CSDzOBqNBQ8"
+      "publishedAt": "2026-12-21T10:01:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/UPf26YcifMI/maxresdefault.jpg",
+      "views": 16553,
+      "url": "https://www.youtube.com/watch?v=UPf26YcifMI"
     },
     {
-      "id": "H-rhjTANH04",
-      "title": "As Ek Huil, Dan Troos Hy My | Afrikaans Gospel Cover | Bleak Memoir",
-      "channel": "Bleak Memoir",
-      "category": "Music",
-      "publishedAt": "2026-12-05T16:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/H-rhjTANH04/maxresdefault.jpg",
-      "views": 200468,
-      "url": "https://www.youtube.com/watch?v=H-rhjTANH04"
-    },
-    {
-      "id": "QPUYXB871NQ",
-      "title": "Noyana",
-      "channel": "Pistole Beats - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-08T10:04:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/QPUYXB871NQ/maxresdefault.jpg",
-      "views": 201942,
-      "url": "https://www.youtube.com/watch?v=QPUYXB871NQ"
-    },
-    {
-      "id": "njFohQ2qMEk",
-      "title": "The Pursued, Mpilwenhle - Mbonge uJehova (Spontaneous / Live / 2026)",
-      "channel": "ThePursuedVEVO",
-      "category": "Music",
-      "publishedAt": "2026-12-21T05:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/njFohQ2qMEk/maxresdefault.jpg",
-      "views": 41508,
-      "url": "https://www.youtube.com/watch?v=njFohQ2qMEk"
-    },
-    {
-      "id": "BgRCCoRifpc",
-      "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-      "channel": "Christmas Winter Melodies",
+      "id": "uSMa6fEdwfE",
+      "title": "JOY TO THE WORLD (Isaac Watts) Female Cover Classic Country Cha-Cha Dance | AWINmusic",
+      "channel": "AWINmusic",
       "category": "People & Blogs",
-      "publishedAt": "2026-12-20T12:01:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/BgRCCoRifpc/maxresdefault.jpg",
-      "views": 3093372,
-      "url": "https://www.youtube.com/watch?v=BgRCCoRifpc"
+      "publishedAt": "2026-12-02T14:45:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/uSMa6fEdwfE/maxresdefault.jpg",
+      "views": 1055221,
+      "url": "https://www.youtube.com/watch?v=uSMa6fEdwfE"
     },
     {
-      "id": "HXNvGB_cWfk",
-      "title": "Jomeleni",
-      "channel": "HISA WA TIKO - Topic",
+      "id": "5TkOx2jvjyA",
+      "title": "Cat Matlala",
+      "channel": "Zela Force - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-11T23:33:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/HXNvGB_cWfk/maxresdefault.jpg",
-      "views": 112960,
-      "url": "https://www.youtube.com/watch?v=HXNvGB_cWfk"
+      "publishedAt": "2026-12-24T12:14:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/5TkOx2jvjyA/maxresdefault.jpg",
+      "views": 15488,
+      "url": "https://www.youtube.com/watch?v=5TkOx2jvjyA"
     }
   ],
   "error": ""

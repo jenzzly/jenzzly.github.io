@@ -967,6 +967,261 @@
           "news": []
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-25T23:41:57.203Z",
+      "items": [
+        {
+          "title": "пенсионный фонд",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T23:20:00.000Z",
+          "news": [
+            {
+              "title": "Совфед одобрил автоматический перевод пенсионных накоплений россиян в ПДС с 1 апреля 2027 года",
+              "url": "https://rb.ru/news/sovfed-odobril-perevod-pensionnyh-nakoplenij-v-dolgosrochnye-sberezheniya-pravila-zarabotayut-s-1-aprelya-2027-goda/",
+              "source": "RB.RU"
+            },
+            {
+              "title": "Россиянам от 55 и 60 лет напомнили о выплате: кому стоит подать заявление в Соцфонд в 2027 году",
+              "url": "https://bank.yuga.ru/newsfeed/13741/",
+              "source": "Банки Юга.ру"
+            },
+            {
+              "title": "Накопительная пенсия в СберБанк Онлайн: как проверить и перевести на ПДС, условия 2026",
+              "url": "https://finance.mail.ru/article/zumery-aktivno-kopyat-na-pensiyu-69244313/",
+              "source": "Финансы Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCjsobH3XUU9ycCyIH13UtDCNLqsH_umK5gQM3yYdc4b-wVqiCkZpTRDjJzGY",
+          "imageSource": "RB.RU"
+        },
+        {
+          "title": "погода хабаровск",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Погода в Хабаровском крае",
+              "url": "https://gubernia.com/pogoda-v-habarovskom-krae-3/",
+              "source": "Губерния Онлайн"
+            },
+            {
+              "title": "Прогноз погоды в Хабаровске и крае на субботу, 26 декабря",
+              "url": "https://www.dvnovosti.ru/khab/2026/12/26/200714/",
+              "source": "Новости Хабаровска"
+            },
+            {
+              "title": "Прогноз погоды в Комсомольске-на-Амуре на субботу, 26 декабря",
+              "url": "https://www.dvnovosti.ru/komsomolsk/2026/12/26/200715/",
+              "source": "Новости Хабаровска"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4YhzDt77sytynZrRaCPUmhvC7dTp7-EhZ65CLs51Vaa8fMEc41ct7i35nj0w",
+          "imageSource": "Губерния Онлайн"
+        },
+        {
+          "title": "нба",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T22:50:00.000Z",
+          "news": [
+            {
+              "title": "«Сан‑Антонио» победил «Нью‑Йорк Никс» в матче НБА, Вембаньяма оформил дабл‑дабл",
+              "url": "https://matchtv.ru/basketball/matchtvnews_NI2399620_SanAntonio_pobedil_NjuJork_Niks_v_matche_NBA_Vembanjama_oformil_dabldabl",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "Джордан Кларксон вернулся в состав «Никс» в матче со «Сперс»",
+              "url": "https://sportmail.ru/news/basketball/73000213/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "Прогнозы на матч Нью-Йорк Никс - Сан-Антонио Сперс 25 декабря 2026",
+              "url": "https://stavka.tv/matches/basketball/25-12-2026-new-york-knicks-san-antonio-spurs",
+              "source": "Ставка ТВ"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9pM-lKw9nmuSZR03I1_eOId7OA8On5UumzQ5ZvsD26lY5xduUL7hNw806tLE",
+          "imageSource": "Матч ТВ"
+        },
+        {
+          "title": "лейкерс – севенти сиксерс",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T22:10:00.000Z",
+          "news": [
+            {
+              "title": "Philadelphia 76ers vs. Los Angeles Lakers Live NBA Updates, Scores and Highlights",
+              "url": "https://bleacherreport.com/liveblogs/25548842-philadelphia-76ers-vs-los-angeles-lakers-live-nba-updates-scores-and-highlights",
+              "source": "Bleacher Report"
+            },
+            {
+              "title": "Sixers will have to break out of slump with all the basketball world watching",
+              "url": "https://www.libertyballers.com/76ers-game-previews/104299/sixers-lakers-preview-christmas-day-lebron-james-luka-doncic-tyrese-maxey-austin-reaves",
+              "source": "Liberty Ballers"
+            },
+            {
+              "title": "NBA on Christmas Day Spotlight: 76ers vs. Lakers, LeBron James returns to L.A.",
+              "url": "https://www.nba.com/news/christmas-day-spotlight-76ers-lakers",
+              "source": "NBA.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRB7Eq3PrhqfziLljuHWGlh-wpHMVwXNrfZ5CcfL_yBulAsb0GwQX9eZAMB2VU",
+          "imageSource": "Bleacher Report"
+        },
+        {
+          "title": "макеева",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T22:10:00.000Z",
+          "news": [
+            {
+              "title": "45-летняя Анастасия Макеева объяснила, почему не может позволить себе няню для дочери",
+              "url": "https://kino.mail.ru/news/148752-44-letnyaya-anastasiya-makeeva-obyasnila-pochemu-ne-mozhet-pozvolit-sebe-nyanyu-dlya-docheri/",
+              "source": "Кино Mail"
+            },
+            {
+              "title": "Муж Анастасии Макеевой трогательно обратился к ней по важному поводу: «Всегда буду с тобой»",
+              "url": "https://muz-tv.ru/news/muzh-anastasii-makeevoy-trogatelno-obratilsya-k-ney-po-vazhnomu-povodu-vsegda-budu-s-toboy/",
+              "source": "muz-tv.ru"
+            },
+            {
+              "title": "«Кроссовки наполнились кровью за несколько секунд»: Анастасия Макеева потеряла сына",
+              "url": "https://www.starhit.ru/novosti/krossovki-napolnilis-krovyu-za-neskolko-sekund-anastasiya-makeeva-poteryala-syna-76855948/",
+              "source": "StarHit"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdWa7AitKvrePdngEETJgjTpfS4FpmBt5_ZqgY6d4rDGUNFCDguyHf8vVor5s",
+          "imageSource": "Кино Mail"
+        },
+        {
+          "title": "дорога",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T22:00:00.000Z",
+          "news": [
+            {
+              "title": "Госэкспертиза одобрила проект реконструкции дороги к Западной хорде из Левенцовки в Ростове",
+              "url": "https://donday.ru/obshhestvo/142288-gosjekspertiza-odobrila-proekt-rekonstrukcii-dorogi-k-zapadnoj-horde-iz-levencovki-v-rostove.html",
+              "source": "DonDay"
+            },
+            {
+              "title": "Красноярцы забрали в Бурятии дорогу за миллиард с лишним",
+              "url": "https://gazeta-n1.ru/news/business/170448/",
+              "source": "Номер Один - Новости Бурятии и Улан-Удэ сегодня"
+            },
+            {
+              "title": "На Красносельской машина сбила переходившую дорогу девушку и скрылась",
+              "url": "https://klops.ru/proisshestviya/2026-12-25/397649-na-krasnoselskoy-mashina-sbila-perehodivshuyu-dorogu-devushku-i-skrylas",
+              "source": "Клопс"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSPDwvlDe87D5YcLqER4BFKzR4cU4i7PlA_NCT_CYcmKRCVJH-msiv5kiw43s",
+          "imageSource": "DonDay"
+        },
+        {
+          "title": "снежный покров",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T21:20:00.000Z",
+          "news": [
+            {
+              "title": "Без снега и мороза: Москвичам пообещали аномально теплый Новый год",
+              "url": "https://nsn.fm/society/morozy-ne-speshat-moskvicham-poobeschali-anomalnoe-teplyi-novyi-god",
+              "source": "Национальная Служба Новостей"
+            },
+            {
+              "title": "Москвичи встретят Новый год и Рождество с оттепелью – синоптик",
+              "url": "https://www.mskagency.ru/materials/3580692",
+              "source": "Агентство городских новостей «Москва»"
+            },
+            {
+              "title": "Погода на выходные: в Москве продолжается оттепель, а в ДФО – аномальные морозы",
+              "url": "https://www.vedomosti.ru/gorod/ourcity/articles/moskve-prodolzhaetsya-ottepel",
+              "source": "Ведомости"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhcF9nDcW-wL8NQCgtIdmgHEZtNFb0qRiUD9MJaEdYk2JcugChnGz-NAAZjec",
+          "imageSource": "Национальная Служба Новостей"
+        },
+        {
+          "title": "враг народа",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T21:00:00.000Z",
+          "news": [
+            {
+              "title": "Минюст РФ внес в реестр «врагов народа» Моргенштерна и Оксимирона",
+              "url": "https://meduza.io/news/2026/12/25/minyust-rf-vnes-v-reestr-vragov-naroda-morgenshterna-oksimirona-i-esche-12-chelovek",
+              "source": "Meduza"
+            },
+            {
+              "title": "Минюст ввел \"ограничительные меры\" против Варламова и Моргенштерна",
+              "url": "https://www.svoboda.org/a/minyust-vvel-ogranichiteljnye-mery-protiv-varlamova-i-morgenshterna/33927889.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Минюст внес в реестр «ограничительных мер» главреда «Новой-Европа» Кирилла Мартынова, писателя Дмитрия Глуховского, а также рэперов Моргенштерна и Оксимирона",
+              "url": "https://novayagazeta.eu/articles/2026/12/25/miniust-vnes-v-reestr-ogranichitelnykh-mer-glavreda-novoi-evropa-kirilla-martynova-pisatelia-dmitriia-glukhovskogo-a-takzhe-reperov-morgenshterna-i-oksimirona-news",
+              "source": "Новая газета Европа"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4c9EjUcU1KYSWLKfWct1hWraiR5NyyUmW_g_HQ-vvM2OKlO0awe5Zjsb7XyE",
+          "imageSource": "Meduza"
+        },
+        {
+          "title": "майкл олисе",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T20:50:00.000Z",
+          "news": [
+            {
+              "title": "Журналист Sky Sports Плеттенберг предсказал, когда Олисе перейдёт из «Баварии» в «Реал»",
+              "url": "https://www.championat.ru/football/news-6753514-zhurnalist-sky-sports-plettenberg-predskazal-kogda-olise-perejdyot-iz-bavarii-v-real.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Майкл Олисе принял решение по переходу из «Баварии» в «Реал»",
+              "url": "https://football24.ru/allnews/spain/la-liga/308208-majkl-olise-prinjal-reshenie-po-perehodu-iz-bavarii-v-real.html",
+              "source": "Football24.ru"
+            },
+            {
+              "title": "Две звезды «Реала» уговаривают Олисе решиться на трансфер",
+              "url": "https://www.euro-football.ru/article/32/1006458360_dve_zvezdyi_reala_ugovarivayut_olise_reshitsya_na_transfer",
+              "source": "Евро-Футбол"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbJymQHcAcPN--lyjiJt85I8i9OOJwvn6YQBlazdnpzVY2wZi36t-C2q85UNM",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "воробьев",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T20:50:00.000Z",
+          "news": [
+            {
+              "title": "Алексей Воробьев поделился фото жены Аиды Гарифуллиной со слезами на глазах",
+              "url": "https://tv.mail.ru/news/148930-vorobev-pokazal-rasplakavshuyusya-garifullinu-na-semkah-shou-golos-deti/",
+              "source": "ТВ Mail"
+            },
+            {
+              "title": "Депутат Воробьев обозначил главную задачу БРИКС",
+              "url": "https://www.osnmedia.ru/ekonomika/deputat-vorobev-oboznachil-glavnuyu-zadachu-briks/",
+              "source": "Общественная служба новостей"
+            },
+            {
+              "title": "В Госдуме назвали главную задачу БРИКС",
+              "url": "https://lenta.news/news/2026/12/25/v-gosdume-nazvali-glavnuyu-zadachu-briks/",
+              "source": "Lenta News"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTINBQ0j3oXuVikgatS3Tz8NnF6Z_9SuOlFfKMjGnJAhB-itZ3-JQOLEGH2Kek",
+          "imageSource": "ТВ Mail"
+        }
+      ]
     }
   ]
 }
