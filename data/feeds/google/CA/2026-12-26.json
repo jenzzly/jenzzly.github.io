@@ -766,6 +766,261 @@
           "imageSource": "DiscoverHumboldt"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T20:34:01.126Z",
+      "items": [
+        {
+          "title": "stoney creek",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Man found dead after Hamilton emergency crews respond to Christmas day home fire",
+              "url": "https://toronto.citynews.ca/2026/12/25/hamilton-stoney-creek-greenstem-house-fire/",
+              "source": "CityNews Toronto"
+            },
+            {
+              "title": "Man dead in Stoney Creek house fire: Hamilton police",
+              "url": "https://www.cbc.ca/news/canada/hamilton/man-dead-stoney-creek-house-fire-9.7474975",
+              "source": "CBC"
+            },
+            {
+              "title": "Man found dead after Christmas Day house fire in Hamilton",
+              "url": "https://www.insauga.com/man-found-dead-after-christmas-day-house-fire-in-hamilton/",
+              "source": "insauga.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTlZDqDDiA9rFrl7ExDD0XGVjktSYLv3MPqN8lPn-IvBGJEbjdkOtdzv_fdNk",
+          "imageSource": "CityNews Toronto"
+        },
+        {
+          "title": "hornets vs hawks",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Charlotte Hornets vs Atlanta Hawks Prediction, Picks & Odds | NBA Saturday",
+              "url": "https://www.sportsgambler.com/betting-tips/basketball/charlotte-hornets-vs-atlanta-hawks-prediction-odds-6019994/",
+              "source": "Sportsgambler"
+            },
+            {
+              "title": "Three bold predictions for the Hawks-Hornets post-Christmas matchup",
+              "url": "https://www.si.com/nba/hawks/onsi/three-bold-predictions-for-the-hawks-hornets-post-christmas-matchup-01mas599yh7d",
+              "source": "Sports Illustrated"
+            },
+            {
+              "title": "Hornets Must Overcome Injuries To Keep Winning Streak Alive",
+              "url": "https://sports.yahoo.com/nba/articles/hornets-must-overcome-injuries-keep-191225934.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOICuZ34AT_t30YOXeIgnfz1Q6pnZdK95iFuk4QecTQOn-uKLOIGKIHHQ8TxU",
+          "imageSource": "Sportsgambler"
+        },
+        {
+          "title": "chase brown",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Chase Brown is inactive for the Bengals on Saturday afternoon",
+              "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-is-inactive-for-the-bengals-on-saturday-afternoon",
+              "source": "NBC Sports"
+            },
+            {
+              "title": "Bengals' Brown inactive vs. Colts due to ankle injury",
+              "url": "https://www.thescore.com/nfl/news/3693250/bengals-brown-inactive-vs-colts-due-to-ankle-injury",
+              "source": "theScore"
+            },
+            {
+              "title": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+              "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
+              "source": "ESPN"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSaZ-sLOlEXiSkv-U12MOMRR_GvksRrTnawWPdcliksoO9w3GMyQA2FNyjsb9E",
+          "imageSource": "NBC Sports"
+        },
+        {
+          "title": "don cherry",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T20:00:00.000Z",
+          "news": [
+            {
+              "title": "News of the day: WARMINGTON: New petition to get Don Cherry into Hockey Hall of Fame picking up steam",
+              "url": "https://torontosun.com/news/news-of-the-day-warmington-new-petition-to-get-don-cherry-into-hockey-hall-of-fame-picking-up-steam/",
+              "source": "Toronto Sun"
+            },
+            {
+              "title": "WARMINGTON: New petition to get Don Cherry into Hockey Hall of Fame picking up steam",
+              "url": "https://ca.news.yahoo.com/warmington-petition-don-cherry-hockey-140000835.html",
+              "source": "Yahoo News Canada"
+            },
+            {
+              "title": "Konopka Launches Petition to Induct Don Cherry Into Hockey Hall of Fame",
+              "url": "https://cwibc.co.id/en/konopka-cherry-hall-fame-petition",
+              "source": "cwibc.co.id"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRnP1wRPKeUoawTsdpnxL3FIX_4vlGcYvpCGSpauvWTTTQcGax40dpvl2A3_QE",
+          "imageSource": "Toronto Sun"
+        },
+        {
+          "title": "maddox schultz",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T19:50:00.000Z",
+          "news": [
+            {
+              "title": "Landon DuPont ready to prove he’s a man amongst boys at world juniors",
+              "url": "https://www.sportsnet.ca/world-juniors/article/landon-dupont-ready-to-prove-hes-a-man-amongst-boys-at-world-juniors/",
+              "source": "Sportsnet.ca"
+            },
+            {
+              "title": "Canada's youngest defenceman, NHL prospect Landon DuPont faces world junior test",
+              "url": "https://www.cbc.ca/sports/hockey/canada-world-juniors-landon-dupont-9.7474581",
+              "source": "CBC"
+            },
+            {
+              "title": "Reschny, DuPont headline players to watch for Canada at 2027 World Juniors",
+              "url": "https://www.tsn.ca/hockey-canada/article/reschny-dupont-headline-players-to-watch-for-canada-at-2027-world-juniors/",
+              "source": "TSN"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUWw2DHH_IDVeBfJ6nqOnHaj4aur5kAGVqgiGnQN2H1yA-2Ch9k8R_HfCey_Y",
+          "imageSource": "Sportsnet.ca"
+        },
+        {
+          "title": "xbox game pass",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Reminder: Eight Games Disappear From Xbox Game Pass At The End Of The Year",
+              "url": "https://www.purexbox.com/news/2026/12/reminder-eight-games-disappear-from-xbox-game-pass-at-the-end-of-the-year",
+              "source": "Pure Xbox"
+            },
+            {
+              "title": "December 31 Is A Dark Day For Xbox Game Pass",
+              "url": "https://screenrant.com/xbox-game-pass-games-leaving-december-31-2026/",
+              "source": "ScreenRant"
+            },
+            {
+              "title": "Xbox Game Pass loses three EA games in early 2027",
+              "url": "https://www.trueachievements.com/news/three-ea-games-leaving-xbox-game-pass-ea-play-2027",
+              "source": "TrueAchievements"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQO5fUKu75u-qvcmXFSE5OFDrDhZoK844w2F8uJqwumts1P8Gs0QZc4zvJmEQM",
+          "imageSource": "Pure Xbox"
+        },
+        {
+          "title": "freedom",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T19:30:00.000Z",
+          "news": [
+            {
+              "title": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
+              "url": "https://www.reuters.com/business/media-telecom/pakistan-shuts-down-al-jazeera-operations-over-barrick-mine-attack-coverage-2026-12-26/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+              "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Al Jazeera network banned from operating in Pakistan",
+              "url": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzWM22YWJ7NVlKoP4k_x5Ad-iQWfH0gaU_vF9dSQ1fFeOaiE5tI8oyRMDLdZY",
+          "imageSource": "Reuters"
+        },
+        {
+          "title": "newcastle vs man city",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-26T19:20:00.000Z",
+          "news": [
+            {
+              "title": "Newcastle United v Manchester City: Premier League – live",
+              "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Newcastle vs. Manchester City: Prediction, date, venue, and how to watch Premier League match",
+              "url": "https://www.dazn.com/en-CA/news/soccer/newcastle-vs-manchester-city-prediction-date-venue-and-how-to-watch-premier-league-match/3ew6vfig8g201q2xia4xzvged",
+              "source": "DAZN"
+            },
+            {
+              "title": "🚨 Newcastle-Manchester City XIs: Semenyo and Doku start!",
+              "url": "https://ca.sports.yahoo.com/news/newcastle-manchester-city-xis-semenyo-190600532.html",
+              "source": "Yahoo"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS20lWsKoGtDR8kxL8u4dSaiNwg6Ei2HGxLw5abS7ifxlpLFoPLB7PI1uvIcXI",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "championnat mondial junior hockey 2027",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T19:20:00.000Z",
+          "news": [
+            {
+              "title": "Quatre joueurs de 16 ans à avoir à l’œil au Championnat mondial junior",
+              "url": "https://www.tvasports.ca/article/quatre-joueurs-de-16-ans-a-avoir-a-loeil-au-championnat-mondial-junior-370879193",
+              "source": "TVA Sports"
+            },
+            {
+              "title": "Mondial junior : Enfin l’année d’Équipe Canada junior?",
+              "url": "https://www.rds.ca/hockey/mondial-junior/article/enfin-lannee-dequipe-canada-junior/",
+              "source": "RDS"
+            },
+            {
+              "title": "Petit guide pour regarder le Mondial junior de hockey",
+              "url": "https://ici.radio-canada.ca/en-bref/90-18327/championnat-hockey-mondial-junior-2027?liste=28-1013384",
+              "source": "Radio-Canada"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtoRmXutsvfsZsJW508LcHw3Xc6pGInbIxkiH2B4dFj1xaM0sAlkzRyu_s9Fk",
+          "imageSource": "TVA Sports"
+        },
+        {
+          "title": "demi moore",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T19:10:00.000Z",
+          "news": [
+            {
+              "title": "Demi Moore Shares Intimate Family Christmas Photos with Her 3 Daughters and 3-Year-Old Granddaughter Louetta",
+              "url": "https://people.com/demi-moore-shares-intimate-family-christmas-photos-with-3-daughters-granddaughter-12417195",
+              "source": "People.com"
+            },
+            {
+              "title": "Demi Moore, 64, Twins With Lookalike Granddaughter Louetta, 3, in Christmas Pajamas in Family Photo",
+              "url": "https://www.instyle.com/demi-moore-matches-granddaughter-louetta-daughters-pajamas-christmas-photo-12417092",
+              "source": "InStyle"
+            },
+            {
+              "title": "Bruce Willis & Demi Moore’s Daughter Shares Rare Insight Into the Family’s Christmas Traditions: Photos",
+              "url": "https://entertainmentnow.com/90s-tv-shows/bruce-willis-demi-moore-daughters-christmas-traditions/",
+              "source": "EntertainmentNow"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQSVyyBHRaArImfsIFt8pURqXudrBMLOMa46SghIjVLqVEf1XVAlxzXfqc1a8M",
+          "imageSource": "People.com"
+        }
+      ]
     }
   ]
 }

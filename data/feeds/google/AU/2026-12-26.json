@@ -746,6 +746,261 @@
           "imageSource": "ABC News & Headlines – Australian Broadcasting Corporation"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T20:34:01.126Z",
+      "items": [
+        {
+          "title": "retail",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Retailers look to Boxing Day sales for a boost after a tough year",
+              "url": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            },
+            {
+              "title": "Watch 9News Latest Stories - Season 2026 - Why hitting the shops beats clicking online this Boxing Day",
+              "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy437vxu001r0hpbiugwkl00",
+              "source": "9Now"
+            },
+            {
+              "title": "Perth shoppers chase Boxing Day deals amid cost squeeze",
+              "url": "https://www.perthnow.com.au/wa/perth-bargain-hunters-rush-to-shopping-centres-to-make-most-of-boxing-day-bargains-c-23342780",
+              "source": "PerthNow"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPps51BSIMe5KKMJg9h_BZ-FmmcFBO4kQdlwV2R1W7KdejdE0etDEhstM3hYY",
+          "imageSource": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "kilmarnock vs rangers",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T19:30:00.000Z",
+          "news": [
+            {
+              "title": "Saturday's Scottish Premiership & Championship LIVE: radio commentary & text updates",
+              "url": "https://www.bbc.com/sport/football/live/cm3ee9ldn0knt",
+              "source": "BBC"
+            },
+            {
+              "title": "Kilmarnock 1-4 Rangers: Derek McInnes' ruthless Gers move four clear in Scottish Premiership title race | Football News",
+              "url": "https://www.skysports.com/football/news/13621237/kilmarnock-1-4-rangers-derek-mcinnes-ruthless-gers-move-four-clear-in-scottish-premiership-title-race",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "Team News: Derek McInnes Names Side To Face Kilmarnock",
+              "url": "https://www.rangers.co.uk/news/team-news-derek-mcinnes-names-side-face-kilmarnock",
+              "source": "Rangers Football Club"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTq7Tdd6FYlS-TxE1omOxJlwK74oUD9AUoeuKw8NKibjNrqD8xN9I3AXiMN5z0",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "newcastle vs man city",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T19:20:00.000Z",
+          "news": [
+            {
+              "title": "Newcastle United v Manchester City: Premier League – live",
+              "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Premier League recap: Liverpool settle for draw at Hull; Spurs best Bournemouth",
+              "url": "https://www.espn.com.au/football/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+              "source": "ESPN"
+            },
+            {
+              "title": "Newcastle fan on festive football travel issues made worse by TV kick-offs",
+              "url": "https://www.bbc.com/news/articles/ckvggxvz4zeyo",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS20lWsKoGtDR8kxL8u4dSaiNwg6Ei2HGxLw5abS7ifxlpLFoPLB7PI1uvIcXI",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "sydney weather flooding",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T19:10:00.000Z",
+          "news": [
+            {
+              "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
+              "url": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            },
+            {
+              "title": "‘Knee deep’: Sydney suburb flooded",
+              "url": "https://www.news.com.au/lifestyle/real-life/news-life/waterfront-property-aussies-wild-reaction-to-shock-floods/news-story/8f1be701a1672eee2b45c3607457d41f",
+              "source": "News.com.au"
+            },
+            {
+              "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdJKq9GvT3TDVoqPHm4keoTcvGKHKbLv3qK4zLrI4obzazg2PDQZUwVpr6ihc",
+          "imageSource": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "artificial intelligence",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T19:10:00.000Z",
+          "news": [
+            {
+              "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+              "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+              "source": "The Hill"
+            },
+            {
+              "title": "Iran’s AI infrastructure threat raises security concerns amid rising tensions",
+              "url": "https://www.foxnews.com/video/6410200913112",
+              "source": "Fox News"
+            },
+            {
+              "title": "IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters",
+              "url": "https://www.tasnimnews.ir/en/news/2026/12/25/3780685/irgc-warns-of-retaliatory-strikes-on-enemy-ai-datacenters",
+              "source": "Tasnim"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDnOoTyn6iEMvsmI48X2WbIZokkPJYh4QM7ZeX0l9aN6hn6GG167MkcBWPz14",
+          "imageSource": "The Hill"
+        },
+        {
+          "title": "daniel ricciardo",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T18:50:00.000Z",
+          "news": [
+            {
+              "title": "‘Who agreed to that?’ – Daniel Ricciardo contract talks spark Marko ‘fury’ in Horner book claim",
+              "url": "https://www.planetf1.com/news/daniel-ricciardo-red-bull-contract-christian-horner-helmut-marko",
+              "source": "PlanetF1"
+            },
+            {
+              "title": "Christian Horner thought Daniel Ricciardo was 'taking the p**s' when he left Red Bull for Renault",
+              "url": "https://www.gpfans.com/en/f1-news/1094565/christian-horner-daniel-ricciardo-joking-red-bull-exit-renault-2019/",
+              "source": "GPFans"
+            },
+            {
+              "title": "Horner Reveals Red Bull Rift Over Ricciardo Contract",
+              "url": "https://cwibc.co.id/en/horner-ricciardo-redbull-contract-dispute",
+              "source": "cwibc.co.id"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRB8fMvQqldL-Eh8q3kyHtS0ajLlhitcsgvxZR-Z9I9OdGCxZMWkK28yo14ewc",
+          "imageSource": "PlanetF1"
+        },
+        {
+          "title": "wizards vs trail blazers",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T18:40:00.000Z",
+          "news": [
+            {
+              "title": "Discuss the Trail Blazers and the Wizards Here!",
+              "url": "https://www.blazersedge.com/trail-blazers-discussion-game-threads/120282/discussion-portland-trail-blazers-washington-wizards-time-tv-injury-report",
+              "source": "Blazer's Edge"
+            },
+            {
+              "title": "Wizards vs. Trail Blazers discussion",
+              "url": "https://www.bulletsforever.com/washington-wizards-gamethreads/75040/wizards-vs-trail-blazers-discussion",
+              "source": "Bullets Forever"
+            },
+            {
+              "title": "BLAZERS POSTCAST | Wizards-Blazers Reaction",
+              "url": "https://www.centraloregondaily.com/sports/portland_trail_blazers/blazers-postcast-wizards-blazers-reaction/video_896d8309-05c0-5e28-b5f5-4d547a1cbacf.html",
+              "source": "Central Oregon Daily"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUxy8-AD7igH7J9h1KbWduyj2NZQkG_oClC4j-6_87SM_aeP5N_Gs3j77NGGI",
+          "imageSource": "Blazer's Edge"
+        },
+        {
+          "title": "harry potter series hbo",
+          "traffic": "10000+",
+          "category": "Movies",
+          "started": "2026-12-26T18:20:00.000Z",
+          "news": [
+            {
+              "title": "Harry Potter fans and critics give their verdicts on new TV show",
+              "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
+              "source": "BBC"
+            },
+            {
+              "title": "JK Rowling backs Harry Potter show's Snape casting",
+              "url": "https://www.canberratimes.com.au/story/9414174/jk-rowling-backs-harry-potter-shows-snape-casting/",
+              "source": "The Canberra Times"
+            },
+            {
+              "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+              "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_PufKFX3CilsLACerGoABKTbziUp63CfYFqztmI0KPBxGZpdLztLESnw3mIE",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "south africa vs india",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+              "url": "https://www.cricinfo.com/story/richa-ghosh-becomes-second-youngest-indian-woman-to-100-t20is-in-series-opener-against-south-africa-in-benoni-1568396",
+              "source": "Cricinfo"
+            },
+            {
+              "title": "India shape dynamic squad for Champions Trophy quest",
+              "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/india-shape-dynamic-squad-for-champions-trophy-quest",
+              "source": "ICC"
+            },
+            {
+              "title": "'May you score at least 78': Why Javed Akhtar wants Smriti Mandhana to achieve this special feat against",
+              "url": "https://timesofindia.indiatimes.com/sports/cricket/news/may-you-score-at-least-78-why-javed-akhtar-wants-smriti-mandhana-to-achieve-this-special-feat-against-south-africa/articleshow/137055872.cms",
+              "source": "The Times of India"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSefVqYXKZLBuRg0Y2sdmyB9X7NMPjUSmOI-A_QPWCW9HQ5efJYLao5DzD2tt4",
+          "imageSource": "Cricinfo"
+        },
+        {
+          "title": "celtic fc",
+          "traffic": "200+",
+          "category": "Sports",
+          "started": "2026-12-26T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Celtic vs Motherwell: Scottish Premiership radio commentary, updates & report",
+              "url": "https://www.bbc.com/sport/football/live/cx622r4mje7yt",
+              "source": "BBC"
+            },
+            {
+              "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+              "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+              "source": "The Guardian"
+            },
+            {
+              "title": "‘Nasty’: Celtic facing injury crisis ahead of Rangers clash as festive issues mount up",
+              "url": "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/nasty-celtic-facing-injury-crisis-ahead-of-rangers-clash-as-festive-issues-mount-up-9527670",
+              "source": "The Scotsman"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-Et-Uwx3-sV5BLBLPoxxWp8aVJkpWQsLDlWqL0VJtO95deiSdiMaY5a_CLqA",
+          "imageSource": "BBC"
+        }
+      ]
     }
   ]
 }

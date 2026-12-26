@@ -748,6 +748,261 @@
           "imageSource": "La Nación"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T20:34:01.126Z",
+      "items": [
+        {
+          "title": "ford",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Ford sued over Bronco Sport carbon monoxide deaths after recall involving 704,000 vehicles",
+              "url": "https://www.foxbusiness.com/lifestyle/ford-sued-over-bronco-sport-carbon-monoxide-deaths-after-704k-recall",
+              "source": "Fox Business"
+            },
+            {
+              "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+              "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561",
+              "source": "WSJ"
+            },
+            {
+              "title": "Ford Motor advises drivers with recalled Broncos, Escapes to seek medical help if they feel faint",
+              "url": "https://www.wkyc.com/article/news/nation-world/ford-bronco-sport-escape-recall-driver-warning/507-4d6c16e7-83e6-4916-b535-5e12092048a4",
+              "source": "WKYC"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRj8RwHgYy9lxZkbua14gf_COJ1H46ZxTOohzqr3e8piEkKZQDcIB86w0fVod8",
+          "imageSource": "Fox Business"
+        },
+        {
+          "title": "javier milei",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Más mentiroso no se puede",
+              "url": "https://www.pagina12.com.ar/2026/12/26/mas-mentiroso-no-se-puede/",
+              "source": "Página|12"
+            },
+            {
+              "title": "El reportaje",
+              "url": "https://www.perfil.com/columnistas/el-reportaje-aOweX2o5nJ30",
+              "source": "Perfil"
+            },
+            {
+              "title": "El mensaje de Lali Espósito tras el reportaje que Pedro Rosemblat le hizo a Javier Milei: qué dijo",
+              "url": "https://www.ambito.com/espectaculos/el-mensaje-lali-esposito-el-reportaje-que-pedro-rosemblat-le-hizo-javier-milei-que-dijo-n6359400",
+              "source": "Ambito"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGlkarWh8-x_Be_9qHBq28sn_oiPi7Yvn-f5Lef-TOc16NknThCJc6wQxiGeA",
+          "imageSource": "Página|12"
+        },
+        {
+          "title": "mocoretá",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T19:50:00.000Z",
+          "news": [
+            {
+              "title": "Un temporal causó serios daños en localidad del interior de Corrientes",
+              "url": "https://www.radiodos.com.ar/219135-un-temporal-causo-serios-danos-en-localidad-del-interior-de-corrientes",
+              "source": "Radio Dos Corrientes"
+            },
+            {
+              "title": "Aseguran que una cola de tornado provocó destrozos en el sur de Corrientes",
+              "url": "https://ahora.com.ar/sociedad/cola-tornado-destrozos-sur-corrientes-mocoreta",
+              "source": "AHORA Entre Ríos"
+            },
+            {
+              "title": "Un fuerte temporal en Monte Caseros y Mocoretá dejó árboles y postes caídos",
+              "url": "https://www.ellitoral.com.ar/sociedad/2026-12-26-12-8-0-un-fuerte-temporal-en-monte-caseros-y-mocoreta-dejo-arboles-y-postes-caidos",
+              "source": "El Litoral | Novedades de Corrientes"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHwzoW_cMVSDraNG4KJcSTas3bYGnM42BmzIvEeu9VHGi6wMk5vV4tX5x50gY",
+          "imageSource": "Radio Dos Corrientes"
+        },
+        {
+          "title": "puerto reconquista",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T19:50:00.000Z",
+          "news": [
+            {
+              "title": "¡Imparable el desborde del Paraná! Llegó a medianoche a 6,08 metros y empieza a ser una amenaza para la población masiva del puerto",
+              "url": "https://www.reconquistahoy.com/94924-imparable-el-desborde-del-parana-llego-a-medianoche-a-608-metros-y-empieza-a-ser-una-amenaza-para-la-poblacion-masiva-del-puerto",
+              "source": "ReconquistaHOY"
+            },
+            {
+              "title": "El río Paraná superó los cinco metros en Rosario y alcanzó el nivel de alerta",
+              "url": "https://www.lacapital.com.ar/la-ciudad/el-rio-parana-supero-los-cinco-metros-rosario-y-alcanzo-el-nivel-alerta-n10299540.html",
+              "source": "La Capital"
+            },
+            {
+              "title": "La crecida del Paraná avanza sobre Buenos Aires: cuáles son los municipios más comprometidos",
+              "url": "https://www.infocielo.com/sociedad/la-crecida-del-parana-avanza-sobre-buenos-aires-cuales-son-los-municipios-mas-comprometidos",
+              "source": "Infocielo"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT8JyIMLrrYJHRzd4DUB0okw3yNL0_QspD06E835sV-kn689a1vSk1xBlXiNVM",
+          "imageSource": "ReconquistaHOY"
+        },
+        {
+          "title": "autopista panamericana",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Atropellaron y mataron a una joven de 23 años, se fugaron y volcaron en la Panamericana",
+              "url": "https://www.lanacion.com.ar/sociedad/atropellaron-y-mataron-a-una-joven-de-23-anos-se-fugaron-y-volcaron-en-la-panamericana-nid26122026/",
+              "source": "La Nación"
+            },
+            {
+              "title": "Atropellaron y mataron a una joven en Pilar, se escaparon y volcaron en la Panamericana: hay un detenido",
+              "url": "https://www.clarin.com/policiales/atropellaron-mataron-mujer-escaparon-volcaron-panamericana_0_wwBcf92G1l.html",
+              "source": "Clarin.com"
+            },
+            {
+              "title": "El duro testimonio de los familiares de la joven que murió atropellada en Pilar: \"Era un amor de persona\"",
+              "url": "https://tn.com.ar/policiales/2026/12/26/la-familia-de-pamela-la-joven-atropellada-en-pilar-reclama-justicia-y-espera-que-los-celulares-aporten-pruebas-clave/",
+              "source": "TN"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKTjm65eLjZXhWSAIMbxwhy-Fl-NTiMD7-fZoMUltveYlHr4VWi6Ax_B4Kn-g",
+          "imageSource": "La Nación"
+        },
+        {
+          "title": "nancy dupláa",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Murió Julio, el papá de Nancy Dupláa, a los 89 años",
+              "url": "https://www.infobae.com/teleshow/2026/12/26/murio-julio-el-papa-de-nancy-duplaa-a-los-89-anos/",
+              "source": "Infobae"
+            },
+            {
+              "title": "Murió Julio Dupláa, referente del tango y padre de Nancy Dupláa",
+              "url": "https://www.eldia.com/espectaculos/murio-julio-duplaa-referente-del-tango-y-padre-de-nancy-duplaa-espectaculos_1798309907",
+              "source": "Diario El Día de La Plata"
+            },
+            {
+              "title": "Murió Julio Dupláa, milonguero de ley y padre de Nancy Dupláa",
+              "url": "https://www.lanacion.com.ar/espectaculos/personajes/murio-julio-duplaa-milonguero-de-ley-y-padre-de-nancy-duplaa-nid26122026/",
+              "source": "La Nación"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJJtwHW70C2rjEPtBx19gRHiRKJrKSR2rlFIvrUMnQvBe98VZkFU_POQQ8Qi8",
+          "imageSource": "Infobae"
+        },
+        {
+          "title": "fuego",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Un incendio en un geriátrico de Brasil dejó al menos 14 muertos y 8 heridos en plena Navidad",
+              "url": "https://www.lanacion.com.ar/el-mundo/un-incendio-en-un-geriatrico-de-brasil-dejo-al-menos-14-muertos-y-8-heridos-en-plena-navidad-nid26122026/",
+              "source": "La Nación"
+            },
+            {
+              "title": "Tragedia en Brasil: un incendio en un geriátrico dejó al menos 13 muertos y siete heridos",
+              "url": "https://www.lanueva.com/puntaalta/nota/2026-12-26-9-30-0-tragedia-en-brasil-un-incendio-en-un-geriatrico-dejo-al-menos-13-muertos-y-siete-heridos",
+              "source": "La Nueva Provincia"
+            },
+            {
+              "title": "Tragedia en Brasil: 14 muertos por el incendio de un geriátrico",
+              "url": "https://www.pagina12.com.ar/2026/12/26/tragedia-en-brasil-14-muertos-por-el-incendio-de-un-geriatrico/",
+              "source": "Página|12"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQRhhJEUfvANQkZITAx8dCpbDW7jN8IcOcXAsGt2QvZHKiNLcsTBfiQR8NQ5vo",
+          "imageSource": "La Nación"
+        },
+        {
+          "title": "newcastle - manchester city",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-26T19:10:00.000Z",
+          "news": [
+            {
+              "title": "4k^EPL Streams: Premier League Soccer Live Stream From Anywhere",
+              "url": "https://steady.page/en/sfdagfshdfgjhfjhfjkmhgk/posts/d7b225bd-d87d-4296-b351-27ed690253a3",
+              "source": "Steady"
+            },
+            {
+              "title": "LIVESTREAMING:Newcastle vs. Man City LIVE Free (Premier League) Match On 26. December. 2026",
+              "url": "https://steady.page/en/skysports/posts/7d5894c9-4fe4-49d6-a7de-758382318cb9",
+              "source": "Steady"
+            },
+            {
+              "title": "+$$%EPL Streams: Newcastle vs Man City Live Stream From Anywhere",
+              "url": "https://steady.page/en/tapatap/posts/479e7217-c7e0-4534-9768-559a19b31c8e",
+              "source": "Steady"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShfBRoRK13AHySegEHnSI4e4edDxGghr_xzfLQUwxHjlyb7xxCK-Uz68BPZDI",
+          "imageSource": "Steady"
+        },
+        {
+          "title": "terremoto",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T18:50:00.000Z",
+          "news": [
+            {
+              "title": "“Quizás celebremos que estamos vivos”: la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+              "url": "https://www.lanacion.com.ar/el-mundo/quizas-celebremos-que-estamos-vivos-la-navidad-en-la-guaira-la-zona-devastada-por-dos-terremotos-en-nid24122026/",
+              "source": "La Nación"
+            },
+            {
+              "title": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
+              "url": "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
+              "source": "Clarin.com"
+            },
+            {
+              "title": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
+              "url": "https://www.infobae.com/america/agencias/2026/12/25/venezolanos-honran-en-nochebuena-a-victimas-de-los-sismos-en-devastada-region-de-la-guaira/",
+              "source": "Infobae"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSwZdriqvDAttDE4TNiEERa1-viiAST6G5NZmGvy-wga8wyi1ArQBUeUv2o7R0",
+          "imageSource": "La Nación"
+        },
+        {
+          "title": "maximiliano zalazar",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T18:30:00.000Z",
+          "news": [
+            {
+              "title": "Boca rechazó una oferta de Europa y acordó la salida de uno de sus jugadores cedidos a Atlético Tucumán",
+              "url": "https://www.tycsports.com/boca-juniors/boca-rechazo-una-oferta-de-europa-y-acordo-la-salida-de-maximiliano-zalazar-a-atletico-tucuman-id776406.html",
+              "source": "TyC Sports"
+            },
+            {
+              "title": "Boca no acepta oferta de Europa y cede a préstamo a Zalazar a Atlético Tucumán",
+              "url": "https://www.cadena3.com/noticia/deportes/boca-no-acepta-oferta-de-europa-y-cede-a-prestamo-a-zalazar-a-atletico-tucuman_625170",
+              "source": "Cadena 3 Argentina"
+            },
+            {
+              "title": "Atlético Tucumán, a un paso de sumar a un delantero de Boca que estuvo cerca de jugar en Europa",
+              "url": "https://www.lagaceta.com.ar/nota/1168484/deportes/atletico-tucuman-paso-sumar-delantero-boca-estuvo-cerca-jugar-europa.html",
+              "source": "La Gaceta"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRR4q8l0qiS-15gpbS8rmQZoVnRkOIesHSSDz8hmPAmBpUlmD_YJkM27TbF44",
+          "imageSource": "TyC Sports"
+        }
+      ]
     }
   ]
 }
