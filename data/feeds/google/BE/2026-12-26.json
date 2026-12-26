@@ -238,6 +238,243 @@
           "news": []
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T10:42:50.802Z",
+      "items": [
+        {
+          "title": "winter",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
+              "url": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
+              "source": "CNN"
+            },
+            {
+              "title": "Storms are still disrupting travel as the holidays provide no break from winter’s grasp",
+              "url": "https://apnews.com/article/holiday-travel-christmas-storms-0eebcec812ed50b7eaac1e8b51618dbe",
+              "source": "AP News"
+            },
+            {
+              "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+              "url": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+              "source": "The New York Times"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLGo9D11t1wFDEcyQq9GlE3HXduWWLyK_CnkJneBGmRcRdLort4EHj6Byf93A",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "defensie-industrie",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Verhoogd dreigingsniveau defensiebedrijven blijft van kracht, Francken: \"Geweld zal nog toenemen\"",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/25/defensiebedrijven-dreiging-rusland-extreemlinks-francken/",
+              "source": "VRT"
+            },
+            {
+              "title": "Dreiging van mogelijke droneaanvallen op defensiebedrijven: wat is er aan de hand?",
+              "url": "https://www.demorgen.be/nieuws/dreiging-van-mogelijke-droneaanvallen-op-defensiebedrijven-wat-is-er-aan-de-hand~bcb4016e/",
+              "source": "De Morgen"
+            },
+            {
+              "title": "Roger Housen na mogelijke Russische dreiging tegen Belgische defensiebedrijven: “Dit komt typisch uit het draaiboek van Moskou”",
+              "url": "https://www.hln.be/binnenland/roger-housen-na-mogelijke-russische-dreiging-tegen-belgische-defensiebedrijven-dit-komt-typisch-uit-het-draaiboek-van-moskou~ab54e042/",
+              "source": "HLN"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSIlWem0_DOkAQZKtc6RRceOvC9yQc87oIXn8aSLG-qVAR343Y1iDKvYWgGr1M",
+          "imageSource": "VRT"
+        },
+        {
+          "title": "thelo aasgaard",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T10:20:00.000Z",
+          "news": []
+        },
+        {
+          "title": "hilary swank",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T10:10:00.000Z",
+          "news": [
+            {
+              "title": "Hilary Swank Welcomes Baby No. 3 with Husband Philip Schneider: ‘Best Christmas Gift Ever’",
+              "url": "https://people.com/hilary-swank-welcomes-third-baby-best-christmas-gift-12199359",
+              "source": "People.com"
+            },
+            {
+              "title": "Hilary Swank Gives Birth at 52",
+              "url": "https://www.tmz.com/2026/12/25/hilary-swank-gives-birth/",
+              "source": "TMZ"
+            },
+            {
+              "title": "Hollywood legend, 52, gives birth to third child on Christmas & hints at gender",
+              "url": "https://www.the-sun.com/entertainment/17497061/hollywood-legend-birth-christmas-hints-gender-hilary-swank/",
+              "source": "The Sun"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJOiLEwQgWv57xAn_Me8x0gC1Iy6Y4RAy3-W1RbF7ZTzl5J0amuYTr7IF-D7g",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "vladimir poutine",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": [
+            {
+              "title": "\"L'élection présidentielle française permettrait à Vladimir Poutine de changer l'équilibre des forces en Europe\", estime Garry Kasparov",
+              "url": "https://www.franceinfo.fr/monde/russie/vladimir-poutine/l-election-presidentielle-francaise-permettrait-a-vladimir-poutine-de-changer-l-equilibre-des-forces-en-europe-estime-garry-kasparov_8344082.html",
+              "source": "franceinfo"
+            },
+            {
+              "title": "Sophie Coignard – Ce scénario dont rêve Vladimir Poutine pour la présidentielle française de 2027",
+              "url": "https://www.lepoint.fr/debats/politique-une-treve-de-noel-pas-comme-les-autres-LBYVCY6ZQBHLBHMMK45QA3UIVQ/",
+              "source": "Le Point"
+            },
+            {
+              "title": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
+              "url": "https://www.lemonde.fr/idees/article/2026/12/22/garry-kasparov-marine-le-pen-et-jean-luc-melenchon-sont-les-deux-finalistes-favoris-de-poutine-pour-la-presidentielle-j-en-suis-convaincu_6824406_3232.html",
+              "source": "Le Monde.fr"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT86m61xl1DF17D64c_eogUDAMLwu2qr26POgbu_kUbrsV1lnIqz3Vr-idl7Tg",
+          "imageSource": "franceinfo"
+        },
+        {
+          "title": "frank duboccage",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": [
+            {
+              "title": "“Ik zie dat het in januari richting 3 graden gaat. Het weer is aan het veranderen”: we krijgen toch nog een winter, voorspelt Frank Duboccage",
+              "url": "https://www.hln.be/weernieuws/ik-zie-dat-het-in-januari-richting-3-graden-gaat-het-weer-is-aan-het-veranderen-we-krijgen-toch-nog-een-winter-voorspelt-frank-duboccage~a7043466/",
+              "source": "HLN"
+            },
+            {
+              "title": "Weerbericht komende dagen: winter is afwezig, soms zelfs zeer zacht",
+              "url": "https://www.noodweer.be/weerbericht-komende-dagen-201226/",
+              "source": "NoodweerBenelux"
+            },
+            {
+              "title": "30-daagse: komt er nog een omslag naar sneeuw en kou?",
+              "url": "http://weerplaza.nl/weerinhetnieuws/30-daagse/30-daagse-komt-er-nog-een-omslag-naar-sneeuw-en-kou/9816/",
+              "source": "Weerplaza"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0ZP8BVmMHh15hqeJ-EZump2P-yAIrRFrnYHlMTCdr-NNVoNm4c3wok8nSFIA",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "menace sabotage belgique",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": [
+            {
+              "title": "« Il s’agit d’un message concret » : une opération russe pourrait viser la Belgique, avec notamment des risques d’incendies volontaires dans des entreprises",
+              "url": "https://www.rtl.be/actu/belgique/societe/il-sagit-dun-message-concret-une-operation-russe-pourrait-viser-la-belgique-avec/2026-12-25/article/811053",
+              "source": "RTL Info"
+            },
+            {
+              "title": "Menaces russes contre les entreprises de défense: “Cela correspond typiquement au mode opératoire de Moscou”",
+              "url": "https://www.7sur7.be/belgique/menaces-russes-contre-les-entreprises-de-defense-cela-correspond-typiquement-au-mode-operatoire-de-moscou~ab54e042/",
+              "source": "7sur7.be"
+            },
+            {
+              "title": "Aucun incident signalé dans la Défense, le niveau de menace reste toutefois inchangé",
+              "url": "https://www.lesoir.be/790273/article/2026-12-25/aucun-incident-signale-dans-la-defense-le-niveau-de-menace-reste-toutefois",
+              "source": "Le Soir"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIoYBf-gg5Vrg5xt6JsVMEhKvpr7k0ZV9mk82NQvJmc43EJZH44qKfScBaU0A",
+          "imageSource": "RTL Info"
+        },
+        {
+          "title": "raec mons",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T09:00:00.000Z",
+          "news": [
+            {
+              "title": "Carnet noir au RAEC Mons : le président et actionnaire majoritaire du club, Peter Gould, est décédé",
+              "url": "https://www.dhnet.be/regions/mons/2026/12/26/carnet-noir-au-raec-mons-le-president-et-actionnaire-majoritaire-du-club-peter-gould-est-decede-RX3C4QAHQ5AZ7FQWVGS6OZ5G44/",
+              "source": "DHnet"
+            },
+            {
+              "title": "D1 FFA | Le RAEC Mons est en deuil : son président Peter Gould est décédé",
+              "url": "https://www.sudinfo.be/id1245335/article/2026-12-26/d1-ffa-le-raec-mons-est-en-deuil-son-president-peter-gould-est-decede",
+              "source": "Sudinfo"
+            },
+            {
+              "title": "Le Président du RAEC Mons est décédé",
+              "url": "https://www.walfoot.be/news/2026-12-26/tout-un-club-sous-le-choc-le-president-de-mons-est-decede-six-semaines-apres-son-entree-en-fonction",
+              "source": "Walfoot.be"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTC4Ve4Xw3fhadT5lHBplLb4cK0e93W8klmt1ak9lhlragRPUPXlFgNci6f-9k",
+          "imageSource": "DHnet"
+        },
+        {
+          "title": "carlos forbs",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:00:00.000Z",
+          "news": [
+            {
+              "title": "Carlos Forbs: Playing for Milan would mean a lot, beating Inter felt great",
+              "url": "https://m.dongqiudi.com/en/article/100105596",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Carlos Forbs, on Napoli's radar and winking at Milan",
+              "url": "https://www.tufutbolero.com/en/news/carlos-forbs-on-napoli-s-radar-and-winking-at-milan-730e4e",
+              "source": "Tu Futbolero"
+            },
+            {
+              "title": "Romano: Club Brugge star Forbs among Endrick alternatives Milan are evaluating",
+              "url": "https://sempremilan.com/club-brugge-forbs-endrick-alternatives-milan",
+              "source": "SempreMilan"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfGdjEXElqKY1y_8hNqRHfNJ_LbhLbZH1gsbOTTUFVUFn4vbYSURHAa1Zqbr8",
+          "imageSource": "懂球帝"
+        },
+        {
+          "title": "peter gould",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:00:00.000Z",
+          "news": [
+            {
+              "title": "Massive Heartbreak for local football following Peter Gould’s Passing",
+              "url": "https://iriefm.net/massive-heartbreak-for-local-football-following-peter-goulds-passing/",
+              "source": "IRIE FM"
+            },
+            {
+              "title": "JFF mourns passing of Mount Pleasant owner Peter Gould",
+              "url": "https://www.jamaicaobserver.com/2026/12/25/jff-mourns-passing-mount-pleasant-owner-peter-gould/",
+              "source": "Jamaica Observer"
+            },
+            {
+              "title": "Football community mourns passing of Mount Pleasant FA founder Peter Gould",
+              "url": "https://www.jamaicaobserver.com/2026/12/25/football-community-mourns-passing-mount-pleasant-fa-founder-peter-gould/",
+              "source": "Jamaica Observer"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDAupLWXsAVhDTBKdH8PVxu_MFiSnW_yjXhUvjyZNDE_1UnwelXOBKb0bdH1I",
+          "imageSource": "IRIE FM"
+        }
+      ]
     }
   ]
 }

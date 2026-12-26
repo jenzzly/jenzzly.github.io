@@ -256,6 +256,243 @@
           "imageSource": "Univision"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T10:42:50.802Z",
+      "items": [
+        {
+          "title": "estado de inundación cerca de río gualeguay",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T10:20:00.000Z",
+          "news": []
+        },
+        {
+          "title": "perfil",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T10:20:00.000Z",
+          "news": [
+            {
+              "title": "La falsa entrevista de Rosemblat a Milei",
+              "url": "https://www.clarin.com/sociedad/falsa-entrevista-rosemblat-milei_0_Gnuvg0PtJ7.html",
+              "source": "Clarín"
+            },
+            {
+              "title": "Los 15 minutos a solas de Milei con Pedro Rosemblat, el hombre de la CIA que pasó por Buenos Aires y las negociaciones del PJ para 2027",
+              "url": "https://tn.com.ar/politica/2026/12/26/los-15-minutos-a-solas-de-milei-con-rosemblat-el-hombre-de-la-cia-que-paso-por-buenos-aires-y-las-negociaciones-del-pj-para-2027/",
+              "source": "TN"
+            },
+            {
+              "title": "El reportaje",
+              "url": "https://www.perfil.com/columnistas/el-reportaje-aOweX2o5nJ30",
+              "source": "Perfil"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAlf3taqCl9MqPAaMgaTXrhyS1pjE4PQKjL2iHDUvLgA56QUKns6nxBfSgQno",
+          "imageSource": "Clarín"
+        },
+        {
+          "title": "contexto tucuman",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": [
+            {
+              "title": "La disputa por la Uatre vuelve a Tucumán: la Justicia porteña devolvió el expediente sin resolver la competencia",
+              "url": "https://www.lagaceta.com.ar/nota/1168365/politica/disputa-uatre-vuelve-tucuman-justicia-portena-devolvio-expediente-sin-resolver-competencia.html",
+              "source": "La Gaceta"
+            },
+            {
+              "title": "Asumieron las autoridades del gremio de peones rurales tras la fallida intervención judicial",
+              "url": "https://tn.com.ar/campo/2026/12/22/asumieron-las-autoridades-del-gremio-de-peones-rurales-tras-la-fallida-intervencion-judicial/",
+              "source": "TN"
+            },
+            {
+              "title": "Voytenco en la mira: denuncian desacato judicial, irregularidades electorales y un millonario despilfarro en UATRE",
+              "url": "https://www.agencianova.com/nota.asp?n=2026_12_22&id=176950&id_tiponota=85",
+              "source": "Agencia NOVA"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiP2_pUsG5bx_Ldala19-1AnHUf-asnybYgeYeC0jrjEs3Mum58EV0gNcoMBU",
+          "imageSource": "La Gaceta"
+        },
+        {
+          "title": "la gaceta",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": [
+            {
+              "title": "¿Cómo podemos vivir tan mal?",
+              "url": "https://www.lagaceta.com.ar/nota/1168488/opinion/como-podemos-vivir-tan-mal.html",
+              "source": "La Gaceta"
+            },
+            {
+              "title": "El temporal golpea a Tucumán otra vez: reportan calles inundadas, árboles caídos y se mantiene la alerta",
+              "url": "https://www.contextotucuman.com/nota/432495/el-temporal-golpea-a-tucuman-otra-vez-reportan-calles-inundadas-arboles-caidos-y-se-mantiene-la-alerta.html",
+              "source": "Contexto Tucumán"
+            },
+            {
+              "title": "Un fuerte temporal azotó Tucumán y dejó un muerto, inundaciones y daños materiales",
+              "url": "https://www.cadena3.com/noticia/juntos/un-fuerte-temporal-azoto-tucuman-y-dejo-un-muerto-inundaciones-y-danos-materiales_624861",
+              "source": "Cadena 3 Argentina"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxquCsJU2gGEmw8tQwcan4fi3JQrrbgOMFo0-gWj7p8ZsZk61G-lZgAgI28Zg",
+          "imageSource": "La Gaceta"
+        },
+        {
+          "title": "clima salta",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": [
+            {
+              "title": "Clima en Salta: el calor no da tregua y además hay alerta roja por tormentas para las próximas horas",
+              "url": "https://www.eltribuno.com/salta/2026-12-25-18-29-0-clima-en-salta-el-calor-no-da-tregua-y-hay-alerta-roja-para-las-proximas-horas",
+              "source": "El Tribuno"
+            },
+            {
+              "title": "Tras el récord de 40,2°C, la Municipalidad refuerza las recomendaciones por el calor – Noticias",
+              "url": "https://prensa.municipalidadsalta.gob.ar/tras-el-record-de-402c-la-municipalidad-refuerza-las-recomendaciones-por-el-calor/",
+              "source": "Municipalidad de Salta"
+            },
+            {
+              "title": "Mapa al rojo vivo: Salta estuvo dentro de la \"mancha negra\" más caliente del planeta en Nochebuena",
+              "url": "https://informatesalta.com.ar/clima/mapa-al-rojo-vivo--salta-estuvo-dentro-de-la--mancha-negra--mas-caliente-del-planeta-en-nochebuena_a6b2ea02381a762021730e285",
+              "source": "Informate Salta"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ6cuo5ZF8VDhweB0Up-aSvXykNFryRvhCFAb3jVtIa31LFimNQDpSXtsw1bvU",
+          "imageSource": "El Tribuno"
+        },
+        {
+          "title": "clima tucuman",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T08:20:00.000Z",
+          "news": [
+            {
+              "title": "Alerta Rojo por tormentas en Tucumán: el mapa de las zonas con mayor riesgo de inundaciones en la Capital",
+              "url": "https://www.eltucumano.com/noticia/actualidad/329883/alerta-rojo-por-tormentas-en-tucuman-el-mapa-de-las-zonas-con-mayor-riesgo-de-inundaciones-en-la-capital",
+              "source": "el tucumano"
+            },
+            {
+              "title": "Diluvio y fuertes ráfagas de viento en Tucumán: extienden la alerta roja hasta el mediodía de este sábado",
+              "url": "https://www.contextotucuman.com/nota/432495/diluvio-y-fuertes-rafagas-de-viento-en-tucuman-extienden-la-alerta-roja-hasta-el-mediodia-de-este-sabado.html",
+              "source": "Contexto Tucumán"
+            },
+            {
+              "title": "San Miguel y Tafí del Valle, minuto a minuto: cómo evolucionarán la temperatura y las lluvias este viernes",
+              "url": "https://www.lagaceta.com.ar/nota/1168441/sociedad/san-miguel-tafi-valle-minuto-minuto-como-evolucionaran-temperatura-lluvias-este-viernes.html",
+              "source": "La Gaceta"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI4efBFGPK7xbUNES-OgSroZx7HhaArAEMYitzxX2fpBa4vlzPbBVq-7my5eE",
+          "imageSource": "el tucumano"
+        },
+        {
+          "title": "clima santiago del estero",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Clima en ciudad de Santiago del Estero hoy: cuál es el pronóstico del tiempo para el 26 de diciembre de 2026",
+              "url": "https://www.lanacion.com.ar/clima/santiago-del-estero/clima-en-ciudad-de-santiago-del-estero-hoy-cual-es-el-pronostico-del-tiempo-para-el-26-de-diciembre-nid25122026/",
+              "source": "La Nación"
+            },
+            {
+              "title": "Alerta naranja por tormentas para este sábado 26 de diciembre en la ciudad de Santiago del Estero",
+              "url": "https://tn.com.ar/clima/alertas/2026/12/26/alerta-naranja-por-tormentas-para-este-sabado-26-de-diciembre-en-la-ciudad-de-santiago-del-estero/",
+              "source": "TN"
+            },
+            {
+              "title": "El tiempo en Santiago del Estero para este sábado 26 de diciembre de 2026: alerta naranja por tormentas y un marcado descenso de temperatura",
+              "url": "https://www.diariopanorama.com/noticia/577445/tiempo-santiago-estero-para-este-sabado-26-diciembre-2026-alerta-naranja-tormentas-marcado-descenso-temperatura",
+              "source": "Diario Panorama"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcShEDQKqAJHFAvUVCKR2CKftjle59zR2XtMTuoIBp2aXko-RtP6EkKKKAESyyQ",
+          "imageSource": "La Nación"
+        },
+        {
+          "title": "viento",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T03:00:00.000Z",
+          "news": [
+            {
+              "title": "El viento provocó destrozos en varios rincones de Neuquén: cómo sigue la alerta amarilla",
+              "url": "https://www.lmneuquen.com/neuquen/el-viento-provoco-destrozos-varios-rincones-neuquen-como-sigue-la-alerta-amarilla-n1266279",
+              "source": "Lmneuquen.com"
+            },
+            {
+              "title": "Alerta por fuertes vientos en Neuquén y Río Negro este sábado: las zonas afectadas",
+              "url": "https://www.rionegro.com.ar/servicios/alerta-por-fuertes-vientos-en-neuquen-y-rio-negro-este-sabado-las-zonas-afectadas-4849031/",
+              "source": "Diario Río Negro"
+            },
+            {
+              "title": "Clima: Alerta amarilla por fuertes vientos en el Alto Valle",
+              "url": "https://www.lmcipolletti.com/cipolletti/clima-alerta-amarilla-fuertes-vientos-el-alto-valle-n1266224",
+              "source": "LM Cipolletti"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_5PwQUntgwYUkJPkgZZIJdhkkMfpNqmkCp0hKZl7GQx7GKCNJSQ8f-YdPzyI",
+          "imageSource": "Lmneuquen.com"
+        },
+        {
+          "title": "warriors - nuggets",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T02:40:00.000Z",
+          "news": [
+            {
+              "title": "Jokic posts 205th career triple-double as Nuggets beat Warriors 116-108 in Christmas nightcap",
+              "url": "https://www.lanacion.com.ar/usa/jokic-posts-205th-career-triple-double-as-nuggets-beat-warriors-116-108-in-christmas-nightcap-nid26122026/",
+              "source": "La Nación"
+            },
+            {
+              "title": "Golden State Warriors vs Denver Nuggets: How to watch, Live Stream, TV Channel and Time for 2026-27 NBA reg...",
+              "url": "https://bolavip.com/en/nba/golden-state-warriors-vs-denver-nuggets-how-to-watch-live-stream-tv-channel-and-time-for-2026-27-nba-regular-season-game-on-december-25",
+              "source": "Bolavip US"
+            },
+            {
+              "title": "Nikola Jokić puts up another Christmas Day triple-double",
+              "url": "https://www.nba.com/watch/video/nikola-jokic-puts-up-another-christmas-day-triple-double",
+              "source": "NBA.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEbcbvsPPjaKzCsY1eayvqXxLXqr0ePMZ1p772cvMHZHouHUTPJM3VOQdQdNU",
+          "imageSource": "NBA.com"
+        },
+        {
+          "title": "bel powley",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T02:30:00.000Z",
+          "news": [
+            {
+              "title": "‘Harry Potter’ Star Bel Powley Says the Letter Scene in Episode 1 Was All Real: ‘I Thought It’d Be CG’ (Exclusive)",
+              "url": "https://people.com/harry-potter-star-bel-powley-letter-scene-exclusive-12403851",
+              "source": "People.com"
+            },
+            {
+              "title": "Bel Powley reveals magical Harry Potter filming secret",
+              "url": "https://minutemirror.com.pk/bel-powley-reveals-magical-harry-potter-filming-secret-679368/",
+              "source": "Minute Mirror"
+            },
+            {
+              "title": "Bel Powley on Petunia's Jealousy of Harry in the 'Harry Potter' Series, Exploring Privet Drive & Filming the Zoo Scene",
+              "url": "https://www.tvinsider.com/1345878/harry-potter-tv-show-bel-powley-petunia-dursley-interview/",
+              "source": "TV Insider"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSWKmSl2Zp-mTZ4ch81D012tKp8eiTBiM5na4mJjEBiCs2R6vigJE7bd-bNT9w",
+          "imageSource": "People.com"
+        }
+      ]
     }
   ]
 }

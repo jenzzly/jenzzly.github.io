@@ -256,6 +256,261 @@
           "imageSource": "GhanaWeb"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T10:42:50.802Z",
+      "items": [
+        {
+          "title": "artificial intelligence",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T10:10:00.000Z",
+          "news": [
+            {
+              "title": "A Sonnet for Another Machine",
+              "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+              "source": "OpenAI"
+            },
+            {
+              "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+              "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "OpenAI’s rogue model must do better, just like me | Brief letters",
+              "url": "https://www.theguardian.com/technology/2026/dec/25/openais-rogue-model-must-do-better-just-like-me",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAsLoWPkxfp56v3xjxx_OG4WdOORalsJu2Y6Ju1R_Ic7WzDaEMVYB-WoLUMbU",
+          "imageSource": "OpenAI"
+        },
+        {
+          "title": "météo",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Météo en Belgique : des températures très douces pour la saison",
+              "url": "https://www.rtbf.be/article/meteo-en-belgique-des-temperatures-tres-douces-pour-la-saison-11834833",
+              "source": "RTBF"
+            },
+            {
+              "title": "Météo : un samedi très doux, de la neige attendue pour le Nouvel An",
+              "url": "https://www.lesoir.be/790350/article/2026-12-26/meteo-un-samedi-tres-doux-de-la-neige-attendue-pour-le-nouvel",
+              "source": "Le Soir"
+            },
+            {
+              "title": "\"Un Nouvel An blanc en Ardenne?\" Farid répond à votre question météo et donne ses prévisions",
+              "url": "https://www.lavenir.net/quelle-meteo-chez-vous-farid-vous-repond/2026/12/25/un-nouvel-an-blanc-en-ardenne-farid-repond-a-votre-question-meteo-et-donne-ses-previsions-LUZIFUSDERBDBJK7KBMOLHPPYQ/",
+              "source": "L'Avenir"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHnKUn-oTWnQIMVNfoxeq6-bSzEjqe71hKYUo_nN1PW320h7dY1fwM7ROJUg",
+          "imageSource": "RTBF"
+        },
+        {
+          "title": "weather",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-26T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Maui Weather Forecast for December 25, 2026",
+              "url": "https://mauinow.com/2026/12/25/maui-weather-forecast-for-december-25-2026/",
+              "source": "Maui Now"
+            },
+            {
+              "title": "Hawaii County Weather Forecast for December 26, 2026",
+              "url": "https://bigislandnow.com/2026/12/25/hawaii-county-weather-forecast-for-december-26-2026/",
+              "source": "Big Island Now"
+            },
+            {
+              "title": "Hawaii County Weather Forecast for December 21, 2026",
+              "url": "https://bigislandnow.com/2026/12/20/hawaii-county-weather-forecast-for-december-21-2026/",
+              "source": "Big Island Now"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8A-IyA2eypB4HvuZmpNgUL5Gzx1z-aWj6-NXc_ph7ZBZ5ftJVY7071ApYchg",
+          "imageSource": "Maui Now"
+        },
+        {
+          "title": "ghana national football team",
+          "traffic": "100+",
+          "category": "Sports",
+          "started": "2026-12-26T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Pulse List: 7 Ghanaian players who impressed abroad in 2026",
+              "url": "https://www.pulse.com.gh/story/7-ghanaian-players-who-impressed-abroad-2026-2026121708321951306",
+              "source": "Pulse Ghana"
+            },
+            {
+              "title": "Semenyo leads Kudus, Yirenkyi and others in GhanaWeb Footballer of the Year race",
+              "url": "https://www.ghanaweb.com/GhanaHomePage/SportsArchive/Semenyo-leads-Kudus-Yirenkyi-and-others-in-GhanaWeb-Footballer-of-the-Year-race-2067094",
+              "source": "GhanaWeb"
+            },
+            {
+              "title": "GFA, Sports Ministry to Review Three-Man Black Stars Coaching Shortlist | Ghana News",
+              "url": "https://www.modernghana.com/videonews/cititv/1/778038",
+              "source": "Modern Ghana"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9_usUcG0RS9PFtFQvb9EZQT-47MI_l5SHx7kWY5EM7kRHNNfIkg9Dhp-1Q14",
+          "imageSource": "Pulse Ghana"
+        },
+        {
+          "title": "warriors vs nuggets",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Warriors - Nuggets LIVE. NBA latest updates",
+              "url": "https://www.marca.com/en/basket/nba/warriors-nuggets/2026/12/26/02_0202_20261226_7422_7421-live.html",
+              "source": "MARCA"
+            },
+            {
+              "title": "Nikola Jokic gets 205th career triple-double in win on Christmas",
+              "url": "https://africa.espn.com/video/clip/_/id/50882427/nikola-jokic-gets-205th-career-triple-double-win-christmas",
+              "source": "ESPN"
+            },
+            {
+              "title": "Denver Nuggets vs. Golden State Warriors: Game Highlights",
+              "url": "https://www.espn.co.uk/video/clip/_/id/50882467/game-highlights",
+              "source": "ESPN"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRVcJ0ag0jfsfZ5ius11FfHLgpxwuIbxbPT1MC5bKTkE19qAZLjEs8iB3xTTRk",
+          "imageSource": "MARCA"
+        },
+        {
+          "title": "ballon d'or",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T05:20:00.000Z",
+          "news": [
+            {
+              "title": "Ronaldo Nazário lauds Bayern Munich’s Harry Kane on Ballon d’Or win",
+              "url": "https://sports.yahoo.com/soccer/articles/ronaldo-naz-rio-lauds-bayern-080000284.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Ronaldo Nazário lauds Bayern Munich’s Harry Kane on Ballon d’Or win",
+              "url": "https://www.bavarianfootballworks.com/bayern-munich-records-and-achievements/288384/ronaldo-nazario-lauds-bayern-munichs-harry-kane-on-ballon-dor-win",
+              "source": "Bavarian Football Works"
+            },
+            {
+              "title": "Who is in 2027 Ballon d'Or contention at halfway point?",
+              "url": "https://www.bbc.com/sport/football/articles/c6x2w93xw0lro",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNIQSgbpd_SFjiWyJW9ckkrs6jAgZogVbdzvIeLSAQEkL108Qs1QF-NS23wno",
+          "imageSource": "Yahoo Sports"
+        },
+        {
+          "title": "bimbo ademoye",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T02:50:00.000Z",
+          "news": [
+            {
+              "title": "Bimbo Ademoye Releases 'A Child Called Stay' On YouTube, Unveils Official Poster",
+              "url": "https://www.thenigerianvoice.com/movie/378516/bimbo-ademoye-releases-a-child-called-stay-on-youtube-unv.html",
+              "source": "Nigerian Voice"
+            },
+            {
+              "title": "Bimbo Ademoye Unveils Cast Of Upcoming Movie 'ACCS'",
+              "url": "https://www.modernghana.com/nollywood/37778/bimbo-ademoye-unveils-cast-of-upcoming-movie-accs.html",
+              "source": "Modern Ghana"
+            },
+            {
+              "title": "Bimbo Ademoye Postpones 'A Child Called Stay' Release, Apologises To Fans Over Oversight",
+              "url": "https://www.thenigerianvoice.com/movie/378489/bimbo-ademoye-postpones-a-child-called-stay-release-apolo.html",
+              "source": "Nigerian Voice"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRC-Zd5IVgk7wF7Fnz1avTp0EsJCG2XihTjZhd76vkhgkvNEH62T8mGCs_V2h0",
+          "imageSource": "Nigerian Voice"
+        },
+        {
+          "title": "clarence munyai",
+          "traffic": "200+",
+          "category": "Technology",
+          "started": "2026-12-25T23:40:00.000Z",
+          "news": [
+            {
+              "title": "In case you missed it: Teen pregnancies down in Gauteng | MaMkhize won't attend Sbahle homegoing | Clarence Munyai dies",
+              "url": "https://www.citizen.co.za/news/in-case-you-missed-it-25-december-2026/",
+              "source": "The Citizen"
+            },
+            {
+              "title": "Usain Bolt-Inspired Sprinter Dies at 28 With Olympic Dreams Unfulfilled",
+              "url": "https://www.essentiallysports.com/olympics-news-track-and-field-news-usain-bolt-inspired-sprinter-dies-at-twenty-eight-with-olympic-dreams-unfulfilled/",
+              "source": "EssentiallySports"
+            },
+            {
+              "title": "‘He was born fast’: Former coach mourns death of 200m star, SA record holder Munyai",
+              "url": "https://www.news24.com/sport/other-sport/he-was-born-fast-former-coach-mourns-death-of-200m-star-sa-record-holder-munyai-20261226/",
+              "source": "News24"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRMYzpjeCix0ecZBVcSJzJZjzBGM32NKOlKzJsG8LCKXBJmg3QsIiAwUU1yKFY",
+          "imageSource": "The Citizen"
+        },
+        {
+          "title": "lakers vs 76ers",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T22:20:00.000Z",
+          "news": [
+            {
+              "title": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
+              "url": "https://apnews.com/article/lebron-bronny-lakers-76ers-40e0a9f5cfe681cf467e7e4b54dd42e4",
+              "source": "AP News"
+            },
+            {
+              "title": "Lakers routed by Sixers in Christmas Day letdown",
+              "url": "https://sports.yahoo.com/nba/articles/lakers-routed-sixers-christmas-day-004526290.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "LeBron and Bronny James make NBA history in first father-son showdown: “This is a moment you’re going to want to have for the rest of your life\"",
+              "url": "https://www.olympics.com/en/news/lebron-bronny-james-make-nba-history-in-first-father-son-showdown",
+              "source": "Olympic Channel"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvtj7aRUeUyUlGsldWXR_MBPOLS7OMaIsMa2XvR2ElUc3vC3WWn1pX4b3FLiA",
+          "imageSource": "AP News"
+        },
+        {
+          "title": "celtics vs heat",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T20:20:00.000Z",
+          "news": [
+            {
+              "title": "Boston Celtics Crush Miami Heat Behind Jayson Tatum's Stellar Performance",
+              "url": "https://www.beinsports.com/en-us/basketball/articles/boston-celtics-crush-miami-heat-behind-jayson-tatum-s-stellar-performance-2026-12-25",
+              "source": "beIN SPORTS"
+            },
+            {
+              "title": "Celtics Accomplish Something NBA Hasn’t Seen On Christmas Since 1960",
+              "url": "https://nesn.com/new-england-patriots/news/celtics-accomplish-something-nba-hasnt-seen-christmas-1960/fd403057077f43128b217f19",
+              "source": "NESN"
+            },
+            {
+              "title": "Derrick White explains why the Celtics keep finding ways to win",
+              "url": "https://www.talkbasket.net/236354-derrick-white-explains-why-the-celtics-keep-finding-ways-to-win",
+              "source": "TalkBasket.net"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpLHoKNzjAkj2NkF_8mXG3NATKdrf-xP0u_OqjSgerbjb_mRyGU5tQAYcqdPc",
+          "imageSource": "MARCA"
+        }
+      ]
     }
   ]
 }

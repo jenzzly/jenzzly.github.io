@@ -220,6 +220,243 @@
           "imageSource": "AP News"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T10:42:50.802Z",
+      "items": [
+        {
+          "title": "banka",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Akıllara durgunluk veren sanal soygun! ABD'de yaşayan gurbetçiye hayatının şoku: Bankaya yatırdığı serveti buhar oldu",
+              "url": "https://www.hurriyet.com.tr/gundem/akillara-durgunluk-veren-sanal-soygun-abdde-yasayan-gurbetciye-hayatinin-soku-bankaya-yatirdigi-serveti-buhar-oldu-43427551",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Banka hesabı iki günde sıfırlandı! Yargıtay'dan emsal karar",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/banka-hesabi-iki-gunde-sifirlandi-yargitaydan-emsal-karar-7827243",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "Bankada parası olanları ilgilendiriyor: Yargıtay’dan 163 bin dolarlık emsal karar",
+              "url": "https://www.kocaeligazetesi.com.tr/haber/29401053/bankada-parasi-olanlari-ilgilendiriyor-yargitaydan-163-bin-dolarlik-emsal-karar",
+              "source": "Kocaeli Gazetesi"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0N6xWOEXL53Fv_LANMm_lhi4MiyGqUShYlbWXQ7QiGRGGtjmkWKiBUEih0Us",
+          "imageSource": "Hürriyet"
+        },
+        {
+          "title": "atlético madrid",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Aziz Yıldırım'ın santrfor planını Dursun Özbek bozdu! Fenerbahçe ve Galatasaray transferde bir kez daha karşı karşıya",
+              "url": "https://www.hurriyet.com.tr/sporarena/aziz-yildirimin-santrfor-planini-dursun-ozbek-bozdu-fenerbahce-ve-galatasaray-transferde-bir-kez-daha-karsi-karsiya-43425020",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Fenerbahçe Atletico Madrid'le anlaştı: 25 milyon euro bonservis 7 milyon euro maaşa imza attı, 41 maçta 26 gol 6 asistlik performans!",
+              "url": "https://www.superhaber.com/fenerbahce-atletico-madridle-anlasti-25-milyon-euro-bonservis-7-milyon-euro-maasa-imza-592248",
+              "source": "SuperHaber"
+            },
+            {
+              "title": "Fenerbahçe çok istiyordu! Galatasaray'dan yıldız isim için transfer hamlesi",
+              "url": "https://www.ahaber.com.tr/spor/fenerbahce/2026/12/24/galatasaraydan-fenerbahceye-golcu-transferi-calimi-transferde-okan-buruk-ve-emre-belozoglu-karsi-karsiya",
+              "source": "A Haber"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTVw-Btzez_jc0gsWl5ni1dCym-34MZtEwl19-f64zn6aw2TzXPW_kj_xDGgQ",
+          "imageSource": "Hürriyet"
+        },
+        {
+          "title": "telesiyej",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T09:40:00.000Z",
+          "news": [
+            {
+              "title": "Son dakika... Uludağ'da 72 kişi telesiyejde mahsur kaldı",
+              "url": "https://www.sozcu.com.tr/son-dakika-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-p393834",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Uludağ’da telesiyej arızası: Mahsur kalan 72 kişi için kurtarma çalışması başlatıldı",
+              "url": "https://www.hurriyet.com.tr/gundem/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-tahliye-calismasi-baslatildi-43427787",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "ULUDAĞ'DA TELESİYEJ ARIZASI SON DAKİKA| Bursa Uludağ’da mahsur kalanlar kurtarıldı mı, son durum ne?",
+              "url": "https://www.cnnturk.com/turkiye/uludagda-telesiyej-arizasi-72-tatilci-metrelerce-yukseklikte-mahsur-kaldi-3513937",
+              "source": "CNN Türk"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXV56hL3asAG7Q0RcOqnz1NuPiHcnqKARLAvWKSBh9BrNG0gka5UTEqcGaBS4",
+          "imageSource": "Sözcü Gazetesi"
+        },
+        {
+          "title": "covid salgını",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:40:00.000Z",
+          "news": [
+            {
+              "title": "Covid salgın mı var, Türkiye'de yeni salgın mı var? Covid 19 (Coronavirüs) yeniden mi başladı, geri mi geldi? Sağlık Bakanlığı'ndan açıklama",
+              "url": "https://www.hurriyet.com.tr/bilgi/galeri/salgin-mi-var-covid-19-coronavirus-yeniden-mi-basladi-geri-mi-geldi-saglik-bakanligindan-aciklama-43427087",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Erken başlayan grip dalgasına karşı \"el hijyeni, maske ve aşı\" uyarısı",
+              "url": "https://www.trthaber.com/haber/saglik/erken-baslayan-grip-dalgasina-karsi-el-hijyeni-maske-ve-asi-uyarisi-967968.html",
+              "source": "TRT Haber"
+            },
+            {
+              "title": "Yeni virüs mü çıktı? Hastanelerdeki yoğunluğun nedeni belli oldu",
+              "url": "https://www.sozcu.com.tr/yeni-virus-mu-cikti-hastanelerdeki-yogunlugun-nedeni-belli-oldu-p393828",
+              "source": "Sözcü Gazetesi"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSU8dIdv43p_TPUhZ5f6KU4eVXdM7mwjizUZJuTZDGfVcEKDirIcwmYBJWXlaM",
+          "imageSource": "Hürriyet"
+        },
+        {
+          "title": "milot rashica",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:30:00.000Z",
+          "news": [
+            {
+              "title": "Milot Rashica: Ben bu kulübün bir parçasıyım",
+              "url": "https://www.haberturk.com/spor/milot-rashica-ben-bu-kulubun-bir-parcasiyim-3937664",
+              "source": "Habertürk"
+            },
+            {
+              "title": "''Rashica, Poku’dan ve Semih’ten daha faydalı...”",
+              "url": "https://www.duhuliye.com/futbol/rashica-pokudan-ve-semihten-daha-faydali-22654",
+              "source": "Duhuliye"
+            },
+            {
+              "title": "Beşiktaş'ta Türkiye Kupası sonrası Milot Rashica çıkmazı! - Beşiktaş - Spor Haberleri",
+              "url": "https://www.milliyet.com.tr/skorer/besiktasta-turkiye-kupasi-sonrasi-milot-rashica-cikmazi-7826921",
+              "source": "Milliyet"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS02FPmHCHbtQHk-W9fYqYMMcrv0DZBw0g8Ax88ZqsaAy-tZmwtHWHW3iq0fK8",
+          "imageSource": "Habertürk"
+        },
+        {
+          "title": "bakan",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:30:00.000Z",
+          "news": [
+            {
+              "title": "İki bakan imza attı: Resmi Gazete'de yayımlandı! Mal varlıkları donduruldu",
+              "url": "https://www.sozcu.com.tr/iki-bakan-imza-atti-resmi-gazete-de-yayimlandi-11-kurulus-ve-9-kisinin-mal-varliklari-donduruldu-p393757",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Malvarlığı dondurma kararı yürürlükte: Listede 9 kişi ve 11 kurum var",
+              "url": "https://www.cumhuriyet.com.tr/siyaset/malvarligi-dondurma-karari-yururlukte-listede-9-kisi-ve-11-kurum-var-2568177",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Mal varlığı kararları Resmi Gazete'de: Kimler var kimler",
+              "url": "https://www.odatv.com/guncel/26-aralik-mal-varligi-dondurulanlar-listesi-o-isimler-kimler-feto-ve-isidin-ayrintisi-120176887",
+              "source": "Odatv"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1PwmxRQ3M565UQVA7RH1_cMJTKuSJ1f3f5gubz6oC_uivIGCYfzRnFRGbZLU",
+          "imageSource": "Sözcü Gazetesi"
+        },
+        {
+          "title": "sebze",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Marketlerde meyve-sebze satışında bir devir kapanıyor: 1,5 kilo sınırı geliyor",
+              "url": "https://www.sozcu.com.tr/marketlerde-meyve-sebze-satisinda-bir-devir-kapaniyor-1-5-kilo-siniri-geliyor-p393811",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "AB'de 1,5 kg altı meyve-sebzede plastik ambalaj yasağı getiriliyor",
+              "url": "https://tireboluhaber.net/haber/ab-de-1-5-kg-alti-meyve-sebzede-plastik-ambalaj-yasagi-getiriliyor-77275",
+              "source": "Tirebolu Haber"
+            },
+            {
+              "title": "Marketlerde meyve ve sebzede yeni dönem",
+              "url": "https://www.gazetearena.com/marketlerde-meyve-ve-sebzede-yeni-donem",
+              "source": "Gazete Arena"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_waNmvVVlStImHxIrNkkv1odE7yttDQuB7AqkRgX4KIW-FYzX1h9EOrM1XVY",
+          "imageSource": "Sözcü Gazetesi"
+        },
+        {
+          "title": "fuat tosyalı",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Cezayir’e yatırımı 7 milyar doları buldu, çelik üretimi 10 milyon tona ulaşacak",
+              "url": "https://www.ekonomim.com/kose-yazisi/cezayire-yatirimi-7-milyar-dolari-buldu-celik-uretimi-10-milyon-tona-ulasacak/939473",
+              "source": "Ekonomim"
+            },
+            {
+              "title": "Fuat Tosyalı'nın Cezayir'deki çelik yatırımı yeni bir eşiği geçti.",
+              "url": "https://www.patronlardunyasi.com/yazdir/fuat-tosyalinin-cezayirdeki-sirketi-galvanizli-sacin-ilk-ihracatini-abye-yapti-ithalati-bitirmek-icin-kurulan-hat-avrupa-pazarina-da-acildi",
+              "source": "Patronlar Dünyası"
+            },
+            {
+              "title": "Fuat Tosyalı 2027 rotasını çizdi!",
+              "url": "https://sozgazetesi.com.tr/2026/12/25/fuat-tosyali-2027-rotasini-cizdi/",
+              "source": "Söz Gazetesi"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTNhzY2ZWgzqAtXv3Fdjj2B4XiUDYPM9WQHIYTcP2-KJ0TWcawAUMqnnrHMer8",
+          "imageSource": "Ekonomim"
+        },
+        {
+          "title": "yeni şafak",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "bir başkadır",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T09:10:00.000Z",
+          "news": [
+            {
+              "title": "Türkiye'den tek dizi listeye girdi: 'Bir Başkadır' 2026'nın en iyi uluslararası dizileri arasında",
+              "url": "https://www.cumhuriyet.com.tr/yasam/turkiye-den-tek-dizi-listeye-girdi-bir-baskadir-2026-nin-en-iyi-uluslararasi-dizileri-arasinda-2568186",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Türkiye'den tek bir dizi listede. Berkun Oya imzalı \"Bir Başkadır\" dünyanın en iyileri arasında",
+              "url": "https://www.ntv.com.tr/yasam/turkiyeden-tek-bir-dizi-listede-berkun-oya-imzali-bir-baskadir-dunyanin-en-iyileri-arasinda-1757188",
+              "source": "NTV Haber"
+            },
+            {
+              "title": "Bir Başkadır, Variety’nin 2026’nın en iyi uluslararası dizileri listesinde",
+              "url": "https://medyascope.tv/2026/12/24/bir-baskadir-ikinci-sezonu-variety-2026-en-iyi-uluslararasi-dizileri-listesi-medyascope/",
+              "source": "Medyascope"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROc-p9XCei837NbDpAQGLI9ECpcv4c17txIumsmoK-69-0FWMnrPZXyRygzSI",
+          "imageSource": "Cumhuriyet"
+        }
+      ]
     }
   ]
 }

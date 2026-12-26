@@ -256,6 +256,225 @@
           "imageSource": "cwibc.co.id"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-26T10:42:50.802Z",
+      "items": [
+        {
+          "title": "situação de inundação próxima ao rio ibirapuitã",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T10:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "anvisa",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T10:10:00.000Z",
+          "news": [
+            {
+              "title": "Anvisa proíbe venda de alvejante, esmaltes e finalizador de cabelo; veja quais são",
+              "url": "https://www.estadao.com.br/brasil/anvisa-proibe-venda-de-alvejante-esmaltes-e-finalizador-de-cabelo-veja-quais-sao/",
+              "source": "Estadão"
+            },
+            {
+              "title": "Anvisa barra venda de perfumes infantis e protetores solares irregulares",
+              "url": "https://www.campograndenews.com.br/saude-e-bem-estar/anvisa-barra-venda-de-perfumes-infantis-e-protetores-solares-irregulares",
+              "source": "Campo Grande News"
+            },
+            {
+              "title": "Anvisa proíbe protetor solar, perfume infantil e esmalte; confira todos os produtos",
+              "url": "https://diariodonordeste.verdesmares.com.br/ultima-hora/pais/anvisa-proibe-protetor-solar-perfume-infantil-e-esmalte-confira-todos-os-produtos-1.3814190",
+              "source": "Diário do Nordeste"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRItMot9u-10JkjnVNHr7rjn2zvx3jClBv-Oy-NJeURBrpbxkZTySWCU_UgQts",
+          "imageSource": "Estadão"
+        },
+        {
+          "title": "michael douglas",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Michael Douglas Reveals Kirk Douglas Admired Catherine Zeta-Jones",
+              "url": "https://cwibc.co.id/en/michael-douglas-kirk-catherine-relationship",
+              "source": "cwibc.co.id"
+            },
+            {
+              "title": "Michael Douglas Reveals Kirk Douglas Admired Catherine Zeta-Jones",
+              "url": "https://beritajejaring.co.id/en/michael-douglas-kirk-catherine-relationship",
+              "source": "BeritaJejaring.co.id"
+            },
+            {
+              "title": "Michael Douglas, sobre abrir mão da poligamia: \"Quando Catherine me pediu monogamia, tive que ligar para cinco mulheres\"",
+              "url": "https://www.adorocinema.com/noticias/filmes/noticia-1000231276/",
+              "source": "AdoroCinema"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRReHl8cyNLxHp-fmM3masTukTXyXM1qU4uyUGhUNfbz8Xhb5HBMhh6NK-oSQE",
+          "imageSource": "cwibc.co.id"
+        },
+        {
+          "title": "mateo cassierra",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Atacante quer deixar o Atlético e entra na mira de clube europeu, diz jornalista",
+              "url": "https://noataque.com.br/futebol/time/atletico-mg/noticia/2026/12/25/atacante-quer-deixar-o-atletico-e-entra-na-mira-de-clube-europeu-diz-jornalista/",
+              "source": "No Ataque"
+            },
+            {
+              "title": "Atlético-MG e Cruzeiro são os mais valiosos fora do Rio-SP",
+              "url": "https://causaoperaria.org.br/2026/atletico-mg-e-cruzeiro-sao-os-mais-valiosos-fora-do-rio-sp/",
+              "source": "Diário Causa Operária"
+            },
+            {
+              "title": "Atlético-MG e Cruzeiro: clubes mais valiosos fora RJ-SP, diz Somoggi",
+              "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-nacional/futebol-mineiro/especialista-destaca-valorizacao-de-atletico-e-cruzeiro-e-aponta-impacto-das-safs-mineiras/",
+              "source": "Rádio Itatiaia"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRyua4wWbysXAuY9SSTwrgE21eXY59emQAO1pMge1LlG4fx7S34vBGvvF-x8s4",
+          "imageSource": "No Ataque"
+        },
+        {
+          "title": "situação de inundação próxima ao rio quaraí",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-26T10:00:00.000Z",
+          "news": []
+        },
+        {
+          "title": "jornal nacional",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T09:30:00.000Z",
+          "news": [
+            {
+              "title": "Pesquisadores encontram árvore considerada extinta na Mata Atlântica",
+              "url": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/pesquisadores-encontram-arvore-considerada-extinta-na-mata-atlantica.ghtml",
+              "source": "G1"
+            },
+            {
+              "title": "Cientistas acham árvore dada como extinta no Rio",
+              "url": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/cientistas-acham-arvore-dada-como-extinta-no-rio/",
+              "source": "Jornal de Brasília"
+            },
+            {
+              "title": "Árvore dada como extinta é reencontrada em reserva no Rio de Janeiro",
+              "url": "https://agendadopoder.com.br/arvore-extinta-reserva-poco-antas/",
+              "source": "Agenda do Poder"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZH4-_tzUcc0ANB4GjAdAcgi-tsNOK5CatzddTutFhz4ABMUEY616Ul-d9-Gc",
+          "imageSource": "G1"
+        },
+        {
+          "title": "virginia",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T09:30:00.000Z",
+          "news": [
+            {
+              "title": "Depois do Natal em família, Virginia tem reencontro marcado com piloto no réveillon de Alagoas",
+              "url": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/26/depois-do-natal-em-familia-virginia-tem-reencontro-marcado-com-piloto-no-reveillon-de-alagoas.ghtml",
+              "source": "O GLOBO"
+            },
+            {
+              "title": "Vini Jr. chega a Alagoas e levanta rumores de reencontro com Virginia",
+              "url": "https://www.metropoles.com/celebridades/vini-jr-chega-a-alagoas-e-levanta-rumores-de-reencontro-com-virginia",
+              "source": "Metrópoles"
+            },
+            {
+              "title": "Vini Jr. chega a Japaratinga durante o feriado de Natal",
+              "url": "https://www.tribunadosertao.com.br/esportes/2026/12/25/1053102-vini-jr-chega-a-japaratinga-durante-o-feriado-de-natal",
+              "source": "Tribuna do Sertão"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYk1lA8OQketxkCugsx7-ZQYAyncyjhLhjNfl3Jyf3YY-jetDhujubVfQn0qY",
+          "imageSource": "O GLOBO"
+        },
+        {
+          "title": "juliana paes",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Juliana Paes explica adesivo no bumbum em dia de praia e cita perimenopausa",
+              "url": "https://www.uol.com.br/splash/noticias/2026/12/25/juliana-paes-diz-que-adesivo-visto-na-praia-e-de-reposicao-hormonal.ghtm",
+              "source": "UOL"
+            },
+            {
+              "title": "Juliana Paes explica adesivo usado no bumbum e revela desafios da perimenopausa",
+              "url": "https://gshow.globo.com/cultura-pop/famosos/noticia/juliana-paes-explica-adesivo-usado-no-bumbum-e-revela-desafios-da-perimenopausa.ghtml",
+              "source": "Gshow"
+            },
+            {
+              "title": "'Dificuldade para dormir é minha queixa principal', diz Juliana Paes sobre perimenopausa",
+              "url": "https://liberal.com.br/social/celebridades/dificuldade-para-dormir-e-minha-queixa-principal-diz-juliana-paes-sobre-perimenopausa",
+              "source": "O Liberal"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTO63NPtAIE7voVJxptHo7Z_M7dWrFG2q_c4N-sBQ6f3fk-dtH0398VAjXsuUE",
+          "imageSource": "UOL"
+        },
+        {
+          "title": "série hbo max harry potter",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-26T09:00:00.000Z",
+          "news": [
+            {
+              "title": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
+              "url": "https://g1.globo.com/pop-arte/noticia/2026/12/25/por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.ghtml",
+              "source": "G1"
+            },
+            {
+              "title": "Harry Potter da HBO respeita o legado e aperfeiçoa a adaptação",
+              "url": "https://www.estadao.com.br/minha-serie/play/harry-potter-da-hbo-respeita-o-legado-e-aperfeicoa-a-adaptacao/",
+              "source": "Estadão"
+            },
+            {
+              "title": "\"McGonagall beberia uísque puro\": elenco de \"Harry Potter\" revela bastidores da série",
+              "url": "https://www.cnnbrasil.com.br/pop/streaming/mcgonagall-beberia-uisque-puro-elenco-de-harry-potter-revela-bastidores-da-serie/",
+              "source": "CNN Brasil"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWgl0shNkETAx9v_ZfAUqPsZzaj2fKjjc8gOlev-i4PlzsAMJ_5a4wC56cYas",
+          "imageSource": "G1"
+        },
+        {
+          "title": "openai",
+          "traffic": "200+",
+          "category": "Technology",
+          "started": "2026-12-26T09:00:00.000Z",
+          "news": [
+            {
+              "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+              "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
+              "url": "https://finance.yahoo.com/technology/ai/articles/sam-altman-wants-federal-agency-152352387.html",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "OpenAI CEO Sam Altman calls for federal agency to oversee AI",
+              "url": "https://www.cnbc.com/video/2026/12/24/openai-ceo-sam-altman-calls-for-federal-agency-to-oversee-ai.html",
+              "source": "CNBC"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRZ_KNCGvsd2VbI1PpDbWisWutREtiYWMgv71Yv3XM3VZdwYxT7N2hZh37R4jc",
+          "imageSource": "The Guardian"
+        }
+      ]
     }
   ]
 }
