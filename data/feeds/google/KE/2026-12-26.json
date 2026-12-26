@@ -1,0 +1,261 @@
+{
+  "country": "KE",
+  "date": "2026-12-26",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-26T03:45:03.416Z",
+      "items": [
+        {
+          "title": "lakers vs 76ers",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T22:10:00.000Z",
+          "news": [
+            {
+              "title": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
+              "url": "https://apnews.com/article/lebron-bronny-lakers-76ers-40e0a9f5cfe681cf467e7e4b54dd42e4",
+              "source": "AP News"
+            },
+            {
+              "title": "Philadelphia 76ers vs. Los Angeles Lakers: Game Highlights",
+              "url": "https://www.espn.com/video/clip/_/id/50881227/game-highlights",
+              "source": "ESPN"
+            },
+            {
+              "title": "LeBron James puts on a show in LA return",
+              "url": "https://www.nba.com/watch/video/lebron-james-puts-on-a-show-in-la-return",
+              "source": "NBA.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQvtj7aRUeUyUlGsldWXR_MBPOLS7OMaIsMa2XvR2ElUc3vC3WWn1pX4b3FLiA",
+          "imageSource": "AP News"
+        },
+        {
+          "title": "celtics vs heat",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-25T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Celtics run win streak to 11 with blowout victory over Heat",
+              "url": "https://www.espn.com/nba/story/_/id/50880221/celtics-run-win-streak-11-blowout-win-heat",
+              "source": "ESPN"
+            },
+            {
+              "title": "BOS 131, MIA 85: Jayson Tatum Postgame Media Availability",
+              "url": "https://www.nba.com/watch/video/bos-131-mia-85-jayson-tatum-postgame-media-availability?plsrc=nba&collection=jayson-tatum",
+              "source": "NBA.com"
+            },
+            {
+              "title": "The Boston Celtics Beat The Absolute Shit Out Of Giannis And The Heat With One Of The Biggest Ass Kickings In NBA Christmas History",
+              "url": "https://www.barstoolsports.com/blog/3583174/the-boston-celtics-beat-the-absolute-shit-out-of-giannis-and-the-heat-with-of",
+              "source": "Barstool Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOZuDcW_y5YErQKUD-9MLKCDzF9wfoUZqrDZN_hITIjyFmPUbW4QLWyl-79dI",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "nba",
+          "traffic": "200+",
+          "category": "Sports",
+          "started": "2026-12-25T19:50:00.000Z",
+          "news": [
+            {
+              "title": "LeBron James has dominated Christmas like no player in NBA history. Will that remain true with the Sixers?",
+              "url": "https://www.inquirer.com/sixers/lebron-james-sixers-lakers-christmas-day-adam-silver-20261225.html",
+              "source": "Inquirer.com"
+            },
+            {
+              "title": "“Somebody pinch me” – LeBron James recalls his favorite Christmas Day game he played in",
+              "url": "https://www.basketballnetwork.net/old-school/lebron-james-recalls-his-favorite-christmas-day-game-he-played-in",
+              "source": "Basketball Network"
+            },
+            {
+              "title": "76ers’ LeBron James Sets 1 NBA Record He Didn’t Already Have",
+              "url": "https://heavy.com/sports/nba/philadelphia-76ers/76ers-lebron-james-sets-1-nba-record-didnt-already-have/",
+              "source": "Heavy.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGAok7jK_dTyam0mkk_1-Hv3DADhSvVK_Ga28aAdUnO7DXzjNcD5n71IrQ_lU",
+          "imageSource": "Inquirer.com"
+        },
+        {
+          "title": "weather tomorrow",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-25T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Berlin swimmers brave icy lake and Sydney shivers through Christmas",
+              "url": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years",
+              "source": "Euronews.com"
+            },
+            {
+              "title": "Severe weather disrupts transport, power supplies in eastern Australia",
+              "url": "https://www.anews.com.tr/australia/2026/12/25/severe-weather-disrupts-transport-power-supplies-in-eastern-australia",
+              "source": "A News"
+            },
+            {
+              "title": "Shoppers and cricket fans brace for more wind and rain",
+              "url": "https://www.canberratimes.com.au/story/9414102/shoppers-and-cricket-fans-brace-for-more-wind-and-rain/",
+              "source": "The Canberra Times"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1G_BUExB4plfqkCPngBK_JHqzw1Y6VdzXqEHNXF1iKlvK32L2a_bHT_eFQVM",
+          "imageSource": "Euronews.com"
+        },
+        {
+          "title": "soccer",
+          "traffic": "200+",
+          "category": "Sports",
+          "started": "2026-12-25T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Football gossip: Vinicius Jr, Gittens, Diallo, Suarez, Page, Elliott",
+              "url": "https://www.bbc.com/sport/football/articles/cr5yy34dxx78o",
+              "source": "BBC"
+            },
+            {
+              "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
+              "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+              "source": "ESPN"
+            },
+            {
+              "title": "Paul Merson: Arsenal signing Vinicius Junior would be Box Office",
+              "url": "https://www.skysports.com/football/video/13627261/arsenal-signing-vini-jnr-would-be-box-office-says-paul-merson",
+              "source": "Sky Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHzNqyKNe0Jh8VANdsDBTOZgMcpuB8CsigZOK53bASzDEdo8lgpixtdzEC3Xw",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "orange democratic movement",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-25T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Lawyer’s Christmas homecoming ends in tragedy",
+              "url": "https://nation.africa/kenya/counties/homa-bay/lawyer-s-christmas-homecoming-ends-in-tragedy-11261098",
+              "source": "Daily Nation"
+            },
+            {
+              "title": "The fence that gave a village its lake back",
+              "url": "https://nation.africa/kenya/counties/kisumu/the-fence-that-gave-a-village-its-lake-back-11260820",
+              "source": "Daily Nation"
+            },
+            {
+              "title": "Missing for four days: Kenyan-US woman found dead in Spring Valley apartment",
+              "url": "https://nation.africa/kenya/news/diaspora/missing-for-four-days-kenyan-us-woman-found-dead-in-spring-valley-apartment-11252570",
+              "source": "Daily Nation"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxtcJYrkgg36lQCT4e0qOiTf4fgDdADtW-9bifRNzao25bbwxcThJX8L3S5Ho",
+          "imageSource": "Daily Nation"
+        },
+        {
+          "title": "knicks vs spurs",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-25T17:00:00.000Z",
+          "news": [
+            {
+              "title": "Wembanyama leads Spurs past Knicks, LeBron makes triumphant return to LA",
+              "url": "https://www.france24.com/en/live-news/20261226-wembanyama-leads-spurs-past-knicks-lebron-makes-triumphant-return-to-la",
+              "source": "France 24"
+            },
+            {
+              "title": "Caitlin Clark has two-word reaction to Victor Wembanyama’s Christmas Day",
+              "url": "https://www.hitc.com/caitlin-clark-has-two-word-reaction-to-victor-wembanyamas-christmas-day/",
+              "source": "HITC"
+            },
+            {
+              "title": "Spurs Beat Knicks in NBA Finals Rematch, Box Score Player Stats, Highlights from Christmas Day 2026",
+              "url": "https://bleacherreport.com/articles/25548929-spurs-beat-knicks-nba-finals-rematch-box-score-player-stats-highlights-christmas-day-2026",
+              "source": "Bleacher Report"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTHyWq5owVeTxtKkhVpChAeejQ2HmLPxpJwZX1ZoKtitO_JD8DfmMLcHR7auD4",
+          "imageSource": "France 24"
+        },
+        {
+          "title": "donald trump",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T15:30:00.000Z",
+          "news": [
+            {
+              "title": "Marjorie Taylor Greene calls Trump a 'Trojan Horse' while outlining Republicans' 2028 challenges",
+              "url": "https://www.soapcentral.com/entertainment/marjorie-taylor-greene-calls-trump-trojan-horse-outlining-republicans-2028-challenges",
+              "source": "Soap Central"
+            },
+            {
+              "title": "Greene on 2028 race: Trump is ‘last endorsement’ Republican candidate would want",
+              "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+              "source": "The Hill"
+            },
+            {
+              "title": "Eisenkot calls special meeting to tackle racist violence amid wave of anti-Arab attacks, incitement",
+              "url": "https://www.timesofisrael.com/eisenkot-calls-special-meeting-to-tackle-racist-violence-amid-wave-of-anti-arab-attacks/",
+              "source": "The Times of Israel"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzUWJ9Fs42FdhCaVb3k5D34tQL0ZbUe55vHs-tbH5_NGevJUujXz9200iBEQs",
+          "imageSource": "Soap Central"
+        },
+        {
+          "title": "naivasha",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-25T15:20:00.000Z",
+          "news": [
+            {
+              "title": "CS Chirchir says ‘significant progress’ made to ease Rironi–Naivasha traffic",
+              "url": "https://citizen.digital/article/cs-chirchir-says-significant-progress-made-to-ease-rironiaivasha-traffic-n396135",
+              "source": "Citizen Digital"
+            },
+            {
+              "title": "Thika-Kenol traffic gridlock stretches to Juja Highpoint as congestion enters the second day",
+              "url": "https://peopledaily.digital/news/thika-kenol-traffic-gridlock-stretches-to-juja-highpoint-as-congestion-enters-the-second-day",
+              "source": "People Daily"
+            },
+            {
+              "title": "Motorists face festive traffic nightmare despite highway upgrade promise",
+              "url": "https://nation.africa/kenya/counties/motorists-face-festive-traffic-nightmare-despite-highway-upgrade-promise-11259802",
+              "source": "Daily Nation"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRZI3VWVrGTSzMh8Y4YRRq33eOFfprEfcFHrVyMACb3NLLjVD6xmrCpa9FiYlk",
+          "imageSource": "Citizen Digital"
+        },
+        {
+          "title": "sports mole",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-25T15:20:00.000Z",
+          "news": [
+            {
+              "title": "Hull City vs Liverpool Prediction, Betting Tips, Odds & Lineups (26 Dec 2026)",
+              "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/hull-city-vs-liverpool-prediction-26-12-2026/",
+              "source": "FootballPredictions.com"
+            },
+            {
+              "title": "Hull v Liverpool stats: Florian Wirtz milestone, Boxing Day record and more",
+              "url": "https://www.liverpoolfc.com/news/hull-v-liverpool-stats-florian-wirtz-boxing-day-record-premier-league",
+              "source": "Liverpool FC"
+            },
+            {
+              "title": "Hull City vs Liverpool: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+              "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-hull-city-v-liverpool/blt4fe75a625a99e542",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0kpMAJkIxaE7d6H3bZ4R9ePccvKB09uHy7tw6E9RHyPZRYNTpsy4t0gLpvBs",
+          "imageSource": "FootballPredictions.com"
+        }
+      ]
+    }
+  ]
+}

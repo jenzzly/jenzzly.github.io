@@ -1,0 +1,261 @@
+{
+  "country": "RU",
+  "date": "2026-12-26",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-26T03:45:03.416Z",
+      "items": [
+        {
+          "title": "бензин",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T03:30:00.000Z",
+          "news": [
+            {
+              "title": "Власти нашли способ бороться с дефицитом топлива",
+              "url": "https://ura.news/news/1053156377",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Александр Новак провёл совещание по ситуации на топливном рынке",
+              "url": "http://government.ru/news/60887/",
+              "source": "Правительство России"
+            },
+            {
+              "title": "Минэнерго рассказало о запуске новых установок на российских НПЗ",
+              "url": "https://expert.ru/news/minenergo-rasskazalo-o-zapuske-novykh-ustanovok-na-rossiyskikh-npz",
+              "source": "Эксперт"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3sgQcUTUx6lS4Rz4g_B9BQkblhXqXiYvXF2EQCJv3hOWS-TUT22F_AvYy87U",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "нападающий",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T03:30:00.000Z",
+          "news": [
+            {
+              "title": "ЦСКА нацелился на подписание нападающего из клуба чемпионата Италии — Tuttomercatoweb",
+              "url": "https://www.championat.ru/football/news-6754568-cska-nacelilsya-na-podpisanie-napadayuschego-iz-kluba-chempionata-italii-tuttomercatoweb.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "ЦСКА рассматривает возможность трансфера нигерийского форварда Адамса",
+              "url": "https://bookmaker-ratings.ru/news/cska-rassmatrivaet-vozmozhnost-transfera-nigeriyskogo-forvarda-adamsa/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "ЦСКА заинтересовался нападающим «Венеции» Адамсом",
+              "url": "https://www.sportsdaily.ru/news/czska-zainteresovalsya-napadayushhim-veneczii-adamsom/",
+              "source": "Спорт день за днем"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRKQxICcw3RhkZiAU7OThLaOESJcIP9uUSg6dMlhQUdBuxZ4qjw_po9DGYLmGo",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "иностранный агент",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T03:20:00.000Z",
+          "news": [
+            {
+              "title": "Новый «иноагент» — бывший издатель «Медузы» Илья Красильщик",
+              "url": "https://meduza.io/news/2026/12/25/novyy-inoagent-byvshiy-izdatel-meduzy-ilya-krasilschik",
+              "source": "Meduza"
+            },
+            {
+              "title": "Власти РФ признали \"иноагентами\" 8 человек, среди них Илья Красильщик",
+              "url": "https://www.svoboda.org/a/33927850.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Минюст расширил список иноагентов",
+              "url": "https://ura.news/news/1053156391",
+              "source": "URA.RU"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBtWDMVuV8yxdxlFv7nPchbHR8dC0MNIdyy35265pY_UDJCYw1kSwNImtS_L0",
+          "imageSource": "Meduza"
+        },
+        {
+          "title": "тимбервулвз – тандер",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Миннесота — Оклахома: прогнозы 26 декабря 2026",
+              "url": "https://stavka.tv/matches/basketball/26-12-2026-minnesota-timberwolves-oklahoma-city-thunder",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "Защитник «Оклахомы» Алекс Карузо вернулся в строй перед матчем с «Миннесотой»",
+              "url": "https://1istochnik.ru/sport/200783-zashchitnik-oklakhomy-aleks-karuzo-vernulsya-v-stroy-pered-matchem-s-minnesotoy",
+              "source": "Первоисточник"
+            },
+            {
+              "title": "Алекс Карузо возвращается в состав «Оклахомы» на игру с «Миннесотой»",
+              "url": "https://stavkiprognozy.ru/novosti/basketball/aleks_karuzo_vozvrashchaetsya_v_sostav_oklakhomy_na_igru_s_minnesotoy",
+              "source": "StavkiPrognozy.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8T7NSOTt5AL0BFhhjjg8nKWFG9neIAIV51omRgPVoCO8t0wtd3kIXnV4U6Og",
+          "imageSource": "Ставка ТВ"
+        },
+        {
+          "title": "нокаут",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T03:00:00.000Z",
+          "news": [
+            {
+              "title": "Джейк Пол проиграл Седрику Думбе жестким нокаутом, зашел коэффициент 6,00",
+              "url": "https://bookmaker-ratings.ru/news/dzheyk-pol-proigral-sedriku-dumbe-zhestkim-nokautom-zashel-koefficient-6-00/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "Джейк Пол проиграл Седрику Думбе на боксерском турнире в ОАЭ",
+              "url": "https://matchtv.ru/boxing/matchtvnews_NI2399431_Dzhejk_Pol_proigral_Sedriku_Dumbe_na_bokserskom_turnire_v_OAE",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "Александр Усик обратился к Джейку Полу после поражения нокаутом в бою с Седриком Думбе",
+              "url": "https://www.championat.ru/boxing/news-6754400-aleksandr-usik-obratilsya-k-dzhejku-polu-posle-porazheniya-nokautom-v-boyu-s-sedrikom-dumbe.html",
+              "source": "https://www.championat.ru/"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFfSksMk-lyRiUVLspSdSOjdxCXnIrtlifdNVZfFu5tYJV2_DoNUucshr0tbY",
+          "imageSource": "Рейтинг Букмекеров"
+        },
+        {
+          "title": "сельдь под шубой",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T03:00:00.000Z",
+          "news": [
+            {
+              "title": "Шеф-повар объяснил, как проверить свежесть красной рыбы",
+              "url": "https://news.ru/society/shef-povar-obyasnil-kak-proverit-svezhest-krasnoj-ryby",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "Как распознать некачественную красную рыбу?",
+              "url": "https://www.amic.ru/news/shef-povar-rasskazal-kak-vybrat-bezopasnuyu-krasnuyu-rybu-k-novogodnemu-stolu-599463",
+              "source": "Амител"
+            },
+            {
+              "title": "В Роспотребнадзоре подсказали главный признак хорошей сельди к новогоднему столу",
+              "url": "https://altapress.ru/story/v-rospotrebnadzore-podskazali-glavniy-priznak-horoshey-seldi-k-novogodnemu-stolu-399653",
+              "source": "Алтапресс — новости Барнаула и Алтайского края"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJZIVuZnPNEv_FnjQHocCipBxKuuKdnVpj1551AKQO1IYxUKSImIfXESecyws",
+          "imageSource": "NEWS.ru"
+        },
+        {
+          "title": "робот",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T02:50:00.000Z",
+          "news": [
+            {
+              "title": "Полицейские нашли водителя, сбившего робота-курьера",
+              "url": "https://66.ru/society/6531689-policeyskie-nashli-voditelya-sbivshego-robota-kurera/",
+              "source": "66.RU"
+            },
+            {
+              "title": "Гаишники нашли водителя, в ДТП с которым пострадал робот-доставщик",
+              "url": "https://newdaynews.ru/ekaterinburg/885459.html",
+              "source": "РИА Новый День"
+            },
+            {
+              "title": "В Екатеринбурге автомобиль наехал на робота-доставщика на переходе",
+              "url": "https://www.interfax.ru/russia/1137903",
+              "source": "Интерфакс"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt19SoIr2I4MyD-Pdeol6oZqSXZizXPbDmxux9sGwzKbvWuyrnZmyFD8xE_vo",
+          "imageSource": "66.RU"
+        },
+        {
+          "title": "смешанные боевые искусства",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T02:50:00.000Z",
+          "news": [
+            {
+              "title": "Бразильский боец Рамос завершил карьеру после поражения на турнире АСА в Санкт‑Петербурге",
+              "url": "https://matchtv.ru/edinoborstva/matchtvnews_NI2399564_Brazilskij_bojec_Ramos_zavershil_karjeru_posle_porazhenija_na_turnire_ASA_v_SanktPeterburge",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "Галиев в 51 год победил экс‑бойца UFC Рамоса на турнире ACA в Санкт‑Петербурге",
+              "url": "https://news.sportbox.ru/Vidy_sporta/edinoborstva/spbnews_NI2399561_Galijev_v_51_god_pobedil_eksbojca_UFC_Ramosa_na_turnire_ACA_v_SanktPeterburge",
+              "source": "Sportbox"
+            },
+            {
+              "title": "51-летний Венер Галиев одержал победу в поединке с 40-летним Дави Рамосом на АСА 211",
+              "url": "https://www.championat.ru/boxing/news-6754420-51-letnij-vener-galiev-oderzhal-pobedu-v-poedinke-s-40-letnim-davi-ramosom-na-asa-211.html",
+              "source": "https://www.championat.ru/"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRQxugkM3fp6RKO_08muU48tRjL6-cek--nOnsu-O2UZtBvMEg3t-5voZbmzT8",
+          "imageSource": "Матч ТВ"
+        },
+        {
+          "title": "смартфон",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T02:40:00.000Z",
+          "news": [
+            {
+              "title": "Минцифры озвучило новую идею, связанную со смартфонами россиян",
+              "url": "https://ura.news/news/1053156422",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Минцифры предложило сделать суверенный ИИ обязательным в четырех сферах",
+              "url": "https://www.vedomosti.ru/technology/articles/2026/12/25/1424144-sdelat-suverennii-ii-obyazatelnim",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Предустановку на смартфоны российских ИИ-помощников сделают обязательной",
+              "url": "https://www.interfax.ru/russia/1139001",
+              "source": "Интерфакс"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTqxDZEuvWtmTpvsGZzO2Yzm5c9xa89xYFkit6LwqzNLcOXJG3RN1dDD4reFmQ",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "иностранцы",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T02:40:00.000Z",
+          "news": [
+            {
+              "title": "В Подмосковье установили минимальный обязательный доход для трудовых мигрантов",
+              "url": "https://www.garant.ru/news/2356293/",
+              "source": "гарант.ру"
+            },
+            {
+              "title": "В Подмосковье мигрантам обязали платить минимум 60 000 рублей в месяц",
+              "url": "https://www.vedomosti.ru/society/news/2026/12/24/1423587-migrantam-obyazali-platit",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Власти России обязали иностранцев сообщать источники дохода при продлении разрешений на проживание. Для участников войны сделано исключение",
+              "url": "https://theins.ru/news/301018",
+              "source": "The Insider"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSTw6ordev8BYHL2YF_ZwL-ufJSZ263sNmPF2Cco7N11Eiudmmi31y7IP_Byng",
+          "imageSource": "гарант.ру"
+        }
+      ]
+    }
+  ]
+}
