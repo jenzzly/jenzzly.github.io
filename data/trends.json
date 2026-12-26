@@ -1,5 +1,5 @@
 {
-  "source": "Google Trends RSS and YouTube Data API",
+  "source": "Google Trends RSS, YouTube Data API, and X trends via TwexAPI",
   "generatedAt": "2026-12-26T10:42:50.802Z",
   "countries": {
     "RW": {
@@ -155,7 +155,7 @@
       "youtubeUpdatedAt": "2026-12-26T10:42:50.802Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/NG.json",
-      "xUpdatedAt": "2026-12-25T12:59:04.905Z",
+      "xUpdatedAt": "2026-12-26T12:21:23.606Z",
       "xError": ""
     },
     "IT": {
@@ -227,7 +227,7 @@
       "youtubeUpdatedAt": "2026-12-26T10:42:50.802Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/GB.json",
-      "xUpdatedAt": "2026-12-25T12:59:04.905Z",
+      "xUpdatedAt": "2026-12-26T12:21:23.606Z",
       "xError": ""
     },
     "AU": {
@@ -281,7 +281,7 @@
       "youtubeUpdatedAt": "2026-12-26T10:42:50.802Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/US.json",
-      "xUpdatedAt": "2026-12-25T12:59:04.905Z",
+      "xUpdatedAt": "2026-12-26T12:21:23.606Z",
       "xError": ""
     },
     "FR": {
@@ -443,7 +443,7 @@
       "youtubeUpdatedAt": "2026-12-26T10:42:50.802Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/IN.json",
-      "xUpdatedAt": "2026-12-25T12:59:04.905Z",
+      "xUpdatedAt": "2026-12-26T12:21:23.606Z",
       "xError": ""
     },
     "KE": {
@@ -461,7 +461,7 @@
       "youtubeUpdatedAt": "2026-12-26T10:42:50.802Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/KE.json",
-      "xUpdatedAt": "2026-12-25T12:59:04.905Z",
+      "xUpdatedAt": "2026-12-26T12:21:23.606Z",
       "xError": ""
     },
     "PK": {
@@ -533,7 +533,7 @@
       "youtubeUpdatedAt": "2026-12-26T10:42:50.802Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/ZA.json",
-      "xUpdatedAt": "2026-12-25T12:59:04.905Z",
+      "xUpdatedAt": "2026-12-26T12:21:23.606Z",
       "xError": ""
     },
     "ID": {
@@ -572,5 +572,6 @@
       "xUpdatedAt": null,
       "xError": ""
     }
-  }
+  },
+  "xUpdatedAt": "2026-12-26T12:21:23.606Z"
 }
