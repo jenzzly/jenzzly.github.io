@@ -495,41 +495,25 @@
   }
 
   /* ------------------------------------------------------------------
-     Why it's trending + share links
+     Related headlines + share links (clean, no "Why" label)
      ------------------------------------------------------------------ */
-  function buildWhy(item) {
+  function buildContext(item) {
     const stories = (item.news || []).filter(
       story => story && story.title && /^https?:\/\//i.test(story.url || '')
     );
 
-    const list = stories.slice(0, 2).map(story => `
-      <li>
-        <a href="${esc(story.url)}" target="_blank" rel="noreferrer">${esc(story.title)}</a>
-        ${story.source ? `<span>${esc(story.source)}</span>` : ''}
-      </li>
-    `).join('');
-
     const explore = `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
 
-    if (list) {
-      return `
-        <div class="trend-why">
-          <span class="why-label">Why it’s trending</span>
-          <ul class="why-list">${list}</ul>
-          <a class="why-explore" href="${esc(explore)}" target="_blank" rel="noreferrer">See related searches on Google Trends ↗</a>
-        </div>
-      `;
-    }
+    const news = stories.slice(0, 2).map(story => `
+      <a class="news-link" href="${esc(story.url)}" target="_blank" rel="noreferrer">
+        ${esc(story.title)}
+        ${story.source ? `<span>${esc(story.source)}</span>` : ''}
+      </a>
+    `).join('');
 
     return `
-      <div class="trend-why">
-        <span class="why-label">Why it’s trending</span>
-        <p class="why-empty">
-          Search interest is rising quickly in ${esc(countryName(state.country))}.
-          Open Google Trends to see related queries and live coverage.
-        </p>
-        <a class="why-explore" href="${esc(explore)}" target="_blank" rel="noreferrer">See related searches on Google Trends ↗</a>
-      </div>
+      ${news ? `<div class="news-links">${news}</div>` : ''}
+      <a class="trend-explore-link" href="${esc(explore)}" target="_blank" rel="noreferrer">Google Trends ↗</a>
     `;
   }
 
@@ -544,7 +528,6 @@
 
     return `
       <div class="card-share" aria-label="Share this trend">
-        <span class="share-label">Share</span>
         <button class="share-btn" type="button" data-share-copy="${esc(url)}">Copy link</button>
         <a class="share-btn" href="https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}" target="_blank" rel="noreferrer">X</a>
         <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}" target="_blank" rel="noreferrer">Facebook</a>
@@ -864,7 +847,7 @@
           ${esc(item.traffic || 'Approximate traffic unavailable')} estimated searches ·
           trending in ${esc(countryName(state.country))}
         </p>
-        ${buildWhy(item)}
+        ${buildContext(item)}
         ${buildShare(item, destination)}
         <div class="card-meta">
           <span>${esc(itemTime(item))}</span>

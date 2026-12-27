@@ -1,5 +1,5 @@
 /* ==========================================================================
-   World Signal — magazine layout + simplified header (no title truncation)
+   World Signal — magazine layout + simplified header
    ========================================================================== */
 
 /* ---------- Top line ---------- */
@@ -888,7 +888,7 @@
   text-transform:uppercase;
 }
 
-/* Full title — no line clamp / no truncation */
+/* Full title — no truncation */
 .magazine-card .stream-copy h3{
   margin:8px 0 6px;
   font:600 clamp(19px,1.6vw,25px)/1.22 var(--serif);
@@ -925,7 +925,7 @@
   cursor:pointer;
 }
 
-/* Full description — no line clamp */
+/* Full description — no truncation */
 .card-dek{
   margin:0 0 10px;
   font-size:12px;
@@ -937,75 +937,45 @@
   overflow-wrap:anywhere;
 }
 
-/* Why it's trending */
-.trend-why{
-  margin:0 0 10px;
-  padding:10px 12px;
-  border-radius:10px;
-  background:rgba(18,36,44,.035);
-  border:1px solid var(--line);
-}
-
-.why-label{
-  display:block;
-  margin-bottom:5px;
-  font-size:8px;
-  font-weight:800;
-  letter-spacing:.9px;
-  text-transform:uppercase;
-  color:var(--coral);
-}
-
-.why-list{
-  margin:0;
-  padding:0;
-  list-style:none;
+/* Related headlines (clean, full text) */
+.news-links{
   display:grid;
   gap:6px;
+  margin:0 0 8px;
 }
 
-.why-list li{
-  font-size:11px;
-  line-height:1.45;
-  color:var(--ink-2);
-}
-
-/* Full news headline — no line clamp / no ellipsis */
-.why-list a{
-  color:var(--ink);
-  text-decoration:none;
-  display:inline;
+.news-link{
+  display:block;
   overflow:visible;
   white-space:normal;
   overflow-wrap:anywhere;
+  font-size:11.5px;
+  line-height:1.45;
+  color:var(--ink);
+  text-decoration:none;
+  font-weight:500;
 }
 
-.why-list a:hover{color:var(--coral)}
+.news-link:hover{color:var(--coral);text-decoration:underline}
 
-.why-list span{
-  margin-left:5px;
+.news-link span{
+  margin-left:6px;
   font-size:9px;
+  font-weight:600;
   color:var(--muted);
   white-space:nowrap;
 }
 
-.why-empty{
-  margin:0 0 5px;
-  font-size:11px;
-  line-height:1.45;
-  color:var(--ink-2);
-}
-
-.why-explore{
+.trend-explore-link{
   display:inline-block;
-  margin-top:6px;
+  margin:0 0 10px;
   font-size:9.5px;
   font-weight:700;
   color:var(--coral);
   text-decoration:none;
 }
 
-.why-explore:hover{text-decoration:underline}
+.trend-explore-link:hover{text-decoration:underline}
 
 /* Share row */
 .card-share{
@@ -1014,15 +984,6 @@
   flex-wrap:wrap;
   gap:5px;
   margin:0 0 10px;
-}
-
-.share-label{
-  font-size:8px;
-  font-weight:800;
-  letter-spacing:.8px;
-  text-transform:uppercase;
-  color:var(--muted);
-  margin-right:2px;
 }
 
 .share-btn{
@@ -1053,22 +1014,6 @@
   border-color:transparent;
   color:var(--coral);
 }
-
-.news-links{margin:0 0 10px}
-
-.news-link{
-  display:inline;
-  overflow:visible;
-  white-space:normal;
-  overflow-wrap:anywhere;
-  font-size:11.5px;
-  line-height:1.45;
-  color:var(--ink);
-  text-decoration:none;
-}
-
-.news-link:hover{color:var(--coral)}
-.news-link span{font-size:9px;color:var(--muted)}
 
 .card-meta{
   display:flex;
