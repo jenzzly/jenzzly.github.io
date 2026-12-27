@@ -1,26 +1,26 @@
 {
   "country": "RU",
-  "updatedAt": "2026-12-27T18:38:26.239Z",
+  "updatedAt": "2026-12-27T22:42:50.627Z",
   "items": [
     {
-      "id": "aEPeH1gs9q4",
-      "title": "Farzonai Khurshed - Bolishtum Zamin Bosha (Official Audio)",
-      "channel": "Farzonai Khurshed",
+      "id": "eVAqhTe7cx4",
+      "title": "Бесконечный ТЕЛЕ-ЧАС | Песня Тенны из Deltarune",
+      "channel": "JF Voice",
       "category": "Music",
-      "publishedAt": "2026-12-26T18:31:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/aEPeH1gs9q4/maxresdefault.jpg",
-      "views": 219336,
-      "url": "https://www.youtube.com/watch?v=aEPeH1gs9q4"
+      "publishedAt": "2026-12-27T13:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/eVAqhTe7cx4/maxresdefault.jpg",
+      "views": 64205,
+      "url": "https://www.youtube.com/watch?v=eVAqhTe7cx4"
     },
     {
-      "id": "hfADvpJeGmQ",
-      "title": "Escape from Tarkov - UNTAR Control Trailer",
-      "channel": "Battlestate",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T07:20:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/hfADvpJeGmQ/maxresdefault.jpg",
-      "views": 433286,
-      "url": "https://www.youtube.com/watch?v=hfADvpJeGmQ"
+      "id": "7PUEpnfkVks",
+      "title": "Гарри Поттер и Философский камень — Трейлер к грядущим сериям (4K Дубляж, 2026)",
+      "channel": "топКино",
+      "category": "Movies",
+      "publishedAt": "2026-12-27T16:24:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/7PUEpnfkVks/maxresdefault.jpg",
+      "views": 67064,
+      "url": "https://www.youtube.com/watch?v=7PUEpnfkVks"
     },
     {
       "id": "6hp3-j0n-AU",
@@ -29,18 +29,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T12:12:41Z",
       "thumbnail": "https://i.ytimg.com/vi/6hp3-j0n-AU/maxresdefault.jpg",
-      "views": 302453,
+      "views": 447293,
       "url": "https://www.youtube.com/watch?v=6hp3-j0n-AU"
     },
     {
-      "id": "ThPrjX2iGX4",
-      "title": "LUNA - Dark Command (Original Mix)",
-      "channel": "LUNAHOUSE",
+      "id": "aEPeH1gs9q4",
+      "title": "Farzonai Khurshed - Bolishtum Zamin Bosha (Official Audio)",
+      "channel": "Farzonai Khurshed",
       "category": "Music",
-      "publishedAt": "2026-12-22T12:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/ThPrjX2iGX4/maxresdefault.jpg",
-      "views": 200519,
-      "url": "https://www.youtube.com/watch?v=ThPrjX2iGX4"
+      "publishedAt": "2026-12-26T18:31:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/aEPeH1gs9q4/maxresdefault.jpg",
+      "views": 257475,
+      "url": "https://www.youtube.com/watch?v=aEPeH1gs9q4"
+    },
+    {
+      "id": "pyCxmKN0zB0",
+      "title": "🪄 ГАРРИ ПОТТЕР - БОЛЬШОЙ ТРЕЙЛЕР. ЧТО ПОКАЗАЛИ?",
+      "channel": "Уголок Твистера",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T16:44:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/pyCxmKN0zB0/maxresdefault.jpg",
+      "views": 12604,
+      "url": "https://www.youtube.com/watch?v=pyCxmKN0zB0"
     },
     {
       "id": "RkE602n0_-s",
@@ -49,18 +59,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T12:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/RkE602n0_-s/maxresdefault.jpg",
-      "views": 387672,
+      "views": 520162,
       "url": "https://www.youtube.com/watch?v=RkE602n0_-s"
     },
     {
-      "id": "eVAqhTe7cx4",
-      "title": "Бесконечный ТЕЛЕ-ЧАС | Песня Тенны из Deltarune",
-      "channel": "JF Voice",
+      "id": "ThPrjX2iGX4",
+      "title": "LUNA - Dark Command (Original Mix)",
+      "channel": "LUNAHOUSE",
       "category": "Music",
-      "publishedAt": "2026-12-27T13:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/eVAqhTe7cx4/maxresdefault.jpg",
-      "views": 41850,
-      "url": "https://www.youtube.com/watch?v=eVAqhTe7cx4"
+      "publishedAt": "2026-12-22T12:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/ThPrjX2iGX4/maxresdefault.jpg",
+      "views": 231372,
+      "url": "https://www.youtube.com/watch?v=ThPrjX2iGX4"
+    },
+    {
+      "id": "hfADvpJeGmQ",
+      "title": "Escape from Tarkov - UNTAR Control Trailer",
+      "channel": "Battlestate",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T07:20:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/hfADvpJeGmQ/maxresdefault.jpg",
+      "views": 441563,
+      "url": "https://www.youtube.com/watch?v=hfADvpJeGmQ"
     },
     {
       "id": "7xflJplL4No",
@@ -69,7 +89,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T07:59:20Z",
       "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/maxresdefault.jpg",
-      "views": 9965506,
+      "views": 10403353,
       "url": "https://www.youtube.com/watch?v=7xflJplL4No"
     },
     {
@@ -79,28 +99,8 @@
       "category": "Music",
       "publishedAt": "2026-12-26T14:00:20Z",
       "thumbnail": "https://i.ytimg.com/vi/v7QfjdmjhDY/maxresdefault.jpg",
-      "views": 933969,
+      "views": 1008987,
       "url": "https://www.youtube.com/watch?v=v7QfjdmjhDY"
-    },
-    {
-      "id": "HLBkttAHaro",
-      "title": "БОННИ СНЕС ДВЕРЬ И ВОРВАЛСЯ В ОФИС",
-      "channel": "windy31",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:30:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/HLBkttAHaro/maxresdefault.jpg",
-      "views": 213293,
-      "url": "https://www.youtube.com/watch?v=HLBkttAHaro"
-    },
-    {
-      "id": "ja5haw70_AM",
-      "title": "Ведьмы не стареют",
-      "channel": "Семёновна - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T10:04:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/ja5haw70_AM/maxresdefault.jpg",
-      "views": 75878,
-      "url": "https://www.youtube.com/watch?v=ja5haw70_AM"
     },
     {
       "id": "X-dF3mc3V2U",
@@ -109,58 +109,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T12:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/X-dF3mc3V2U/maxresdefault.jpg",
-      "views": 128482,
+      "views": 211811,
       "url": "https://www.youtube.com/watch?v=X-dF3mc3V2U"
     },
     {
-      "id": "r7UGx55qgkU",
-      "title": "Arshavir Martirosyan & Dj Lyoff - Irar Nman (Official Music Video 2027)",
-      "channel": "Аршавир Мартиросян",
+      "id": "ja5haw70_AM",
+      "title": "Ведьмы не стареют",
+      "channel": "Семёновна - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-26T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/r7UGx55qgkU/maxresdefault.jpg",
-      "views": 410567,
-      "url": "https://www.youtube.com/watch?v=r7UGx55qgkU"
-    },
-    {
-      "id": "P8CWDQ0eADA",
-      "title": "ПРОЩАЙ😭 ПОСЛЕДНИЙ АДМИН АБЬЮЗ БЕНА… УКРАДИ ЯЙЦО РОБЛОКС",
-      "channel": "EroxBlox",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T10:06:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/P8CWDQ0eADA/maxresdefault.jpg",
-      "views": 292777,
-      "url": "https://www.youtube.com/watch?v=P8CWDQ0eADA"
-    },
-    {
-      "id": "Vf-WdBjPmnw",
-      "title": "Don Omar - Danza Kuduro Remix",
-      "channel": "Mohib Beats",
-      "category": "Music",
-      "publishedAt": "2026-12-06T15:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/maxresdefault.jpg",
-      "views": 2188724,
-      "url": "https://www.youtube.com/watch?v=Vf-WdBjPmnw"
-    },
-    {
-      "id": "i4gTi4QkYLg",
-      "title": "ДАНЯ vs АРТКУЛ 😱 ДУЭЛЬ НА ФЛЕШКУ НЕКРОМАНСЕР, НО ДАНЯ ИГРАЕТ С ЧИТАМИ",
-      "channel": "Holdik",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T09:11:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/i4gTi4QkYLg/maxresdefault.jpg",
-      "views": 161601,
-      "url": "https://www.youtube.com/watch?v=i4gTi4QkYLg"
-    },
-    {
-      "id": "TF55XGQnZRA",
-      "title": "Ленинград — Кефир (Премьера клипа 2026)",
-      "channel": "Ленинград",
-      "category": "Music",
-      "publishedAt": "2026-12-25T09:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/TF55XGQnZRA/maxresdefault.jpg",
-      "views": 692114,
-      "url": "https://www.youtube.com/watch?v=TF55XGQnZRA"
+      "publishedAt": "2026-12-17T10:04:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/ja5haw70_AM/maxresdefault.jpg",
+      "views": 81111,
+      "url": "https://www.youtube.com/watch?v=ja5haw70_AM"
     },
     {
       "id": "61_XWlnsyY8",
@@ -169,18 +129,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T15:31:05Z",
       "thumbnail": "https://i.ytimg.com/vi/61_XWlnsyY8/maxresdefault.jpg",
-      "views": 84246,
+      "views": 196557,
       "url": "https://www.youtube.com/watch?v=61_XWlnsyY8"
     },
     {
-      "id": "-m6ygoA4db4",
-      "title": "Ernest Ogannesyan – Mi Hamemati (Official Music Video)",
-      "channel": "Ernest Ogannesyan",
+      "id": "r7UGx55qgkU",
+      "title": "Arshavir Martirosyan & Dj Lyoff - Irar Nman (Official Music Video 2027)",
+      "channel": "Аршавир Мартиросян",
       "category": "Music",
-      "publishedAt": "2026-12-27T14:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/-m6ygoA4db4/maxresdefault.jpg",
-      "views": 22273,
-      "url": "https://www.youtube.com/watch?v=-m6ygoA4db4"
+      "publishedAt": "2026-12-26T10:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/r7UGx55qgkU/maxresdefault.jpg",
+      "views": 458235,
+      "url": "https://www.youtube.com/watch?v=r7UGx55qgkU"
     },
     {
       "id": "BQ4C4q6nRQ0",
@@ -189,38 +149,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T11:05:38Z",
       "thumbnail": "https://i.ytimg.com/vi/BQ4C4q6nRQ0/maxresdefault.jpg",
-      "views": 91842,
+      "views": 142346,
       "url": "https://www.youtube.com/watch?v=BQ4C4q6nRQ0"
     },
     {
-      "id": "KB6kU0T4hzA",
-      "title": "Chechen Zikr",
-      "channel": "ADAT GRACE - Topic",
+      "id": "Vf-WdBjPmnw",
+      "title": "Don Omar - Danza Kuduro Remix",
+      "channel": "Mohib Beats",
       "category": "Music",
-      "publishedAt": "2026-12-23T11:08:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/KB6kU0T4hzA/maxresdefault.jpg",
-      "views": 24368,
-      "url": "https://www.youtube.com/watch?v=KB6kU0T4hzA"
-    },
-    {
-      "id": "Q2bb-HoDsbQ",
-      "title": "МЫ ПЕРЕСТАЛИ БЫТЬ ДРУЗЬЯМИ ПОСЛЕ ЭТОГО! НОВОГОДНИЙ PUMMEL PARTY",
-      "channel": "Joe Speen",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T10:01:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q2bb-HoDsbQ/maxresdefault.jpg",
-      "views": 97043,
-      "url": "https://www.youtube.com/watch?v=Q2bb-HoDsbQ"
-    },
-    {
-      "id": "hahoRj70fAk",
-      "title": "Bye Bye 2026 🎻 No More War — Happy New Year 2027 | LustDeep (Emotional Violin)",
-      "channel": "LustDeep",
-      "category": "Music",
-      "publishedAt": "2026-12-22T11:15:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/hahoRj70fAk/maxresdefault.jpg",
-      "views": 286868,
-      "url": "https://www.youtube.com/watch?v=hahoRj70fAk"
+      "publishedAt": "2026-12-06T15:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/maxresdefault.jpg",
+      "views": 2297797,
+      "url": "https://www.youtube.com/watch?v=Vf-WdBjPmnw"
     },
     {
       "id": "y4XuEuOyvKE",
@@ -229,18 +169,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T14:18:30Z",
       "thumbnail": "https://i.ytimg.com/vi/y4XuEuOyvKE/maxresdefault.jpg",
-      "views": 42992,
+      "views": 86438,
       "url": "https://www.youtube.com/watch?v=y4XuEuOyvKE"
     },
     {
-      "id": "P95k8tIKz4M",
-      "title": "2 ПЕСНИ ОТ ЭДУАРДА ❤️ Ах, душа / Если трудно, не молчи | Душевные песни о жизни | Эдуард Мика",
-      "channel": "Mika Hit Music",
+      "id": "TF55XGQnZRA",
+      "title": "Ленинград — Кефир (Премьера клипа 2026)",
+      "channel": "Ленинград",
       "category": "Music",
-      "publishedAt": "2026-12-24T10:50:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/P95k8tIKz4M/maxresdefault.jpg",
-      "views": 110249,
-      "url": "https://www.youtube.com/watch?v=P95k8tIKz4M"
+      "publishedAt": "2026-12-25T09:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/TF55XGQnZRA/maxresdefault.jpg",
+      "views": 744902,
+      "url": "https://www.youtube.com/watch?v=TF55XGQnZRA"
     },
     {
       "id": "saxJc4Ud_pQ",
@@ -249,328 +189,78 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T14:19:16Z",
       "thumbnail": "https://i.ytimg.com/vi/saxJc4Ud_pQ/maxresdefault.jpg",
-      "views": 37762,
+      "views": 83992,
       "url": "https://www.youtube.com/watch?v=saxJc4Ud_pQ"
     },
     {
-      "id": "xSHWN9dj0p0",
-      "title": "JANAGA & MACAN - Там далеко (Safaryan Remix) #afrobeat #remix 2027",
-      "channel": "Safaryan BeatS",
+      "id": "KB6kU0T4hzA",
+      "title": "Chechen Zikr",
+      "channel": "ADAT GRACE - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-12T14:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/xSHWN9dj0p0/maxresdefault.jpg",
-      "views": 64734,
-      "url": "https://www.youtube.com/watch?v=xSHWN9dj0p0"
+      "publishedAt": "2026-12-23T11:08:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/KB6kU0T4hzA/maxresdefault.jpg",
+      "views": 26644,
+      "url": "https://www.youtube.com/watch?v=KB6kU0T4hzA"
     },
     {
-      "id": "46unptIZ--k",
-      "title": "ЗАПУСТИЛ САЛЮТ ДЛЯ ХОЛИБАМА И КВИНКИ НА НОВЫЙ ГОД! СЕКРЕТНАЯ КОНЦОВКА В ПОБЕГЕ ОТ БЛОГЕРА",
-      "channel": "Holy Baam",
-      "category": "Comedy",
-      "publishedAt": "2026-12-27T12:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/46unptIZ--k/maxresdefault.jpg",
-      "views": 137895,
-      "url": "https://www.youtube.com/watch?v=46unptIZ--k"
-    },
-    {
-      "id": "NkbM6NlnU8Q",
-      "title": "Счастье вокруг",
-      "channel": "Руслан Добрый f - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-21T09:10:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/NkbM6NlnU8Q/maxresdefault.jpg",
-      "views": 67447,
-      "url": "https://www.youtube.com/watch?v=NkbM6NlnU8Q"
-    },
-    {
-      "id": "-7IZ9-i4h04",
-      "title": "Хейтеры нейрослопа - толпа с низким IQ",
-      "channel": "IXBT Games",
+      "id": "HLBkttAHaro",
+      "title": "БОННИ СНЕС ДВЕРЬ И ВОРВАЛСЯ В ОФИС",
+      "channel": "windy31",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T14:12:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/-7IZ9-i4h04/maxresdefault.jpg",
-      "views": 51296,
-      "url": "https://www.youtube.com/watch?v=-7IZ9-i4h04"
+      "publishedAt": "2026-12-27T07:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/HLBkttAHaro/maxresdefault.jpg",
+      "views": 262883,
+      "url": "https://www.youtube.com/watch?v=HLBkttAHaro"
     },
     {
-      "id": "Lp1wgkBWVd8",
-      "title": "All Eyes On Me  - Hussein Arbabi Remix (Night Lovell, Bones) Deep House ",
-      "channel": "Hüssein Arbabi",
+      "id": "-m6ygoA4db4",
+      "title": "Ernest Ogannesyan – Mi Hamemati (Official Music Video)",
+      "channel": "Ernest Ogannesyan",
       "category": "Music",
-      "publishedAt": "2026-12-20T13:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/Lp1wgkBWVd8/maxresdefault.jpg",
-      "views": 436939,
-      "url": "https://www.youtube.com/watch?v=Lp1wgkBWVd8"
+      "publishedAt": "2026-12-27T14:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/-m6ygoA4db4/maxresdefault.jpg",
+      "views": 48738,
+      "url": "https://www.youtube.com/watch?v=-m6ygoA4db4"
     },
     {
-      "id": "9ZINR8Ho2h0",
-      "title": "КАКАЯ НОВОГОДНЯЯ ТАЧКА СМОЖЕТ ЗАБРАТЬСЯ ПО СТУПЕНЬКАМ ЛЕСТНИЦЫ В КОСМОС! ЭКСПЕРИМЕНТЫ ГТА 5",
-      "channel": "Джел",
+      "id": "P8CWDQ0eADA",
+      "title": "ПРОЩАЙ😭 ПОСЛЕДНИЙ АДМИН АБЬЮЗ БЕНА… УКРАДИ ЯЙЦО РОБЛОКС",
+      "channel": "EroxBlox",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T11:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/9ZINR8Ho2h0/maxresdefault.jpg",
-      "views": 103424,
-      "url": "https://www.youtube.com/watch?v=9ZINR8Ho2h0"
+      "publishedAt": "2026-12-27T10:06:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/P8CWDQ0eADA/maxresdefault.jpg",
+      "views": 350345,
+      "url": "https://www.youtube.com/watch?v=P8CWDQ0eADA"
     },
     {
-      "id": "ABVILguNvws",
-      "title": "Şebnem Tovuzlu ft Rovik Safarov - Hardasan Ömrüm",
-      "channel": "Şəbnəm Tovuzlu",
+      "id": "hahoRj70fAk",
+      "title": "Bye Bye 2026 🎻 No More War — Happy New Year 2027 | LustDeep (Emotional Violin)",
+      "channel": "LustDeep",
       "category": "Music",
-      "publishedAt": "2026-12-19T14:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/ABVILguNvws/maxresdefault.jpg",
-      "views": 227736,
-      "url": "https://www.youtube.com/watch?v=ABVILguNvws"
+      "publishedAt": "2026-12-22T11:15:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/hahoRj70fAk/maxresdefault.jpg",
+      "views": 321602,
+      "url": "https://www.youtube.com/watch?v=hahoRj70fAk"
     },
     {
-      "id": "FHR8vWObk9M",
-      "title": "ЗАСТРЯЛ В БЕСКОНЕЧНОМ БАССЕЙНЕ С АНОМАЛИЯМИ в Pool Loop",
-      "channel": "EugeneSagaz",
+      "id": "i4gTi4QkYLg",
+      "title": "ДАНЯ vs АРТКУЛ 😱 ДУЭЛЬ НА ФЛЕШКУ НЕКРОМАНСЕР, НО ДАНЯ ИГРАЕТ С ЧИТАМИ",
+      "channel": "Holdik",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T09:47:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/FHR8vWObk9M/maxresdefault.jpg",
-      "views": 85411,
-      "url": "https://www.youtube.com/watch?v=FHR8vWObk9M"
+      "publishedAt": "2026-12-27T09:11:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/i4gTi4QkYLg/maxresdefault.jpg",
+      "views": 199866,
+      "url": "https://www.youtube.com/watch?v=i4gTi4QkYLg"
     },
     {
-      "id": "kNLL5dlF-Fk",
-      "title": "Не зови, не слышу (Elyxo Remix)",
-      "channel": "Elyxo",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T10:07:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/kNLL5dlF-Fk/maxresdefault.jpg",
-      "views": 182744,
-      "url": "https://www.youtube.com/watch?v=kNLL5dlF-Fk"
-    },
-    {
-      "id": "GpPBXY8quOM",
-      "title": "😰СОЗДАВАЙ ОРУЖИЕ из ВСЕГО в Роблокс! + Кабан",
-      "channel": "FixPlay - Роблокс",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T15:02:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/GpPBXY8quOM/maxresdefault.jpg",
-      "views": 24855,
-      "url": "https://www.youtube.com/watch?v=GpPBXY8quOM"
-    },
-    {
-      "id": "7Bk2dAM0yEA",
-      "title": "Когда молчит душа ❤️ / VDTINA — Авторская песня 2026",
-      "channel": "VDTINA ",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T13:47:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/7Bk2dAM0yEA/maxresdefault.jpg",
-      "views": 50270,
-      "url": "https://www.youtube.com/watch?v=7Bk2dAM0yEA"
-    },
-    {
-      "id": "8F6oJSUTjHQ",
-      "title": "ЭТО Стоило 100 часов игры в Blox Fruits..",
-      "channel": "vankay",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T12:04:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/8F6oJSUTjHQ/maxresdefault.jpg",
-      "views": 53611,
-      "url": "https://www.youtube.com/watch?v=8F6oJSUTjHQ"
-    },
-    {
-      "id": "6HYgJwo7jzI",
-      "title": "MUXIBOSH - One More Night (Original Mix)",
-      "channel": "MUXIBOSH",
+      "id": "P95k8tIKz4M",
+      "title": "2 ПЕСНИ ОТ ЭДУАРДА ❤️ Ах, душа / Если трудно, не молчи | Душевные песни о жизни | Эдуард Мика",
+      "channel": "Mika Hit Music",
       "category": "Music",
-      "publishedAt": "2026-12-19T19:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/6HYgJwo7jzI/maxresdefault.jpg",
-      "views": 140420,
-      "url": "https://www.youtube.com/watch?v=6HYgJwo7jzI"
-    },
-    {
-      "id": "5-9HFTlTfzU",
-      "title": "Фаргос заставил меня заново учиться играть в Террарию",
-      "channel": "Молвин",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T12:00:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/5-9HFTlTfzU/maxresdefault.jpg",
-      "views": 84001,
-      "url": "https://www.youtube.com/watch?v=5-9HFTlTfzU"
-    },
-    {
-      "id": "BehmOOdXJUU",
-      "title": "Nilufar Usmonova & Aziz Yuldashev - Özim (Lyric Video)",
-      "channel": "Nilufar Usmonova",
-      "category": "Music",
-      "publishedAt": "2026-12-25T11:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/BehmOOdXJUU/maxresdefault.jpg",
-      "views": 314467,
-      "url": "https://www.youtube.com/watch?v=BehmOOdXJUU"
-    },
-    {
-      "id": "uEITWt7mC70",
-      "title": "ЭД ОЦЕНИВАЕТ НОВОГОДНИЕ КОСТЮМЫ НП🎅| НП ВКЛЮЧИЛИ ВЕБКИ на СТРИМЕ",
-      "channel": "ФЕРАНСТЕН - НАРЕЗКИ",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T06:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/uEITWt7mC70/maxresdefault.jpg",
-      "views": 62473,
-      "url": "https://www.youtube.com/watch?v=uEITWt7mC70"
-    },
-    {
-      "id": "sISK0kLAZqA",
-      "title": "اجرای دوگانه آهنگ مست - دوکانای زیر دیبالی Farahnaz - Dokanay Zer Debali | New Afghan Song 2027",
-      "channel": "FARAHNAZ AI",
-      "category": "Music",
-      "publishedAt": "2026-12-19T15:24:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/sISK0kLAZqA/maxresdefault.jpg",
-      "views": 256111,
-      "url": "https://www.youtube.com/watch?v=sISK0kLAZqA"
-    },
-    {
-      "id": "HvCJHYY8_J4",
-      "title": "МЕНЯ ЗАБАНИЛИ в PREMIER РЕЖИМЕ в CS2",
-      "channel": "Делайт",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T13:23:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/HvCJHYY8_J4/maxresdefault.jpg",
-      "views": 54656,
-      "url": "https://www.youtube.com/watch?v=HvCJHYY8_J4"
-    },
-    {
-      "id": "KHDwVaNP6AM",
-      "title": "A Heart That Doesn't Freeze | Mystic Folk Trance & Surreal Winter Visual Poem",
-      "channel": "Echos Surreal AI Art",
-      "category": "Movies",
-      "publishedAt": "2026-12-11T17:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/KHDwVaNP6AM/maxresdefault.jpg",
-      "views": 1003511,
-      "url": "https://www.youtube.com/watch?v=KHDwVaNP6AM"
-    },
-    {
-      "id": "iAinVVb_Xs0",
-      "title": "ЭТА МИЛАЯ ИГРА ПРО ПАЗЗЛЫ... ТРАВМИРОВАЛА МЕНЯ.",
-      "channel": "ShadowPriestok - Евгений Чернявский",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T12:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/iAinVVb_Xs0/maxresdefault.jpg",
-      "views": 465882,
-      "url": "https://www.youtube.com/watch?v=iAinVVb_Xs0"
-    },
-    {
-      "id": "IfNT8tGJ68k",
-      "title": "Ваня Дмитриенко - Навсегда (Mood Video)",
-      "channel": "Ваня Дмитриенко",
-      "category": "Music",
-      "publishedAt": "2026-12-26T10:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/IfNT8tGJ68k/maxresdefault.jpg",
-      "views": 98872,
-      "url": "https://www.youtube.com/watch?v=IfNT8tGJ68k"
-    },
-    {
-      "id": "cDjVLxgTLI0",
-      "title": "Прошел Проверку с ИИ Читом в Minecraft",
-      "channel": "Nether Play",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T12:36:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/cDjVLxgTLI0/maxresdefault.jpg",
-      "views": 23627,
-      "url": "https://www.youtube.com/watch?v=cDjVLxgTLI0"
-    },
-    {
-      "id": "7BSwMIxovHI",
-      "title": "Квашеная - ПОЛЬКА (Lyric video)❤️",
-      "channel": "Саша Квашеная",
-      "category": "Music",
-      "publishedAt": "2026-12-25T08:04:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/7BSwMIxovHI/maxresdefault.jpg",
-      "views": 485248,
-      "url": "https://www.youtube.com/watch?v=7BSwMIxovHI"
-    },
-    {
-      "id": "oPputn4WhZ4",
-      "title": "9 ЛВЛ ДУМАЕТ ЧТО РЕАЛЬНО ИГРАЕТ НА 3500 ЭЛО!",
-      "channel": "Kuro",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T12:59:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/oPputn4WhZ4/maxresdefault.jpg",
-      "views": 47493,
-      "url": "https://www.youtube.com/watch?v=oPputn4WhZ4"
-    },
-    {
-      "id": "WFyUzw0sme0",
-      "title": "XELARS - Hamov Music ",
-      "channel": "Hamov Music",
-      "category": "Music",
-      "publishedAt": "2026-12-21T14:53:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/WFyUzw0sme0/maxresdefault.jpg",
-      "views": 362389,
-      "url": "https://www.youtube.com/watch?v=WFyUzw0sme0"
-    },
-    {
-      "id": "Si3PwgP6PoI",
-      "title": "Plants vs Zombies но СДВГ!",
-      "channel": "EnoT",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T15:08:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/Si3PwgP6PoI/maxresdefault.jpg",
-      "views": 25192,
-      "url": "https://www.youtube.com/watch?v=Si3PwgP6PoI"
-    },
-    {
-      "id": "IKlSLJ4MWtY",
-      "title": "Стоп стоп стоп музыка",
-      "channel": "Песни Нашего Двора - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-24T21:38:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/IKlSLJ4MWtY/maxresdefault.jpg",
-      "views": 59400,
-      "url": "https://www.youtube.com/watch?v=IKlSLJ4MWtY"
-    },
-    {
-      "id": "bjuJExHDe10",
-      "title": "РОБЛОКС, НО С КАЖДЫМ УРОВНЕМ МЫ СТАНОВИМСЯ МЕНЬШЕ!😱😭",
-      "channel": "i_roblox_queen",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/bjuJExHDe10/maxresdefault.jpg",
-      "views": 112756,
-      "url": "https://www.youtube.com/watch?v=bjuJExHDe10"
-    },
-    {
-      "id": "TF2MUxd8g3c",
-      "title": "Xudam Tenha Tenha Dilem - Fars Qemli Mahni (Remix Arif Feda) TikTok Trend ",
-      "channel": "Arif Feda Official",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-21T08:36:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/TF2MUxd8g3c/maxresdefault.jpg",
-      "views": 175520,
-      "url": "https://www.youtube.com/watch?v=TF2MUxd8g3c"
-    },
-    {
-      "id": "H_6Ks--WJ5g",
-      "title": "Windows",
-      "channel": "Big Baby Tape - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-24T21:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/H_6Ks--WJ5g/maxresdefault.jpg",
-      "views": 651850,
-      "url": "https://www.youtube.com/watch?v=H_6Ks--WJ5g"
-    },
-    {
-      "id": "AdeO0E-D0rY",
-      "title": "СПАСАЕМ ПОДРУГУ ИЗ ЛАП МАНЬЯКА | Ice Scream #2",
-      "channel": "Anniemia",
-      "category": "Comedy",
-      "publishedAt": "2026-12-27T12:38:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/AdeO0E-D0rY/maxresdefault.jpg",
-      "views": 28515,
-      "url": "https://www.youtube.com/watch?v=AdeO0E-D0rY"
-    },
-    {
-      "id": "CQoI1ObafBM",
-      "title": "Miyagi & A.Panda – Minor (YuBoty Cover)",
-      "channel": "YuBoty",
-      "category": "Music",
-      "publishedAt": "2026-12-22T08:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/CQoI1ObafBM/maxresdefault.jpg",
-      "views": 168157,
-      "url": "https://www.youtube.com/watch?v=CQoI1ObafBM"
+      "publishedAt": "2026-12-24T10:50:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/P95k8tIKz4M/maxresdefault.jpg",
+      "views": 117381,
+      "url": "https://www.youtube.com/watch?v=P95k8tIKz4M"
     },
     {
       "id": "DstCvj5vZHA",
@@ -579,58 +269,78 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T15:29:29Z",
       "thumbnail": "https://i.ytimg.com/vi/DstCvj5vZHA/maxresdefault.jpg",
-      "views": 33702,
+      "views": 113993,
       "url": "https://www.youtube.com/watch?v=DstCvj5vZHA"
     },
     {
-      "id": "FobqEVCOGGs",
-      "title": "Выступление Софии Горбуновой на Большом праздничном концерте «Песни от всей души» в Кремле",
-      "channel": "София Горбунова",
+      "id": "xSHWN9dj0p0",
+      "title": "JANAGA & MACAN - Там далеко (Safaryan Remix) #afrobeat #remix 2027",
+      "channel": "Safaryan BeatS",
       "category": "Music",
-      "publishedAt": "2026-12-26T05:33:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/FobqEVCOGGs/maxresdefault.jpg",
-      "views": 76130,
-      "url": "https://www.youtube.com/watch?v=FobqEVCOGGs"
+      "publishedAt": "2026-12-12T14:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/xSHWN9dj0p0/maxresdefault.jpg",
+      "views": 68923,
+      "url": "https://www.youtube.com/watch?v=xSHWN9dj0p0"
     },
     {
-      "id": "_lnsKAi1wac",
-      "title": "С ПОЛНОГО НУЛЯ ДО БИЗНЕСА на БЛЕК РАША #2 КАК ЗАРАБОТАТЬ 50КК ЗА 24 ЧАСА на BLACK RUSSIA?",
-      "channel": "ENZO",
+      "id": "GpPBXY8quOM",
+      "title": "😰СОЗДАВАЙ ОРУЖИЕ из ВСЕГО в Роблокс! + Кабан",
+      "channel": "FixPlay - Роблокс",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T15:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/_lnsKAi1wac/maxresdefault.jpg",
-      "views": 22760,
-      "url": "https://www.youtube.com/watch?v=_lnsKAi1wac"
+      "publishedAt": "2026-12-27T15:02:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/GpPBXY8quOM/maxresdefault.jpg",
+      "views": 56054,
+      "url": "https://www.youtube.com/watch?v=GpPBXY8quOM"
     },
     {
-      "id": "BGxm4oECWJs",
-      "title": "Полный ЛОР Донт Старв Тугезер за 40 минут",
-      "channel": "Fantomasik",
+      "id": "NkbM6NlnU8Q",
+      "title": "Счастье вокруг",
+      "channel": "Руслан Добрый f - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-21T09:10:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/NkbM6NlnU8Q/maxresdefault.jpg",
+      "views": 72328,
+      "url": "https://www.youtube.com/watch?v=NkbM6NlnU8Q"
+    },
+    {
+      "id": "Q2bb-HoDsbQ",
+      "title": "МЫ ПЕРЕСТАЛИ БЫТЬ ДРУЗЬЯМИ ПОСЛЕ ЭТОГО! НОВОГОДНИЙ PUMMEL PARTY",
+      "channel": "Joe Speen",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T10:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/BGxm4oECWJs/maxresdefault.jpg",
-      "views": 44252,
-      "url": "https://www.youtube.com/watch?v=BGxm4oECWJs"
+      "publishedAt": "2026-12-27T10:01:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q2bb-HoDsbQ/maxresdefault.jpg",
+      "views": 134411,
+      "url": "https://www.youtube.com/watch?v=Q2bb-HoDsbQ"
     },
     {
-      "id": "UpKg0E4MGwg",
-      "title": "ЛУЧШИЙ ГОД В ИСТОРИИ ИГР",
-      "channel": "itpedia",
-      "category": "Technology",
-      "publishedAt": "2026-12-26T07:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/UpKg0E4MGwg/maxresdefault.jpg",
-      "views": 777734,
-      "url": "https://www.youtube.com/watch?v=UpKg0E4MGwg"
+      "id": "Lp1wgkBWVd8",
+      "title": "All Eyes On Me  - Hussein Arbabi Remix (Night Lovell, Bones) Deep House ",
+      "channel": "Hüssein Arbabi",
+      "category": "Music",
+      "publishedAt": "2026-12-20T13:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/Lp1wgkBWVd8/maxresdefault.jpg",
+      "views": 465276,
+      "url": "https://www.youtube.com/watch?v=Lp1wgkBWVd8"
     },
     {
-      "id": "YDLiv3lYVIk",
-      "title": "МАГНИТНАЯ РЫБАЛКА ► DrainSim #2",
-      "channel": "Kuplinov ► Play",
+      "id": "-7IZ9-i4h04",
+      "title": "Хейтеры нейрослопа - толпа с низким IQ",
+      "channel": "IXBT Games",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T15:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/YDLiv3lYVIk/maxresdefault.jpg",
-      "views": 257110,
-      "url": "https://www.youtube.com/watch?v=YDLiv3lYVIk"
+      "publishedAt": "2026-12-27T14:12:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/-7IZ9-i4h04/maxresdefault.jpg",
+      "views": 97549,
+      "url": "https://www.youtube.com/watch?v=-7IZ9-i4h04"
+    },
+    {
+      "id": "kNLL5dlF-Fk",
+      "title": "Не зови, не слышу (Elyxo Remix)",
+      "channel": "Elyxo",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-22T10:07:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/kNLL5dlF-Fk/maxresdefault.jpg",
+      "views": 195125,
+      "url": "https://www.youtube.com/watch?v=kNLL5dlF-Fk"
     },
     {
       "id": "rDkdbfw-Z5U",
@@ -639,8 +349,218 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T15:50:34Z",
       "thumbnail": "https://i.ytimg.com/vi/rDkdbfw-Z5U/maxresdefault.jpg",
-      "views": 19612,
+      "views": 59106,
       "url": "https://www.youtube.com/watch?v=rDkdbfw-Z5U"
+    },
+    {
+      "id": "ABVILguNvws",
+      "title": "Şebnem Tovuzlu ft Rovik Safarov - Hardasan Ömrüm",
+      "channel": "Şəbnəm Tovuzlu",
+      "category": "Music",
+      "publishedAt": "2026-12-19T14:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/ABVILguNvws/maxresdefault.jpg",
+      "views": 238477,
+      "url": "https://www.youtube.com/watch?v=ABVILguNvws"
+    },
+    {
+      "id": "vN6eMv9MOQI",
+      "title": "НОВОГОДНЕЕ ОБНОВЛЕНИЕ НА АРИЗОНА РП! Андрей Гайдулян, Big Russian Boss",
+      "channel": "Arizona Games",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T16:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/vN6eMv9MOQI/maxresdefault.jpg",
+      "views": 27663,
+      "url": "https://www.youtube.com/watch?v=vN6eMv9MOQI"
+    },
+    {
+      "id": "7Bk2dAM0yEA",
+      "title": "Когда молчит душа ❤️ / VDTINA — Авторская песня 2026",
+      "channel": "VDTINA ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T13:47:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/7Bk2dAM0yEA/maxresdefault.jpg",
+      "views": 51779,
+      "url": "https://www.youtube.com/watch?v=7Bk2dAM0yEA"
+    },
+    {
+      "id": "Si3PwgP6PoI",
+      "title": "Plants vs Zombies но СДВГ!",
+      "channel": "EnoT",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T15:08:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/Si3PwgP6PoI/maxresdefault.jpg",
+      "views": 66428,
+      "url": "https://www.youtube.com/watch?v=Si3PwgP6PoI"
+    },
+    {
+      "id": "6HYgJwo7jzI",
+      "title": "MUXIBOSH - One More Night (Original Mix)",
+      "channel": "MUXIBOSH",
+      "category": "Music",
+      "publishedAt": "2026-12-19T19:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/6HYgJwo7jzI/maxresdefault.jpg",
+      "views": 151029,
+      "url": "https://www.youtube.com/watch?v=6HYgJwo7jzI"
+    },
+    {
+      "id": "9HZ0XnV7pR0",
+      "title": "ТАИНСТВЕННЫЙ ЛИФТ",
+      "channel": "Фрикозоид",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T21:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/9HZ0XnV7pR0/maxresdefault.jpg",
+      "views": 540495,
+      "url": "https://www.youtube.com/watch?v=9HZ0XnV7pR0"
+    },
+    {
+      "id": "BehmOOdXJUU",
+      "title": "Nilufar Usmonova & Aziz Yuldashev - Özim (Lyric Video)",
+      "channel": "Nilufar Usmonova",
+      "category": "Music",
+      "publishedAt": "2026-12-25T11:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/BehmOOdXJUU/maxresdefault.jpg",
+      "views": 324210,
+      "url": "https://www.youtube.com/watch?v=BehmOOdXJUU"
+    },
+    {
+      "id": "HvCJHYY8_J4",
+      "title": "МЕНЯ ЗАБАНИЛИ в PREMIER РЕЖИМЕ в CS2",
+      "channel": "Делайт",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T13:23:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/HvCJHYY8_J4/maxresdefault.jpg",
+      "views": 100068,
+      "url": "https://www.youtube.com/watch?v=HvCJHYY8_J4"
+    },
+    {
+      "id": "sISK0kLAZqA",
+      "title": "اجرای دوگانه آهنگ مست - دوکانای زیر دیبالی Farahnaz - Dokanay Zer Debali | New Afghan Song 2027",
+      "channel": "FARAHNAZ AI",
+      "category": "Music",
+      "publishedAt": "2026-12-19T15:24:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/sISK0kLAZqA/maxresdefault.jpg",
+      "views": 269426,
+      "url": "https://www.youtube.com/watch?v=sISK0kLAZqA"
+    },
+    {
+      "id": "_lnsKAi1wac",
+      "title": "С ПОЛНОГО НУЛЯ ДО БИЗНЕСА на БЛЕК РАША #2 КАК ЗАРАБОТАТЬ 50КК ЗА 24 ЧАСА на BLACK RUSSIA?",
+      "channel": "ENZO",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T15:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/_lnsKAi1wac/maxresdefault.jpg",
+      "views": 57698,
+      "url": "https://www.youtube.com/watch?v=_lnsKAi1wac"
+    },
+    {
+      "id": "B0s3EgYnzuI",
+      "title": "Tatev Asatryan - Nor Tari",
+      "channel": "Tatev Asatryan",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T16:54:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/B0s3EgYnzuI/maxresdefault.jpg",
+      "views": 41339,
+      "url": "https://www.youtube.com/watch?v=B0s3EgYnzuI"
+    },
+    {
+      "id": "46unptIZ--k",
+      "title": "ЗАПУСТИЛ САЛЮТ ДЛЯ ХОЛИБАМА И КВИНКИ НА НОВЫЙ ГОД! СЕКРЕТНАЯ КОНЦОВКА В ПОБЕГЕ ОТ БЛОГЕРА",
+      "channel": "Holy Baam",
+      "category": "Comedy",
+      "publishedAt": "2026-12-27T12:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/46unptIZ--k/maxresdefault.jpg",
+      "views": 177458,
+      "url": "https://www.youtube.com/watch?v=46unptIZ--k"
+    },
+    {
+      "id": "7BSwMIxovHI",
+      "title": "Квашеная - ПОЛЬКА (Lyric video)❤️",
+      "channel": "Саша Квашеная",
+      "category": "Music",
+      "publishedAt": "2026-12-25T08:04:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/7BSwMIxovHI/maxresdefault.jpg",
+      "views": 522354,
+      "url": "https://www.youtube.com/watch?v=7BSwMIxovHI"
+    },
+    {
+      "id": "9ZINR8Ho2h0",
+      "title": "КАКАЯ НОВОГОДНЯЯ ТАЧКА СМОЖЕТ ЗАБРАТЬСЯ ПО СТУПЕНЬКАМ ЛЕСТНИЦЫ В КОСМОС! ЭКСПЕРИМЕНТЫ ГТА 5",
+      "channel": "Джел",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/9ZINR8Ho2h0/maxresdefault.jpg",
+      "views": 136865,
+      "url": "https://www.youtube.com/watch?v=9ZINR8Ho2h0"
+    },
+    {
+      "id": "KHDwVaNP6AM",
+      "title": "A Heart That Doesn't Freeze | Mystic Folk Trance & Surreal Winter Visual Poem",
+      "channel": "Echos Surreal AI Art",
+      "category": "Movies",
+      "publishedAt": "2026-12-11T17:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/KHDwVaNP6AM/maxresdefault.jpg",
+      "views": 1040320,
+      "url": "https://www.youtube.com/watch?v=KHDwVaNP6AM"
+    },
+    {
+      "id": "FHR8vWObk9M",
+      "title": "ЗАСТРЯЛ В БЕСКОНЕЧНОМ БАССЕЙНЕ С АНОМАЛИЯМИ в Pool Loop",
+      "channel": "EugeneSagaz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T09:47:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/FHR8vWObk9M/maxresdefault.jpg",
+      "views": 113604,
+      "url": "https://www.youtube.com/watch?v=FHR8vWObk9M"
+    },
+    {
+      "id": "IfNT8tGJ68k",
+      "title": "Ваня Дмитриенко - Навсегда (Mood Video)",
+      "channel": "Ваня Дмитриенко",
+      "category": "Music",
+      "publishedAt": "2026-12-26T10:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/IfNT8tGJ68k/maxresdefault.jpg",
+      "views": 109576,
+      "url": "https://www.youtube.com/watch?v=IfNT8tGJ68k"
+    },
+    {
+      "id": "5-9HFTlTfzU",
+      "title": "Фаргос заставил меня заново учиться играть в Террарию",
+      "channel": "Молвин",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:00:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/5-9HFTlTfzU/maxresdefault.jpg",
+      "views": 134274,
+      "url": "https://www.youtube.com/watch?v=5-9HFTlTfzU"
+    },
+    {
+      "id": "WFyUzw0sme0",
+      "title": "XELARS - Hamov Music ",
+      "channel": "Hamov Music",
+      "category": "Music",
+      "publishedAt": "2026-12-21T14:53:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/WFyUzw0sme0/maxresdefault.jpg",
+      "views": 383060,
+      "url": "https://www.youtube.com/watch?v=WFyUzw0sme0"
+    },
+    {
+      "id": "oPputn4WhZ4",
+      "title": "9 ЛВЛ ДУМАЕТ ЧТО РЕАЛЬНО ИГРАЕТ НА 3500 ЭЛО!",
+      "channel": "Kuro",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:59:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/oPputn4WhZ4/maxresdefault.jpg",
+      "views": 84812,
+      "url": "https://www.youtube.com/watch?v=oPputn4WhZ4"
+    },
+    {
+      "id": "8F6oJSUTjHQ",
+      "title": "ЭТО Стоило 100 часов игры в Blox Fruits..",
+      "channel": "vankay",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-27T12:04:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/8F6oJSUTjHQ/maxresdefault.jpg",
+      "views": 69186,
+      "url": "https://www.youtube.com/watch?v=8F6oJSUTjHQ"
     },
     {
       "id": "0DNJhyvhS_A",
@@ -649,148 +569,68 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T14:45:30Z",
       "thumbnail": "https://i.ytimg.com/vi/0DNJhyvhS_A/maxresdefault.jpg",
-      "views": 38403,
+      "views": 98727,
       "url": "https://www.youtube.com/watch?v=0DNJhyvhS_A"
     },
     {
-      "id": "I-8Tht02Jzs",
-      "title": "СЛУШАЮ ВОЙС ЧАТ ПРОТИВНИКОВ В ОЧЕНЬ ДОЛГОЙ КАТКЕ НА FACEIT В CS2",
-      "channel": "Murzofix",
+      "id": "If4FxAgGRFY",
+      "title": "ИГРАЮ НА ВСЕХ ГЕРОЯХ ПО АЛФАВИТУ НА КЕРРИ #2",
+      "channel": "LenS",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T16:34:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/I-8Tht02Jzs/maxresdefault.jpg",
-      "views": 220892,
-      "url": "https://www.youtube.com/watch?v=I-8Tht02Jzs"
+      "publishedAt": "2026-12-27T16:53:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/If4FxAgGRFY/maxresdefault.jpg",
+      "views": 27477,
+      "url": "https://www.youtube.com/watch?v=If4FxAgGRFY"
     },
     {
-      "id": "xmTw9jCQF1o",
-      "title": "ЗАЧЕМ разрабы это добавили? Всё про ТЕЛЕЖКИ в GTA 6",
-      "channel": "Канал Романа",
+      "id": "cDjVLxgTLI0",
+      "title": "Прошел Проверку с ИИ Читом в Minecraft",
+      "channel": "Nether Play",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T09:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/xmTw9jCQF1o/maxresdefault.jpg",
-      "views": 81320,
-      "url": "https://www.youtube.com/watch?v=xmTw9jCQF1o"
+      "publishedAt": "2026-12-27T12:36:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/cDjVLxgTLI0/maxresdefault.jpg",
+      "views": 36491,
+      "url": "https://www.youtube.com/watch?v=cDjVLxgTLI0"
     },
     {
-      "id": "i5riCW9h_rY",
-      "title": "VK ОПОЗОРИЛИ \"НАШЫ ИГРЫ\"",
-      "channel": "VeselOFF",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T10:39:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/i5riCW9h_rY/maxresdefault.jpg",
-      "views": 74890,
-      "url": "https://www.youtube.com/watch?v=i5riCW9h_rY"
-    },
-    {
-      "id": "JUn91l0PXo8",
-      "title": "ТРЕЙЛЕР НОВОГОДНЕГО ОБНОВЛЕНИЯ К ВАЙПУ на ФанТайм",
-      "channel": "FunTime",
+      "id": "-pGL45OdfXg",
+      "title": "😱Я Разрушил 36 Мифов в GTA 6 !",
+      "channel": "King jr ",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T17:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/JUn91l0PXo8/maxresdefault.jpg",
-      "views": 60832,
-      "url": "https://www.youtube.com/watch?v=JUn91l0PXo8"
+      "publishedAt": "2026-12-27T17:17:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/-pGL45OdfXg/maxresdefault.jpg",
+      "views": 25037,
+      "url": "https://www.youtube.com/watch?v=-pGL45OdfXg"
     },
     {
-      "id": "YsLiJJ8Mmlk",
-      "title": "Valve Опять Сломали CS2",
-      "channel": "Fenya",
+      "id": "2TsE2uphBMs",
+      "title": "ЭВЕЛОН ШОУ МАТЧ СИМПЛ ПРОТИВ ИИ БОТОВ В КС2 / S1MPLE VS 15 УМНЫХ БОТОВ В CS2",
+      "channel": "БРИГАДА ТВИЧА",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T12:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/YsLiJJ8Mmlk/maxresdefault.jpg",
-      "views": 305343,
-      "url": "https://www.youtube.com/watch?v=YsLiJJ8Mmlk"
+      "publishedAt": "2026-12-27T20:06:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/2TsE2uphBMs/maxresdefault.jpg",
+      "views": 18044,
+      "url": "https://www.youtube.com/watch?v=2TsE2uphBMs"
     },
     {
-      "id": "sabeQI9Vteo",
-      "title": "ОТКРЫЛИ АВИАКОМПАНИЮ, НО МЫ НЕ УМЕЕМ ЛЕТАТЬ",
-      "channel": "OVER SHOW",
+      "id": "Fr9SVvDQl5k",
+      "title": "Ограбление ПО-АФРИКАНСКИ! За нами объявил ОХОТУ Весь СЕРВЕР в Раст/Rust",
+      "channel": "Мсье Мехоель",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T15:27:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/sabeQI9Vteo/maxresdefault.jpg",
-      "views": 34274,
-      "url": "https://www.youtube.com/watch?v=sabeQI9Vteo"
+      "publishedAt": "2026-12-27T19:05:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/Fr9SVvDQl5k/maxresdefault.jpg",
+      "views": 30998,
+      "url": "https://www.youtube.com/watch?v=Fr9SVvDQl5k"
     },
     {
-      "id": "rpX5VPwQ2-0",
-      "title": "Побег от Бати: безумная игра про дачу и свободу!",
-      "channel": "TOPSY",
+      "id": "o9p5ugSRIBY",
+      "title": "ОФИЦИАЛЬНО: ЗАМЕНЫ в СПИРИТ! РЕШАФЛЫ НАЧАЛИСЬ! НОВОСТИ",
+      "channel": "CS GO NEWS",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T10:29:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/rpX5VPwQ2-0/maxresdefault.jpg",
-      "views": 28773,
-      "url": "https://www.youtube.com/watch?v=rpX5VPwQ2-0"
-    },
-    {
-      "id": "mIBm3mmDsxM",
-      "title": "ЭТО НЕ ТЁТЯ! Roblox THATS NOT AUNTIE",
-      "channel": "КОШКА ЛАНА",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/mIBm3mmDsxM/maxresdefault.jpg",
-      "views": 24863,
-      "url": "https://www.youtube.com/watch?v=mIBm3mmDsxM"
-    },
-    {
-      "id": "MMYv421lgDA",
-      "title": "ИТОГИ ГОДА: ГЛАВНАЯ ИМБА 2026! САМЫЙ МЕРЗКИЙ ТАНК!",
-      "channel": "Near_You",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T08:51:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/MMYv421lgDA/maxresdefault.jpg",
-      "views": 45170,
-      "url": "https://www.youtube.com/watch?v=MMYv421lgDA"
-    },
-    {
-      "id": "5YNEaRgR8mc",
-      "title": "ВЕРИТИ ПРОТИВ ВАЙСИТИ ИЗ GTA 6 В РЕАЛЬНОЙ ЖИЗНИ!",
-      "channel": "YOUNG",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-27T13:25:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/5YNEaRgR8mc/maxresdefault.jpg",
-      "views": 126296,
-      "url": "https://www.youtube.com/watch?v=5YNEaRgR8mc"
-    },
-    {
-      "id": "pkBi9Bn-ynU",
-      "title": "ЭТО 21 СВЕЛО НАС С УМА! ПОЧЕМУ ВСЕ ПОШЛО НЕ ТАК?♥️♠️♦️♣️",
-      "channel": "DeaDem",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T09:30:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/pkBi9Bn-ynU/maxresdefault.jpg",
-      "views": 28843,
-      "url": "https://www.youtube.com/watch?v=pkBi9Bn-ynU"
-    },
-    {
-      "id": "DzCofQmcvOY",
-      "title": "Я СДЕЛАЛ НЕЙРОСЕТЬ БОГОМ В MINECRAFT",
-      "channel": "DeLimour",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T13:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/DzCofQmcvOY/maxresdefault.jpg",
-      "views": 36658,
-      "url": "https://www.youtube.com/watch?v=DzCofQmcvOY"
-    },
-    {
-      "id": "nAQJDLqiQHA",
-      "title": "😱 Я ЗАСТАВИЛ ЧАТ GPT ИГРАТЬ ЗА МЕНЯ В УКРАДИ ЯЙЦО!",
-      "channel": "DELVIR",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T10:15:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/nAQJDLqiQHA/maxresdefault.jpg",
-      "views": 52489,
-      "url": "https://www.youtube.com/watch?v=nAQJDLqiQHA"
-    },
-    {
-      "id": "w8bPlTchBYc",
-      "title": "СДЕЛАЛ МОД ДЛЯ BEAMNG - СИМУЛЯТОР ОТБИТОГО ПЕРЕКУПА",
-      "channel": "Swich Games",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:06:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/w8bPlTchBYc/maxresdefault.jpg",
-      "views": 33571,
-      "url": "https://www.youtube.com/watch?v=w8bPlTchBYc"
+      "publishedAt": "2026-12-27T17:35:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/o9p5ugSRIBY/maxresdefault.jpg",
+      "views": 135466,
+      "url": "https://www.youtube.com/watch?v=o9p5ugSRIBY"
     },
     {
       "id": "epHt_0O_gI4",
@@ -799,78 +639,228 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T15:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/epHt_0O_gI4/maxresdefault.jpg",
-      "views": 29064,
+      "views": 73748,
       "url": "https://www.youtube.com/watch?v=epHt_0O_gI4"
     },
     {
-      "id": "B6o8vfIfnMI",
-      "title": "ЧИК ЧИК",
-      "channel": "Obsidian Time",
+      "id": "q6lxpNWDMlo",
+      "title": "WHO IS AT THE DOOR?! | Elevator Horror #10",
+      "channel": "Mesofdark ",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T13:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/B6o8vfIfnMI/maxresdefault.jpg",
-      "views": 287273,
-      "url": "https://www.youtube.com/watch?v=B6o8vfIfnMI"
+      "publishedAt": "2026-12-27T20:36:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/q6lxpNWDMlo/maxresdefault.jpg",
+      "views": 6406720,
+      "url": "https://www.youtube.com/watch?v=q6lxpNWDMlo"
     },
     {
-      "id": "TYXqMS-iNwE",
-      "title": "😨Я СКАЧАЛ ВИРУС ПСА ДЖОНА, И ОН ЗАХВАТИЛ МОЙ КОМП… – Talking John Dog Virus",
-      "channel": "Вилли",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:27:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/TYXqMS-iNwE/maxresdefault.jpg",
-      "views": 184115,
-      "url": "https://www.youtube.com/watch?v=TYXqMS-iNwE"
+      "id": "AdeO0E-D0rY",
+      "title": "СПАСАЕМ ПОДРУГУ ИЗ ЛАП МАНЬЯКА | Ice Scream #2",
+      "channel": "Anniemia",
+      "category": "Comedy",
+      "publishedAt": "2026-12-27T12:38:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/AdeO0E-D0rY/maxresdefault.jpg",
+      "views": 47101,
+      "url": "https://www.youtube.com/watch?v=AdeO0E-D0rY"
     },
     {
-      "id": "stamFPUANac",
-      "title": "ZETIK x NEON🤯ЗАШЛИ НА АРАБСКИЙ СЕРВЕР☠️ДУО ПРОТИВ СКВАДОВ В МЕТРО РОЯЛЬ",
-      "channel": "ZЕTIK ",
-      "category": "Gaming",
+      "id": "uEITWt7mC70",
+      "title": "ЭД ОЦЕНИВАЕТ НОВОГОДНИЕ КОСТЮМЫ НП🎅| НП ВКЛЮЧИЛИ ВЕБКИ на СТРИМЕ",
+      "channel": "ФЕРАНСТЕН - НАРЕЗКИ",
+      "category": "People & Blogs",
       "publishedAt": "2026-12-27T06:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/stamFPUANac/maxresdefault.jpg",
-      "views": 42290,
-      "url": "https://www.youtube.com/watch?v=stamFPUANac"
+      "thumbnail": "https://i.ytimg.com/vi/uEITWt7mC70/maxresdefault.jpg",
+      "views": 74107,
+      "url": "https://www.youtube.com/watch?v=uEITWt7mC70"
     },
     {
-      "id": "OgAstrYspWw",
-      "title": "🎅НОВОГОДНИЙ ШОУМАТЧ ДУЭЛЬ НА НЕЙМЛЕСС КРАФТ! STANDOFF 2",
-      "channel": "ArtCool",
+      "id": "bjuJExHDe10",
+      "title": "РОБЛОКС, НО С КАЖДЫМ УРОВНЕМ МЫ СТАНОВИМСЯ МЕНЬШЕ!😱😭",
+      "channel": "i_roblox_queen",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T13:40:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/OgAstrYspWw/maxresdefault.jpg",
-      "views": 226000,
-      "url": "https://www.youtube.com/watch?v=OgAstrYspWw"
+      "publishedAt": "2026-12-27T11:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/bjuJExHDe10/maxresdefault.jpg",
+      "views": 152538,
+      "url": "https://www.youtube.com/watch?v=bjuJExHDe10"
     },
     {
-      "id": "tn3_fAjbOfs",
-      "title": "МЫ ПОШЛИ ЗА ЛУТОМ, НО САМИ СТАЛИ ЛУТОМ... (КАП СИЛЫ) — R.E.P.O. // ПОЗОРНАЯ НАРЕЗКА",
-      "channel": "Нарезочки от Орче",
+      "id": "rYgfE9vURU0",
+      "title": "Dendy Challenge | Битва Избранных 2026 | Финал",
+      "channel": "Kinamania",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T08:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/tn3_fAjbOfs/maxresdefault.jpg",
-      "views": 31645,
-      "url": "https://www.youtube.com/watch?v=tn3_fAjbOfs"
+      "publishedAt": "2026-12-27T21:56:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/rYgfE9vURU0/maxresdefault.jpg",
+      "views": 30926,
+      "url": "https://www.youtube.com/watch?v=rYgfE9vURU0"
     },
     {
-      "id": "CDosODzqbg8",
-      "title": "ЛУЧШЕЕ из Dead by Daylight за 2026",
-      "channel": "STROGANOV",
+      "id": "sabeQI9Vteo",
+      "title": "ОТКРЫЛИ АВИАКОМПАНИЮ, НО МЫ НЕ УМЕЕМ ЛЕТАТЬ",
+      "channel": "OVER SHOW",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T07:15:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/CDosODzqbg8/maxresdefault.jpg",
-      "views": 32345,
-      "url": "https://www.youtube.com/watch?v=CDosODzqbg8"
+      "publishedAt": "2026-12-27T15:27:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/sabeQI9Vteo/maxresdefault.jpg",
+      "views": 75847,
+      "url": "https://www.youtube.com/watch?v=sabeQI9Vteo"
     },
     {
-      "id": "3vl-pJh0c0w",
-      "title": "😱 СМОЖЕМ ЛИ МЫ УГАДАТЬ ЮТУБЕРА в МАЙНКРАФТЕ?! [Режим 2x2x2] + Наташа, Фиксплей, Дед, Градус, Вазачка",
-      "channel": "Юни",
+      "id": "BGxm4oECWJs",
+      "title": "Полный ЛОР Донт Старв Тугезер за 40 минут",
+      "channel": "Fantomasik",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T09:02:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/3vl-pJh0c0w/maxresdefault.jpg",
-      "views": 258786,
-      "url": "https://www.youtube.com/watch?v=3vl-pJh0c0w"
+      "publishedAt": "2026-12-27T10:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/BGxm4oECWJs/maxresdefault.jpg",
+      "views": 54025,
+      "url": "https://www.youtube.com/watch?v=BGxm4oECWJs"
+    },
+    {
+      "id": "Prf-9OaF248",
+      "title": "LENS 1Х9 |  СМУРФЫ в ТИЛЬТЕ от ПОТНЕЙШЕГО ИНВОКЕРА ЛЕНСА 😱 ( Ft.@LenSGames )",
+      "channel": "Inkognito",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T18:28:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/Prf-9OaF248/maxresdefault.jpg",
+      "views": 28577,
+      "url": "https://www.youtube.com/watch?v=Prf-9OaF248"
+    },
+    {
+      "id": "iAinVVb_Xs0",
+      "title": "ЭТА МИЛАЯ ИГРА ПРО ПАЗЗЛЫ... ТРАВМИРОВАЛА МЕНЯ.",
+      "channel": "ShadowPriestok - Евгений Чернявский",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T12:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/iAinVVb_Xs0/maxresdefault.jpg",
+      "views": 502816,
+      "url": "https://www.youtube.com/watch?v=iAinVVb_Xs0"
+    },
+    {
+      "id": "sduvJe3Bphw",
+      "title": "Чемпионат мира по рапиду 2026! День 2 🏆 Карлсен Непомнящий, Абдусатторов 🎤 Шипов Филимонов ♕ Шахматы",
+      "channel": "Crestbook Шахматы",
+      "category": "Sports",
+      "publishedAt": "2026-12-27T19:00:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/sduvJe3Bphw/maxresdefault.jpg",
+      "views": 102764,
+      "url": "https://www.youtube.com/watch?v=sduvJe3Bphw"
+    },
+    {
+      "id": "YDLiv3lYVIk",
+      "title": "МАГНИТНАЯ РЫБАЛКА ► DrainSim #2",
+      "channel": "Kuplinov ► Play",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T15:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/YDLiv3lYVIk/maxresdefault.jpg",
+      "views": 293782,
+      "url": "https://www.youtube.com/watch?v=YDLiv3lYVIk"
+    },
+    {
+      "id": "XF5YVXiH580",
+      "title": "Бонус-Код JOVE27NY ● СТРИМ-МАРАФОН ДЖОВА И ИНСПА 2027 ● В гостях Легенда Танков!",
+      "channel": "Jove",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T21:38:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/XF5YVXiH580/maxresdefault.jpg",
+      "views": 136334,
+      "url": "https://www.youtube.com/watch?v=XF5YVXiH580"
+    },
+    {
+      "id": "qkCBxeLUkNw",
+      "title": "⚡НОВЫЙ СЕЗОН В ТАРКОВЕ!⚡- ИЗУЧАЕМ НОВУЮ ЛОКАЦИЮ \"КОНЕЦ ПУТИ\"",
+      "channel": "GOPster Play",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T21:38:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/qkCBxeLUkNw/maxresdefault.jpg",
+      "views": 89549,
+      "url": "https://www.youtube.com/watch?v=qkCBxeLUkNw"
+    },
+    {
+      "id": "UpKg0E4MGwg",
+      "title": "ЛУЧШИЙ ГОД В ИСТОРИИ ИГР",
+      "channel": "itpedia",
+      "category": "Technology",
+      "publishedAt": "2026-12-26T07:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/UpKg0E4MGwg/maxresdefault.jpg",
+      "views": 811529,
+      "url": "https://www.youtube.com/watch?v=UpKg0E4MGwg"
+    },
+    {
+      "id": "xmTw9jCQF1o",
+      "title": "ЗАЧЕМ разрабы это добавили? Всё про ТЕЛЕЖКИ в GTA 6",
+      "channel": "Канал Романа",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T09:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/xmTw9jCQF1o/maxresdefault.jpg",
+      "views": 97577,
+      "url": "https://www.youtube.com/watch?v=xmTw9jCQF1o"
+    },
+    {
+      "id": "I-8Tht02Jzs",
+      "title": "СЛУШАЮ ВОЙС ЧАТ ПРОТИВНИКОВ В ОЧЕНЬ ДОЛГОЙ КАТКЕ НА FACEIT В CS2",
+      "channel": "Murzofix",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T16:34:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/I-8Tht02Jzs/maxresdefault.jpg",
+      "views": 241395,
+      "url": "https://www.youtube.com/watch?v=I-8Tht02Jzs"
+    },
+    {
+      "id": "C7VVMDby2V8",
+      "title": "Мой ДОМИК НА КРАЮ КАРТЫ в Раст/Rust",
+      "channel": "кодлок",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T15:52:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/C7VVMDby2V8/maxresdefault.jpg",
+      "views": 27636,
+      "url": "https://www.youtube.com/watch?v=C7VVMDby2V8"
+    },
+    {
+      "id": "rsv2TZab0vs",
+      "title": "ГЛАВНЫЙ УЖАС Временных Петель | О чём был IN STARS AND TIME?",
+      "channel": "нихао",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T15:30:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/rsv2TZab0vs/maxresdefault.jpg",
+      "views": 17327,
+      "url": "https://www.youtube.com/watch?v=rsv2TZab0vs"
+    },
+    {
+      "id": "0xrJbZD6tlo",
+      "title": "БУСТЕР и СМУРФ ХОТЕЛИ МЕНЯ УНИЧТОЖИТЬ 🔥 Травоман Дота 2",
+      "channel": "ТраВоМаН DotA",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T15:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/0xrJbZD6tlo/maxresdefault.jpg",
+      "views": 27045,
+      "url": "https://www.youtube.com/watch?v=0xrJbZD6tlo"
+    },
+    {
+      "id": "i5riCW9h_rY",
+      "title": "VK ОПОЗОРИЛИ \"НАШЫ ИГРЫ\"",
+      "channel": "VeselOFF",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-27T10:39:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/i5riCW9h_rY/maxresdefault.jpg",
+      "views": 91317,
+      "url": "https://www.youtube.com/watch?v=i5riCW9h_rY"
+    },
+    {
+      "id": "_RTCBtY5diI",
+      "title": "GTA 6 на ПК: нативный запуск на Windows и бенчмарк популярных сборок",
+      "channel": "Kazzka",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T16:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/_RTCBtY5diI/maxresdefault.jpg",
+      "views": 31947,
+      "url": "https://www.youtube.com/watch?v=_RTCBtY5diI"
+    },
+    {
+      "id": "pkBi9Bn-ynU",
+      "title": "ЭТО 21 СВЕЛО НАС С УМА! ПОЧЕМУ ВСЕ ПОШЛО НЕ ТАК?♥️♠️♦️♣️",
+      "channel": "DeaDem",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T09:30:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/pkBi9Bn-ynU/maxresdefault.jpg",
+      "views": 40195,
+      "url": "https://www.youtube.com/watch?v=pkBi9Bn-ynU"
     },
     {
       "id": "Y-0hyAB6PLQ",
@@ -879,8 +869,158 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T13:24:32Z",
       "thumbnail": "https://i.ytimg.com/vi/Y-0hyAB6PLQ/maxresdefault.jpg",
-      "views": 13936,
+      "views": 26227,
       "url": "https://www.youtube.com/watch?v=Y-0hyAB6PLQ"
+    },
+    {
+      "id": "DzCofQmcvOY",
+      "title": "Я СДЕЛАЛ НЕЙРОСЕТЬ БОГОМ В MINECRAFT",
+      "channel": "DeLimour",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T13:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/DzCofQmcvOY/maxresdefault.jpg",
+      "views": 52792,
+      "url": "https://www.youtube.com/watch?v=DzCofQmcvOY"
+    },
+    {
+      "id": "w8bPlTchBYc",
+      "title": "СДЕЛАЛ МОД ДЛЯ BEAMNG - СИМУЛЯТОР ОТБИТОГО ПЕРЕКУПА",
+      "channel": "Swich Games",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:06:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/w8bPlTchBYc/maxresdefault.jpg",
+      "views": 47789,
+      "url": "https://www.youtube.com/watch?v=w8bPlTchBYc"
+    },
+    {
+      "id": "0VXBT-z5o8Y",
+      "title": "ПРЯМАЯ ЛИНИЯ c ПРЕЗИДЕНТОМ! — ОН ЗАКРЫЛ УГОЛОВНОЕ ДЕЛО? (RMRP)",
+      "channel": "Ися ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T18:56:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/0VXBT-z5o8Y/maxresdefault.jpg",
+      "views": 9592,
+      "url": "https://www.youtube.com/watch?v=0VXBT-z5o8Y"
+    },
+    {
+      "id": "rpX5VPwQ2-0",
+      "title": "Побег от Бати: безумная игра про дачу и свободу!",
+      "channel": "TOPSY",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T10:29:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/rpX5VPwQ2-0/maxresdefault.jpg",
+      "views": 39774,
+      "url": "https://www.youtube.com/watch?v=rpX5VPwQ2-0"
+    },
+    {
+      "id": "MMYv421lgDA",
+      "title": "ИТОГИ ГОДА: ГЛАВНАЯ ИМБА 2026! САМЫЙ МЕРЗКИЙ ТАНК!",
+      "channel": "Near_You",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T08:51:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/MMYv421lgDA/maxresdefault.jpg",
+      "views": 56002,
+      "url": "https://www.youtube.com/watch?v=MMYv421lgDA"
+    },
+    {
+      "id": "vL6Zx9B7ooM",
+      "title": "HONEY27NY - медовые коробки | САМУРАЙСКИЙ ДУПЛЕТ - Обкатка танка Naginata из коробок | Мир Танков",
+      "channel": "HoneyBadger - Озвучено Медоедом",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T20:53:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/vL6Zx9B7ooM/maxresdefault.jpg",
+      "views": 85795,
+      "url": "https://www.youtube.com/watch?v=vL6Zx9B7ooM"
+    },
+    {
+      "id": "av7BuaSExEk",
+      "title": "Cascraft: Кас собрал СИЛЬНЕЙШЕГО Питлорда 2026 года в Warcraft 3 Reforged",
+      "channel": "Wanderbraun",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T14:55:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/av7BuaSExEk/maxresdefault.jpg",
+      "views": 22132,
+      "url": "https://www.youtube.com/watch?v=av7BuaSExEk"
+    },
+    {
+      "id": "5XNkuHhoENw",
+      "title": "КАКОЙ ВЫБОР - ПРАВИЛЬНЫЙ В GTA6? ВСЕ ПОСЛЕДСТВИЯ ВЫБОРА В ГТА 6",
+      "channel": "Чё по ГТА?",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T13:29:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/5XNkuHhoENw/maxresdefault.jpg",
+      "views": 40812,
+      "url": "https://www.youtube.com/watch?v=5XNkuHhoENw"
+    },
+    {
+      "id": "xfsrWw6dJOs",
+      "title": "Остатки Чистого Неба - STALKER The Road to Hell: The History of Three Friends #2",
+      "channel": "Fladar",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T18:05:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/xfsrWw6dJOs/maxresdefault.jpg",
+      "views": 13451,
+      "url": "https://www.youtube.com/watch?v=xfsrWw6dJOs"
+    },
+    {
+      "id": "-74KScFK3fc",
+      "title": "Я постиг смысл ядерки в Metal Gear Solid V [Игровые истории]",
+      "channel": "StopGame",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T15:40:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/-74KScFK3fc/maxresdefault.jpg",
+      "views": 43250,
+      "url": "https://www.youtube.com/watch?v=-74KScFK3fc"
+    },
+    {
+      "id": "YsLiJJ8Mmlk",
+      "title": "Valve Опять Сломали CS2",
+      "channel": "Fenya",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T12:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/YsLiJJ8Mmlk/maxresdefault.jpg",
+      "views": 324756,
+      "url": "https://www.youtube.com/watch?v=YsLiJJ8Mmlk"
+    },
+    {
+      "id": "mIBm3mmDsxM",
+      "title": "ЭТО НЕ ТЁТЯ! Roblox THATS NOT AUNTIE",
+      "channel": "КОШКА ЛАНА",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/mIBm3mmDsxM/maxresdefault.jpg",
+      "views": 32717,
+      "url": "https://www.youtube.com/watch?v=mIBm3mmDsxM"
+    },
+    {
+      "id": "YoGJCLjgZKQ",
+      "title": "Убийца Steam Machine НА ВСЕ ДЕНЬГИ!",
+      "channel": "Rozetked",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T19:52:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/YoGJCLjgZKQ/maxresdefault.jpg",
+      "views": 38378,
+      "url": "https://www.youtube.com/watch?v=YoGJCLjgZKQ"
+    },
+    {
+      "id": "rmduy42Mg1E",
+      "title": "Тир Лист Мидеров [Dota 2]",
+      "channel": "Boroda4 Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T15:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/rmduy42Mg1E/maxresdefault.jpg",
+      "views": 37272,
+      "url": "https://www.youtube.com/watch?v=rmduy42Mg1E"
+    },
+    {
+      "id": "stamFPUANac",
+      "title": "ZETIK x NEON🤯ЗАШЛИ НА АРАБСКИЙ СЕРВЕР☠️ДУО ПРОТИВ СКВАДОВ В МЕТРО РОЯЛЬ",
+      "channel": "ZЕTIK ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T06:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/stamFPUANac/maxresdefault.jpg",
+      "views": 55449,
+      "url": "https://www.youtube.com/watch?v=stamFPUANac"
     },
     {
       "id": "wyyk4x4tst4",
@@ -889,7 +1029,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T10:51:08Z",
       "thumbnail": "https://i.ytimg.com/vi/wyyk4x4tst4/maxresdefault.jpg",
-      "views": 23792,
+      "views": 34636,
       "url": "https://www.youtube.com/watch?v=wyyk4x4tst4"
     },
     {
@@ -899,78 +1039,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T09:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/pulYGsszzVk/maxresdefault.jpg",
-      "views": 27199,
+      "views": 34470,
       "url": "https://www.youtube.com/watch?v=pulYGsszzVk"
-    },
-    {
-      "id": "hMeooTywx7A",
-      "title": "🏆 ЧЕМПИОНАТ МИРА ПО РАПИДУ 2026 | ДЕНЬ 2 | Сарана, Карлсен, Абдусатторов",
-      "channel": "City Chess",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T16:44:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/hMeooTywx7A/maxresdefault.jpg",
-      "views": 71814,
-      "url": "https://www.youtube.com/watch?v=hMeooTywx7A"
-    },
-    {
-      "id": "vAgVCo4em-M",
-      "title": "ПОСЛЕДНЯЯ ПРОКАЧКА АККАУНТА... ПОДАРОК ПАПЕ! ПРОКАЧАЛ АККАУНТ на 120000 UC В PUBG MOBILE!",
-      "channel": "Глеб",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:42:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/vAgVCo4em-M/maxresdefault.jpg",
-      "views": 48089,
-      "url": "https://www.youtube.com/watch?v=vAgVCo4em-M"
-    },
-    {
-      "id": "NdbSZ8C673M",
-      "title": "Все SCP боялись тебя. Кроме того, кто за этой дверью | Часть 2?",
-      "channel": "детство решает",
-      "category": "Education",
-      "publishedAt": "2026-12-27T10:04:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/NdbSZ8C673M/maxresdefault.jpg",
-      "views": 26899,
-      "url": "https://www.youtube.com/watch?v=NdbSZ8C673M"
-    },
-    {
-      "id": "P0_FF5E42Y0",
-      "title": "Lp. Секретная Служба • #1 НАСТОЯЩАЯ ЖИЗНЬ [Глава 1: Начало] • Майнкрафт",
-      "channel": "MrLololoshka (Роман Фильченков)",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T12:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/P0_FF5E42Y0/maxresdefault.jpg",
-      "views": 1652930,
-      "url": "https://www.youtube.com/watch?v=P0_FF5E42Y0"
-    },
-    {
-      "id": "fRnUYs4TMKY",
-      "title": "😱ЧТО ДЕЛАЮТ КУКЛЫ, КОГДА ТЫ ВЫХОДИШЬ ИЗ ИГРЫ...",
-      "channel": "Рашик - Roblox",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:32:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/fRnUYs4TMKY/maxresdefault.jpg",
-      "views": 50885,
-      "url": "https://www.youtube.com/watch?v=fRnUYs4TMKY"
-    },
-    {
-      "id": "kElnGsMKC_c",
-      "title": "😱Я ПОЛУЧИЛ 100 БРАВЛ ПАССОВ за ЭТОТ КВЕСТ в БРАВЛ СТАРС!",
-      "channel": "BEZSMERTNY BS ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:55:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/kElnGsMKC_c/maxresdefault.jpg",
-      "views": 62362,
-      "url": "https://www.youtube.com/watch?v=kElnGsMKC_c"
-    },
-    {
-      "id": "Gsk3CwCNa6k",
-      "title": "Я Выжил в ОДНОЙ Клетке в течение 100 Дней в Rimworld 1.7",
-      "channel": "BoJl4eHoK",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/Gsk3CwCNa6k/maxresdefault.jpg",
-      "views": 35498,
-      "url": "https://www.youtube.com/watch?v=Gsk3CwCNa6k"
     },
     {
       "id": "N6XKfns7PxQ",
@@ -979,68 +1049,48 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T09:40:06Z",
       "thumbnail": "https://i.ytimg.com/vi/N6XKfns7PxQ/maxresdefault.jpg",
-      "views": 24746,
+      "views": 38863,
       "url": "https://www.youtube.com/watch?v=N6XKfns7PxQ"
     },
     {
-      "id": "jAV4tL7Ckxc",
-      "title": "Попался с арткулом, он меня забустил!? / демка с голосом",
-      "channel": "dat1xx",
+      "id": "JUn91l0PXo8",
+      "title": "ТРЕЙЛЕР НОВОГОДНЕГО ОБНОВЛЕНИЯ К ВАЙПУ на ФанТайм",
+      "channel": "FunTime",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T17:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/JUn91l0PXo8/maxresdefault.jpg",
+      "views": 62890,
+      "url": "https://www.youtube.com/watch?v=JUn91l0PXo8"
+    },
+    {
+      "id": "tn3_fAjbOfs",
+      "title": "МЫ ПОШЛИ ЗА ЛУТОМ, НО САМИ СТАЛИ ЛУТОМ... (КАП СИЛЫ) — R.E.P.O. // ПОЗОРНАЯ НАРЕЗКА",
+      "channel": "Нарезочки от Орче",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T08:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/tn3_fAjbOfs/maxresdefault.jpg",
+      "views": 39583,
+      "url": "https://www.youtube.com/watch?v=tn3_fAjbOfs"
+    },
+    {
+      "id": "5YNEaRgR8mc",
+      "title": "ВЕРИТИ ПРОТИВ ВАЙСИТИ ИЗ GTA 6 В РЕАЛЬНОЙ ЖИЗНИ!",
+      "channel": "YOUNG",
       "category": "Entertainment",
-      "publishedAt": "2026-12-27T09:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/jAV4tL7Ckxc/maxresdefault.jpg",
-      "views": 19992,
-      "url": "https://www.youtube.com/watch?v=jAV4tL7Ckxc"
+      "publishedAt": "2026-12-27T13:25:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/5YNEaRgR8mc/maxresdefault.jpg",
+      "views": 172361,
+      "url": "https://www.youtube.com/watch?v=5YNEaRgR8mc"
     },
     {
-      "id": "8Db-uVM-HyQ",
-      "title": "ИИ СОЗДАЛ GTA SAN ANDREAS ЗА НЕДЕЛЮ (GPT 6.3 + OPUS 5.6)",
-      "channel": "моно",
+      "id": "CDosODzqbg8",
+      "title": "ЛУЧШЕЕ из Dead by Daylight за 2026",
+      "channel": "STROGANOV",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T14:55:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/8Db-uVM-HyQ/maxresdefault.jpg",
-      "views": 261473,
-      "url": "https://www.youtube.com/watch?v=8Db-uVM-HyQ"
-    },
-    {
-      "id": "froni38tYeA",
-      "title": "ФАСТ РАПИРА | МИД ТИНИ ЗАСТАВИЛ ГОРЕТЬ ВРАЖЕСКУЮ ТИМУ  (Ft.@LenSGames )",
-      "channel": "Inkognito",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T17:24:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/froni38tYeA/maxresdefault.jpg",
-      "views": 106624,
-      "url": "https://www.youtube.com/watch?v=froni38tYeA"
-    },
-    {
-      "id": "mEbcyLiZo_c",
-      "title": "СТРАШНАЯ ИСТОРИЯ ТЁТИ в Roblox That's Not Auntie",
-      "channel": "HappyFresh",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/mEbcyLiZo_c/maxresdefault.jpg",
-      "views": 39794,
-      "url": "https://www.youtube.com/watch?v=mEbcyLiZo_c"
-    },
-    {
-      "id": "OxvQ62QlD3k",
-      "title": "УСТРОИЛ БУСТЕРУ ВЕЧНОЕ ЦУКУЁМИ - ШОУ ТРУМАНА",
-      "channel": "TheMikeOne",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T19:51:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/OxvQ62QlD3k/maxresdefault.jpg",
-      "views": 129073,
-      "url": "https://www.youtube.com/watch?v=OxvQ62QlD3k"
-    },
-    {
-      "id": "ohqobWRwqZw",
-      "title": "Я СОЗДАЛ АВСТРО-ВЕНГРИЮ В HOI4",
-      "channel": "Katarhont",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/ohqobWRwqZw/maxresdefault.jpg",
-      "views": 20861,
-      "url": "https://www.youtube.com/watch?v=ohqobWRwqZw"
+      "publishedAt": "2026-12-27T07:15:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/CDosODzqbg8/maxresdefault.jpg",
+      "views": 38675,
+      "url": "https://www.youtube.com/watch?v=CDosODzqbg8"
     },
     {
       "id": "V6ez0Hzyx4o",
@@ -1049,68 +1099,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T12:28:09Z",
       "thumbnail": "https://i.ytimg.com/vi/V6ez0Hzyx4o/maxresdefault.jpg",
-      "views": 29773,
+      "views": 49132,
       "url": "https://www.youtube.com/watch?v=V6ez0Hzyx4o"
     },
     {
-      "id": "uiNjC75d3nc",
-      "title": "HANTU ELEVATOR",
-      "channel": "Bang Shodeen",
+      "id": "j1bagNjHNnE",
+      "title": "Я дал одному городу СВОБОДУ, а в другом ЗАПРЕТИЛ ВСЁ - Cities Skylines 2",
+      "channel": "Kinddder",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T12:47:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/uiNjC75d3nc/maxresdefault.jpg",
-      "views": 5323854,
-      "url": "https://www.youtube.com/watch?v=uiNjC75d3nc"
+      "publishedAt": "2026-12-27T16:07:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/j1bagNjHNnE/maxresdefault.jpg",
+      "views": 21941,
+      "url": "https://www.youtube.com/watch?v=j1bagNjHNnE"
     },
     {
-      "id": "s4oY6JHQo2Q",
-      "title": "НУБ И ПРО ДОБАВИЛИ САМЫХ СТРАШНЫХ ПАУКОВ В МАЙНКРАФТ ! НУБИК И ТРОЛЛИНГ ЛОВУШКА MINECRAFT",
-      "channel": "DakPlay",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/s4oY6JHQo2Q/maxresdefault.jpg",
-      "views": 321578,
-      "url": "https://www.youtube.com/watch?v=s4oY6JHQo2Q"
+      "id": "DHRC-NDfTS8",
+      "title": "Сможет ли Самая умная ИИ Победить ХИКАРУ Накамура ?",
+      "channel": "НейроАрс",
+      "category": "Education",
+      "publishedAt": "2026-12-27T16:58:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/DHRC-NDfTS8/maxresdefault.jpg",
+      "views": 50505,
+      "url": "https://www.youtube.com/watch?v=DHRC-NDfTS8"
     },
     {
-      "id": "5XNkuHhoENw",
-      "title": "КАКОЙ ВЫБОР - ПРАВИЛЬНЫЙ В GTA6? ВСЕ ПОСЛЕДСТВИЯ ВЫБОРА В ГТА 6",
-      "channel": "Чё по ГТА?",
+      "id": "vAgVCo4em-M",
+      "title": "ПОСЛЕДНЯЯ ПРОКАЧКА АККАУНТА... ПОДАРОК ПАПЕ! ПРОКАЧАЛ АККАУНТ на 120000 UC В PUBG MOBILE!",
+      "channel": "Глеб",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T13:29:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/5XNkuHhoENw/maxresdefault.jpg",
-      "views": 19296,
-      "url": "https://www.youtube.com/watch?v=5XNkuHhoENw"
-    },
-    {
-      "id": "0DhLFleHOIM",
-      "title": "Топ-ПК из 2007 года на крутом и необычном железе",
-      "channel": "Nitroxsenys",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T13:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/0DhLFleHOIM/maxresdefault.jpg",
-      "views": 24351,
-      "url": "https://www.youtube.com/watch?v=0DhLFleHOIM"
-    },
-    {
-      "id": "dCJJQNYisow",
-      "title": "Аварии на реальных событиях в BeamNG.Drive #73",
-      "channel": "Hold",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:02:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/dCJJQNYisow/maxresdefault.jpg",
-      "views": 186485,
-      "url": "https://www.youtube.com/watch?v=dCJJQNYisow"
-    },
-    {
-      "id": "BtjqQ3nA4MM",
-      "title": "ДЕНЬ 10 - ОТКРЫВАЮ х2 НАБОРА \"ЗИМНИЙ МОРОЗ\"",
-      "channel": "MAD MAKS",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T10:05:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/BtjqQ3nA4MM/maxresdefault.jpg",
-      "views": 10989,
-      "url": "https://www.youtube.com/watch?v=BtjqQ3nA4MM"
+      "publishedAt": "2026-12-27T07:42:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/vAgVCo4em-M/maxresdefault.jpg",
+      "views": 60626,
+      "url": "https://www.youtube.com/watch?v=vAgVCo4em-M"
     },
     {
       "id": "zkVFJzuXBNk",
@@ -1119,28 +1139,88 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T15:04:18Z",
       "thumbnail": "https://i.ytimg.com/vi/zkVFJzuXBNk/maxresdefault.jpg",
-      "views": 28602,
+      "views": 66791,
       "url": "https://www.youtube.com/watch?v=zkVFJzuXBNk"
     },
     {
-      "id": "3qZU0IQt83o",
-      "title": "АДМИН УВОЛИЛ ВЕСЬ ГОВ И НАКАЗАЛ НОНРП ГОСНИКОВ В ГТА 5 РП",
-      "channel": "Olegha77",
+      "id": "B6o8vfIfnMI",
+      "title": "ЧИК ЧИК",
+      "channel": "Obsidian Time",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T14:42:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/3qZU0IQt83o/maxresdefault.jpg",
-      "views": 106163,
-      "url": "https://www.youtube.com/watch?v=3qZU0IQt83o"
+      "publishedAt": "2026-12-26T13:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/B6o8vfIfnMI/maxresdefault.jpg",
+      "views": 302759,
+      "url": "https://www.youtube.com/watch?v=B6o8vfIfnMI"
     },
     {
-      "id": "9XZH8uNzTFM",
-      "title": "Я НЕ ЗНАЛ ЧТО ЭТОТ ГЕРОЙ РАБОТАЕТ НА 9К ММР",
-      "channel": "Stariy_bog",
+      "id": "nAQJDLqiQHA",
+      "title": "😱 Я ЗАСТАВИЛ ЧАТ GPT ИГРАТЬ ЗА МЕНЯ В УКРАДИ ЯЙЦО!",
+      "channel": "DELVIR",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T17:47:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/9XZH8uNzTFM/maxresdefault.jpg",
-      "views": 188163,
-      "url": "https://www.youtube.com/watch?v=9XZH8uNzTFM"
+      "publishedAt": "2026-12-27T10:15:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/nAQJDLqiQHA/maxresdefault.jpg",
+      "views": 65461,
+      "url": "https://www.youtube.com/watch?v=nAQJDLqiQHA"
+    },
+    {
+      "id": "OgAstrYspWw",
+      "title": "🎅НОВОГОДНИЙ ШОУМАТЧ ДУЭЛЬ НА НЕЙМЛЕСС КРАФТ! STANDOFF 2",
+      "channel": "ArtCool",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T13:40:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/OgAstrYspWw/maxresdefault.jpg",
+      "views": 246146,
+      "url": "https://www.youtube.com/watch?v=OgAstrYspWw"
+    },
+    {
+      "id": "jAV4tL7Ckxc",
+      "title": "Попался с арткулом, он меня забустил!? / демка с голосом",
+      "channel": "dat1xx",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T09:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/jAV4tL7Ckxc/maxresdefault.jpg",
+      "views": 28318,
+      "url": "https://www.youtube.com/watch?v=jAV4tL7Ckxc"
+    },
+    {
+      "id": "TYXqMS-iNwE",
+      "title": "😨Я СКАЧАЛ ВИРУС ПСА ДЖОНА, И ОН ЗАХВАТИЛ МОЙ КОМП… – Talking John Dog Virus",
+      "channel": "Вилли",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T10:27:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/TYXqMS-iNwE/maxresdefault.jpg",
+      "views": 198226,
+      "url": "https://www.youtube.com/watch?v=TYXqMS-iNwE"
+    },
+    {
+      "id": "ohqobWRwqZw",
+      "title": "Я СОЗДАЛ АВСТРО-ВЕНГРИЮ В HOI4",
+      "channel": "Katarhont",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/ohqobWRwqZw/maxresdefault.jpg",
+      "views": 27435,
+      "url": "https://www.youtube.com/watch?v=ohqobWRwqZw"
+    },
+    {
+      "id": "0DhLFleHOIM",
+      "title": "Топ-ПК из 2007 года на крутом и необычном железе",
+      "channel": "Nitroxsenys",
+      "category": "Technology",
+      "publishedAt": "2026-12-27T13:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/0DhLFleHOIM/maxresdefault.jpg",
+      "views": 38418,
+      "url": "https://www.youtube.com/watch?v=0DhLFleHOIM"
+    },
+    {
+      "id": "0CHy1dgUqYM",
+      "title": "Очень крутой тяж - Type 71 создан для тех кто устал от сливов Tanks Blitz",
+      "channel": "Perfect_M1nd",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T21:22:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/0CHy1dgUqYM/maxresdefault.jpg",
+      "views": 18376,
+      "url": "https://www.youtube.com/watch?v=0CHy1dgUqYM"
     },
     {
       "id": "qKbZbfhOfuw",
@@ -1149,48 +1229,38 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-27T13:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/qKbZbfhOfuw/maxresdefault.jpg",
-      "views": 18232,
+      "views": 29740,
       "url": "https://www.youtube.com/watch?v=qKbZbfhOfuw"
     },
     {
-      "id": "8xunpoJ3Jh4",
-      "title": "😈 ЛЕГЕНДАРНЫЙ ХАОС НО С КОЛОДАМИ СОПЕРНИКОВ / Clash Royale",
-      "channel": "Vanco Vanco",
+      "id": "uHiJJHXRVj4",
+      "title": "รับผีขึ้นลิฟท์",
+      "channel": "Jz Oracle",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T14:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/8xunpoJ3Jh4/maxresdefault.jpg",
-      "views": 85721,
-      "url": "https://www.youtube.com/watch?v=8xunpoJ3Jh4"
+      "publishedAt": "2026-12-27T19:09:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/uHiJJHXRVj4/maxresdefault.jpg",
+      "views": 10085068,
+      "url": "https://www.youtube.com/watch?v=uHiJJHXRVj4"
     },
     {
-      "id": "ZUA3aRjPSFE",
-      "title": "УДАЧНЫЙ СТАРТ! РАЗВИЛСЯ БЫСТРЕЕ ВСЕХ В Oxide Survival Island",
-      "channel": "Хигли - Oxide",
+      "id": "Gsk3CwCNa6k",
+      "title": "Я Выжил в ОДНОЙ Клетке в течение 100 Дней в Rimworld 1.7",
+      "channel": "BoJl4eHoK",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T10:28:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZUA3aRjPSFE/maxresdefault.jpg",
-      "views": 33907,
-      "url": "https://www.youtube.com/watch?v=ZUA3aRjPSFE"
+      "publishedAt": "2026-12-27T07:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/Gsk3CwCNa6k/maxresdefault.jpg",
+      "views": 44669,
+      "url": "https://www.youtube.com/watch?v=Gsk3CwCNa6k"
     },
     {
-      "id": "XjrtGt1XqkI",
-      "title": "ПРОХОДИМ НОВОГОДНИЙ ТАВЕР В МИРЕ ДЕНДИ!",
-      "channel": "UlyankaRainbow",
+      "id": "XfpyRX0Cx38",
+      "title": "НЕТ ТЕЛА - НЕТ ДЕЛА!",
+      "channel": "Quantum Games",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T10:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/XjrtGt1XqkI/maxresdefault.jpg",
-      "views": 21588,
-      "url": "https://www.youtube.com/watch?v=XjrtGt1XqkI"
-    },
-    {
-      "id": "xTcLltOO0m0",
-      "title": "Стрим standoff 2 🙃 | Поднимаю звание / Стрим по Стендофф 2! 🌴",
-      "channel": "ЗЭКС",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T13:41:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/xTcLltOO0m0/maxresdefault.jpg?v=6b31159f",
-      "views": 159742,
-      "url": "https://www.youtube.com/watch?v=xTcLltOO0m0"
+      "publishedAt": "2026-12-27T16:41:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/XfpyRX0Cx38/maxresdefault.jpg",
+      "views": 23129,
+      "url": "https://www.youtube.com/watch?v=XfpyRX0Cx38"
     },
     {
       "id": "A3G2njYc8UQ",
@@ -1199,8 +1269,458 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T09:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/A3G2njYc8UQ/maxresdefault.jpg",
-      "views": 11855,
+      "views": 19174,
       "url": "https://www.youtube.com/watch?v=A3G2njYc8UQ"
+    },
+    {
+      "id": "3vl-pJh0c0w",
+      "title": "😱 СМОЖЕМ ЛИ МЫ УГАДАТЬ ЮТУБЕРА в МАЙНКРАФТЕ?! [Режим 2x2x2] + Наташа, Фиксплей, Дед, Градус, Вазачка",
+      "channel": "Юни",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T09:02:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/3vl-pJh0c0w/maxresdefault.jpg",
+      "views": 274882,
+      "url": "https://www.youtube.com/watch?v=3vl-pJh0c0w"
+    },
+    {
+      "id": "kElnGsMKC_c",
+      "title": "😱Я ПОЛУЧИЛ 100 БРАВЛ ПАССОВ за ЭТОТ КВЕСТ в БРАВЛ СТАРС!",
+      "channel": "BEZSMERTNY BS ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:55:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/kElnGsMKC_c/maxresdefault.jpg",
+      "views": 84994,
+      "url": "https://www.youtube.com/watch?v=kElnGsMKC_c"
+    },
+    {
+      "id": "OxvQ62QlD3k",
+      "title": "УСТРОИЛ БУСТЕРУ ВЕЧНОЕ ЦУКУЁМИ - ШОУ ТРУМАНА",
+      "channel": "TheMikeOne",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T19:51:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/OxvQ62QlD3k/maxresdefault.jpg",
+      "views": 152720,
+      "url": "https://www.youtube.com/watch?v=OxvQ62QlD3k"
+    },
+    {
+      "id": "SO-J5-HlAGo",
+      "title": "В ЭТОМ ГОРОДЕ ТОЛЬКО 950 000 ЗОМБИ ( Kill A Million Zombies )",
+      "channel": "perpetuumworld",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T18:33:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/SO-J5-HlAGo/maxresdefault.jpg",
+      "views": 16794,
+      "url": "https://www.youtube.com/watch?v=SO-J5-HlAGo"
+    },
+    {
+      "id": "ZUA3aRjPSFE",
+      "title": "УДАЧНЫЙ СТАРТ! РАЗВИЛСЯ БЫСТРЕЕ ВСЕХ В Oxide Survival Island",
+      "channel": "Хигли - Oxide",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T10:28:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZUA3aRjPSFE/maxresdefault.jpg",
+      "views": 47961,
+      "url": "https://www.youtube.com/watch?v=ZUA3aRjPSFE"
+    },
+    {
+      "id": "NdbSZ8C673M",
+      "title": "Все SCP боялись тебя. Кроме того, кто за этой дверью | Часть 2?",
+      "channel": "детство решает",
+      "category": "Education",
+      "publishedAt": "2026-12-27T10:04:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/NdbSZ8C673M/maxresdefault.jpg",
+      "views": 34338,
+      "url": "https://www.youtube.com/watch?v=NdbSZ8C673M"
+    },
+    {
+      "id": "hMeooTywx7A",
+      "title": "🏆 ЧЕМПИОНАТ МИРА ПО РАПИДУ 2026 | ДЕНЬ 2 | Сарана, Карлсен, Абдусатторов",
+      "channel": "City Chess",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T16:44:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/hMeooTywx7A/maxresdefault.jpg",
+      "views": 77216,
+      "url": "https://www.youtube.com/watch?v=hMeooTywx7A"
+    },
+    {
+      "id": "8Db-uVM-HyQ",
+      "title": "ИИ СОЗДАЛ GTA SAN ANDREAS ЗА НЕДЕЛЮ (GPT 6.3 + OPUS 5.6)",
+      "channel": "моно",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T14:55:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/8Db-uVM-HyQ/maxresdefault.jpg",
+      "views": 288145,
+      "url": "https://www.youtube.com/watch?v=8Db-uVM-HyQ"
+    },
+    {
+      "id": "P0_FF5E42Y0",
+      "title": "Lp. Секретная Служба • #1 НАСТОЯЩАЯ ЖИЗНЬ [Глава 1: Начало] • Майнкрафт",
+      "channel": "MrLololoshka (Роман Фильченков)",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T12:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/P0_FF5E42Y0/maxresdefault.jpg",
+      "views": 1691099,
+      "url": "https://www.youtube.com/watch?v=P0_FF5E42Y0"
+    },
+    {
+      "id": "yPtr_3ZkPVA",
+      "title": "СМЕТАНА КЛАУС РАЗДАЁТ ЛЮЛЕЙ! 🎅(1000 ⭐)",
+      "channel": "SMETANA",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T20:51:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/yPtr_3ZkPVA/maxresdefault.jpg",
+      "views": 29518,
+      "url": "https://www.youtube.com/watch?v=yPtr_3ZkPVA"
+    },
+    {
+      "id": "FZ_7mdMI-1k",
+      "title": "Я ВЗЯЛ САМЫЙ ОПАСНЫЙ НАВЫК ВО ВТОРОМ СЕЗОНЕ ТАРКОВА UNTAR CONTROL",
+      "channel": "JoinTheSystemm",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T13:53:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/FZ_7mdMI-1k/maxresdefault.jpg",
+      "views": 32702,
+      "url": "https://www.youtube.com/watch?v=FZ_7mdMI-1k"
+    },
+    {
+      "id": "aTwMje9ox6o",
+      "title": "НОВАЯ МЕТА в ЗИМЕ от БЗДЕНА в РАСТ / RUST",
+      "channel": "bzdenko",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/aTwMje9ox6o/maxresdefault.jpg",
+      "views": 39678,
+      "url": "https://www.youtube.com/watch?v=aTwMje9ox6o"
+    },
+    {
+      "id": "fRnUYs4TMKY",
+      "title": "😱ЧТО ДЕЛАЮТ КУКЛЫ, КОГДА ТЫ ВЫХОДИШЬ ИЗ ИГРЫ...",
+      "channel": "Рашик - Roblox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:32:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/fRnUYs4TMKY/maxresdefault.jpg",
+      "views": 62699,
+      "url": "https://www.youtube.com/watch?v=fRnUYs4TMKY"
+    },
+    {
+      "id": "yNqNLWtqQFM",
+      "title": "✅World of Tanks Приколы✔️243🐵🙈🥴",
+      "channel": "Artyashka",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T16:15:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/yNqNLWtqQFM/maxresdefault.jpg",
+      "views": 31472,
+      "url": "https://www.youtube.com/watch?v=yNqNLWtqQFM"
+    },
+    {
+      "id": "ME3gS2zT6A8",
+      "title": "🔴PUBG",
+      "channel": "RANGA",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T22:03:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/ME3gS2zT6A8/maxresdefault.jpg",
+      "views": 18709,
+      "url": "https://www.youtube.com/watch?v=ME3gS2zT6A8"
+    },
+    {
+      "id": "u9I6wHcODtw",
+      "title": "Я Прожил 100 ДНЕЙ в ПРОКЛЯТОМ ЛЕСУ в Майнкрафт Хардкоре",
+      "channel": "S_K_I_JL",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T07:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/u9I6wHcODtw/maxresdefault.jpg",
+      "views": 44763,
+      "url": "https://www.youtube.com/watch?v=u9I6wHcODtw"
+    },
+    {
+      "id": "A6EDDU_Pxm4",
+      "title": "АДСКАЯ СМЕСЬ T-34-85 (TPO-50) в War Thunder",
+      "channel": "CrewGTW",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T18:40:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/A6EDDU_Pxm4/maxresdefault.jpg",
+      "views": 14948,
+      "url": "https://www.youtube.com/watch?v=A6EDDU_Pxm4"
+    },
+    {
+      "id": "iHIiDubJh_k",
+      "title": "Мы Призвали СОТНЮ АИРДРОПОВ на Анархии - Майнкрафт ФанТайм",
+      "channel": "_Dane4ka_",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:50:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/iHIiDubJh_k/maxresdefault.jpg",
+      "views": 20551,
+      "url": "https://www.youtube.com/watch?v=iHIiDubJh_k"
+    },
+    {
+      "id": "dCJJQNYisow",
+      "title": "Аварии на реальных событиях в BeamNG.Drive #73",
+      "channel": "Hold",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T10:02:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/dCJJQNYisow/maxresdefault.jpg",
+      "views": 202346,
+      "url": "https://www.youtube.com/watch?v=dCJJQNYisow"
+    },
+    {
+      "id": "EsU0Ma06fiI",
+      "title": "ИГРАЕМ НА ГЛОБАЛЬНОЙ КАРТЕ PWNZ. День 2",
+      "channel": "LeBwa",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T20:14:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/EsU0Ma06fiI/maxresdefault.jpg",
+      "views": 49861,
+      "url": "https://www.youtube.com/watch?v=EsU0Ma06fiI"
+    },
+    {
+      "id": "mEbcyLiZo_c",
+      "title": "СТРАШНАЯ ИСТОРИЯ ТЁТИ в Roblox That's Not Auntie",
+      "channel": "HappyFresh",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T11:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/mEbcyLiZo_c/maxresdefault.jpg",
+      "views": 49713,
+      "url": "https://www.youtube.com/watch?v=mEbcyLiZo_c"
+    },
+    {
+      "id": "9XZH8uNzTFM",
+      "title": "Я НЕ ЗНАЛ ЧТО ЭТОТ ГЕРОЙ РАБОТАЕТ НА 9К ММР",
+      "channel": "Stariy_bog",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T17:47:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/9XZH8uNzTFM/maxresdefault.jpg",
+      "views": 211030,
+      "url": "https://www.youtube.com/watch?v=9XZH8uNzTFM"
+    },
+    {
+      "id": "3qZU0IQt83o",
+      "title": "АДМИН УВОЛИЛ ВЕСЬ ГОВ И НАКАЗАЛ НОНРП ГОСНИКОВ В ГТА 5 РП",
+      "channel": "Olegha77",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T14:42:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/3qZU0IQt83o/maxresdefault.jpg",
+      "views": 114574,
+      "url": "https://www.youtube.com/watch?v=3qZU0IQt83o"
+    },
+    {
+      "id": "wuei92j33PY",
+      "title": "Е*АТЬ Я ЗДОРОВЫЙ?! НРАВИТСЯ! | Dragon Knight 7.42 | Radikaifa",
+      "channel": "RadiKaifa",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T14:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/wuei92j33PY/maxresdefault.jpg",
+      "views": 16065,
+      "url": "https://www.youtube.com/watch?v=wuei92j33PY"
+    },
+    {
+      "id": "ztoZCRPaed0",
+      "title": "Дал ИИ доступ к камерам в РАСТ (он свёл всех с ума)",
+      "channel": "Azel'",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T19:29:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/ztoZCRPaed0/maxresdefault.jpg",
+      "views": 6261,
+      "url": "https://www.youtube.com/watch?v=ztoZCRPaed0"
+    },
+    {
+      "id": "-cHcihgN1f4",
+      "title": "Натиск с нуля на Grille 15 ● #2 ● Промо — NIDIN27NY",
+      "channel": "__NIDIN__",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T16:50:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/-cHcihgN1f4/maxresdefault.jpg",
+      "views": 32853,
+      "url": "https://www.youtube.com/watch?v=-cHcihgN1f4"
+    },
+    {
+      "id": "dr3dCg5d7Q4",
+      "title": "ВОТ ЧТО ПРОИСХОДИТ НА ТУРНИРЕ КОГДА ВСЕ СЧИТАЮТ МОЮ КОМАНДУ ФАВОРИТОМ В БОРЬБЕ ЗА 3.500.000 РУБЛЕЙ😈",
+      "channel": "GrOOm",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T17:13:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/dr3dCg5d7Q4/maxresdefault.jpg",
+      "views": 24284,
+      "url": "https://www.youtube.com/watch?v=dr3dCg5d7Q4"
+    },
+    {
+      "id": "s4oY6JHQo2Q",
+      "title": "НУБ И ПРО ДОБАВИЛИ САМЫХ СТРАШНЫХ ПАУКОВ В МАЙНКРАФТ ! НУБИК И ТРОЛЛИНГ ЛОВУШКА MINECRAFT",
+      "channel": "DakPlay",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T10:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/s4oY6JHQo2Q/maxresdefault.jpg",
+      "views": 344608,
+      "url": "https://www.youtube.com/watch?v=s4oY6JHQo2Q"
+    },
+    {
+      "id": "ZPTHX2iokjE",
+      "title": "Турнир MLBB WINTER STREAMERS CLASH. ФИНАЛ",
+      "channel": "Mobile Legends: Bang Bang СНГ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T19:02:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZPTHX2iokjE/maxresdefault.jpg",
+      "views": 38483,
+      "url": "https://www.youtube.com/watch?v=ZPTHX2iokjE"
+    },
+    {
+      "id": "8xunpoJ3Jh4",
+      "title": "😈 ЛЕГЕНДАРНЫЙ ХАОС НО С КОЛОДАМИ СОПЕРНИКОВ / Clash Royale",
+      "channel": "Vanco Vanco",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T14:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/8xunpoJ3Jh4/maxresdefault.jpg",
+      "views": 93982,
+      "url": "https://www.youtube.com/watch?v=8xunpoJ3Jh4"
+    },
+    {
+      "id": "uiNjC75d3nc",
+      "title": "HANTU ELEVATOR",
+      "channel": "Bang Shodeen",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:47:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/uiNjC75d3nc/maxresdefault.jpg",
+      "views": 5324358,
+      "url": "https://www.youtube.com/watch?v=uiNjC75d3nc"
+    },
+    {
+      "id": "QoiXit_I82c",
+      "title": "Я построил САМЫЙ РЕАЛИСТИЧНЫЙ город, какой только мог, в Citystate Metropolis",
+      "channel": "Papa Kwazi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T10:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/QoiXit_I82c/maxresdefault.jpg",
+      "views": 31727,
+      "url": "https://www.youtube.com/watch?v=QoiXit_I82c"
+    },
+    {
+      "id": "w_-T6M0COmQ",
+      "title": "АПНУЛ САМЫХ СЛОЖНЫХ БОЙЦОВ И 60К КУБКОВ!😱 100 ДНЕЙ БЕЗ ДОНАТА😨",
+      "channel": "CrySoul",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T17:35:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/w_-T6M0COmQ/maxresdefault.jpg",
+      "views": 14372,
+      "url": "https://www.youtube.com/watch?v=w_-T6M0COmQ"
+    },
+    {
+      "id": "oCpyB8SKY0U",
+      "title": "КОНФЛИКТ С ФРАКЦИЕЙ ТИКТОК СТРИМЕРА в GTA 5 RP (забанили за это..)",
+      "channel": "SALAT PATAPON",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T13:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/oCpyB8SKY0U/maxresdefault.jpg",
+      "views": 11300,
+      "url": "https://www.youtube.com/watch?v=oCpyB8SKY0U"
+    },
+    {
+      "id": "XczTzNh0Ex0",
+      "title": "НАШ ДОМ НА РЕКЕ РЕЙДЯТ КАЖДЫЙ ДЕНЬ ПО НЕСКОЛЬКО АЛЬЯНСОВ НА ОФИЦИАЛЬНОМ СЕРВЕРЕ В РАСТ | RUST",
+      "channel": "soft",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/XczTzNh0Ex0/maxresdefault.jpg",
+      "views": 24957,
+      "url": "https://www.youtube.com/watch?v=XczTzNh0Ex0"
+    },
+    {
+      "id": "NU5-sfEkTbA",
+      "title": "ПОСЛЕДНИЙ ЗАХОД В ГОДУ В ARMA REFORGER",
+      "channel": "GHOSTOVICH",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T21:33:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/NU5-sfEkTbA/maxresdefault.jpg",
+      "views": 34565,
+      "url": "https://www.youtube.com/watch?v=NU5-sfEkTbA"
+    },
+    {
+      "id": "5SfBZUslFkE",
+      "title": "💀 Я ПРОШЕЛ ВСЕ 6 ЧАСТЕЙ DEAD SPACE И АХУ... 💀",
+      "channel": "ДАНИЭЛЬ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T10:05:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/5SfBZUslFkE/maxresdefault.jpg",
+      "views": 175853,
+      "url": "https://www.youtube.com/watch?v=5SfBZUslFkE"
+    },
+    {
+      "id": "d4TGIDQYSE0",
+      "title": "Жёлтая Битва [The Simpsons Wrestling] PS1",
+      "channel": "СЮС",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T10:02:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/d4TGIDQYSE0/maxresdefault.jpg",
+      "views": 30199,
+      "url": "https://www.youtube.com/watch?v=d4TGIDQYSE0"
+    },
+    {
+      "id": "pL-irpSenE0",
+      "title": "Я 30 ДНЕЙ ИГРАЛ ТОЛЬКО ЗА СНАЙПЕРА И ВСЁ РАДИ ЭТОГО - WARFACE",
+      "channel": "MARNI",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T14:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/pL-irpSenE0/maxresdefault.jpg",
+      "views": 17736,
+      "url": "https://www.youtube.com/watch?v=pL-irpSenE0"
+    },
+    {
+      "id": "BtjqQ3nA4MM",
+      "title": "ДЕНЬ 10 - ОТКРЫВАЮ х2 НАБОРА \"ЗИМНИЙ МОРОЗ\"",
+      "channel": "MAD MAKS",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T10:05:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/BtjqQ3nA4MM/maxresdefault.jpg",
+      "views": 14235,
+      "url": "https://www.youtube.com/watch?v=BtjqQ3nA4MM"
+    },
+    {
+      "id": "XjrtGt1XqkI",
+      "title": "ПРОХОДИМ НОВОГОДНИЙ ТАВЕР В МИРЕ ДЕНДИ!",
+      "channel": "UlyankaRainbow",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T10:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/XjrtGt1XqkI/maxresdefault.jpg",
+      "views": 26605,
+      "url": "https://www.youtube.com/watch?v=XjrtGt1XqkI"
+    },
+    {
+      "id": "CNEsjAxQsxg",
+      "title": "Что выпало за 100 забегов на Сосуд Кулемака. Path of Exile 2",
+      "channel": "Qordes",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T18:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/CNEsjAxQsxg/maxresdefault.jpg",
+      "views": 15945,
+      "url": "https://www.youtube.com/watch?v=CNEsjAxQsxg"
+    },
+    {
+      "id": "_jYIqHvdyTY",
+      "title": "😂ПОСЛЕДНИЙ ДЕНЬ В ШКОЛЕ ПЕРЕД КАНИКУЛАМИ В МАЙНКРАФТ! ШЕДИ MINECRAFT",
+      "channel": "MrShadyMan",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T13:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/_jYIqHvdyTY/maxresdefault.jpg",
+      "views": 30913,
+      "url": "https://www.youtube.com/watch?v=_jYIqHvdyTY"
+    },
+    {
+      "id": "xTcLltOO0m0",
+      "title": "Стрим standoff 2 🙃 | Поднимаю звание / Стрим по Стендофф 2! 🌴",
+      "channel": "ЗЭКС",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T22:26:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/xTcLltOO0m0/maxresdefault.jpg",
+      "views": 171114,
+      "url": "https://www.youtube.com/watch?v=xTcLltOO0m0"
+    },
+    {
+      "id": "tDHeieAaHC4",
+      "title": "IKASAMA STYLE IN VOLLEYBALL LEGENDS",
+      "channel": "ItsCat",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T19:06:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/tDHeieAaHC4/maxresdefault.jpg",
+      "views": 141965,
+      "url": "https://www.youtube.com/watch?v=tDHeieAaHC4"
     },
     {
       "id": "xVCKackQtPg",
@@ -1209,7 +1729,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T08:19:26Z",
       "thumbnail": "https://i.ytimg.com/vi/xVCKackQtPg/maxresdefault.jpg",
-      "views": 24038,
+      "views": 30060,
       "url": "https://www.youtube.com/watch?v=xVCKackQtPg"
     },
     {
@@ -1219,18 +1739,48 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-26T12:47:22Z",
       "thumbnail": "https://i.ytimg.com/vi/PLAdWPRS9qw/maxresdefault.jpg",
-      "views": 272529,
+      "views": 288315,
       "url": "https://www.youtube.com/watch?v=PLAdWPRS9qw"
     },
     {
-      "id": "TeeHot1mTjo",
-      "title": "🔴СМОГУ ЛИ ДОЙТИ ДО ТОП-1 МИРА? #shorts #freefire",
-      "channel": "ШАХ600",
+      "id": "2BtQT81RRBk",
+      "title": "МЫ ДОЖДАЛИСЬ! открыл НОВЫЕ ПАКИ и ДРАФТЫ в FC MOBILE!",
+      "channel": "НОВЫЙ RUSSES",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T15:34:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/TeeHot1mTjo/maxresdefault.jpg?v=6b31301f",
-      "views": 58893,
-      "url": "https://www.youtube.com/watch?v=TeeHot1mTjo"
+      "publishedAt": "2026-12-27T07:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/2BtQT81RRBk/maxresdefault.jpg",
+      "views": 55787,
+      "url": "https://www.youtube.com/watch?v=2BtQT81RRBk"
+    },
+    {
+      "id": "bJ0EC8sJPBw",
+      "title": "РЕЙДЖ КЛИЕНТ С ОБХОДОМ ПРОВЕРОК НА АНАРХИИ FUNTIME",
+      "channel": "БроЯ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:31:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/bJ0EC8sJPBw/maxresdefault.jpg",
+      "views": 22609,
+      "url": "https://www.youtube.com/watch?v=bJ0EC8sJPBw"
+    },
+    {
+      "id": "fZ_dTE9isXo",
+      "title": "СКОРЕЕ ПОКУПАЙ! (ИЛИ НЕТ?)",
+      "channel": "Леха Sn1p3r90",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:31:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/fZ_dTE9isXo/maxresdefault.jpg",
+      "views": 21024,
+      "url": "https://www.youtube.com/watch?v=fZ_dTE9isXo"
+    },
+    {
+      "id": "XzVEh-Z4GfE",
+      "title": "FV240 - ТРИ ОТМЕТКИ...МОИ СТРАДАНИЯ И БОЛЬ ● Бонус-Код: ➡️ MEAN27NY",
+      "channel": "MeanMachins",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T20:40:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/XzVEh-Z4GfE/maxresdefault.jpg",
+      "views": 28006,
+      "url": "https://www.youtube.com/watch?v=XzVEh-Z4GfE"
     },
     {
       "id": "VyX3ZpnESt0",
@@ -1239,7 +1789,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T16:15:42Z",
       "thumbnail": "https://i.ytimg.com/vi/VyX3ZpnESt0/sddefault.jpg",
-      "views": 1464085,
+      "views": 1464357,
       "url": "https://www.youtube.com/watch?v=VyX3ZpnESt0"
     },
     {
@@ -1249,368 +1799,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T15:04:32Z",
       "thumbnail": "https://i.ytimg.com/vi/ZV_d4yceo1o/maxresdefault.jpg",
-      "views": 93053,
+      "views": 101504,
       "url": "https://www.youtube.com/watch?v=ZV_d4yceo1o"
     },
     {
-      "id": "rmduy42Mg1E",
-      "title": "Тир Лист Мидеров [Dota 2]",
-      "channel": "Boroda4 Gaming",
+      "id": "ZfkLgEjyWp8",
+      "title": "РЕЙТИНГ ЛУЧШИХ ТАНКОВ ИЗ КОРОБОК ПО ВЕРСИИ ИИ",
+      "channel": "Юша Протанки",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T15:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/rmduy42Mg1E/maxresdefault.jpg",
-      "views": 15046,
-      "url": "https://www.youtube.com/watch?v=rmduy42Mg1E"
-    },
-    {
-      "id": "_jYIqHvdyTY",
-      "title": "😂ПОСЛЕДНИЙ ДЕНЬ В ШКОЛЕ ПЕРЕД КАНИКУЛАМИ В МАЙНКРАФТ! ШЕДИ MINECRAFT",
-      "channel": "MrShadyMan",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T13:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/_jYIqHvdyTY/maxresdefault.jpg",
-      "views": 18917,
-      "url": "https://www.youtube.com/watch?v=_jYIqHvdyTY"
-    },
-    {
-      "id": "3tR9yk7S1go",
-      "title": "меня ОЧЕНЬ ПРОСИЛИ СЫГРАТЬ в этот баттлграунд, и это..",
-      "channel": "Сф, ещё Сэф и Safenteril",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T08:34:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/3tR9yk7S1go/maxresdefault.jpg",
-      "views": 28502,
-      "url": "https://www.youtube.com/watch?v=3tR9yk7S1go"
-    },
-    {
-      "id": "-74KScFK3fc",
-      "title": "Я постиг смысл ядерки в Metal Gear Solid V [Игровые истории]",
-      "channel": "StopGame",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T15:40:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/-74KScFK3fc/maxresdefault.jpg",
-      "views": 14851,
-      "url": "https://www.youtube.com/watch?v=-74KScFK3fc"
-    },
-    {
-      "id": "gfd7x89zX1I",
-      "title": "КУПИЛ 3 РАПИРЫ НА ТИНКЕРЕ ПО ЗАДАНИЮ ПОДПИСЧИКА",
-      "channel": "LenS",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T16:05:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/gfd7x89zX1I/maxresdefault.jpg",
-      "views": 68453,
-      "url": "https://www.youtube.com/watch?v=gfd7x89zX1I"
-    },
-    {
-      "id": "5SfBZUslFkE",
-      "title": "💀 Я ПРОШЕЛ ВСЕ 6 ЧАСТЕЙ DEAD SPACE И АХУ... 💀",
-      "channel": "ДАНИЭЛЬ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:05:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/5SfBZUslFkE/maxresdefault.jpg",
-      "views": 156250,
-      "url": "https://www.youtube.com/watch?v=5SfBZUslFkE"
-    },
-    {
-      "id": "CNSiuTnb0Aw",
-      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
-      "channel": "Clash Royale",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T15:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/CNSiuTnb0Aw/maxresdefault.jpg",
-      "views": 1006323,
-      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw"
-    },
-    {
-      "id": "0xrJbZD6tlo",
-      "title": "БУСТЕР и СМУРФ ХОТЕЛИ МЕНЯ УНИЧТОЖИТЬ 🔥 Травоман Дота 2",
-      "channel": "ТраВоМаН DotA",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T15:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/0xrJbZD6tlo/maxresdefault.jpg",
-      "views": 9812,
-      "url": "https://www.youtube.com/watch?v=0xrJbZD6tlo"
-    },
-    {
-      "id": "aTwMje9ox6o",
-      "title": "НОВАЯ МЕТА в ЗИМЕ от БЗДЕНА в РАСТ / RUST",
-      "channel": "bzdenko",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/aTwMje9ox6o/maxresdefault.jpg",
-      "views": 26370,
-      "url": "https://www.youtube.com/watch?v=aTwMje9ox6o"
-    },
-    {
-      "id": "IRK8ZJKv11M",
-      "title": "КОТ ПОВАР ИСПЫТАЛ ОПАСНЫЕ РЕЦЕПТЫ НА БАБУЛЕ И ВНУКЕ! 😺 - I Am Cat: Vacation VR",
-      "channel": "KYKI",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T06:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/IRK8ZJKv11M/maxresdefault.jpg",
-      "views": 45508,
-      "url": "https://www.youtube.com/watch?v=IRK8ZJKv11M"
-    },
-    {
-      "id": "_RTCBtY5diI",
-      "title": "GTA 6 на ПК: нативный запуск на Windows и бенчмарк популярных сборок",
-      "channel": "Kazzka",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T16:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/_RTCBtY5diI/maxresdefault.jpg",
-      "views": 7173,
-      "url": "https://www.youtube.com/watch?v=_RTCBtY5diI"
-    },
-    {
-      "id": "u9I6wHcODtw",
-      "title": "Я Прожил 100 ДНЕЙ в ПРОКЛЯТОМ ЛЕСУ в Майнкрафт Хардкоре",
-      "channel": "S_K_I_JL",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/u9I6wHcODtw/maxresdefault.jpg",
-      "views": 31145,
-      "url": "https://www.youtube.com/watch?v=u9I6wHcODtw"
-    },
-    {
-      "id": "2BtQT81RRBk",
-      "title": "МЫ ДОЖДАЛИСЬ! открыл НОВЫЕ ПАКИ и ДРАФТЫ в FC MOBILE!",
-      "channel": "НОВЫЙ RUSSES",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/2BtQT81RRBk/maxresdefault.jpg",
-      "views": 46405,
-      "url": "https://www.youtube.com/watch?v=2BtQT81RRBk"
-    },
-    {
-      "id": "GVumeqkUS6c",
-      "title": "ЕЁ НЕВОЗМОЖНО ТАЩИТЬ! | ПРОКРАЛСЯ В ПАТИ К LIZOK SSK",
-      "channel": "ShaNachnetsya",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T15:58:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/GVumeqkUS6c/maxresdefault.jpg",
-      "views": 137108,
-      "url": "https://www.youtube.com/watch?v=GVumeqkUS6c"
-    },
-    {
-      "id": "rlhQzM710_s",
-      "title": "Выжить НА ДНЕ ОКЕАНА в RimWorld! — Ocean Floor (1.7)",
-      "channel": "Cealdre",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T14:13:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/rlhQzM710_s/maxresdefault.jpg",
-      "views": 124298,
-      "url": "https://www.youtube.com/watch?v=rlhQzM710_s"
-    },
-    {
-      "id": "fZ_dTE9isXo",
-      "title": "СКОРЕЕ ПОКУПАЙ! (ИЛИ НЕТ?)",
-      "channel": "Леха Sn1p3r90",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T12:31:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/fZ_dTE9isXo/maxresdefault.jpg",
-      "views": 14952,
-      "url": "https://www.youtube.com/watch?v=fZ_dTE9isXo"
-    },
-    {
-      "id": "av7BuaSExEk",
-      "title": "Cascraft: Кас собрал СИЛЬНЕЙШЕГО Питлорда 2026 года в Warcraft 3 Reforged",
-      "channel": "Wanderbraun",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T14:55:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/av7BuaSExEk/maxresdefault.jpg",
-      "views": 8017,
-      "url": "https://www.youtube.com/watch?v=av7BuaSExEk"
-    },
-    {
-      "id": "rsv2TZab0vs",
-      "title": "ГЛАВНЫЙ УЖАС Временных Петель | О чём был IN STARS AND TIME?",
-      "channel": "нихао",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T15:30:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/rsv2TZab0vs/maxresdefault.jpg",
-      "views": 4359,
-      "url": "https://www.youtube.com/watch?v=rsv2TZab0vs"
-    },
-    {
-      "id": "2_JeT674AcM",
-      "title": "ЛЕВША РЖЖЁТ! Выпуск 70",
-      "channel": "LeBwa",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/2_JeT674AcM/maxresdefault.jpg",
-      "views": 31340,
-      "url": "https://www.youtube.com/watch?v=2_JeT674AcM"
-    },
-    {
-      "id": "RmDFkBaWJ54",
-      "title": "ААА!😱 Зачем Лёня украл Стёпку из больницы??🥺🥺🥺",
-      "channel": "ВЛАДУС ИГРАЕТ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T14:46:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/RmDFkBaWJ54/maxresdefault.jpg",
-      "views": 200769,
-      "url": "https://www.youtube.com/watch?v=RmDFkBaWJ54"
-    },
-    {
-      "id": "9Kcgql1z-4k",
-      "title": "Новый Годный Мод - STALKER The Road to Hell: The History of Three Friends #1",
-      "channel": "Fladar",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T18:01:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/9Kcgql1z-4k/maxresdefault.jpg",
-      "views": 67410,
-      "url": "https://www.youtube.com/watch?v=9Kcgql1z-4k"
-    },
-    {
-      "id": "2cYs4jeaHuw",
-      "title": "ИГРАЕМ  ГРАНДФИНАЛ в 18-00 на 2000000 Рублей!!   Mobile Legend",
-      "channel": "Wizer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T17:35:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/2cYs4jeaHuw/maxresdefault.jpg",
-      "views": 12503,
-      "url": "https://www.youtube.com/watch?v=2cYs4jeaHuw"
-    },
-    {
-      "id": "E11D7Nwq5ok",
-      "title": "ПРОШЛИ МАЙНКРАФТ С БОРЕЙ! (feat. Наташа)",
-      "channel": "Клайп",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T13:19:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/E11D7Nwq5ok/maxresdefault.jpg",
-      "views": 139200,
-      "url": "https://www.youtube.com/watch?v=E11D7Nwq5ok"
-    },
-    {
-      "id": "51Vmv0LAAvo",
-      "title": "Красный Топер Возвращение🔥Проходим Бисмас👀Bee Swarm Simulator🐝",
-      "channel": "Zeyn",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T13:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/51Vmv0LAAvo/maxresdefault.jpg",
-      "views": 12078,
-      "url": "https://www.youtube.com/watch?v=51Vmv0LAAvo"
-    },
-    {
-      "id": "tdmTspPVOew",
-      "title": "🤖МЫ ЗАСТАВИЛИ ЧАТ GPT ИГРАТЬ В 99 НОЧЕЙ В ЛЕСУ В РОБЛОКС!",
-      "channel": "GADOSTI",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:10:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/tdmTspPVOew/maxresdefault.jpg",
-      "views": 233456,
-      "url": "https://www.youtube.com/watch?v=tdmTspPVOew"
-    },
-    {
-      "id": "F9TJl7tNK2o",
-      "title": "МОНСТР ВЫШЕЛ на ОХОТУ! — NIGHT HUNTER",
-      "channel": "Nazzy",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T14:05:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/F9TJl7tNK2o/maxresdefault.jpg",
-      "views": 79508,
-      "url": "https://www.youtube.com/watch?v=F9TJl7tNK2o"
-    },
-    {
-      "id": "T4ibDqKy9BQ",
-      "title": "ГЛАВНЫЙ СТРАХ КРИСА🐈‍⬛👻",
-      "channel": "Дядько Яр",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-26T23:05:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/T4ibDqKy9BQ/maxresdefault.jpg",
-      "views": 28184,
-      "url": "https://www.youtube.com/watch?v=T4ibDqKy9BQ"
-    },
-    {
-      "id": "KbFb2DbxDWc",
-      "title": "НОВАЯ ЭРА МОДОВ В RIMWORLD 1.7!? 🍚",
-      "channel": "Krekeros",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/KbFb2DbxDWc/maxresdefault.jpg",
-      "views": 35696,
-      "url": "https://www.youtube.com/watch?v=KbFb2DbxDWc"
-    },
-    {
-      "id": "lUj7wdRs9ho",
-      "title": "КАК ДБД УНИЗИЛА ЛЕГЕНД ХОРРОРА",
-      "channel": "Lunivra",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T09:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/lUj7wdRs9ho/maxresdefault.jpg",
-      "views": 14271,
-      "url": "https://www.youtube.com/watch?v=lUj7wdRs9ho"
-    },
-    {
-      "id": "RXPAZrknPBU",
-      "title": "Я не могу выйти из игры пока не прокачаю ДАНИКУ | Genshin Impact",
-      "channel": "Toxic Lizarda",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T11:00:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/RXPAZrknPBU/maxresdefault.jpg",
-      "views": 11194,
-      "url": "https://www.youtube.com/watch?v=RXPAZrknPBU"
-    },
-    {
-      "id": "PRNY-MInc9Q",
-      "title": "НАТРАВИЛ 50 БОМЖЕЙ на ПОЛИЦИЮ. GTA 6",
-      "channel": "Безумец",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/PRNY-MInc9Q/maxresdefault.jpg",
-      "views": 19380,
-      "url": "https://www.youtube.com/watch?v=PRNY-MInc9Q"
-    },
-    {
-      "id": "iHIiDubJh_k",
-      "title": "Мы Призвали СОТНЮ АИРДРОПОВ на Анархии - Майнкрафт ФанТайм",
-      "channel": "_Dane4ka_",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T11:50:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/iHIiDubJh_k/maxresdefault.jpg",
-      "views": 12312,
-      "url": "https://www.youtube.com/watch?v=iHIiDubJh_k"
-    },
-    {
-      "id": "xJjGqE_5hQI",
-      "title": "Бэбэй празднует 32 года [Minecraft с ИИ, Фурри в сметане, Pony Town]",
-      "channel": "Бэбэй Шутняра",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-27T14:30:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/xJjGqE_5hQI/maxresdefault.jpg",
-      "views": 9789,
-      "url": "https://www.youtube.com/watch?v=xJjGqE_5hQI"
-    },
-    {
-      "id": "d4TGIDQYSE0",
-      "title": "Жёлтая Битва [The Simpsons Wrestling] PS1",
-      "channel": "СЮС",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T10:02:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/d4TGIDQYSE0/maxresdefault.jpg",
-      "views": 22659,
-      "url": "https://www.youtube.com/watch?v=d4TGIDQYSE0"
-    },
-    {
-      "id": "DS2TURz3MjU",
-      "title": "Я построил тайный бункер в кабине канатной дороги на 365 дней вечной зимы",
-      "channel": "Правила выживания",
-      "category": "Movies",
-      "publishedAt": "2026-12-26T16:17:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/DS2TURz3MjU/maxresdefault.jpg",
-      "views": 64995,
-      "url": "https://www.youtube.com/watch?v=DS2TURz3MjU"
-    },
-    {
-      "id": "WN3JvNlLVuA",
-      "title": "TEAM SPIRIT: M8 ISTANBUL SPECIAL",
-      "channel": "Team Spirit MLBB",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T13:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/WN3JvNlLVuA/maxresdefault.jpg",
-      "views": 11372,
-      "url": "https://www.youtube.com/watch?v=WN3JvNlLVuA"
+      "publishedAt": "2026-12-27T13:05:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZfkLgEjyWp8/maxresdefault.jpg",
+      "views": 13470,
+      "url": "https://www.youtube.com/watch?v=ZfkLgEjyWp8"
     },
     {
       "id": "P3EsHIc7rcA",
@@ -1619,338 +1819,138 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T21:19:24Z",
       "thumbnail": "https://i.ytimg.com/vi/P3EsHIc7rcA/maxresdefault.jpg",
-      "views": 68371,
+      "views": 83075,
       "url": "https://www.youtube.com/watch?v=P3EsHIc7rcA"
     },
     {
-      "id": "1DnbEOLph8M",
-      "title": "Steam на Switch 2 | IOS на Switch OLED | Слили RTX 6090",
-      "channel": "trendy_eng",
-      "category": "Technology",
-      "publishedAt": "2026-12-27T08:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/1DnbEOLph8M/maxresdefault.jpg",
-      "views": 28209,
-      "url": "https://www.youtube.com/watch?v=1DnbEOLph8M"
-    },
-    {
-      "id": "YkjYU9KuLh8",
-      "title": "ПРЕДАТЕЛИ 9! Я отомстил ОБМАНЩИКАМ за НОВИЧКОВ! CheZee Rust | Раст",
-      "channel": "CheZee",
+      "id": "iOv3Nbnmk8I",
+      "title": "ЗАКЕРИЛ КАТКУ ХОЛДИКУ, СЫГРАЛИ РЕВАНШ, ВЫШЕЛ 2КД!?🥵",
+      "channel": "FONDI STANDOFF 2",
       "category": "Gaming",
-      "publishedAt": "2026-12-25T11:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/YkjYU9KuLh8/maxresdefault.jpg",
-      "views": 752840,
-      "url": "https://www.youtube.com/watch?v=YkjYU9KuLh8"
+      "publishedAt": "2026-12-27T18:21:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/iOv3Nbnmk8I/maxresdefault.jpg",
+      "views": 3867,
+      "url": "https://www.youtube.com/watch?v=iOv3Nbnmk8I"
     },
     {
-      "id": "bJ0EC8sJPBw",
-      "title": "РЕЙДЖ КЛИЕНТ С ОБХОДОМ ПРОВЕРОК НА АНАРХИИ FUNTIME",
-      "channel": "БроЯ",
+      "id": "DS2TURz3MjU",
+      "title": "Я построил тайный бункер в кабине канатной дороги на 365 дней вечной зимы",
+      "channel": "Правила выживания",
+      "category": "Movies",
+      "publishedAt": "2026-12-26T16:17:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/DS2TURz3MjU/maxresdefault.jpg",
+      "views": 79411,
+      "url": "https://www.youtube.com/watch?v=DS2TURz3MjU"
+    },
+    {
+      "id": "GVumeqkUS6c",
+      "title": "ЕЁ НЕВОЗМОЖНО ТАЩИТЬ! | ПРОКРАЛСЯ В ПАТИ К LIZOK SSK",
+      "channel": "ShaNachnetsya",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T12:31:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/bJ0EC8sJPBw/maxresdefault.jpg",
-      "views": 14001,
-      "url": "https://www.youtube.com/watch?v=bJ0EC8sJPBw"
+      "publishedAt": "2026-12-26T15:58:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/GVumeqkUS6c/maxresdefault.jpg",
+      "views": 146303,
+      "url": "https://www.youtube.com/watch?v=GVumeqkUS6c"
     },
     {
-      "id": "FZ_7mdMI-1k",
-      "title": "Я ВЗЯЛ САМЫЙ ОПАСНЫЙ НАВЫК ВО ВТОРОМ СЕЗОНЕ ТАРКОВА UNTAR CONTROL",
-      "channel": "JoinTheSystemm",
+      "id": "sIB4A8IlwBo",
+      "title": "Откуда в Mafia 2 Берётся ВОДА? Большое Расследование #5",
+      "channel": "KORDIN",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T13:53:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/FZ_7mdMI-1k/maxresdefault.jpg",
-      "views": 15479,
-      "url": "https://www.youtube.com/watch?v=FZ_7mdMI-1k"
+      "publishedAt": "2026-12-27T13:36:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/sIB4A8IlwBo/maxresdefault.jpg",
+      "views": 25043,
+      "url": "https://www.youtube.com/watch?v=sIB4A8IlwBo"
     },
     {
-      "id": "QoiXit_I82c",
-      "title": "Я построил САМЫЙ РЕАЛИСТИЧНЫЙ город, какой только мог, в Citystate Metropolis",
-      "channel": "Papa Kwazi",
+      "id": "rlhQzM710_s",
+      "title": "Выжить НА ДНЕ ОКЕАНА в RimWorld! — Ocean Floor (1.7)",
+      "channel": "Cealdre",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T10:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/QoiXit_I82c/maxresdefault.jpg",
-      "views": 18802,
-      "url": "https://www.youtube.com/watch?v=QoiXit_I82c"
+      "publishedAt": "2026-12-26T14:13:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/rlhQzM710_s/maxresdefault.jpg",
+      "views": 134277,
+      "url": "https://www.youtube.com/watch?v=rlhQzM710_s"
     },
     {
-      "id": "USSW4C-VN08",
-      "title": "ЛЁНЯ, НЕ ОБОРАЧИВАЙСЯ! ЖАРКАЯ ПОЕЗДКА В МАЙНКРАФТ😱",
-      "channel": "ВЛАДУС",
+      "id": "3tR9yk7S1go",
+      "title": "меня ОЧЕНЬ ПРОСИЛИ СЫГРАТЬ в этот баттлграунд, и это..",
+      "channel": "Сф, ещё Сэф и Safenteril",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T09:58:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/USSW4C-VN08/maxresdefault.jpg",
-      "views": 226004,
-      "url": "https://www.youtube.com/watch?v=USSW4C-VN08"
+      "publishedAt": "2026-12-27T08:34:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/3tR9yk7S1go/maxresdefault.jpg",
+      "views": 32655,
+      "url": "https://www.youtube.com/watch?v=3tR9yk7S1go"
     },
     {
-      "id": "VZM2tV35lVM",
-      "title": "⚡НОВЫЙ СЕЗОН В ТАРКОВЕ!⚡- СМОТРИМ ПАТЧ И ОТКРЫВАЕМ НОВУЮ ЛОКАЦИЮ!",
-      "channel": "GOPster Play",
+      "id": "CNSiuTnb0Aw",
+      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
+      "channel": "Clash Royale",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T22:12:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/VZM2tV35lVM/maxresdefault.jpg",
-      "views": 166248,
-      "url": "https://www.youtube.com/watch?v=VZM2tV35lVM"
+      "publishedAt": "2026-12-26T15:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/CNSiuTnb0Aw/maxresdefault.jpg",
+      "views": 1028949,
+      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw"
     },
     {
-      "id": "3hRcEEOUm_s",
-      "title": "ONLY LET HUMANS IN! | Elevator Horror #8",
-      "channel": "Mesofdark ",
+      "id": "E11D7Nwq5ok",
+      "title": "ПРОШЛИ МАЙНКРАФТ С БОРЕЙ! (feat. Наташа)",
+      "channel": "Клайп",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T12:10:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/3hRcEEOUm_s/maxresdefault.jpg",
-      "views": 2886567,
-      "url": "https://www.youtube.com/watch?v=3hRcEEOUm_s"
+      "publishedAt": "2026-12-26T13:19:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/E11D7Nwq5ok/maxresdefault.jpg",
+      "views": 153490,
+      "url": "https://www.youtube.com/watch?v=E11D7Nwq5ok"
     },
     {
-      "id": "Akfs7LJnPNk",
-      "title": "ИЗДЕВАЮСЬ над генерацией мира Террарии 12 минут подряд",
-      "channel": "Nytrock",
+      "id": "XaCJeAasQWE",
+      "title": "Я БУДУ АНАРХИСТОМ! | ДЖЕБУС ДРАФТ | АНАРХИЯ ПРОТИВ ВУДУША",
+      "channel": "VOODOOSH HIGHLIGHTS",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T09:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/Akfs7LJnPNk/maxresdefault.jpg",
-      "views": 236577,
-      "url": "https://www.youtube.com/watch?v=Akfs7LJnPNk"
+      "publishedAt": "2026-12-27T17:27:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/XaCJeAasQWE/maxresdefault.jpg",
+      "views": 8235,
+      "url": "https://www.youtube.com/watch?v=XaCJeAasQWE"
     },
     {
-      "id": "7nhK_nVWxx4",
-      "title": "Про что был Wolfenstein 2009",
-      "channel": "Splice",
+      "id": "q4h_vepiXFg",
+      "title": "ОНИ ПОЕХАЛИ СО МНОЙ НА ХАЕШКУ! | ШТУРМ СКВАДЫ МЕТРО Рояль | Metro PUBG Mobile",
+      "channel": "Jase Pinkman",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T12:33:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/7nhK_nVWxx4/maxresdefault.jpg",
-      "views": 129611,
-      "url": "https://www.youtube.com/watch?v=7nhK_nVWxx4"
+      "publishedAt": "2026-12-27T16:07:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/q4h_vepiXFg/maxresdefault.jpg",
+      "views": 11523,
+      "url": "https://www.youtube.com/watch?v=q4h_vepiXFg"
     },
     {
-      "id": "WOJozqXswGE",
-      "title": "ПОТРАТИЛ 200к ГОЛДЫ НА НОВОГОДНИЕ КЕЙСЫ В Standoff 2",
-      "channel": "TicTac",
+      "id": "RmDFkBaWJ54",
+      "title": "ААА!😱 Зачем Лёня украл Стёпку из больницы??🥺🥺🥺",
+      "channel": "ВЛАДУС ИГРАЕТ",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T08:36:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/WOJozqXswGE/maxresdefault.jpg",
-      "views": 90936,
-      "url": "https://www.youtube.com/watch?v=WOJozqXswGE"
+      "publishedAt": "2026-12-26T14:46:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/RmDFkBaWJ54/maxresdefault.jpg",
+      "views": 220153,
+      "url": "https://www.youtube.com/watch?v=RmDFkBaWJ54"
     },
     {
-      "id": "xa8HyhJ6cBk",
-      "title": "Я Создал Собственное НОВОГОДНЕЕ ОБНОВЛЕНИЕ и Прошёл Terraria!",
-      "channel": "КУЛЁК",
+      "id": "IRK8ZJKv11M",
+      "title": "КОТ ПОВАР ИСПЫТАЛ ОПАСНЫЕ РЕЦЕПТЫ НА БАБУЛЕ И ВНУКЕ! 😺 - I Am Cat: Vacation VR",
+      "channel": "KYKI",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T08:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/xa8HyhJ6cBk/maxresdefault.jpg",
-      "views": 25944,
-      "url": "https://www.youtube.com/watch?v=xa8HyhJ6cBk"
+      "publishedAt": "2026-12-27T06:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/IRK8ZJKv11M/maxresdefault.jpg",
+      "views": 51717,
+      "url": "https://www.youtube.com/watch?v=IRK8ZJKv11M"
     },
     {
-      "id": "DdLrEbwp2_o",
-      "title": "✌ Take-Two ЗАКРЫЛИ ПК-порт VODKA для GTA 6! В ответ - получили ещё 2! Новости и тесты ГТА 6!",
-      "channel": "Алекс rempc by",
+      "id": "GN2jePsbd_0",
+      "title": "Профессиональный игрок БЫЛ удивлён игрой ТОП 1 ИНВОКЕРА | Dota 2 | Дота 2",
+      "channel": "MOLODOOY",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T11:19:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/DdLrEbwp2_o/maxresdefault.jpg",
-      "views": 29874,
-      "url": "https://www.youtube.com/watch?v=DdLrEbwp2_o"
-    },
-    {
-      "id": "4AJYvoFMOks",
-      "title": "КАК ПРОЙТИ ВСЕ КВЕСТЫ TELANTHRIC И ЗАБРАТЬ ВСЕ НАГРАДЫ REWIND EVENT В TOILET TOWER DEFENSE ROBLOX!",
-      "channel": "МиниНуб_Games",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T14:25:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/4AJYvoFMOks/maxresdefault.jpg",
-      "views": 7885,
-      "url": "https://www.youtube.com/watch?v=4AJYvoFMOks"
-    },
-    {
-      "id": "ShODz_zmAJ4",
-      "title": "Я прошёл Hello Neighbor БЕЗ ГЛАЗ — Неделя Челленджей",
-      "channel": "Blagolive",
-      "category": "Comedy",
-      "publishedAt": "2026-12-27T07:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/ShODz_zmAJ4/maxresdefault.jpg",
-      "views": 20138,
-      "url": "https://www.youtube.com/watch?v=ShODz_zmAJ4"
-    },
-    {
-      "id": "71sfJwWAWPA",
-      "title": "МНЕ НЕЛЬЗЯ УМИРАТЬ! ОДИН МАТЧ ДО ДОМИНАТОРА",
-      "channel": "VETREL",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T17:21:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/71sfJwWAWPA/maxresdefault.jpg",
-      "views": 66334,
-      "url": "https://www.youtube.com/watch?v=71sfJwWAWPA"
-    },
-    {
-      "id": "rN8UWg1DegY",
-      "title": "КОРОЛЬ ВЕРНУЛСЯ?! ПОСЛЕДНИЙ ТРАЙ В БАННЕРЛОРД! ЧЕЛЛЕДЖ 3.000.000! #5",
-      "channel": "Hard Play",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T00:47:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/rN8UWg1DegY/maxresdefault.jpg",
-      "views": 68861,
-      "url": "https://www.youtube.com/watch?v=rN8UWg1DegY"
-    },
-    {
-      "id": "DHHlW5UkI5o",
-      "title": "МАРАС ШАКУР УВОЛИЛ ЮТУБЕРА РАКБОТЧИКА С АРИЗОНЫ",
-      "channel": "Maras Rofls",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T09:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/DHHlW5UkI5o/maxresdefault.jpg",
-      "views": 20072,
-      "url": "https://www.youtube.com/watch?v=DHHlW5UkI5o"
-    },
-    {
-      "id": "Nx5LTSkal3I",
-      "title": "ЭТО БЫЛО БОЛЬНО! Тотемный Рыцарь ещё Жив? Dead by Daylight",
-      "channel": "PADLO TOXIT",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T09:30:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/Nx5LTSkal3I/maxresdefault.jpg",
-      "views": 17156,
-      "url": "https://www.youtube.com/watch?v=Nx5LTSkal3I"
-    },
-    {
-      "id": "oCpyB8SKY0U",
-      "title": "КОНФЛИКТ С ФРАКЦИЕЙ ТИКТОК СТРИМЕРА в GTA 5 RP (забанили за это..)",
-      "channel": "SALAT PATAPON",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T13:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/oCpyB8SKY0U/maxresdefault.jpg",
-      "views": 6060,
-      "url": "https://www.youtube.com/watch?v=oCpyB8SKY0U"
-    },
-    {
-      "id": "wuei92j33PY",
-      "title": "Е*АТЬ Я ЗДОРОВЫЙ?! НРАВИТСЯ! | Dragon Knight 7.42 | Radikaifa",
-      "channel": "RadiKaifa",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T14:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/wuei92j33PY/maxresdefault.jpg",
-      "views": 7250,
-      "url": "https://www.youtube.com/watch?v=wuei92j33PY"
-    },
-    {
-      "id": "EK0awPH5eFY",
-      "title": "🔴LIVE | Zombie Apocalypse No Mercy💀 #shorts #stream #gaming",
-      "channel": "ShadowCompany6",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T17:50:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/EK0awPH5eFY/maxresdefault.jpg",
-      "views": 1016799,
-      "url": "https://www.youtube.com/watch?v=EK0awPH5eFY"
-    },
-    {
-      "id": "C7VVMDby2V8",
-      "title": "Мой ДОМИК НА КРАЮ КАРТЫ в Раст/Rust",
-      "channel": "кодлок",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T15:52:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/C7VVMDby2V8/maxresdefault.jpg",
-      "views": 6306,
-      "url": "https://www.youtube.com/watch?v=C7VVMDby2V8"
-    },
-    {
-      "id": "XczTzNh0Ex0",
-      "title": "НАШ ДОМ НА РЕКЕ РЕЙДЯТ КАЖДЫЙ ДЕНЬ ПО НЕСКОЛЬКО АЛЬЯНСОВ НА ОФИЦИАЛЬНОМ СЕРВЕРЕ В РАСТ | RUST",
-      "channel": "soft",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T12:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/XczTzNh0Ex0/maxresdefault.jpg",
-      "views": 15639,
-      "url": "https://www.youtube.com/watch?v=XczTzNh0Ex0"
-    },
-    {
-      "id": "pL-irpSenE0",
-      "title": "Я 30 ДНЕЙ ИГРАЛ ТОЛЬКО ЗА СНАЙПЕРА И ВСЁ РАДИ ЭТОГО - WARFACE",
-      "channel": "MARNI",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T14:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/pL-irpSenE0/maxresdefault.jpg",
-      "views": 8181,
-      "url": "https://www.youtube.com/watch?v=pL-irpSenE0"
-    },
-    {
-      "id": "5L6LrxC0GaY",
-      "title": "ПРЕДНОВОГОДНЕЕ ЧУДО?! УГАРНЫЙ СЛОМАННЫЙ ТЕЛЕФОН! - Draw & Guess (КООПЕРАТИВ, УГАР)",
-      "channel": "Dizoff",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:41:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/5L6LrxC0GaY/maxresdefault.jpg",
-      "views": 97376,
-      "url": "https://www.youtube.com/watch?v=5L6LrxC0GaY"
-    },
-    {
-      "id": "x-mGUD2ntpA",
-      "title": "Lp. Чужие Лица [37] - НАПАРНИКИ - ⏪сюжет с выбором⏩",
-      "channel": "Бискас",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T12:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/x-mGUD2ntpA/maxresdefault.jpg",
-      "views": 104473,
-      "url": "https://www.youtube.com/watch?v=x-mGUD2ntpA"
-    },
-    {
-      "id": "l_5OChrq6M8",
-      "title": "Британский тортик со сталью - Tortoise | War Thunder",
-      "channel": "Бонока",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T07:55:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/l_5OChrq6M8/maxresdefault.jpg",
-      "views": 23808,
-      "url": "https://www.youtube.com/watch?v=l_5OChrq6M8"
-    },
-    {
-      "id": "Ye40RStPh6I",
-      "title": "🔴 LIVE | Let's See How Many Zombies I Can Take Down II DAYSGONE #gaming #stream #zombie",
-      "channel": "BurntAura$",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T16:25:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ye40RStPh6I/maxresdefault.jpg",
-      "views": 467240,
-      "url": "https://www.youtube.com/watch?v=Ye40RStPh6I"
-    },
-    {
-      "id": "43G3qGxOLso",
-      "title": "СОЛО ДО МИФА В НАЧАЛЕ СЕЗОНА В MOBILE LEGENDS #1 - БОЛЬШОЙ ПАТЧ",
-      "channel": "ЦЕНТУРИЯ MLBB",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T12:57:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/43G3qGxOLso/maxresdefault.jpg",
-      "views": 39928,
-      "url": "https://www.youtube.com/watch?v=43G3qGxOLso"
-    },
-    {
-      "id": "JCzeTY00qyY",
-      "title": "Как METRO: Last Light REDUX - УБИЛ оригинал METRO: Last Light? | Декоммунизация, ляпы, отличия",
-      "channel": "VANDELEY",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:09:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/JCzeTY00qyY/maxresdefault.jpg",
-      "views": 86454,
-      "url": "https://www.youtube.com/watch?v=JCzeTY00qyY"
-    },
-    {
-      "id": "f_K5haohNT8",
-      "title": "КАЖДАЯ АВАРИЯ УВЕЛИЧИВАЕТ МОЙ ДВИГАТЕЛЬ В BEAMNG DRIVE!",
-      "channel": "Kratos Play",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T16:30:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/f_K5haohNT8/maxresdefault.jpg",
-      "views": 41916,
-      "url": "https://www.youtube.com/watch?v=f_K5haohNT8"
-    },
-    {
-      "id": "zvxz2HzCcwY",
-      "title": "Volleyball Legends: IKASAMA IS HERE",
-      "channel": "Volleyball Legends",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T16:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/zvxz2HzCcwY/maxresdefault.jpg",
-      "views": 30852,
-      "url": "https://www.youtube.com/watch?v=zvxz2HzCcwY"
+      "publishedAt": "2026-12-27T15:32:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/GN2jePsbd_0/maxresdefault.jpg",
+      "views": 12534,
+      "url": "https://www.youtube.com/watch?v=GN2jePsbd_0"
     }
   ],
   "error": ""

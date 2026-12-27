@@ -993,6 +993,256 @@
           "imageSource": "Tin tức 24h"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T22:42:50.627Z",
+      "items": [
+        {
+          "title": "nhiệt độ",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T22:20:00.000Z",
+          "news": [
+            {
+              "title": "Không khí lạnh tăng cường, TPHCM có nơi xuống 21 độ C rạng sáng 28.12",
+              "url": "https://laodong.vn/xa-hoi/khong-khi-lanh-tang-cuong-tphcm-co-noi-xuong-21-do-c-rang-sang-2812-1823740.ldo",
+              "source": "Laodong.vn"
+            },
+            {
+              "title": "Ngày mai TP.HCM có còn se lạnh dễ chịu như sáng nay?",
+              "url": "https://tuoitre.vn/ngay-mai-tphcm-co-con-se-lanh-de-chiu-nhu-sang-nay-100261227093320846.htm",
+              "source": "Báo Tuổi Trẻ"
+            },
+            {
+              "title": "Nhiệt độ Nam Bộ giảm 1-3 độ C, sáng sớm trời se lạnh",
+              "url": "https://dantri.com.vn/thoi-su/nhiet-do-nam-bo-giam-1-3-do-c-sang-som-troi-se-lanh-20261226214846535.htm",
+              "source": "Báo Dân trí"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKDGonHjYdwL_4g2yNx8IrduTsGPUngby-5ZDBAQh4OLr4cimjUr0Xn5vONKc",
+          "imageSource": "Laodong.vn"
+        },
+        {
+          "title": "tin tức 24h",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T22:10:00.000Z",
+          "news": [
+            {
+              "title": "Vùng cấm gần khu vực 51 tuyệt mật của Mỹ đang che giấu bí mật cổ xưa rúng động",
+              "url": "https://www.24h.com.vn/tin-tuc-quoc-te/vung-cam-gan-khu-vuc-51-tuyet-mat-cua-my-dang-che-dau-bi-mat-co-xua-rung-dong-c415a1822648.html",
+              "source": "Tin tức 24h"
+            },
+            {
+              "title": "Israel hạ sát tham mưu trưởng Hezbollah",
+              "url": "https://vnexpress.net/israel-ha-sat-tham-muu-truong-hezbollah-5160760.html",
+              "source": "VnExpress"
+            },
+            {
+              "title": "Tình hình Trung Đông diễn biến khó lường",
+              "url": "https://thanhnien.vn/tinh-hinh-trung-dong-dien-bien-kho-luong-185261227195236008.htm",
+              "source": "Báo Thanh Niên"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbn3jX4FM4uiCanl1HzHfRH4QEGyVKDeyStU2-bteVM3EaBiR2D_zd9p54dWI",
+          "imageSource": "Tin tức 24h"
+        },
+        {
+          "title": "ket qua bong da hom nay",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T21:50:00.000Z",
+          "news": [
+            {
+              "title": "những trận đấu hôm nay - Ứng dụng trên Google Play",
+              "url": "http://vannghequandoi.com.vn/sukien-20261226/nhung-tran-dau-hom-nay/",
+              "source": "Tạp chí Văn nghệ quân đội"
+            },
+            {
+              "title": "kết quả bóng đá mobi nhanh nhất",
+              "url": "http://phongkhongkhongquan.vn/diemdanh-20261228/ket-qua-bong-da-mobi-nhanh-nhat/",
+              "source": "www.phongkhongkhongquan.vn"
+            },
+            {
+              "title": "kết quả bóng đá vòng tứ kết đêm qua - Ứng dụng trên Google Play",
+              "url": "http://vannghequandoi.com.vn/diemdanh-20261227/ket-qua-bong-da-vong-tu-ket-dem-qua/",
+              "source": "Tạp chí Văn nghệ quân đội"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQNhuMnNoLrrQEdsydhFWGMH7lIzuy8YGtvuxS9x7KAuf9N1yQCYg9XZ9fdZtI",
+          "imageSource": "Tạp chí Văn nghệ quân đội"
+        },
+        {
+          "title": "lịch bóng đá ngoại hạng anh",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T21:20:00.000Z",
+          "news": [
+            {
+              "title": "Lịch thi đấu vòng 18 Ngoại hạng Anh 2026/27 mới nhất",
+              "url": "https://vietnamnet.vn/lich-thi-dau-vong-18-ngoai-hang-anh-2026-27-moi-nhat-2588647.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Lịch thi đấu vòng 18 Ngoại hạng Anh 2026/27 trực tiếp ở đâu, kênh nào?",
+              "url": "https://bongdaplus.vn/ngoai-hang-anh/lich-thi-dau-vong-18-ngoai-hang-anh-2026-27-truc-tiep-o-dau-kenh-nao-5358632612.html",
+              "source": "Tạp chí Bóng đá"
+            },
+            {
+              "title": "lịch thi đấu ngoại hạng anh 22 23 - Ứng dụng trên Google Play",
+              "url": "http://phongkhongkhongquan.vn/sukien-20261228/lich-thi-dau-ngoai-hang-anh-22-23/",
+              "source": "www.phongkhongkhongquan.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTekg1YYgPFCgMtlrgdsaf7qGLwhG8C5PF2i4l7Ar2yFvvwrlJpnUiDWUtGSHA",
+          "imageSource": "Báo VietNamNet"
+        },
+        {
+          "title": "kq ngoại hạng anh",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T21:10:00.000Z",
+          "news": [
+            {
+              "title": "Nhận định Kashiwa Reysol vs Gamba Osaka 11h10 ngày 27/12 (Cúp Nhật hoàng 2026/27)",
+              "url": "https://bongda24h.vn/nhan-dinh-bong-da/du-doan-kashiwa-reysol-vs-gamba-osaka-hom-nay-344-468020.html",
+              "source": "Bongda24h"
+            },
+            {
+              "title": "Ghi bàn 3 trận cúp liền, ‘hung thần’ của CAHN gặp lại khắc tinh",
+              "url": "https://thethao247.vn/395-doi-thu-cua-cahn-co-chan-sut-ghi-ban-ba-tran-cup-lien-rieng-gap-gamba-lai-tit-ngoi-c1-d453416.html",
+              "source": "Thể Thao 247"
+            },
+            {
+              "title": "Nhận định bóng đá Sanfrecce Hiroshima vs Gamba Osaka, 16h30 ngày 23/12: Chiến thắng cho chủ nhà!",
+              "url": "https://bongdaplus.vn/bong-da-the-gioi/nhan-dinh-bong-da-sanfrecce-hiroshima-vs-gamba-osaka-16h30-ngay-23-12-chien-thang-cho-chu-nha-5324492612.html",
+              "source": "Tạp chí Bóng đá"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtHYtuawH0DGpNG4asxO8BSN41rfAc7t9uMNoRdjQzMqAgPMorWaPM_IIbEG4",
+          "imageSource": "Bongda24h"
+        },
+        {
+          "title": "thứ hạng của crystal palace gặp arsenal",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-27T21:00:00.000Z",
+          "news": [
+            {
+              "title": "Video bóng đá Crystal Palace - Arsenal: 1 điểm quý giá (Ngoại hạng Anh)",
+              "url": "https://www.24h.com.vn/bong-da/video-bong-da-crystal-palace-arsenal-1-diem-quy-gia-ngoai-hang-anh-c48a1822708.html",
+              "source": "Tin tức 24h"
+            },
+            {
+              "title": "Henderson cùng sai lầm phút 80 khiến Arsenal bị Palace cầm hòa",
+              "url": "https://bongda.com.vn/henderson-cung-sai-lam-phut-80-khien-arsenal-bi-palace-cam-hoa-d860411.html",
+              "source": "bongda.com.vn"
+            },
+            {
+              "title": "Nhận định bóng đá Crystal Palace vs Arsenal tại Premier League",
+              "url": "https://laodong.vn/bong-da-quoc-te/nhan-dinh-bong-da-crystal-palace-vs-arsenal-tai-premier-league-1823486.ldo",
+              "source": "Laodong.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvjST_nglFkOhe_8AjlHjdVfsKOk0RoGFkjoJT2dhVL5eJ9eLKAX6PIlTNT6g",
+          "imageSource": "Tin tức 24h"
+        },
+        {
+          "title": "kết quả ngoại hạng anh",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-27T21:00:00.000Z",
+          "news": [
+            {
+              "title": "Bảng xếp hạng Ngoại hạng Anh 2026/27 - Vòng 17 mới nhất",
+              "url": "https://vietnamnet.vn/bang-xep-hang-ngoai-hang-anh-2026-27-vong-17-moi-nhat-2588648.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Bảng xếp hạng Ngoại hạng Anh mới nhất: Man City vững tốp 2, M.U vẫn chôn chân dưới đáy",
+              "url": "https://thanhnien.vn/bang-xep-hang-ngoai-hang-anh-moi-nhat-man-city-vung-top-2-mu-van-chon-chan-duoi-day-185261227050802.htm",
+              "source": "Báo Thanh Niên"
+            },
+            {
+              "title": "Bảng xếp hạng các CLB hay nhất thế giới, Man United đứng thứ mấy?",
+              "url": "https://tuoitre.vn/bang-xep-hang-cac-clb-hay-nhat-the-gioi-man-united-dung-thu-may-100261226084517043.htm",
+              "source": "Báo Tuổi Trẻ"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQUxwTo31XymiLGgAypYHp2vGiKRHdEA-rBv6y1Tgqu1qNsiZey8ssY980-alU",
+          "imageSource": "Báo VietNamNet"
+        },
+        {
+          "title": "kết quả bóng đá anh",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T21:00:00.000Z",
+          "news": [
+            {
+              "title": "Ipswich vẫn trong vùng nguy hiểm, Brentford đứng thứ bảy",
+              "url": "https://baonghean.vn/ipswich-van-trong-vung-nguy-hiem-brentford-dung-thu-bay-10358753.html",
+              "source": "Báo Nghệ An"
+            },
+            {
+              "title": "Kết quả bóng đá hôm nay (27/12): Ipswich gây áp lực lên MU",
+              "url": "https://bongdaplus.vn/bong-da-the-gioi/ket-qua-bong-da-hom-nay-27-12--5358322612.html",
+              "source": "Tạp chí Bóng đá"
+            },
+            {
+              "title": "Nhận định Ipswich vs Brentford: Cơ hội vàng cho Brentford, 22h00 ngày 26/12/2026",
+              "url": "https://thethao247.vn/395-nhan-dinh-ipswich-vs-brentford-co-hoi-vang-cho-brentford-22h00-ngay-26-12-2026-c288-d453178.html",
+              "source": "Thể Thao 247"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNH29qxY3VXLQaBfKWSotsIQoo-fkcx7W2ywUpyhtOOQHXZzFTIrw7buFmcW8",
+          "imageSource": "Báo Thanh Niên"
+        },
+        {
+          "title": "b52",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T19:50:00.000Z",
+          "news": [
+            {
+              "title": "Anh hùng LLVT nhân dân Nguyễn Quang Hùng: Người “vít cổ” B-52 bằng bản lĩnh, trí tuệ Việt Nam",
+              "url": "https://www.vietnam.vn/anh-hung-llvt-nhan-dan-nguyen-quang-hung-nguoi-vit-co-b-52-bang-ban-linh-tri-tue-viet-nam",
+              "source": "Vietnam.vn"
+            },
+            {
+              "title": "Đòn trừng trị sào huyệt B52 Utapao trên đất Thái Lan: Chiến công huyền thoại của Bộ đội Đặc công Việt Nam",
+              "url": "https://vanhoavaphattrien.vn/don-trung-tri-sao-huyet-b52-utapao-tren-dat-thai-lan-chien-cong-huyen-thoai-cua-bo-doi-dac-cong-viet-nam-a36490.html",
+              "source": "TẠP CHÍ ĐIỆN TỬ VĂN HÓA VÀ PHÁT TRIỂN"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSo6ZS6n6LmrG1aL5PHK9Hr22VYJK3SSbzYmMe56FZ0jF_oOPwI95SiudKQ-k",
+          "imageSource": "Vietnam.vn"
+        },
+        {
+          "title": "crystal palace – arsenal",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+              "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+              "source": "BBC"
+            },
+            {
+              "title": "Crystal Palace 1-1 Arsenal: Premier League – as it happened",
+              "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Team news: Dowman one of four changes for Palace trip",
+              "url": "https://www.arsenal.com/news/team-news-dowman-one-of-four-changes-for-palace-trip-agjbH7m2SBqp",
+              "source": "Arsenal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPotn_vI2KDeVFdFoAdlp7q_fxFST_lHxD1_B7Mwz6tsmi4nRmPkyaXySHMcU",
+          "imageSource": "BBC"
+        }
+      ]
     }
   ]
 }

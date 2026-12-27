@@ -1003,6 +1003,261 @@
           "imageSource": "BBC"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T22:42:50.627Z",
+      "items": [
+        {
+          "title": "смоленск",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T22:20:00.000Z",
+          "news": [
+            {
+              "title": "В РФ ракеты атаковали Смоленск: горит авиазавод",
+              "url": "https://korrespondent.net/world/russia/4940809-v-rf-rakety-atakovaly-smolensk-horyt-avyazavod",
+              "source": "Korrespondent.net"
+            },
+            {
+              "title": "Украинская баллистика прилетела на Смоленский авиазавод, там пожар, – OSINT (видео)",
+              "url": "https://www.unian.net/war/smolenskiy-aviazavod-gorit-posle-udara-rakety-smi-13604508.html",
+              "source": "УНИАН"
+            },
+            {
+              "title": "Россию снова атаковали ракеты: в Смоленске пылает авиазавод (видео)",
+              "url": "https://www.rbc.ua/ukr/news/rosiyu-znovu-atakuvali-raketi-smolensku-palae-1798407262.html",
+              "source": "РБК-Україна"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREyQl5qkvmOLf8OcDlZom-_pQqhiOH4rT4Mm4e2d2FhiZpDKgF42l9O9YsVmw",
+          "imageSource": "Korrespondent.net"
+        },
+        {
+          "title": "апл таблица",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T21:30:00.000Z",
+          "news": [
+            {
+              "title": "«На арбитра оказали давление». Тренер «Ливерпуля» раскритиковал судейство матча АПЛ против «Халла»",
+              "url": "https://matchtv.ru/football/matchtvnews_NI2399815_Na_arbitra_okazali_davlenije_Trener_Liverpula_raskritikoval_sudejstvo_matcha_APL_protiv_Khalla",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "«Халл Сити» первым в АПЛ может пробить предсезонный букмекерский тотал очков",
+              "url": "https://bookmaker-ratings.ru/news/hull-city-premier-league-2026-27-season-points-total-over-24-5-liverpool/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "«Ливерпуль» сыграл вничью с «Халл Сити» в матче чемпионата Англии",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/spbnews_NI2399791_Liverpul_sygral_vnichju_s_Khall_Siti_v_matche_chempionata_Anglii",
+              "source": "Sportbox"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpvY5_baCpKvwI_NDFbUQPcVNBNOFP7KtUEiWmVpOzc2yBtv62oL1SIrtZxFA",
+          "imageSource": "Матч ТВ"
+        },
+        {
+          "title": "рокетс – тандер",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T21:10:00.000Z",
+          "news": [
+            {
+              "title": "Injury Notes: Thunder, Wemby, Hornets, Wizards",
+              "url": "https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html",
+              "source": "Hoops Rumors"
+            },
+            {
+              "title": "Rockets To Play “Thunder” In Post Holiday “Clash”",
+              "url": "https://sports.yahoo.com/nba/articles/rockets-play-thunder-post-holiday-193855797.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Houston Rockets vs. Oklahoma City Thunder game preview",
+              "url": "https://www.thedreamshake.com/rockets-game-previews/43253/houston-rockets-vs-oklahoma-city-thunder-game-preview",
+              "source": "The Dream Shake"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRfkjxDP-ti_okn-o29Kr0AQnrMQtD_qBZD8EZdasyyM2tieEELtq_GxFP5918",
+          "imageSource": "Hoops Rumors"
+        },
+        {
+          "title": "радомир саичич",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T21:10:00.000Z",
+          "news": [
+            {
+              "title": "Радомир Саичич побеждает на президентских выборах в Сербии",
+              "url": "https://www.svoboda.org/a/radomir-saichich-pobezhdaet-na-prezidentskih-vyborah-v-serbii/33928775.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "На президентских выборах в Сербии побеждает кандидат \"Студенческого списка\" Радомир Саичич",
+              "url": "https://www.currenttime.tv/a/radomir-saicic-won-elections-in-serbia/33928782.html",
+              "source": "Настоящее Время"
+            },
+            {
+              "title": "В Сербии закончилось голосование на выборах президента. Фаворитом считается кандидат «Студенческого списка» Саичич",
+              "url": "https://www.bbc.com/russian/articles/c6wyy13d91w2o",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEj9v02IR1jjyNa1esqhQT2RrrH5f9OdW2q6TdwwSdBeKoBNd_z0FORJ3v1vQ",
+          "imageSource": "Радио Свобода"
+        },
+        {
+          "title": "таблица апл",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T21:10:00.000Z",
+          "news": [
+            {
+              "title": "«Манчестер Сити» победил «Ньюкасл» в матче АПЛ, Холанд забил в шестом туре подряд",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Angliya/spbnews_NI2399818_Manchester_Siti_pobedil_Njukasl_v_matche_APL_Kholand_zabil_v_shestom_ture_podrad",
+              "source": "Sportbox"
+            },
+            {
+              "title": "«Арсенал» продолжает лидировать в АПЛ после 17-го тура",
+              "url": "https://sportmail.ru/news/football/73000776/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "Ньюкасл — Манчестер Сити: прогноз и ставка Алексея Андронова 26.12.2026",
+              "url": "https://bookmaker-ratings.ru/tips/nyukasl-manchester-siti-prognoz-i-stavka-alekseya-andronova/",
+              "source": "Рейтинг Букмекеров"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYcbTn8VDJO7GJRpOT6aVXQUAQLdJouve0CS1Iuytb5O6gfrKhMAmzVZLG0ZU",
+          "imageSource": "Sportbox"
+        },
+        {
+          "title": "кристал пэлас – арсенал турнирная таблица",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-27T21:00:00.000Z",
+          "news": [
+            {
+              "title": "«Кристал Пэлас» сыграл вничью с «Арсеналом» в матче АПЛ",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Angliya/spbnews_NI2400070_Kristal_Pelas_sygral_vnichju_s_Arsenalom_v_matche_APL",
+              "source": "Sportbox"
+            },
+            {
+              "title": "Тренер «Пэлас» Франк о голе Хавертца: «Не понимаю, почему ВАР его не отменил, для меня все очевидно. Это происходит не впервые»",
+              "url": "https://sportmail.ru/news/football/73000780/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "Кристал Пэлас — Арсенал: прогноз и ставка. Обе команды забьют 27.12.2026",
+              "url": "https://bookmaker-ratings.ru/tips/kristal-pelas-arsenal-prognoz-i-stavka-obe-komandy-zabyut/",
+              "source": "Рейтинг Букмекеров"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTXNBF3PumxBTpWgVVkdY_dgBN748nNjyPW7qabfdp5bSc0VhtXhpDux75d57Q",
+          "imageSource": "Sportbox"
+        },
+        {
+          "title": "английская премьер-лига",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T21:00:00.000Z",
+          "news": [
+            {
+              "title": "Морган - об «Арсенале»: «Так мы не выиграем чемпионат»",
+              "url": "https://www.euro-football.ru/article/31/1006459836_morgan_-_ob_arsenale_tak_myi_ne_vyiigraem_chempionat",
+              "source": "Евро-Футбол"
+            },
+            {
+              "title": "Лэмпард не остановил родной клуб. А герой «Челси» вернулся с хет-триком и снова сломался!",
+              "url": "https://www.championat.ru/football/article-6756820-koventri-siti-chelsi-1-3-obzor-matcha-17-go-tura-apl-goly-het-trik-zhoao-pedro-statistika-27-dekabrya-2026.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Хет‑трик Жоао Педро принес «Челси» победу над «Ковентри» в матче АПЛ",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/spbnews_NI2399974_Hettrik_Zhoao_Pedro_prines_Chelsi_pobedu_nad_Koventri_v_matche_APL",
+              "source": "Sportbox"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQOc1T1gX_N3pf0E0OKgnSrMweifaLbg5RzPIt2U_XMOgngSPcbhfx1CaAkOaI",
+          "imageSource": "Евро-Футбол"
+        },
+        {
+          "title": "баллистическая ракета",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-27T20:50:00.000Z",
+          "news": [
+            {
+              "title": "Зеленский заявил, что ВСУ впервые ударили по России украинской баллистикой. Что об этом известно",
+              "url": "https://www.bbc.com/russian/articles/cwkggr47nd3vo",
+              "source": "BBC"
+            },
+            {
+              "title": "Зеленский: целью украинских ударов был завод \"Электродеталь\"",
+              "url": "https://www.svoboda.org/a/zelenskiy-tseljyu-ukrainskih-udarov-byl-zavod-elektrodetalj/33928702.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "ВСУ атаковали завод \"Электродеталь\" в Карачеве Брянской области и военные аэродромы в Краснодарском крае, есть пострадавшие",
+              "url": "https://www.currenttime.tv/a/ukraine-hits-bryansk-and-kuban/33928609.html",
+              "source": "Настоящее Время"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9qbJW6r8c7npOpO9XdCQKx97ybyrWTZSm7aVWK0AtNjay8zGL4ctS9OKevhA",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "украина новости",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T20:10:00.000Z",
+          "news": [
+            {
+              "title": "В России ответили на призыв Британии передать Киеву российские активы",
+              "url": "https://www.rtvi.com/news/v-rossii-otvetili-na-prizyv-britanii-peredat-kievu-rossijskie-aktivy/",
+              "source": "RTVI"
+            },
+            {
+              "title": "Лондон рассматривает кредит Киеву за счет российских активов",
+              "url": "https://vfokuse.mail.ru/articles/69657873-london-dopustil-vyidachu-kievu-kredita-za-schet-dohodov-ot-aktivov-rf/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Кремль предупредил о новых попытках Запада добраться до активов России",
+              "url": "https://ura.news/news/1053156780",
+              "source": "URA.RU"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSz8lRFNjRMP1TVtc3_tKz0E4-RQveGZbT1OZa81Dd3jmMx6SNhjw93NuDuuEI",
+          "imageSource": "RTVI"
+        },
+        {
+          "title": "зима",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-27T19:30:00.000Z",
+          "news": [
+            {
+              "title": "\"Зима-2027 обдурила даже опытных синоптиков\": с 1 января погода начнёт показывать характер - к чему быть готовыми водителям и садоводам",
+              "url": "https://progorod33.ru/novosti-rossii/140147",
+              "source": "Progorod33"
+            },
+            {
+              "title": "От +15 до −51: какой будет погода в России с 28 декабря по 3 января",
+              "url": "https://news.ru/society/ot-15-do-51-kakoj-budet-pogoda-v-rossii-s-28-dekabrya-po-3-yanvarya",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "Метеорологи прогнозируют теплую погоду в регионах Сибири в январе 2027 года",
+              "url": "https://www.irk.ru/news/20261225/weather/",
+              "source": "Твой Иркутск"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQR7uxyeV-kLp08NU29kFIIxHUnW2mzLHC4buDfSovsM3GUNtbaFgsZDAf1fDk",
+          "imageSource": "Progorod33"
+        }
+      ]
     }
   ]
 }
