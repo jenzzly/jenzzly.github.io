@@ -48,6 +48,7 @@
   let googleDays = [];
   let googleDayIndex = 0;
   let selectionVersion = 0;
+  let toastTimer = null;
 
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
@@ -60,6 +61,42 @@
   };
 
   const isValidVideoId = id => /^[\w-]{11}$/.test(String(id || ''));
+
+  function showToast(message) {
+    let toast = document.querySelector('.ws-toast');
+    if (!toast) {
+      toast = document.createElement('div');
+      toast.className = 'ws-toast';
+      document.body.appendChild(toast);
+    }
+    toast.textContent = message;
+    toast.classList.add('is-visible');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 2200);
+  }
+
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch {}
+
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      return ok;
+    } catch {
+      return false;
+    }
+  }
 
   const select = (id, options, selected) => `
     <label class="sr-only" for="${id}">${id.replaceAll('-', ' ')}</label>
@@ -458,6 +495,71 @@
   }
 
   /* ------------------------------------------------------------------
+     Why it's trending + share links
+     ------------------------------------------------------------------ */
+  function buildWhy(item) {
+    const stories = (item.news || []).filter(
+      story => story && story.title && /^https?:\/\//i.test(story.url || '')
+    );
+
+    const list = stories.slice(0, 2).map(story => `
+      <li>
+        <a href="${esc(story.url)}" target="_blank" rel="noreferrer">${esc(story.title)}</a>
+        ${story.source ? `<span>${esc(story.source)}</span>` : ''}
+      </li>
+    `).join('');
+
+    const explore = `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
+
+    if (list) {
+      return `
+        <div class="trend-why">
+          <span class="why-label">Why it’s trending</span>
+          <ul class="why-list">${list}</ul>
+          <a class="why-explore" href="${esc(explore)}" target="_blank" rel="noreferrer">See related searches on Google Trends ↗</a>
+        </div>
+      `;
+    }
+
+    return `
+      <div class="trend-why">
+        <span class="why-label">Why it’s trending</span>
+        <p class="why-empty">
+          Search interest is rising quickly in ${esc(countryName(state.country))}.
+          Open Google Trends to see related queries and live coverage.
+        </p>
+        <a class="why-explore" href="${esc(explore)}" target="_blank" rel="noreferrer">See related searches on Google Trends ↗</a>
+      </div>
+    `;
+  }
+
+  function buildShare(item, destination) {
+    const country = countryName(state.country);
+    const shareText = `${item.title} is trending in ${country} — via World Signal`;
+    const url = destination ||
+      `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
+
+    const encodedUrl = encodeURIComponent(url);
+    const encodedText = encodeURIComponent(shareText);
+
+    return `
+      <div class="card-share" aria-label="Share this trend">
+        <span class="share-label">Share</span>
+        <button class="share-btn" type="button" data-share-copy="${esc(url)}">Copy link</button>
+        <a class="share-btn" href="https://twitter.com/intent/tweet?text=${encodedText}&url=${encodedUrl}" target="_blank" rel="noreferrer">X</a>
+        <a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}" target="_blank" rel="noreferrer">Facebook</a>
+        <a class="share-btn" href="https://wa.me/?text=${encodeURIComponent(`${shareText} ${url}`)}" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="share-btn" href="https://t.me/share/url?url=${encodedUrl}&text=${encodedText}" target="_blank" rel="noreferrer">Telegram</a>
+        <button class="share-btn share-native" type="button"
+                data-share-native
+                data-share-url="${esc(url)}"
+                data-share-text="${esc(shareText)}">More</button>
+      </div>
+    `;
+  }
+
+  /* ------------------------------------------------------------------
      Feeds
      ------------------------------------------------------------------ */
   async function fetchGoogleDay(day, version) {
@@ -726,6 +828,7 @@
         <span class="tag">YOUTUBE · ${esc(item.category || 'POPULAR')}</span>
         <h3><button class="title-play" type="button" data-play-video="${esc(item.id)}">${esc(item.title)}</button></h3>
         <p class="card-dek">${esc(item.channel || '')} · ${countText(item.views)} views</p>
+        ${buildShare(item, destination)}
         <div class="card-meta">
           <span>${esc(itemTime(item))}</span>
           <span>Video</span>
@@ -736,6 +839,7 @@
         <span class="tag">X · ${esc(countryName(state.country))} TREND</span>
         <h3><a href="${esc(item.url)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
         <p class="card-dek">${item.tweetCount ? `${countText(item.tweetCount)} posts` : 'Trending on X'} · trending in ${esc(countryName(state.country))}</p>
+        ${buildShare(item, destination)}
         <div class="card-meta">
           <span>X / Twitter</span>
           <span>${esc(itemTime(item))}</span>
@@ -746,24 +850,22 @@
         <span class="tag">GOOGLE TRENDS RWANDA · ${esc(item.category || 'SEARCH')}</span>
         <h3>${esc(item.title)}</h3>
         <p class="card-dek">${esc(item.body || '')}</p>
+        ${buildShare(item, destination)}
         <div class="card-meta">
           <span>Google Trends</span>
           <a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Open Explore ↗</a>
         </div>
       `;
     } else {
-      const story = (item.news || [])[0];
-      const news = story ? `
-        <a class="news-link" href="${esc(story.url)}" target="_blank" rel="noreferrer">
-          ${esc(story.title)} <span>↗ ${esc(story.source || '')}</span>
-        </a>
-      ` : '';
-
       body = `
         <span class="tag">GOOGLE SEARCH · ${esc(item.category || 'TRENDING')}</span>
         <h3><a href="${esc(destination)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
-        <p class="card-dek">${esc(item.traffic || 'Approximate traffic unavailable')} estimated searches · trending in ${esc(countryName(state.country))}</p>
-        ${news ? `<div class="news-links">${news}</div>` : ''}
+        <p class="card-dek">
+          ${esc(item.traffic || 'Approximate traffic unavailable')} estimated searches ·
+          trending in ${esc(countryName(state.country))}
+        </p>
+        ${buildWhy(item)}
+        ${buildShare(item, destination)}
         <div class="card-meta">
           <span>${esc(itemTime(item))}</span>
           <span>Search</span>
@@ -1249,7 +1351,6 @@
   const refreshBtn = byId('refresh-trends');
   if (refreshBtn) refreshBtn.addEventListener('click', loadTrends);
 
-  /* Right compact list: clicking a YouTube item plays it in the left lead player */
   const trendListEl = byId('trend-list');
   if (trendListEl) {
     trendListEl.addEventListener('click', event => {
@@ -1309,7 +1410,6 @@
   const feedStreamEl = byId('feed-stream');
   if (feedStreamEl) {
     feedStreamEl.addEventListener('click', event => {
-      /* Share: copy link */
       const copyBtn = event.target.closest('[data-share-copy]');
       if (copyBtn) {
         event.preventDefault();
@@ -1319,7 +1419,6 @@
         return;
       }
 
-      /* Share: native share / fallback copy */
       const nativeBtn = event.target.closest('[data-share-native]');
       if (nativeBtn) {
         event.preventDefault();
@@ -1336,7 +1435,6 @@
         return;
       }
 
-      /* Play YouTube video inside a feed card */
       const button = event.target.closest('[data-play-video]');
       if (!button) return;
 
