@@ -1,0 +1,261 @@
+{
+  "country": "RU",
+  "date": "2026-12-27",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-27T00:13:45.964Z",
+      "items": [
+        {
+          "title": "нефтеперерабатывающий завод",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Потерял Россию, но не нашел ЕС: как грузинский НПЗ попал в ловушку санкций",
+              "url": "https://eadaily.com/ru/news/2026/12/26/poteryal-rossiyu-no-ne-nashel-es-kak-gruzinskiy-npz-popal-v-lovushku-sankciy",
+              "source": "EADaily"
+            },
+            {
+              "title": "НПЗ в Кулеви получил пятую партию ливийской нефти — за четыре месяца поставлено 439 000 тонн",
+              "url": "https://bm.ge/ru/news/npz-v-kulevi-polucil-piatuiu-partiiu-liviiskoi-nefti-za-cetyre-mesiaca-postavleno-439-000-tonn",
+              "source": "BM.GE"
+            },
+            {
+              "title": "Кулеви, Бургас, Панчево: почему иностранным НПЗ делают исключения из санкций",
+              "url": "https://nprom.online/popular/kulevi-burgas-panchevo-pochemu-inostrannym-npz-delayut-isklyucheniya-iz-sankczij/",
+              "source": "nprom.online"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbXwotOco7LIIH9mGBy57xXAD186NsEPwOCHPEmzXLloztPtfaRBZv5u9n9Zc",
+          "imageSource": "EADaily"
+        },
+        {
+          "title": "новости",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Новый участник конфликта, чудо Ростеха: новости СВО к вечеру 26 декабря",
+              "url": "https://news.ru/russia/novyj-uchastnik-konflikta-chudo-rosteha-novosti-svo-k-vecheru-26-dekabrya",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "Москва ставит вопрос о роли Нидерландов в конфликте на Украине",
+              "url": "https://argumenti.ru/politics/moskva-stavit-vopros-o-roli-niderlandov-v-konflikte-na-ukraine-1019087",
+              "source": "Аргументы Недели"
+            },
+            {
+              "title": "В МИД выступили с мрачной оценкой отношений с одной из стран Запада",
+              "url": "https://lenta.news/news/2026/12/26/v-mid-vystupili-s-mrachnoy-otsenkoy-otnosheniy-s-odnoy-iz-stran-zapada/",
+              "source": "Lenta News"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSuhsi9M79PIkX_qSoyErKOU3TX1pr_MXJHYR00QCKisJMmoeC2oHGXSloW1co",
+          "imageSource": "NEWS.ru"
+        },
+        {
+          "title": "ска-нефтяник",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Хабаровский «СКА-Нефтяник» крупно выиграл последний матч в 2026 году",
+              "url": "https://gubernia.com/habarovskiy-ska-neftyanik-krupno-vyigral-posledniy-match-v-2026-godu/",
+              "source": "Губерния Онлайн"
+            },
+            {
+              "title": "«СКА-Уральский Трубник» — «СКА-Нефтяник». Хоккей с мячом. Суперлига. Прямая трансляция",
+              "url": "https://sport24.ru/other/news-908093-ska-uralskiy-trubnik-ska-neftyanik-khokkey-s-myachom-superliga-pryamaya-translyatsiya",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "«СКА-Уральский Трубник» потерпел крупное поражение в домашнем матче",
+              "url": "https://pervo.ru/pervouralsk/sport-pervouralsk/85891-ska-uralskij-trubnik-poterpel-krupnoe-porazhenie-v-domashnem-matche.html",
+              "source": "Первоуральск Он-Лайн"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR2cn268hhK3sX1U6S_igdD_oeppAio9tx8SzWXl3-xhnmZz3ncnzHmydYHP0",
+          "imageSource": "Губерния Онлайн"
+        },
+        {
+          "title": "27 декабря",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Гороскоп на завтра, 27 декабря, для всех знаков в Нижнем Новгороде",
+              "url": "https://www.opennov.ru/articles/obshchestvo/goroskop-na-zavtra-27-dekabrya-dlya-vsekh-znakov-v-nizhnem-novgorode.html",
+              "source": "Открытый Нижний"
+            },
+            {
+              "title": "Отпустить старое, похвалить себя и не тратить лишнего: гороскоп на 27 декабря",
+              "url": "https://gubernia.com/otpustit-staroe-pohvalit-sebja-i-ne-tratit-lishnego-goroskop-na-27-dekabrja/",
+              "source": "Губерния Онлайн"
+            },
+            {
+              "title": "Ежедневный гороскоп на воскресенье 27 декабря 2026 года",
+              "url": "https://sakhalife.ru/news/horoscope/ezhednevnyj-goroskop-na-voskresene-27-dekabrya-2026-goda/",
+              "source": "SakhaLife"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHBkVxcziABkPLh-QSg-n4wJf9X7GNKz9BMgTMHHkGVjdeGfyqQAM6zZWE4bg",
+          "imageSource": "Открытый Нижний"
+        },
+        {
+          "title": "эрлинг холанн",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T22:50:00.000Z",
+          "news": [
+            {
+              "title": "Лапорта рассказал, почему «Барселоне» не удалось подписать Холанда в 2022 году",
+              "url": "https://www.championat.ru/football/news-6738796-laporta-rasskazal-pochemu-barselone-ne-udalos-podpisat-holanda-v-2022-godu.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "«Манчестер Сити» победил «Ньюкасл» в матче АПЛ, Холанд забил в шестом туре подряд",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/Evropejskie_chempionaty/Angliya/spbnews_NI2399818_Manchester_Siti_pobedil_Njukasl_v_matche_APL_Kholand_zabil_v_shestom_ture_podrad",
+              "source": "Sportbox"
+            },
+            {
+              "title": "Ньюкасл — Манчестер Сити: прогноз и ставка Алексея Андронова 26.12.2026",
+              "url": "https://bookmaker-ratings.ru/tips/nyukasl-manchester-siti-prognoz-i-stavka-alekseya-andronova/",
+              "source": "Рейтинг Букмекеров"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKEjBes85tD_K62cNGnpXsltCyOCa9Mdbl8x2xLkNUlghWfupxVdIwpEngXAY",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "экономика россии",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T22:00:00.000Z",
+          "news": [
+            {
+              "title": "Путин назвал главным достижением правительства в 2026 году обеспечение стабильности экономики",
+              "url": "https://snob.ru/news/putin-podvel-itogi-raboty-pravitelstva-v-2026-godu/",
+              "source": "Сноб"
+            },
+            {
+              "title": "Встреча с членами Правительства",
+              "url": "http://kremlin.ru/events/president/news/81675",
+              "source": "Президент России"
+            },
+            {
+              "title": "Путин на встрече с членами кабмина подвел итоги года",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/25/1424031-putin-na-vstreche",
+              "source": "Ведомости"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjQYt4dk5JarW64dBYYLM19cD1YgBNwRGReK4Qp1EZ3IufcW_Zd0WhCyvLZzI",
+          "imageSource": "Сноб"
+        },
+        {
+          "title": "накопительная часть пенсии",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T20:40:00.000Z",
+          "news": [
+            {
+              "title": "Как направить материнский капитал на накопительную пенсию: сроки подачи заявления и перевод в ПДС",
+              "url": "https://finance.mail.ru/article/ekspert-rasskazal-o-sposobe-perevesti-matkapital-v-sberezheniya-69244610/",
+              "source": "Финансы Mail"
+            },
+            {
+              "title": "В России изменят правила распоряжения пенсионными накоплениями с 2027 года",
+              "url": "https://www.gismeteo.ru/news/society/v-rossii-izmenjat-pravila-rasporjazhenija-pensionnymi-nakoplenijami-s-2027-goda/",
+              "source": "GISMETEO.Новости"
+            },
+            {
+              "title": "Совфед одобрил автоматический перевод пенсионных накоплений россиян в ПДС с 1 апреля 2027 года",
+              "url": "https://rb.ru/news/sovfed-odobril-perevod-pensionnyh-nakoplenij-v-dolgosrochnye-sberezheniya-pravila-zarabotayut-s-1-aprelya-2027-goda/",
+              "source": "RB.RU"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzthJlAwgIGyzHdosDKzQNGRD-cL3q8vOKLkebs4zZOsugRv1eJ5iEB_12br0",
+          "imageSource": "Финансы Mail"
+        },
+        {
+          "title": "newcastle vs man city",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T20:40:00.000Z",
+          "news": [
+            {
+              "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
+              "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+              "source": "The Guardian"
+            },
+            {
+              "title": "𝚆𝙰𝚃𝙲𝙷Newcastle vs Man City 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆｒｅｅ ＯＮ Ｔｖ Ｃｈａｎｎｅｌ!PREMIER™LEAGUE",
+              "url": "https://steady.page/en/atchtv/posts/501d1727-0cec-4b32-9afa-3311aa51d027",
+              "source": "Steady"
+            },
+            {
+              "title": "Premier League: Haaland and Doku fire Manchester City to victory at Newcastle (2-1)!",
+              "url": "https://foot-africa.com/en/news/premier-league-haaland-and-doku-fire-manchester-city-to-victory-at-newcastle-2-1-1460546/",
+              "source": "Foot-Africa.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDJkDlnTpJQdVrRSS8lCV0CI1Gq8cH2FeFyk2JcGE-PjcdjaQEfqVUJBuQ1gc",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "однажды в голливуде",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T20:20:00.000Z",
+          "news": [
+            {
+              "title": "Рецензия на «Новые похождения Клиффа Бута»: заходят как-то Тарантино, Финчер и Питт в бар",
+              "url": "https://www.film.ru/articles/recenziya-na-novye-pohozhdeniya-kliffa-buta-zahodyat-kak-tarantino-fincher-i-pitt-v-bar",
+              "source": "Film.ru"
+            },
+            {
+              "title": "Короткие выстрелы, трёхэтажные диалоги и славное веселье в «Новых похождениях Клиффа Бута»",
+              "url": "https://www.kinomania.ru/article/korotkie-vystrely-tryokhetazhnye-dialogi-i-slavnoe-vesele-v-novykh-pokhozhdeniyakh-kliffa",
+              "source": "Kinomania.ru"
+            },
+            {
+              "title": "«Новые похождения Клиффа Бута». Slice of life от Квентина Тарантино",
+              "url": "https://media.2x2tv.ru/the-further-mis-adventures-of-cliff-booth-review/",
+              "source": "2х2.медиа"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRVRGU60dNXCksh6oxCAFWuBHCWaNK4ZKt2WUhgPlLShk3GsxFv1UrhvP8cEYQ",
+          "imageSource": "Film.ru"
+        },
+        {
+          "title": "третьяк",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Легенду СССР и босса российского хоккея разносят в Европе. За что чехи жестко раскритиковали великого Третьяка",
+              "url": "https://sport24.ru/hockey/article-legendu-sssr-i-bossa-rossiyskogo-khokkeya-raznosyat-v-yevrope-za-chto-chekhi-zhestko-raskritikovali-velikogo-tretyaka",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "Третьяк: в Северной Америке на первом месте стоит личность — это сдерживает",
+              "url": "https://sportmail.ru/news/hockey/72999796/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "«Надо ставить одну цель — быть номером один». Третьяк — о юбилее отечественного хоккея",
+              "url": "https://www.sport-express.net/hockey/russia/reviews/nado-stavit-odnu-cel-byt-nomerom-odin-tretyak-o-yubilee-otechestvennogo-hokkeya-2488893/",
+              "source": "sport-express.net"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR4DMNrArCo7Zf2PX8G-HM4AVAEp_V4H_UCZB488BMytfjMbOXIr73nKNqYiAA",
+          "imageSource": "Sport24.ru"
+        }
+      ]
+    }
+  ]
+}

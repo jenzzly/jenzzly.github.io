@@ -1,6 +1,6 @@
 {
   "country": "EG",
-  "updatedAt": "2026-12-26T20:34:01.126Z",
+  "updatedAt": "2026-12-27T00:13:45.964Z",
   "items": [
     {
       "id": "dpzNMXvZGR4",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2026-12-25T16:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/dpzNMXvZGR4/maxresdefault.jpg",
-      "views": 97722,
+      "views": 113222,
       "url": "https://www.youtube.com/watch?v=dpzNMXvZGR4"
     },
     {
@@ -19,28 +19,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T05:11:30Z",
       "thumbnail": "https://i.ytimg.com/vi/CEJm5_Rj8VY/maxresdefault.jpg",
-      "views": 5467516,
+      "views": 5496327,
       "url": "https://www.youtube.com/watch?v=CEJm5_Rj8VY"
-    },
-    {
-      "id": "7xflJplL4No",
-      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
-      "channel": "Brawl Stars",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T07:59:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/maxresdefault.jpg",
-      "views": 6506098,
-      "url": "https://www.youtube.com/watch?v=7xflJplL4No"
-    },
-    {
-      "id": "RlXHwS4xTl8",
-      "title": "بابا جالك ( كلو خلع لما شبع - چوكر ضحكتي زايفه مش مبسوط ) حمو المرشدي 2027 - توزيع احمد النص",
-      "channel": "Hamo ELMorshdy - حمو المرشدي",
-      "category": "Music",
-      "publishedAt": "2026-12-26T14:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/RlXHwS4xTl8/maxresdefault.jpg",
-      "views": 36798,
-      "url": "https://www.youtube.com/watch?v=RlXHwS4xTl8"
     },
     {
       "id": "SQJ_WJM0jUM",
@@ -49,18 +29,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T15:34:40Z",
       "thumbnail": "https://i.ytimg.com/vi/SQJ_WJM0jUM/maxresdefault.jpg",
-      "views": 18434,
+      "views": 30447,
       "url": "https://www.youtube.com/watch?v=SQJ_WJM0jUM"
     },
     {
-      "id": "-Sl7jWMmkkI",
-      "title": "بشوف ملامحي في المرايا ( انا اللي كاره الحياه ) عصام صاصا و كيمو الديب - توزيع كيمو الديب",
-      "channel": "كيمو الديب - kimo ElDeeb",
+      "id": "RlXHwS4xTl8",
+      "title": "بابا جالك ( كلو خلع لما شبع - چوكر ضحكتي زايفه مش مبسوط ) حمو المرشدي 2027 - توزيع احمد النص",
+      "channel": "Hamo ELMorshdy - حمو المرشدي",
       "category": "Music",
-      "publishedAt": "2026-12-25T16:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/-Sl7jWMmkkI/maxresdefault.jpg",
-      "views": 85495,
-      "url": "https://www.youtube.com/watch?v=-Sl7jWMmkkI"
+      "publishedAt": "2026-12-26T14:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/RlXHwS4xTl8/maxresdefault.jpg",
+      "views": 63217,
+      "url": "https://www.youtube.com/watch?v=RlXHwS4xTl8"
     },
     {
       "id": "IkssTs_Llhk",
@@ -69,8 +49,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T16:21:29Z",
       "thumbnail": "https://i.ytimg.com/vi/IkssTs_Llhk/maxresdefault.jpg",
-      "views": 24351,
+      "views": 48695,
       "url": "https://www.youtube.com/watch?v=IkssTs_Llhk"
+    },
+    {
+      "id": "-Sl7jWMmkkI",
+      "title": "بشوف ملامحي في المرايا ( انا اللي كاره الحياه ) عصام صاصا و كيمو الديب - توزيع كيمو الديب",
+      "channel": "كيمو الديب - kimo ElDeeb",
+      "category": "Music",
+      "publishedAt": "2026-12-25T16:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/-Sl7jWMmkkI/maxresdefault.jpg",
+      "views": 95138,
+      "url": "https://www.youtube.com/watch?v=-Sl7jWMmkkI"
+    },
+    {
+      "id": "7xflJplL4No",
+      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+      "channel": "Brawl Stars",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T07:59:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/maxresdefault.jpg",
+      "views": 7334205,
+      "url": "https://www.youtube.com/watch?v=7xflJplL4No"
     },
     {
       "id": "JsUA3uGVJ6s",
@@ -79,7 +79,7 @@
       "category": "Music",
       "publishedAt": "2026-12-24T13:05:39Z",
       "thumbnail": "https://i.ytimg.com/vi/JsUA3uGVJ6s/maxresdefault.jpg",
-      "views": 762098,
+      "views": 794500,
       "url": "https://www.youtube.com/watch?v=JsUA3uGVJ6s"
     },
     {
@@ -89,68 +89,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T14:30:48Z",
       "thumbnail": "https://i.ytimg.com/vi/3Iv8XK4QKJ4/maxresdefault.jpg",
-      "views": 17748,
+      "views": 24042,
       "url": "https://www.youtube.com/watch?v=3Iv8XK4QKJ4"
-    },
-    {
-      "id": "UI3l_wj2hmc",
-      "title": "مهرجان الشارع بالدكاكين بالبنيأدمين",
-      "channel": "ديموندو - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-25T15:28:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/UI3l_wj2hmc/maxresdefault.jpg",
-      "views": 15273,
-      "url": "https://www.youtube.com/watch?v=UI3l_wj2hmc"
-    },
-    {
-      "id": "U8EVYSFXD6A",
-      "title": "طورت لاعب 1 من كل مركز لأعلى ترقية في اللعبة",
-      "channel": "Abdo 2xd",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T16:39:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/U8EVYSFXD6A/maxresdefault.jpg",
-      "views": 866913,
-      "url": "https://www.youtube.com/watch?v=U8EVYSFXD6A"
-    },
-    {
-      "id": "GSVghqsa8Jg",
-      "title": "وفراقك اثر علي فكرة ( ياراحة البال فين أراضيكي ) المنشد احمد حسن الاقصري - حصري 2027",
-      "channel": "المنشد احمد حسن الاقصري",
-      "category": "Music",
-      "publishedAt": "2026-12-25T15:04:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/GSVghqsa8Jg/maxresdefault.jpg",
-      "views": 129016,
-      "url": "https://www.youtube.com/watch?v=GSVghqsa8Jg"
-    },
-    {
-      "id": "vtYynz-uOS4",
-      "title": "ازاي تصطاد حوت بركاني بيطير وبيضرب نار ؟",
-      "channel": "EL7AREEF",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T17:21:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/vtYynz-uOS4/maxresdefault.jpg",
-      "views": 93866,
-      "url": "https://www.youtube.com/watch?v=vtYynz-uOS4"
-    },
-    {
-      "id": "KSlUny0eJyk",
-      "title": "Khadija Amr - Eshmaana Akhoya | خديجة عمرو - اشمعني اخويا",
-      "channel": "Khadija Amr",
-      "category": "Music",
-      "publishedAt": "2026-12-24T12:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/KSlUny0eJyk/maxresdefault.jpg",
-      "views": 409985,
-      "url": "https://www.youtube.com/watch?v=KSlUny0eJyk"
-    },
-    {
-      "id": "ya3kRqRIEEA",
-      "title": "فتحت بكج مواهب الدفاع الجديد🤯مهارة جديده مقلب ولا جباره🔥 |efootbal 2027",
-      "channel": "TONY GAMING",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T13:08:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/ya3kRqRIEEA/maxresdefault.jpg",
-      "views": 201184,
-      "url": "https://www.youtube.com/watch?v=ya3kRqRIEEA"
     },
     {
       "id": "P6tY8o9-qwU",
@@ -159,8 +99,28 @@
       "category": "Music",
       "publishedAt": "2026-12-26T16:11:50Z",
       "thumbnail": "https://i.ytimg.com/vi/P6tY8o9-qwU/maxresdefault.jpg",
-      "views": 29723,
+      "views": 75398,
       "url": "https://www.youtube.com/watch?v=P6tY8o9-qwU"
+    },
+    {
+      "id": "HeCQtC35VBM",
+      "title": "هقدر أهرب من القناص بكرتونة | Push a Wall to Become Sniper ؟ 😱",
+      "channel": "Solom",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T18:49:41Z",
+      "thumbnail": "https://i.ytimg.com/vi/HeCQtC35VBM/maxresdefault.jpg",
+      "views": 19623,
+      "url": "https://www.youtube.com/watch?v=HeCQtC35VBM"
+    },
+    {
+      "id": "GSVghqsa8Jg",
+      "title": "وفراقك اثر علي فكرة ( ياراحة البال فين أراضيكي ) المنشد احمد حسن الاقصري - حصري 2027",
+      "channel": "المنشد احمد حسن الاقصري",
+      "category": "Music",
+      "publishedAt": "2026-12-25T15:04:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/GSVghqsa8Jg/maxresdefault.jpg",
+      "views": 149494,
+      "url": "https://www.youtube.com/watch?v=GSVghqsa8Jg"
     },
     {
       "id": "xFcw1EEbt-k",
@@ -169,28 +129,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T16:30:11Z",
       "thumbnail": "https://i.ytimg.com/vi/xFcw1EEbt-k/maxresdefault.jpg",
-      "views": 21943,
+      "views": 35170,
       "url": "https://www.youtube.com/watch?v=xFcw1EEbt-k"
     },
     {
-      "id": "yLm6eGHKhqM",
-      "title": "فيديو كليب - لو راكبه افخم عربيه - اسلام كابونجا -Eslam Kabonga - Lw Rakba Af5am 3rbia ",
-      "channel": "اسلام كابونجا - Eslam Kabonga ",
+      "id": "KSlUny0eJyk",
+      "title": "Khadija Amr - Eshmaana Akhoya | خديجة عمرو - اشمعني اخويا",
+      "channel": "Khadija Amr",
       "category": "Music",
-      "publishedAt": "2026-12-25T15:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/yLm6eGHKhqM/maxresdefault.jpg",
-      "views": 36345,
-      "url": "https://www.youtube.com/watch?v=yLm6eGHKhqM"
+      "publishedAt": "2026-12-24T12:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/KSlUny0eJyk/maxresdefault.jpg",
+      "views": 429890,
+      "url": "https://www.youtube.com/watch?v=KSlUny0eJyk"
     },
     {
-      "id": "OUalS4dsOjY",
-      "title": "البيبي الملبوس خد بدلة سبايدر مان من جراني l لعبة البيبي المسكون the baby in the yellow ",
-      "channel": "ميرو سحس mero sehs l ",
+      "id": "U8EVYSFXD6A",
+      "title": "طورت لاعب 1 من كل مركز لأعلى ترقية في اللعبة",
+      "channel": "Abdo 2xd",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T12:09:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/OUalS4dsOjY/maxresdefault.jpg",
-      "views": 12147,
-      "url": "https://www.youtube.com/watch?v=OUalS4dsOjY"
+      "publishedAt": "2026-12-24T16:39:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/U8EVYSFXD6A/maxresdefault.jpg",
+      "views": 893925,
+      "url": "https://www.youtube.com/watch?v=U8EVYSFXD6A"
     },
     {
       "id": "c41VlxdjLsw",
@@ -199,18 +159,38 @@
       "category": "Music",
       "publishedAt": "2026-12-26T16:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/c41VlxdjLsw/maxresdefault.jpg",
-      "views": 11071,
+      "views": 21807,
       "url": "https://www.youtube.com/watch?v=c41VlxdjLsw"
     },
     {
-      "id": "ktybYJoU8j0",
-      "title": "تجربه كل لاعبين البكج المجاني , ديدا , ديكو , روبسون بليتز , تشافي ..الخ🔥تختار مين 🤔!",
-      "channel": "MessiGaming10",
+      "id": "vtYynz-uOS4",
+      "title": "ازاي تصطاد حوت بركاني بيطير وبيضرب نار ؟",
+      "channel": "EL7AREEF",
       "category": "Gaming",
-      "publishedAt": "2026-12-25T20:06:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/ktybYJoU8j0/maxresdefault.jpg",
-      "views": 282922,
-      "url": "https://www.youtube.com/watch?v=ktybYJoU8j0"
+      "publishedAt": "2026-12-25T17:21:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/vtYynz-uOS4/maxresdefault.jpg",
+      "views": 102310,
+      "url": "https://www.youtube.com/watch?v=vtYynz-uOS4"
+    },
+    {
+      "id": "yLm6eGHKhqM",
+      "title": "فيديو كليب - لو راكبه افخم عربيه - اسلام كابونجا -Eslam Kabonga - Lw Rakba Af5am 3rbia ",
+      "channel": "اسلام كابونجا - Eslam Kabonga ",
+      "category": "Music",
+      "publishedAt": "2026-12-25T15:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/yLm6eGHKhqM/maxresdefault.jpg",
+      "views": 40202,
+      "url": "https://www.youtube.com/watch?v=yLm6eGHKhqM"
+    },
+    {
+      "id": "MhaW_V-1e-4",
+      "title": "أصعب جيم كل الظروف كانت ضدنا في تحدي كل كيل بـ5💲 🥹💀 #1 | الدو الذهبي 🔥😂",
+      "channel": "LiveSa3dola ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T13:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/MhaW_V-1e-4/maxresdefault.jpg",
+      "views": 32875,
+      "url": "https://www.youtube.com/watch?v=MhaW_V-1e-4"
     },
     {
       "id": "kt6WkD0r61E",
@@ -219,18 +199,18 @@
       "category": "Music",
       "publishedAt": "2026-12-25T16:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/kt6WkD0r61E/maxresdefault.jpg",
-      "views": 21917,
+      "views": 25318,
       "url": "https://www.youtube.com/watch?v=kt6WkD0r61E"
     },
     {
-      "id": "CNSiuTnb0Aw",
-      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
-      "channel": "Clash Royale",
+      "id": "ya3kRqRIEEA",
+      "title": "فتحت بكج مواهب الدفاع الجديد🤯مهارة جديده مقلب ولا جباره🔥 |efootbal 2027",
+      "channel": "TONY GAMING",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T15:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/CNSiuTnb0Aw/maxresdefault.jpg",
-      "views": 564962,
-      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw"
+      "publishedAt": "2026-12-25T13:08:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/ya3kRqRIEEA/maxresdefault.jpg",
+      "views": 211633,
+      "url": "https://www.youtube.com/watch?v=ya3kRqRIEEA"
     },
     {
       "id": "fBAOfOMOTyQ",
@@ -239,108 +219,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-24T15:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/fBAOfOMOTyQ/maxresdefault.jpg",
-      "views": 72681,
+      "views": 78611,
       "url": "https://www.youtube.com/watch?v=fBAOfOMOTyQ"
-    },
-    {
-      "id": "0dmwxj0iv7k",
-      "title": "ماين كرافت: الهروب من باركور القطة الراقصة! لعنة القطط أصابتنا أنا وستورم!! 😱🔥",
-      "channel": "Mkamel",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T16:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/0dmwxj0iv7k/maxresdefault.jpg",
-      "views": 40338,
-      "url": "https://www.youtube.com/watch?v=0dmwxj0iv7k"
-    },
-    {
-      "id": "ZFmBxtylO2o",
-      "title": "بعد اما ارتاحت روحي ليك ( انا قلبي كنت بخاف عليه ) دنيا الالفي 2027 _ لعشاق الحظ والروقان",
-      "channel": "دنيا الالفى - Donia Elalfy",
-      "category": "Music",
-      "publishedAt": "2026-12-24T12:38:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZFmBxtylO2o/maxresdefault.jpg",
-      "views": 17590,
-      "url": "https://www.youtube.com/watch?v=ZFmBxtylO2o"
-    },
-    {
-      "id": "MhaW_V-1e-4",
-      "title": "أصعب جيم كل الظروف كانت ضدنا في تحدي كل كيل بـ5💲🥹💀#1 | الدو الذهبي 🔥😂",
-      "channel": "LiveSa3dola ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T13:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/MhaW_V-1e-4/maxresdefault.jpg",
-      "views": 20607,
-      "url": "https://www.youtube.com/watch?v=MhaW_V-1e-4"
-    },
-    {
-      "id": "fkqbA9dTZu4",
-      "title": "اغنية سلمولي ( الأسد أثبت حضورو ) الاسد احمد العدوي - الديڤا سما عادل | توزيع محمد حريقه 2027",
-      "channel": "أحمد العدوي - Ahmed Eladawy",
-      "category": "Music",
-      "publishedAt": "2026-12-23T18:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/fkqbA9dTZu4/maxresdefault.jpg",
-      "views": 28828,
-      "url": "https://www.youtube.com/watch?v=fkqbA9dTZu4"
-    },
-    {
-      "id": "8kug9vgtyYI",
-      "title": "من 3 جنود لأقوى جيش في العالم | Build an Army !! 😱🔥",
-      "channel": "Solom",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T16:47:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/8kug9vgtyYI/maxresdefault.jpg",
-      "views": 46041,
-      "url": "https://www.youtube.com/watch?v=8kug9vgtyYI"
-    },
-    {
-      "id": "5QXxXdFXvAM",
-      "title": "مهرجان لما شوفتها ماشيه بوظا ( قالو شغال شغل عالي ) كيمو الديب و تيتو بندق | توزيع كيمو الديب 2027",
-      "channel": "Kimo Eldeeb Official",
-      "category": "Music",
-      "publishedAt": "2026-12-25T16:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/5QXxXdFXvAM/maxresdefault.jpg",
-      "views": 6326,
-      "url": "https://www.youtube.com/watch?v=5QXxXdFXvAM"
-    },
-    {
-      "id": "enoP7F3tgSU",
-      "title": "الي تسرقه في gta 6 !! 🤕 تحتفظ به 😱",
-      "channel": "المصفوع من رامي ",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-26T13:11:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/enoP7F3tgSU/maxresdefault.jpg",
-      "views": 17939,
-      "url": "https://www.youtube.com/watch?v=enoP7F3tgSU"
-    },
-    {
-      "id": "JR-QiSUAqGE",
-      "title": "انا جاحد (feat. Shawa7a)",
-      "channel": "حلقولوا - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-11T00:24:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/JR-QiSUAqGE/maxresdefault.jpg",
-      "views": 27560,
-      "url": "https://www.youtube.com/watch?v=JR-QiSUAqGE"
-    },
-    {
-      "id": "eBYfglAv8tY",
-      "title": "تحولت إلى الطفل الشرير ودخلت بيت الجار 😂 في Hello Neighbor!!",
-      "channel": "Ahmed Aslan",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T10:30:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/eBYfglAv8tY/maxresdefault.jpg",
-      "views": 62124,
-      "url": "https://www.youtube.com/watch?v=eBYfglAv8tY"
-    },
-    {
-      "id": "tkQv-tgcE0Y",
-      "title": " مَن هي تُدعي غير الدنسه  (تسبحة عشية آحاد شهر كيهك) - ماري لميع |  Mary Lamie",
-      "channel": "ماري لميع  - Mary Lamie",
-      "category": "Music",
-      "publishedAt": "2026-12-11T14:08:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/tkQv-tgcE0Y/maxresdefault.jpg",
-      "views": 28782,
-      "url": "https://www.youtube.com/watch?v=tkQv-tgcE0Y"
     },
     {
       "id": "4RTQ_N5LerU",
@@ -349,8 +229,48 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T15:46:21Z",
       "thumbnail": "https://i.ytimg.com/vi/4RTQ_N5LerU/maxresdefault.jpg",
-      "views": 18420,
+      "views": 43465,
       "url": "https://www.youtube.com/watch?v=4RTQ_N5LerU"
+    },
+    {
+      "id": "ZFmBxtylO2o",
+      "title": "بعد اما ارتاحت روحي ليك ( انا قلبي كنت بخاف عليه ) دنيا الالفي 2027 _ لعشاق الحظ والروقان",
+      "channel": "دنيا الالفى - Donia Elalfy",
+      "category": "Music",
+      "publishedAt": "2026-12-24T12:38:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZFmBxtylO2o/maxresdefault.jpg",
+      "views": 19425,
+      "url": "https://www.youtube.com/watch?v=ZFmBxtylO2o"
+    },
+    {
+      "id": "OUalS4dsOjY",
+      "title": "البيبي الملبوس خد بدلة سبايدر مان من جراني l لعبة البيبي المسكون the baby in the yellow ",
+      "channel": "ميرو سحس mero sehs l ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T12:09:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/OUalS4dsOjY/maxresdefault.jpg",
+      "views": 14895,
+      "url": "https://www.youtube.com/watch?v=OUalS4dsOjY"
+    },
+    {
+      "id": "fkqbA9dTZu4",
+      "title": "اغنية سلمولي ( الأسد أثبت حضورو ) الاسد احمد العدوي - الديڤا سما عادل | توزيع محمد حريقه 2027",
+      "channel": "أحمد العدوي - Ahmed Eladawy",
+      "category": "Music",
+      "publishedAt": "2026-12-23T18:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/fkqbA9dTZu4/maxresdefault.jpg",
+      "views": 31605,
+      "url": "https://www.youtube.com/watch?v=fkqbA9dTZu4"
+    },
+    {
+      "id": "cgtg4n2JMx8",
+      "title": "فتحت بوابة سرية بين GTA 5 و GTA 6 وخرج منها وحش مرعب !! 😱🔥",
+      "channel": "Ahmed Aslan",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T17:43:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/cgtg4n2JMx8/maxresdefault.jpg",
+      "views": 13648,
+      "url": "https://www.youtube.com/watch?v=cgtg4n2JMx8"
     },
     {
       "id": "NapjvEfgnpY",
@@ -359,18 +279,98 @@
       "category": "Music",
       "publishedAt": "2026-12-25T19:06:20Z",
       "thumbnail": "https://i.ytimg.com/vi/NapjvEfgnpY/maxresdefault.jpg",
-      "views": 11479,
+      "views": 14228,
       "url": "https://www.youtube.com/watch?v=NapjvEfgnpY"
     },
     {
-      "id": "hEj7xi5GeIc",
-      "title": "هل يحافظ كارلسن على لقبه؟  | 2026 FWRB",
-      "channel": "Chesscom Arabic",
+      "id": "enoP7F3tgSU",
+      "title": "الي تسرقه في gta 6 !! 🤕 تحتفظ به 😱",
+      "channel": "المصفوع من رامي ",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-26T13:11:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/enoP7F3tgSU/maxresdefault.jpg",
+      "views": 28759,
+      "url": "https://www.youtube.com/watch?v=enoP7F3tgSU"
+    },
+    {
+      "id": "1ceSI7mu-pQ",
+      "title": "يوم هواك عني غاب | روقان احمد عطيه 2027 | لعشاق السلطنه - شعبي جديد",
+      "channel": "Kzamix production ",
+      "category": "Music",
+      "publishedAt": "2026-12-26T17:07:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/1ceSI7mu-pQ/maxresdefault.jpg",
+      "views": 2991,
+      "url": "https://www.youtube.com/watch?v=1ceSI7mu-pQ"
+    },
+    {
+      "id": "NLJ_JBEshQ4",
+      "title": "اول مباراة لكارلسن | بطولة العالم رابيد 2026",
+      "channel": "AKRAMe4e5",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T18:45:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/hEj7xi5GeIc/maxresdefault.jpg",
-      "views": 143795,
-      "url": "https://www.youtube.com/watch?v=hEj7xi5GeIc"
+      "publishedAt": "2026-12-26T18:41:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/NLJ_JBEshQ4/maxresdefault.jpg",
+      "views": 45425,
+      "url": "https://www.youtube.com/watch?v=NLJ_JBEshQ4"
+    },
+    {
+      "id": "5QXxXdFXvAM",
+      "title": "مهرجان لما شوفتها ماشيه بوظا ( قالو شغال شغل عالي ) كيمو الديب و تيتو بندق | توزيع كيمو الديب 2027",
+      "channel": "Kimo Eldeeb Official",
+      "category": "Music",
+      "publishedAt": "2026-12-25T16:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/5QXxXdFXvAM/maxresdefault.jpg",
+      "views": 7585,
+      "url": "https://www.youtube.com/watch?v=5QXxXdFXvAM"
+    },
+    {
+      "id": "ktybYJoU8j0",
+      "title": "تجربه كل لاعبين البكج المجاني , ديدا , ديكو , روبسون بليتز , تشافي ..الخ🔥تختار مين 🤔!",
+      "channel": "MessiGaming10",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T20:06:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/ktybYJoU8j0/maxresdefault.jpg",
+      "views": 313259,
+      "url": "https://www.youtube.com/watch?v=ktybYJoU8j0"
+    },
+    {
+      "id": "JR-QiSUAqGE",
+      "title": "انا جاحد (feat. Shawa7a)",
+      "channel": "حلقولوا - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-11T00:24:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/JR-QiSUAqGE/maxresdefault.jpg",
+      "views": 29663,
+      "url": "https://www.youtube.com/watch?v=JR-QiSUAqGE"
+    },
+    {
+      "id": "CNSiuTnb0Aw",
+      "title": "TV Royale | EVO Sparky, HERO Zappies, NEW Game Mode & MORE...?!",
+      "channel": "Clash Royale",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T15:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/CNSiuTnb0Aw/maxresdefault.jpg",
+      "views": 744437,
+      "url": "https://www.youtube.com/watch?v=CNSiuTnb0Aw"
+    },
+    {
+      "id": "tkQv-tgcE0Y",
+      "title": " مَن هي تُدعي غير الدنسه  (تسبحة عشية آحاد شهر كيهك) - ماري لميع |  Mary Lamie",
+      "channel": "ماري لميع  - Mary Lamie",
+      "category": "Music",
+      "publishedAt": "2026-12-11T14:08:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/tkQv-tgcE0Y/maxresdefault.jpg",
+      "views": 29182,
+      "url": "https://www.youtube.com/watch?v=tkQv-tgcE0Y"
+    },
+    {
+      "id": "0dmwxj0iv7k",
+      "title": "ماين كرافت: الهروب من باركور القطة الراقصة! لعنة القطط أصابتنا أنا وستورم!! 😱🔥",
+      "channel": "Mkamel",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T16:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/0dmwxj0iv7k/maxresdefault.jpg",
+      "views": 42968,
+      "url": "https://www.youtube.com/watch?v=0dmwxj0iv7k"
     },
     {
       "id": "w4vR-NkpNZY",
@@ -379,58 +379,18 @@
       "category": "Music",
       "publishedAt": "2026-12-24T15:00:43Z",
       "thumbnail": "https://i.ytimg.com/vi/w4vR-NkpNZY/maxresdefault.jpg",
-      "views": 62046,
+      "views": 64818,
       "url": "https://www.youtube.com/watch?v=w4vR-NkpNZY"
     },
     {
-      "id": "30dXEE8N9xE",
-      "title": "بكل وقاحة : مين اصعب الاكت التالت ولا بحر الظلمات || Hollow Knight Silk Song",
-      "channel": "The Kareka",
+      "id": "5UFya5TeQhY",
+      "title": "لأول مرة شوفت نفسي بهرب من جراني |  Granny !! 😱",
+      "channel": "EstubeGaming",
       "category": "Gaming",
-      "publishedAt": "2026-12-25T17:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/30dXEE8N9xE/maxresdefault.jpg",
-      "views": 67674,
-      "url": "https://www.youtube.com/watch?v=30dXEE8N9xE"
-    },
-    {
-      "id": "ygpmrrs0Ahg",
-      "title": "Mohamed Ramadan - Elsot Karawan ( Lyrics Video ) / محمد رمضان - الصوت كروان",
-      "channel": "Mohamed Ramadan I محمد رمضان",
-      "category": "Music",
-      "publishedAt": "2026-12-24T15:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/ygpmrrs0Ahg/maxresdefault.jpg",
-      "views": 1275505,
-      "url": "https://www.youtube.com/watch?v=ygpmrrs0Ahg"
-    },
-    {
-      "id": "rV_MLZV6AfE",
-      "title": "ماين كرافت : تحديت صديقي أحمد وأربيست في تحدي شراء الأبطال الخارقين.. بطل خارق ضد بطل خارق ؟! 🔥",
-      "channel": "احمد - ستورم",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T14:30:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/rV_MLZV6AfE/maxresdefault.jpg",
-      "views": 27666,
-      "url": "https://www.youtube.com/watch?v=rV_MLZV6AfE"
-    },
-    {
-      "id": "bUkOmma3J4g",
-      "title": "جديد 2027  | حمدالله بسيس  \"عشر وجوه\"   ",
-      "channel": "الشاعر /حمدالله بسيس",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-23T03:48:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/bUkOmma3J4g/maxresdefault.jpg",
-      "views": 90970,
-      "url": "https://www.youtube.com/watch?v=bUkOmma3J4g"
-    },
-    {
-      "id": "_ihBA3sML7k",
-      "title": "لعبت اصعب بطولة فورتنايت لصناع المحتوى",
-      "channel": "LiveBoltx",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T20:57:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/_ihBA3sML7k/maxresdefault.jpg",
-      "views": 66445,
-      "url": "https://www.youtube.com/watch?v=_ihBA3sML7k"
+      "publishedAt": "2026-12-26T18:54:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/5UFya5TeQhY/maxresdefault.jpg",
+      "views": 19107,
+      "url": "https://www.youtube.com/watch?v=5UFya5TeQhY"
     },
     {
       "id": "eESLeF4YA8g",
@@ -439,18 +399,58 @@
       "category": "Music",
       "publishedAt": "2026-12-21T15:51:40Z",
       "thumbnail": "https://i.ytimg.com/vi/eESLeF4YA8g/maxresdefault.jpg",
-      "views": 39069,
+      "views": 43616,
       "url": "https://www.youtube.com/watch?v=eESLeF4YA8g"
     },
     {
-      "id": "T93Y037XYZA",
-      "title": "تحدي عمل تشكيلة من كل احداث لعبه فيفا موبايل🤯😱",
-      "channel": "HikaSIU",
+      "id": "7tCJ_1IkRsc",
+      "title": "بدون شجرة المهام تقدر تجرب الدراقون الشمالي - Roblox Blox Fruit",
+      "channel": "ABUAL3OS / أبو العص",
       "category": "Gaming",
-      "publishedAt": "2026-12-24T13:31:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/T93Y037XYZA/maxresdefault.jpg",
-      "views": 333609,
-      "url": "https://www.youtube.com/watch?v=T93Y037XYZA"
+      "publishedAt": "2026-12-26T10:34:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/7tCJ_1IkRsc/maxresdefault.jpg",
+      "views": 148111,
+      "url": "https://www.youtube.com/watch?v=7tCJ_1IkRsc"
+    },
+    {
+      "id": "ygpmrrs0Ahg",
+      "title": "Mohamed Ramadan - Elsot Karawan ( Lyrics Video ) / محمد رمضان - الصوت كروان",
+      "channel": "Mohamed Ramadan I محمد رمضان",
+      "category": "Music",
+      "publishedAt": "2026-12-24T15:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/ygpmrrs0Ahg/maxresdefault.jpg",
+      "views": 1292739,
+      "url": "https://www.youtube.com/watch?v=ygpmrrs0Ahg"
+    },
+    {
+      "id": "_ihBA3sML7k",
+      "title": "لعبت اصعب بطولة فورتنايت لصناع المحتوى",
+      "channel": "LiveBoltx",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T20:57:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/_ihBA3sML7k/maxresdefault.jpg",
+      "views": 76493,
+      "url": "https://www.youtube.com/watch?v=_ihBA3sML7k"
+    },
+    {
+      "id": "bUkOmma3J4g",
+      "title": "جديد 2027  | حمدالله بسيس  \"عشر وجوه\"   ",
+      "channel": "الشاعر /حمدالله بسيس",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-23T03:48:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/bUkOmma3J4g/maxresdefault.jpg",
+      "views": 100556,
+      "url": "https://www.youtube.com/watch?v=bUkOmma3J4g"
+    },
+    {
+      "id": "UA9u1sPe8qA",
+      "title": "من الصفر #19 مستحيل الحظ غير طبيعي 🔥🤯 للأسف غيرت دولة الحساب.!😱 || eFootball 27",
+      "channel": "GAMING AHMED HAMDI",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T15:21:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/UA9u1sPe8qA/maxresdefault.jpg",
+      "views": 70000,
+      "url": "https://www.youtube.com/watch?v=UA9u1sPe8qA"
     },
     {
       "id": "c4WuDu8-cwg",
@@ -459,18 +459,18 @@
       "category": "Music",
       "publishedAt": "2026-12-23T18:32:53Z",
       "thumbnail": "https://i.ytimg.com/vi/c4WuDu8-cwg/maxresdefault.jpg",
-      "views": 146285,
+      "views": 153968,
       "url": "https://www.youtube.com/watch?v=c4WuDu8-cwg"
     },
     {
-      "id": "sKanXgSCUDA",
-      "title": "تنضيف سجاد لزباين مجنونة بتتكلم عربي 😂🫧  | Rug Restorer 🧽",
-      "channel": "Pisty - بيستي",
+      "id": "30dXEE8N9xE",
+      "title": "بكل وقاحة : مين اصعب الاكت التالت ولا بحر الظلمات || Hollow Knight Silk Song",
+      "channel": "The Kareka",
       "category": "Gaming",
-      "publishedAt": "2026-12-25T14:30:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/sKanXgSCUDA/maxresdefault.jpg",
-      "views": 46110,
-      "url": "https://www.youtube.com/watch?v=sKanXgSCUDA"
+      "publishedAt": "2026-12-25T17:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/30dXEE8N9xE/maxresdefault.jpg",
+      "views": 72919,
+      "url": "https://www.youtube.com/watch?v=30dXEE8N9xE"
     },
     {
       "id": "pEx06aDPetE",
@@ -479,7 +479,7 @@
       "category": "Music",
       "publishedAt": "2026-12-14T16:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/pEx06aDPetE/maxresdefault.jpg",
-      "views": 38316,
+      "views": 39444,
       "url": "https://www.youtube.com/watch?v=pEx06aDPetE"
     },
     {
@@ -489,7 +489,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T10:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/6cRMMvcbHL0/maxresdefault.jpg",
-      "views": 283732,
+      "views": 326942,
       "url": "https://www.youtube.com/watch?v=6cRMMvcbHL0"
     },
     {
@@ -499,168 +499,8 @@
       "category": "Music",
       "publishedAt": "2026-12-18T16:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/MrkjhVxPIgI/maxresdefault.jpg",
-      "views": 28214,
+      "views": 29408,
       "url": "https://www.youtube.com/watch?v=MrkjhVxPIgI"
-    },
-    {
-      "id": "bgZfaBhp3pI",
-      "title": "PRIMER DÍA en la ESCUELA de MONSTRUOS MARINOS en Minecraft!",
-      "channel": "Dagar",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T19:03:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/bgZfaBhp3pI/maxresdefault.jpg",
-      "views": 2525549,
-      "url": "https://www.youtube.com/watch?v=bgZfaBhp3pI"
-    },
-    {
-      "id": "AF7E7EfAlzo",
-      "title": "سلمولى ( الاسد اثبت حضورو )",
-      "channel": "احمد العدوى - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-24T14:37:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/AF7E7EfAlzo/maxresdefault.jpg",
-      "views": 6974,
-      "url": "https://www.youtube.com/watch?v=AF7E7EfAlzo"
-    },
-    {
-      "id": "gj68ENod07Q",
-      "title": "ماين كرافت ولكن اقدر اني اصنع ادوات خارقة !",
-      "channel": "ZetrexExtra",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:39:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/gj68ENod07Q/maxresdefault.jpg",
-      "views": 135399,
-      "url": "https://www.youtube.com/watch?v=gj68ENod07Q"
-    },
-    {
-      "id": "TdCxjaiZnQY",
-      "title": "هو انت صاحبى - كريم كرستيانو و اسلام كابونجا - توزيع قط كرموز - 2027",
-      "channel": "قط كرموز - Ot Karmoz",
-      "category": "Music",
-      "publishedAt": "2026-12-24T16:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/TdCxjaiZnQY/maxresdefault.jpg",
-      "views": 29989,
-      "url": "https://www.youtube.com/watch?v=TdCxjaiZnQY"
-    },
-    {
-      "id": "mXvlF1vahvw",
-      "title": "inZOI | ✨️لو حياتي مع زوجي كانت لعبة #3✨️",
-      "channel": "Meowlyva",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T12:13:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/mXvlF1vahvw/maxresdefault.jpg",
-      "views": 17540,
-      "url": "https://www.youtube.com/watch?v=mXvlF1vahvw"
-    },
-    {
-      "id": "0Ap9gvcot0s",
-      "title": "عمرو دياب - لولا البنات - Amr Diab - Lola El Banat - Orange - 2026",
-      "channel": "Ahmed Nabil",
-      "category": "Music",
-      "publishedAt": "2026-12-23T14:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/0Ap9gvcot0s/maxresdefault.jpg",
-      "views": 167002,
-      "url": "https://www.youtube.com/watch?v=0Ap9gvcot0s"
-    },
-    {
-      "id": "dhUPn_Ulgn4",
-      "title": "هربت من مصنع صديقي لتدميري الي جزئيات وانتقمت منه | Minecraft",
-      "channel": "xWarCraft - وار كرافت",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T13:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/dhUPn_Ulgn4/maxresdefault.jpg",
-      "views": 7373,
-      "url": "https://www.youtube.com/watch?v=dhUPn_Ulgn4"
-    },
-    {
-      "id": "dLxPDv9yHhU",
-      "title": "YOUNG GIZA - ALO MEEN | يانج جيزا - الو مين (OFFICIAL AUDIO)",
-      "channel": "YOUNG GIZA",
-      "category": "Music",
-      "publishedAt": "2026-12-25T17:02:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/dLxPDv9yHhU/maxresdefault.jpg",
-      "views": 8230,
-      "url": "https://www.youtube.com/watch?v=dLxPDv9yHhU"
-    },
-    {
-      "id": "s4x9DER5RhI",
-      "title": "تحضيرة مرعبة ضد 2700 | عملي بلوك",
-      "channel": "AKRAMe4e5",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T18:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/s4x9DER5RhI/maxresdefault.jpg",
-      "views": 85669,
-      "url": "https://www.youtube.com/watch?v=s4x9DER5RhI"
-    },
-    {
-      "id": "vpx3xSFXfSo",
-      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-      "channel": "Travis Scott",
-      "category": "Movies",
-      "publishedAt": "2026-12-23T20:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
-      "views": 9165188,
-      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
-    },
-    {
-      "id": "PqcLltrtANU",
-      "title": "سرقنا أكبر بنك في العالم ولكن 💰 🚁 ( الشرطة كانت في كل مكان والكل في خطر ❌ ) مين هيهرب 🔥 !!",
-      "channel": "Aboali Roblox Challenges ابوعلي تحديات روبلوكس",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T17:17:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/PqcLltrtANU/maxresdefault.jpg",
-      "views": 17092,
-      "url": "https://www.youtube.com/watch?v=PqcLltrtANU"
-    },
-    {
-      "id": "OUI6dUey6qc",
-      "title": "اعمل عبيط وخش نام",
-      "channel": "السلطان - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-21T20:37:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/OUI6dUey6qc/maxresdefault.jpg",
-      "views": 429202,
-      "url": "https://www.youtube.com/watch?v=OUI6dUey6qc"
-    },
-    {
-      "id": "05XDLhxvBcc",
-      "title": "هذا ليس ديك 6 | هناك خطب ما في مزرعتي | Something Is Wrong With My Farm",
-      "channel": "حميلي انوبيس - Hemiily Anubis",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T12:35:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/05XDLhxvBcc/maxresdefault.jpg",
-      "views": 35468,
-      "url": "https://www.youtube.com/watch?v=05XDLhxvBcc"
-    },
-    {
-      "id": "cQQMcOJQjXU",
-      "title": "3ALA 3EINY",
-      "channel": "TAG - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-20T09:06:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/cQQMcOJQjXU/maxresdefault.jpg",
-      "views": 54206,
-      "url": "https://www.youtube.com/watch?v=cQQMcOJQjXU"
-    },
-    {
-      "id": "7tCJ_1IkRsc",
-      "title": "بدون شجرة المهام تقدر تجرب الدراقون الشمالي - Roblox Blox Fruit",
-      "channel": "ABUAL3OS / أبو العص",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:34:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/7tCJ_1IkRsc/maxresdefault.jpg",
-      "views": 121442,
-      "url": "https://www.youtube.com/watch?v=7tCJ_1IkRsc"
-    },
-    {
-      "id": "QZJ1BmVrUog",
-      "title": "طول ما لسه بصحتي ( ركبتهم موديل السنة )",
-      "channel": "مصطفي الجن وهادي الصغير - تيم الابداع - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-25T16:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/QZJ1BmVrUog/maxresdefault.jpg",
-      "views": 6614,
-      "url": "https://www.youtube.com/watch?v=QZJ1BmVrUog"
     },
     {
       "id": "mcGOYjek9SM",
@@ -669,8 +509,128 @@
       "category": "Education",
       "publishedAt": "2026-12-26T14:02:00Z",
       "thumbnail": "https://i.ytimg.com/vi/mcGOYjek9SM/maxresdefault.jpg",
-      "views": 13671,
+      "views": 18946,
       "url": "https://www.youtube.com/watch?v=mcGOYjek9SM"
+    },
+    {
+      "id": "AF7E7EfAlzo",
+      "title": "سلمولى ( الاسد اثبت حضورو )",
+      "channel": "احمد العدوى - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-24T14:37:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/AF7E7EfAlzo/maxresdefault.jpg",
+      "views": 7899,
+      "url": "https://www.youtube.com/watch?v=AF7E7EfAlzo"
+    },
+    {
+      "id": "kJFsY_anuMc",
+      "title": "كل كيل = 5000 جوهرة !",
+      "channel": "SA7RAWI Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T15:30:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/kJFsY_anuMc/maxresdefault.jpg",
+      "views": 328467,
+      "url": "https://www.youtube.com/watch?v=kJFsY_anuMc"
+    },
+    {
+      "id": "TdCxjaiZnQY",
+      "title": "هو انت صاحبى - كريم كرستيانو و اسلام كابونجا - توزيع قط كرموز - 2027",
+      "channel": "قط كرموز - Ot Karmoz",
+      "category": "Music",
+      "publishedAt": "2026-12-24T16:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/TdCxjaiZnQY/maxresdefault.jpg",
+      "views": 31669,
+      "url": "https://www.youtube.com/watch?v=TdCxjaiZnQY"
+    },
+    {
+      "id": "dhUPn_Ulgn4",
+      "title": "هربت من مصنع صديقي لتدميري الي جزئيات وانتقمت منه | Minecraft",
+      "channel": "xWarCraft - وار كرافت",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T13:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/dhUPn_Ulgn4/maxresdefault.jpg",
+      "views": 10687,
+      "url": "https://www.youtube.com/watch?v=dhUPn_Ulgn4"
+    },
+    {
+      "id": "0Ap9gvcot0s",
+      "title": "عمرو دياب - لولا البنات - Amr Diab - Lola El Banat - Orange - 2026",
+      "channel": "Ahmed Nabil",
+      "category": "Music",
+      "publishedAt": "2026-12-23T14:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/0Ap9gvcot0s/maxresdefault.jpg",
+      "views": 178469,
+      "url": "https://www.youtube.com/watch?v=0Ap9gvcot0s"
+    },
+    {
+      "id": "05XDLhxvBcc",
+      "title": "هذا ليس ديك 6 | هناك خطب ما في مزرعتي | Something Is Wrong With My Farm",
+      "channel": "حميلي انوبيس - Hemiily Anubis",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T12:35:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/05XDLhxvBcc/maxresdefault.jpg",
+      "views": 44139,
+      "url": "https://www.youtube.com/watch?v=05XDLhxvBcc"
+    },
+    {
+      "id": "dLxPDv9yHhU",
+      "title": "YOUNG GIZA - ALO MEEN | يانج جيزا - الو مين (OFFICIAL AUDIO)",
+      "channel": "YOUNG GIZA",
+      "category": "Music",
+      "publishedAt": "2026-12-25T17:02:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/dLxPDv9yHhU/maxresdefault.jpg",
+      "views": 8841,
+      "url": "https://www.youtube.com/watch?v=dLxPDv9yHhU"
+    },
+    {
+      "id": "gj68ENod07Q",
+      "title": "ماين كرافت ولكن اقدر اني اصنع ادوات خارقة !",
+      "channel": "ZetrexExtra",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T10:39:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/gj68ENod07Q/maxresdefault.jpg",
+      "views": 159360,
+      "url": "https://www.youtube.com/watch?v=gj68ENod07Q"
+    },
+    {
+      "id": "vpx3xSFXfSo",
+      "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+      "channel": "Travis Scott",
+      "category": "Movies",
+      "publishedAt": "2026-12-23T20:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/vpx3xSFXfSo/maxresdefault.jpg",
+      "views": 9517196,
+      "url": "https://www.youtube.com/watch?v=vpx3xSFXfSo"
+    },
+    {
+      "id": "rV_MLZV6AfE",
+      "title": "ماين كرافت : تحديت صديقي أحمد وأربيست في تحدي شراء الأبطال الخارقين.. بطل خارق ضد بطل خارق ؟! 🔥",
+      "channel": "احمد - ستورم",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T14:30:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/rV_MLZV6AfE/maxresdefault.jpg",
+      "views": 29317,
+      "url": "https://www.youtube.com/watch?v=rV_MLZV6AfE"
+    },
+    {
+      "id": "OUI6dUey6qc",
+      "title": "اعمل عبيط وخش نام",
+      "channel": "السلطان - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-21T20:37:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/OUI6dUey6qc/maxresdefault.jpg",
+      "views": 455174,
+      "url": "https://www.youtube.com/watch?v=OUI6dUey6qc"
+    },
+    {
+      "id": "sKanXgSCUDA",
+      "title": "تنضيف سجاد لزباين مجنونة بتتكلم عربي 😂🫧  | Rug Restorer 🧽",
+      "channel": "Pisty - بيستي",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T14:30:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/sKanXgSCUDA/maxresdefault.jpg",
+      "views": 51028,
+      "url": "https://www.youtube.com/watch?v=sKanXgSCUDA"
     },
     {
       "id": "bgrqva-Lwa0",
@@ -679,7 +639,7 @@
       "category": "Music",
       "publishedAt": "2026-12-23T16:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/bgrqva-Lwa0/maxresdefault.jpg",
-      "views": 57307,
+      "views": 60274,
       "url": "https://www.youtube.com/watch?v=bgrqva-Lwa0"
     },
     {
@@ -689,488 +649,38 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-26T12:30:26Z",
       "thumbnail": "https://i.ytimg.com/vi/Dps4HqUFSoc/maxresdefault.jpg",
-      "views": 14673,
+      "views": 19476,
       "url": "https://www.youtube.com/watch?v=Dps4HqUFSoc"
     },
     {
-      "id": "C2bcpRaGgzM",
-      "title": "Zeint El Ghadarin",
-      "channel": "Walid El Atar - Topic",
+      "id": "cQQMcOJQjXU",
+      "title": "3ALA 3EINY",
+      "channel": "TAG - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-20T16:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/C2bcpRaGgzM/maxresdefault.jpg",
-      "views": 37106,
-      "url": "https://www.youtube.com/watch?v=C2bcpRaGgzM"
+      "publishedAt": "2026-12-20T09:06:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/cQQMcOJQjXU/maxresdefault.jpg",
+      "views": 56771,
+      "url": "https://www.youtube.com/watch?v=cQQMcOJQjXU"
     },
     {
-      "id": "UA9u1sPe8qA",
-      "title": "من الصفر #19 مستحيل الحظ غير طبيعي 🔥🤯 للأسف غيرت دولة الحساب.!😱 || eFootball 27",
-      "channel": "GAMING AHMED HAMDI",
+      "id": "T93Y037XYZA",
+      "title": "تحدي عمل تشكيلة من كل احداث لعبه فيفا موبايل🤯😱",
+      "channel": "HikaSIU",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T15:21:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/UA9u1sPe8qA/maxresdefault.jpg",
-      "views": 43735,
-      "url": "https://www.youtube.com/watch?v=UA9u1sPe8qA"
+      "publishedAt": "2026-12-24T13:31:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/T93Y037XYZA/maxresdefault.jpg",
+      "views": 351004,
+      "url": "https://www.youtube.com/watch?v=T93Y037XYZA"
     },
     {
-      "id": "966cbuKvo0E",
-      "title": "إرادة الله|حكاية مروة|إنشاد خالد الضبيبي |هدية اليمن لمصر 🇾🇪❤️🇪🇬 | بدون موسيقى",
-      "channel": "المنشد خالد الضبيبي",
+      "id": "QZJ1BmVrUog",
+      "title": "طول ما لسه بصحتي ( ركبتهم موديل السنة )",
+      "channel": "مصطفي الجن وهادي الصغير - تيم الابداع - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-24T15:13:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/966cbuKvo0E/maxresdefault.jpg",
-      "views": 43764,
-      "url": "https://www.youtube.com/watch?v=966cbuKvo0E"
-    },
-    {
-      "id": "vrm_739Sl7s",
-      "title": "Akhras x Wadih El Cheikh - ATARI (Official Music Video) أخرس ووديع الشيخ - أتاري",
-      "channel": "akhras - الاخرس",
-      "category": "Music",
-      "publishedAt": "2026-12-24T16:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/vrm_739Sl7s/maxresdefault.jpg",
-      "views": 738100,
-      "url": "https://www.youtube.com/watch?v=vrm_739Sl7s"
-    },
-    {
-      "id": "mQ_I-Gp0-Dg",
-      "title": "روحنا اغني يخت في لعبة Gta 6 وكملنا احداث Chapter 1🔥💸| كركر",
-      "channel": "KRKR GAMING",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-24T15:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/mQ_I-Gp0-Dg/maxresdefault.jpg",
-      "views": 130778,
-      "url": "https://www.youtube.com/watch?v=mQ_I-Gp0-Dg"
-    },
-    {
-      "id": "HYoqk0PIY94",
-      "title": "ميكس اجمل الاغانى والمواويل كروان الصعيدي  احمد عادل 10 2",
-      "channel": "طرب الشعبى الاصيل السبع صابر",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-24T12:34:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/HYoqk0PIY94/maxresdefault.jpg",
-      "views": 6317,
-      "url": "https://www.youtube.com/watch?v=HYoqk0PIY94"
-    },
-    {
-      "id": "QL8j0zU5Qos",
-      "title": "فعالية ارقام سكنات فري فاير بين المتابعين!",
-      "channel": "حسونة - Hassone",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T12:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/QL8j0zU5Qos/maxresdefault.jpg",
-      "views": 114301,
-      "url": "https://www.youtube.com/watch?v=QL8j0zU5Qos"
-    },
-    {
-      "id": "o7OA9cAX1ro",
-      "title": "MARWAN MOUSSA -  DOKKAN SHEHATA FLOW| مروان موسى - فلو دكان شحاتة ",
-      "channel": "Marwan Moussa",
-      "category": "Music",
-      "publishedAt": "2026-12-22T16:56:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/o7OA9cAX1ro/sddefault.jpg",
-      "views": 217430,
-      "url": "https://www.youtube.com/watch?v=o7OA9cAX1ro"
-    },
-    {
-      "id": "jDRvAt-waNw",
-      "title": "براول باس بلس مجاني للكل !",
-      "channel": "Ninjawe - BrawlStars",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T09:39:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/jDRvAt-waNw/maxresdefault.jpg",
-      "views": 70626,
-      "url": "https://www.youtube.com/watch?v=jDRvAt-waNw"
-    },
-    {
-      "id": "pXudfMjoGmo",
-      "title": "اسود برعبها في عرينها ( الاسامي علي التراب مفيش ) كريم كرستيانو - توزيع دولسي برودكشن",
-      "channel": "الغزال كريم كرستيانو - Elgazal Cristiano",
-      "category": "Music",
-      "publishedAt": "2026-12-25T16:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/pXudfMjoGmo/maxresdefault.jpg",
-      "views": 11313,
-      "url": "https://www.youtube.com/watch?v=pXudfMjoGmo"
-    },
-    {
-      "id": "ibzOaN5lQKY",
-      "title": "ببجي مواجهة مرعبة فى الالتميت مع اسكواد عرفني ونهاية غير متوقعة ببجي موبايل PUBG",
-      "channel": "Gaming3arbi العاب بالعربى",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T15:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/ibzOaN5lQKY/maxresdefault.jpg",
-      "views": 38852,
-      "url": "https://www.youtube.com/watch?v=ibzOaN5lQKY"
-    },
-    {
-      "id": "V76vNWVL89Y",
-      "title": "ريمكس بتناديني تاني ليه × BEAT ZONE 2026",
-      "channel": "BEAT ZONE",
-      "category": "Music",
-      "publishedAt": "2026-12-18T15:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/V76vNWVL89Y/maxresdefault.jpg",
-      "views": 80678,
-      "url": "https://www.youtube.com/watch?v=V76vNWVL89Y"
-    },
-    {
-      "id": "tF3z3-kizJ0",
-      "title": "كل كيل بـ Sub في كيك.. مش هتصدق وصلنا لكام!😂 | PUBG MOBILE",
-      "channel": "GhNewa",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/tF3z3-kizJ0/maxresdefault.jpg",
-      "views": 10747,
-      "url": "https://www.youtube.com/watch?v=tF3z3-kizJ0"
-    },
-    {
-      "id": "5odnWxE28rM",
-      "title": "كليب ذكريات ( وليه بيوحشونا رغم ان فاتونا للعذاب رمونا ) جودى الليبيه 2027 - Gody ELlibya - Zekryat",
-      "channel": "جودي الليبيه - Gody Ellibya",
-      "category": "Music",
-      "publishedAt": "2026-12-22T16:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/5odnWxE28rM/maxresdefault.jpg",
-      "views": 117337,
-      "url": "https://www.youtube.com/watch?v=5odnWxE28rM"
-    },
-    {
-      "id": "iyzpQPxiEJY",
-      "title": "الكلب المتكلم عايز يدخل حسابي البنكي |  Talking John Dog ؟! 😱",
-      "channel": "EstubeGaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T17:36:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/iyzpQPxiEJY/maxresdefault.jpg",
-      "views": 27030,
-      "url": "https://www.youtube.com/watch?v=iyzpQPxiEJY"
-    },
-    {
-      "id": "hXHhzgs11nQ",
-      "title": "صاحب -  خميس العزومى",
-      "channel": "Khames Al Azoumy - الفنان خميس العزومى",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T21:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/hXHhzgs11nQ/maxresdefault.jpg",
-      "views": 19619,
-      "url": "https://www.youtube.com/watch?v=hXHhzgs11nQ"
-    },
-    {
-      "id": "xiv7ZhMdiBo",
-      "title": "ركبت كرسي ودركسيون جديد للباص ! 😮🔥  #25 || السفر الطويل  | TLD ||",
-      "channel": "العم ميدو جيمر Al3mMedo Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/xiv7ZhMdiBo/maxresdefault.jpg",
-      "views": 15148,
-      "url": "https://www.youtube.com/watch?v=xiv7ZhMdiBo"
-    },
-    {
-      "id": "6qFBscmUNJk",
-      "title": "Mohammed Saeed - Sa3at | محمد سعيد - ساعات (Official 2D Animated Video)",
-      "channel": "Mohammed Saeed - محمد سعيد",
-      "category": "Music",
-      "publishedAt": "2026-12-24T20:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/6qFBscmUNJk/maxresdefault.jpg",
-      "views": 31497,
-      "url": "https://www.youtube.com/watch?v=6qFBscmUNJk"
-    },
-    {
-      "id": "kJFsY_anuMc",
-      "title": "كل كيل = 5000 جوهرة !",
-      "channel": "SA7RAWI Gaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T15:30:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/kJFsY_anuMc/maxresdefault.jpg",
-      "views": 185887,
-      "url": "https://www.youtube.com/watch?v=kJFsY_anuMc"
-    },
-    {
-      "id": "VMxK6NHQIlA",
-      "title": "MASHY",
-      "channel": "ZIAD ZAZA - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-02T17:02:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/VMxK6NHQIlA/maxresdefault.jpg",
-      "views": 53829,
-      "url": "https://www.youtube.com/watch?v=VMxK6NHQIlA"
-    },
-    {
-      "id": "0PecDv1cJ2c",
-      "title": "حطيت لاعيبة الأهلي و الزمالك في فريق واحد في دوري الأبطال🔥",
-      "channel": "Gedoz",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T13:24:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/0PecDv1cJ2c/maxresdefault.jpg",
-      "views": 26288,
-      "url": "https://www.youtube.com/watch?v=0PecDv1cJ2c"
-    },
-    {
-      "id": "nJlpZ8MeUIY",
-      "title": "قانون الذئاب ( خليك سلاح في وش اللي يبقي بادي ) محمد البصيلي - توزيع احمد لوزه Official Video",
-      "channel": "محمد البصيلي - Mohamed Elbosely",
-      "category": "Music",
-      "publishedAt": "2026-12-21T16:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/nJlpZ8MeUIY/maxresdefault.jpg",
-      "views": 181752,
-      "url": "https://www.youtube.com/watch?v=nJlpZ8MeUIY"
-    },
-    {
-      "id": "-8058Db33xo",
-      "title": "إكتشفت أكتر لعبه مصرية بتضحك🇪🇬(عريس الجنة والرجل العناب😂)",
-      "channel": "HikaGaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T14:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/-8058Db33xo/maxresdefault.jpg",
-      "views": 26142,
-      "url": "https://www.youtube.com/watch?v=-8058Db33xo"
-    },
-    {
-      "id": "3lvVWbQgFpg",
-      "title": "الوتين - رشاد كُمبال",
-      "channel": "Rashad ComBal",
-      "category": "Music",
-      "publishedAt": "2026-12-25T18:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/3lvVWbQgFpg/maxresdefault.jpg",
-      "views": 10669,
-      "url": "https://www.youtube.com/watch?v=3lvVWbQgFpg"
-    },
-    {
-      "id": "P8_1cAU6wuE",
-      "title": "لعبت فيفا المتهكرة واستلمت مليار إف سي بوينت ومليار جوهره 🤯🔥 !!",
-      "channel": "Mohamed Adel  TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T06:22:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/P8_1cAU6wuE/maxresdefault.jpg",
-      "views": 125786,
-      "url": "https://www.youtube.com/watch?v=P8_1cAU6wuE"
-    },
-    {
-      "id": "Ea7EZqvUweg",
-      "title": "عشت زي الديب ( قولي ساب اكدبي وقولي انه خاب ) كريم كرستيانو و نور التوت - توزيع فيجو الدخلاوي",
-      "channel": "كريم كرستيانو - karim Cristiano",
-      "category": "Music",
-      "publishedAt": "2026-12-21T16:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ea7EZqvUweg/maxresdefault.jpg",
-      "views": 118926,
-      "url": "https://www.youtube.com/watch?v=Ea7EZqvUweg"
-    },
-    {
-      "id": "5hctkLU6f6c",
-      "title": "تختيم قراند 6 اشتريت سيارة اسطورية اخيرا !! | [22] GTA 6",
-      "channel": "شبكة العاب العرب | Arab Games Network",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/5hctkLU6f6c/maxresdefault.jpg",
-      "views": 123036,
-      "url": "https://www.youtube.com/watch?v=5hctkLU6f6c"
-    },
-    {
-      "id": "F75K9U2LU4w",
-      "title": "عيني عليه الجدع ( كلها بتقول في غيابي ) الخال حجاج و محمود سمير - النسخة الأصلية 2026 ",
-      "channel": "EL KHAL HAGGAG - الخال حجاج",
-      "category": "Music",
-      "publishedAt": "2026-12-13T20:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/F75K9U2LU4w/maxresdefault.jpg",
-      "views": 83910,
-      "url": "https://www.youtube.com/watch?v=F75K9U2LU4w"
-    },
-    {
-      "id": "59WBQXUZea8",
-      "title": "‏تحدي أفضل موهبة من كل نادي🚀😍",
-      "channel": "سوري جيمر - Syrian Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/59WBQXUZea8/maxresdefault.jpg",
-      "views": 122507,
-      "url": "https://www.youtube.com/watch?v=59WBQXUZea8"
-    },
-    {
-      "id": "hbxmbtyPQr4",
-      "title": "اغنية لعبة الحياة ( اللى طالع من بيوت فيها حب وفيها خير - مدينة لما ناس كتير علينا ) محمد سلطان 2027",
-      "channel": "Muhamed Sultan - محمد سلطان",
-      "category": "Music",
-      "publishedAt": "2026-12-22T16:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/hbxmbtyPQr4/maxresdefault.jpg",
-      "views": 38907,
-      "url": "https://www.youtube.com/watch?v=hbxmbtyPQr4"
-    },
-    {
-      "id": "6OucyOlf9_g",
-      "title": "15 Monsters Try to DESTROY My Supra! (Sonic.EXE, Tung Tung Sahur, Siren Head) | BeamNG Drive #111",
-      "channel": "MelisDrive",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T12:57:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/6OucyOlf9_g/maxresdefault.jpg",
-      "views": 520838,
-      "url": "https://www.youtube.com/watch?v=6OucyOlf9_g"
-    },
-    {
-      "id": "mID3VGlqhWE",
-      "title": "علموني عنيكي  الكينج محمد منير مع دينا الوديدي",
-      "channel": "Dina El Wedidi",
-      "category": "Music",
-      "publishedAt": "2026-12-22T03:44:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/mID3VGlqhWE/maxresdefault.jpg",
-      "views": 60491,
-      "url": "https://www.youtube.com/watch?v=mID3VGlqhWE"
-    },
-    {
-      "id": "UW9B5Wbb4uY",
-      "title": "جربت مود \"The Bloodbath Godzilla\" و يارتني ما جربته...💔😭",
-      "channel": "OMAR_OV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T14:25:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/UW9B5Wbb4uY/maxresdefault.jpg",
-      "views": 18728,
-      "url": "https://www.youtube.com/watch?v=UW9B5Wbb4uY"
-    },
-    {
-      "id": "n49CEqmqyOc",
-      "title": "ريمكس \" اختار البعد \" Ekhtar Elbo3d",
-      "channel": "SAKR MUSIC - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-17T12:49:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/n49CEqmqyOc/maxresdefault.jpg",
-      "views": 14575,
-      "url": "https://www.youtube.com/watch?v=n49CEqmqyOc"
-    },
-    {
-      "id": "rATo3DvLblE",
-      "title": "فيلم روبلوكس : ماذا لو تيته عجيبة دربتنى فى عالم ال ليفيل اب level up..!🔥😱",
-      "channel": "Migo9",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T00:15:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/rATo3DvLblE/maxresdefault.jpg",
-      "views": 56826,
-      "url": "https://www.youtube.com/watch?v=rATo3DvLblE"
-    },
-    {
-      "id": "MlNrGc0oPGI",
-      "title": "الحسن عادل - مات [2026] | Alhassan Adel - Maat",
-      "channel": "Alhassan adel ",
-      "category": "Music",
-      "publishedAt": "2026-12-20T14:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/MlNrGc0oPGI/maxresdefault.jpg",
-      "views": 578051,
-      "url": "https://www.youtube.com/watch?v=MlNrGc0oPGI"
-    },
-    {
-      "id": "QVX_5L4tu_E",
-      "title": "لعبة أطفال بريئة تسببت في موت عائلة كاملة! | Andy's Apple Farm القصة الكاملة",
-      "channel": "BLACK BON BON",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T13:50:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/QVX_5L4tu_E/maxresdefault.jpg",
-      "views": 71111,
-      "url": "https://www.youtube.com/watch?v=QVX_5L4tu_E"
-    },
-    {
-      "id": "Q_lRarP6bhE",
-      "title": "ميل يا غزيل | ريمكس عربي – DJ Fadito feat. Lilas",
-      "channel": "DJ Fadito",
-      "category": "Music",
-      "publishedAt": "2026-12-11T08:47:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q_lRarP6bhE/maxresdefault.jpg",
-      "views": 793320,
-      "url": "https://www.youtube.com/watch?v=Q_lRarP6bhE"
-    },
-    {
-      "id": "Oo99olT-dZo",
-      "title": "ببجي مع العيلة",
-      "channel": "ZIZOGAMING",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T01:32:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/Oo99olT-dZo/maxresdefault.jpg",
-      "views": 180784,
-      "url": "https://www.youtube.com/watch?v=Oo99olT-dZo"
-    },
-    {
-      "id": "BfS2nvJ8zt0",
-      "title": "عشت زي الديب  ( قولي ساب اكدبي وقولي انه خاب )",
-      "channel": "Release - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-21T10:03:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/BfS2nvJ8zt0/maxresdefault.jpg",
-      "views": 18296,
-      "url": "https://www.youtube.com/watch?v=BfS2nvJ8zt0"
-    },
-    {
-      "id": "uAfMBKAf3PU",
-      "title": "ازاي تخبي جثة مع صحابك 😂 مع اسماعيلز | We're in Trouble",
-      "channel": "بثوث بيستي - Pisty's Streams",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T16:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/uAfMBKAf3PU/maxresdefault.jpg",
-      "views": 16610,
-      "url": "https://www.youtube.com/watch?v=uAfMBKAf3PU"
-    },
-    {
-      "id": "gKwEoy67v2w",
-      "title": "توته توته خلصت الحدوته",
-      "channel": "القشاش برودكشن - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-22T14:37:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/gKwEoy67v2w/maxresdefault.jpg",
-      "views": 15259,
-      "url": "https://www.youtube.com/watch?v=gKwEoy67v2w"
-    },
-    {
-      "id": "ItYXYhZN27Q",
-      "title": "I Turned the BOSSES Into SUPERHEROES",
-      "channel": "Silver",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/ItYXYhZN27Q/maxresdefault.jpg",
-      "views": 285552,
-      "url": "https://www.youtube.com/watch?v=ItYXYhZN27Q"
-    },
-    {
-      "id": "lIe8RO0xPoE",
-      "title": "أنا بعشقك",
-      "channel": "Nostalgia Tarab - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-16T10:54:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/lIe8RO0xPoE/maxresdefault.jpg",
-      "views": 281939,
-      "url": "https://www.youtube.com/watch?v=lIe8RO0xPoE"
-    },
-    {
-      "id": "k7_M3_E5EUg",
-      "title": "😱🥕Sheru Arrives at the House to Meet Riya and Muli🧜🙋‍♀️INDIAN THEFT AURA SIMULATER GAME VIDEO",
-      "channel": "Immu Gamerz",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T11:30:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/k7_M3_E5EUg/maxresdefault.jpg",
-      "views": 376075,
-      "url": "https://www.youtube.com/watch?v=k7_M3_E5EUg"
-    },
-    {
-      "id": "zPDrsh4jvOo",
-      "title": "Mohamed Mounir🎙️ محمد منير الكينج👑مش مجرد مطرب.. ده حكاية عمر❤️أجمل أغاني🎧الكينج",
-      "channel": "Golden Music - جولدن ميوزك",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-13T15:30:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/zPDrsh4jvOo/maxresdefault.jpg",
-      "views": 53431,
-      "url": "https://www.youtube.com/watch?v=zPDrsh4jvOo"
-    },
-    {
-      "id": "rutQ8x1ferk",
-      "title": "ليه لسة بنشتري بلايستيشن؟ ومفيش حصريات ",
-      "channel": "1st Step Gaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T14:18:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/rutQ8x1ferk/maxresdefault.jpg",
-      "views": 74640,
-      "url": "https://www.youtube.com/watch?v=rutQ8x1ferk"
-    },
-    {
-      "id": "dRMjvfkcWF4",
-      "title": "روقان تنضيف الالعاب القديمة 😚🪥 | Cozy Game Restoration",
-      "channel": "بيستي بتاع زمان - Pisty Plays",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T13:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/dRMjvfkcWF4/maxresdefault.jpg",
-      "views": 6619,
-      "url": "https://www.youtube.com/watch?v=dRMjvfkcWF4"
+      "publishedAt": "2026-12-25T16:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/QZJ1BmVrUog/maxresdefault.jpg",
+      "views": 7736,
+      "url": "https://www.youtube.com/watch?v=QZJ1BmVrUog"
     },
     {
       "id": "UkI5z_X6MLg",
@@ -1179,8 +689,418 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T17:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/UkI5z_X6MLg/maxresdefault.jpg",
-      "views": 3091,
+      "views": 7676,
       "url": "https://www.youtube.com/watch?v=UkI5z_X6MLg"
+    },
+    {
+      "id": "C2bcpRaGgzM",
+      "title": "Zeint El Ghadarin",
+      "channel": "Walid El Atar - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-20T16:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/C2bcpRaGgzM/maxresdefault.jpg",
+      "views": 39166,
+      "url": "https://www.youtube.com/watch?v=C2bcpRaGgzM"
+    },
+    {
+      "id": "mXvlF1vahvw",
+      "title": "inZOI | ✨️لو حياتي مع زوجي كانت لعبة #3✨️",
+      "channel": "Meowlyva",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T12:13:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/mXvlF1vahvw/maxresdefault.jpg",
+      "views": 22729,
+      "url": "https://www.youtube.com/watch?v=mXvlF1vahvw"
+    },
+    {
+      "id": "966cbuKvo0E",
+      "title": "إرادة الله|حكاية مروة|إنشاد خالد الضبيبي |هدية اليمن لمصر 🇾🇪❤️🇪🇬 | بدون موسيقى",
+      "channel": "المنشد خالد الضبيبي",
+      "category": "Music",
+      "publishedAt": "2026-12-24T15:13:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/966cbuKvo0E/maxresdefault.jpg",
+      "views": 47351,
+      "url": "https://www.youtube.com/watch?v=966cbuKvo0E"
+    },
+    {
+      "id": "tF3z3-kizJ0",
+      "title": "كل كيل بـ Sub في كيك.. مش هتصدق وصلنا لكام!😂 | PUBG MOBILE",
+      "channel": "GhNewa",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T11:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/tF3z3-kizJ0/maxresdefault.jpg",
+      "views": 13759,
+      "url": "https://www.youtube.com/watch?v=tF3z3-kizJ0"
+    },
+    {
+      "id": "vrm_739Sl7s",
+      "title": "Akhras x Wadih El Cheikh - ATARI (Official Music Video) أخرس ووديع الشيخ - أتاري",
+      "channel": "akhras - الاخرس",
+      "category": "Music",
+      "publishedAt": "2026-12-24T16:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/vrm_739Sl7s/maxresdefault.jpg",
+      "views": 796364,
+      "url": "https://www.youtube.com/watch?v=vrm_739Sl7s"
+    },
+    {
+      "id": "QL8j0zU5Qos",
+      "title": "فعالية ارقام سكنات فري فاير بين المتابعين!",
+      "channel": "حسونة - Hassone",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T12:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/QL8j0zU5Qos/maxresdefault.jpg",
+      "views": 143462,
+      "url": "https://www.youtube.com/watch?v=QL8j0zU5Qos"
+    },
+    {
+      "id": "HYoqk0PIY94",
+      "title": "ميكس اجمل الاغانى والمواويل كروان الصعيدي  احمد عادل 10 2",
+      "channel": "طرب الشعبى الاصيل السبع صابر",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-24T12:34:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/HYoqk0PIY94/maxresdefault.jpg",
+      "views": 6777,
+      "url": "https://www.youtube.com/watch?v=HYoqk0PIY94"
+    },
+    {
+      "id": "bgZfaBhp3pI",
+      "title": "PRIMER DÍA en la ESCUELA de MONSTRUOS MARINOS en Minecraft!",
+      "channel": "Dagar",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T19:03:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/bgZfaBhp3pI/maxresdefault.jpg",
+      "views": 2726932,
+      "url": "https://www.youtube.com/watch?v=bgZfaBhp3pI"
+    },
+    {
+      "id": "V76vNWVL89Y",
+      "title": "ريمكس بتناديني تاني ليه × BEAT ZONE 2026",
+      "channel": "BEAT ZONE",
+      "category": "Music",
+      "publishedAt": "2026-12-18T15:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/V76vNWVL89Y/maxresdefault.jpg",
+      "views": 85393,
+      "url": "https://www.youtube.com/watch?v=V76vNWVL89Y"
+    },
+    {
+      "id": "u6JQJpqGESk",
+      "title": "عودة جوست للبثوث وللعب البطولات خش برجلك اليمين 😱🔥",
+      "channel": "جوست - MGhost",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T22:31:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/u6JQJpqGESk/maxresdefault.jpg",
+      "views": 112213,
+      "url": "https://www.youtube.com/watch?v=u6JQJpqGESk"
+    },
+    {
+      "id": "o7OA9cAX1ro",
+      "title": "MARWAN MOUSSA -  DOKKAN SHEHATA FLOW| مروان موسى - فلو دكان شحاتة ",
+      "channel": "Marwan Moussa",
+      "category": "Music",
+      "publishedAt": "2026-12-22T16:56:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/o7OA9cAX1ro/sddefault.jpg",
+      "views": 224534,
+      "url": "https://www.youtube.com/watch?v=o7OA9cAX1ro"
+    },
+    {
+      "id": "xiv7ZhMdiBo",
+      "title": "ركبت كرسي ودركسيون جديد للباص ! 😮🔥  #25 || السفر الطويل  | TLD ||",
+      "channel": "العم ميدو جيمر Al3mMedo Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T10:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/xiv7ZhMdiBo/maxresdefault.jpg",
+      "views": 18809,
+      "url": "https://www.youtube.com/watch?v=xiv7ZhMdiBo"
+    },
+    {
+      "id": "pXudfMjoGmo",
+      "title": "اسود برعبها في عرينها ( الاسامي علي التراب مفيش ) كريم كرستيانو - توزيع دولسي برودكشن",
+      "channel": "الغزال كريم كرستيانو - Elgazal Cristiano",
+      "category": "Music",
+      "publishedAt": "2026-12-25T16:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/pXudfMjoGmo/maxresdefault.jpg",
+      "views": 12805,
+      "url": "https://www.youtube.com/watch?v=pXudfMjoGmo"
+    },
+    {
+      "id": "PqcLltrtANU",
+      "title": "سرقنا أكبر بنك في العالم ولكن 💰 🚁 ( الشرطة كانت في كل مكان والكل في خطر ❌ ) مين هيهرب 🔥 !!",
+      "channel": "Aboali Roblox Challenges ابوعلي تحديات روبلوكس",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T17:17:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/PqcLltrtANU/maxresdefault.jpg",
+      "views": 18567,
+      "url": "https://www.youtube.com/watch?v=PqcLltrtANU"
+    },
+    {
+      "id": "5odnWxE28rM",
+      "title": "كليب ذكريات ( وليه بيوحشونا رغم ان فاتونا للعذاب رمونا ) جودى الليبيه 2027 - Gody ELlibya - Zekryat",
+      "channel": "جودي الليبيه - Gody Ellibya",
+      "category": "Music",
+      "publishedAt": "2026-12-22T16:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/5odnWxE28rM/maxresdefault.jpg",
+      "views": 124132,
+      "url": "https://www.youtube.com/watch?v=5odnWxE28rM"
+    },
+    {
+      "id": "5hctkLU6f6c",
+      "title": "تختيم قراند 6 اشتريت سيارة اسطورية اخيرا !! | [22] GTA 6",
+      "channel": "شبكة العاب العرب | Arab Games Network",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T11:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/5hctkLU6f6c/maxresdefault.jpg",
+      "views": 166928,
+      "url": "https://www.youtube.com/watch?v=5hctkLU6f6c"
+    },
+    {
+      "id": "hXHhzgs11nQ",
+      "title": "صاحب -  خميس العزومى",
+      "channel": "Khames Al Azoumy - الفنان خميس العزومى",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-22T21:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/hXHhzgs11nQ/maxresdefault.jpg",
+      "views": 20605,
+      "url": "https://www.youtube.com/watch?v=hXHhzgs11nQ"
+    },
+    {
+      "id": "6qFBscmUNJk",
+      "title": "Mohammed Saeed - Sa3at | محمد سعيد - ساعات (Official 2D Animated Video)",
+      "channel": "Mohammed Saeed - محمد سعيد",
+      "category": "Music",
+      "publishedAt": "2026-12-24T20:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/6qFBscmUNJk/maxresdefault.jpg",
+      "views": 33299,
+      "url": "https://www.youtube.com/watch?v=6qFBscmUNJk"
+    },
+    {
+      "id": "59WBQXUZea8",
+      "title": "‏تحدي أفضل موهبة من كل نادي🚀😍",
+      "channel": "سوري جيمر - Syrian Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T11:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/59WBQXUZea8/maxresdefault.jpg",
+      "views": 160359,
+      "url": "https://www.youtube.com/watch?v=59WBQXUZea8"
+    },
+    {
+      "id": "VMxK6NHQIlA",
+      "title": "MASHY",
+      "channel": "ZIAD ZAZA - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-02T17:02:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/VMxK6NHQIlA/maxresdefault.jpg",
+      "views": 54659,
+      "url": "https://www.youtube.com/watch?v=VMxK6NHQIlA"
+    },
+    {
+      "id": "mQ_I-Gp0-Dg",
+      "title": "روحنا اغني يخت في لعبة Gta 6 وكملنا احداث Chapter 1🔥💸| كركر",
+      "channel": "KRKR GAMING",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-24T15:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/mQ_I-Gp0-Dg/maxresdefault.jpg",
+      "views": 138175,
+      "url": "https://www.youtube.com/watch?v=mQ_I-Gp0-Dg"
+    },
+    {
+      "id": "nJlpZ8MeUIY",
+      "title": "قانون الذئاب ( خليك سلاح في وش اللي يبقي بادي ) محمد البصيلي - توزيع احمد لوزه Official Video",
+      "channel": "محمد البصيلي - Mohamed Elbosely",
+      "category": "Music",
+      "publishedAt": "2026-12-21T16:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/nJlpZ8MeUIY/maxresdefault.jpg",
+      "views": 189123,
+      "url": "https://www.youtube.com/watch?v=nJlpZ8MeUIY"
+    },
+    {
+      "id": "ibzOaN5lQKY",
+      "title": "ببجي مواجهة مرعبة فى الالتميت مع اسكواد عرفني ونهاية غير متوقعة ببجي موبايل PUBG",
+      "channel": "Gaming3arbi العاب بالعربى",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T15:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/ibzOaN5lQKY/maxresdefault.jpg",
+      "views": 42453,
+      "url": "https://www.youtube.com/watch?v=ibzOaN5lQKY"
+    },
+    {
+      "id": "3lvVWbQgFpg",
+      "title": "الوتين - رشاد كُمبال",
+      "channel": "Rashad ComBal",
+      "category": "Music",
+      "publishedAt": "2026-12-25T18:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/3lvVWbQgFpg/maxresdefault.jpg",
+      "views": 12200,
+      "url": "https://www.youtube.com/watch?v=3lvVWbQgFpg"
+    },
+    {
+      "id": "jDRvAt-waNw",
+      "title": "براول باس بلس مجاني للكل !",
+      "channel": "Ninjawe - BrawlStars",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T09:39:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/jDRvAt-waNw/maxresdefault.jpg",
+      "views": 82326,
+      "url": "https://www.youtube.com/watch?v=jDRvAt-waNw"
+    },
+    {
+      "id": "Ea7EZqvUweg",
+      "title": "عشت زي الديب ( قولي ساب اكدبي وقولي انه خاب ) كريم كرستيانو و نور التوت - توزيع فيجو الدخلاوي",
+      "channel": "كريم كرستيانو - karim Cristiano",
+      "category": "Music",
+      "publishedAt": "2026-12-21T16:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ea7EZqvUweg/maxresdefault.jpg",
+      "views": 122191,
+      "url": "https://www.youtube.com/watch?v=Ea7EZqvUweg"
+    },
+    {
+      "id": "dRMjvfkcWF4",
+      "title": "روقان تنضيف الالعاب القديمة 😚🪥 | Cozy Game Restoration",
+      "channel": "بيستي بتاع زمان - Pisty Plays",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T13:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/dRMjvfkcWF4/maxresdefault.jpg",
+      "views": 9594,
+      "url": "https://www.youtube.com/watch?v=dRMjvfkcWF4"
+    },
+    {
+      "id": "F75K9U2LU4w",
+      "title": "عيني عليه الجدع ( كلها بتقول في غيابي ) الخال حجاج و محمود سمير - النسخة الأصلية 2026 ",
+      "channel": "EL KHAL HAGGAG - الخال حجاج",
+      "category": "Music",
+      "publishedAt": "2026-12-13T20:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/F75K9U2LU4w/maxresdefault.jpg",
+      "views": 86291,
+      "url": "https://www.youtube.com/watch?v=F75K9U2LU4w"
+    },
+    {
+      "id": "DpW_ksY5D70",
+      "title": "😱 أخيراً FC MOBILE المهكرة؟! 🔥 إحذر من هذا الخطأ قبل ما تخسر حسابك نهائياً! 🚨!",
+      "channel": "MASTER OF GAMES",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T16:48:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/DpW_ksY5D70/maxresdefault.jpg",
+      "views": 28182,
+      "url": "https://www.youtube.com/watch?v=DpW_ksY5D70"
+    },
+    {
+      "id": "hbxmbtyPQr4",
+      "title": "اغنية لعبة الحياة ( اللى طالع من بيوت فيها حب وفيها خير - مدينة لما ناس كتير علينا ) محمد سلطان 2027",
+      "channel": "Muhamed Sultan - محمد سلطان",
+      "category": "Music",
+      "publishedAt": "2026-12-22T16:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/hbxmbtyPQr4/maxresdefault.jpg",
+      "views": 40807,
+      "url": "https://www.youtube.com/watch?v=hbxmbtyPQr4"
+    },
+    {
+      "id": "mID3VGlqhWE",
+      "title": "علموني عنيكي  الكينج محمد منير مع دينا الوديدي",
+      "channel": "Dina El Wedidi",
+      "category": "Music",
+      "publishedAt": "2026-12-22T03:44:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/mID3VGlqhWE/maxresdefault.jpg",
+      "views": 63316,
+      "url": "https://www.youtube.com/watch?v=mID3VGlqhWE"
+    },
+    {
+      "id": "DlnfwV0HfRA",
+      "title": "اكبر عملية هجوم علي عصابات S4S في GTA 6 🤯🐸 (اصبحت شرطي فاسد)",
+      "channel": "Dotc",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T16:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/DlnfwV0HfRA/maxresdefault.jpg",
+      "views": 13500,
+      "url": "https://www.youtube.com/watch?v=DlnfwV0HfRA"
+    },
+    {
+      "id": "n49CEqmqyOc",
+      "title": "ريمكس \" اختار البعد \" Ekhtar Elbo3d",
+      "channel": "SAKR MUSIC - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T12:49:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/n49CEqmqyOc/maxresdefault.jpg",
+      "views": 15358,
+      "url": "https://www.youtube.com/watch?v=n49CEqmqyOc"
+    },
+    {
+      "id": "UW9B5Wbb4uY",
+      "title": "جربت مود \"The Bloodbath Godzilla\" و يارتني ما جربته...💔😭",
+      "channel": "OMAR_OV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T14:25:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/UW9B5Wbb4uY/maxresdefault.jpg",
+      "views": 29351,
+      "url": "https://www.youtube.com/watch?v=UW9B5Wbb4uY"
+    },
+    {
+      "id": "MlNrGc0oPGI",
+      "title": "الحسن عادل - مات [2026] | Alhassan Adel - Maat",
+      "channel": "Alhassan adel ",
+      "category": "Music",
+      "publishedAt": "2026-12-20T14:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/MlNrGc0oPGI/maxresdefault.jpg",
+      "views": 586654,
+      "url": "https://www.youtube.com/watch?v=MlNrGc0oPGI"
+    },
+    {
+      "id": "Eauf5e0KdsA",
+      "title": "سرقت أندر 5 سيارات في GTA 6 وخبيتها في جراج سري! 😈",
+      "channel": "Abo Saged_أبو ساجد",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T14:55:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/Eauf5e0KdsA/maxresdefault.jpg",
+      "views": 7787,
+      "url": "https://www.youtube.com/watch?v=Eauf5e0KdsA"
+    },
+    {
+      "id": "Q_lRarP6bhE",
+      "title": "ميل يا غزيل | ريمكس عربي – DJ Fadito feat. Lilas",
+      "channel": "DJ Fadito",
+      "category": "Music",
+      "publishedAt": "2026-12-11T08:47:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q_lRarP6bhE/maxresdefault.jpg",
+      "views": 806657,
+      "url": "https://www.youtube.com/watch?v=Q_lRarP6bhE"
+    },
+    {
+      "id": "0PecDv1cJ2c",
+      "title": "حطيت لاعيبة الأهلي و الزمالك في فريق واحد في دوري الأبطال🔥",
+      "channel": "Gedoz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T13:24:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/0PecDv1cJ2c/maxresdefault.jpg",
+      "views": 29882,
+      "url": "https://www.youtube.com/watch?v=0PecDv1cJ2c"
+    },
+    {
+      "id": "BfS2nvJ8zt0",
+      "title": "عشت زي الديب  ( قولي ساب اكدبي وقولي انه خاب )",
+      "channel": "Release - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-21T10:03:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/BfS2nvJ8zt0/maxresdefault.jpg",
+      "views": 18942,
+      "url": "https://www.youtube.com/watch?v=BfS2nvJ8zt0"
+    },
+    {
+      "id": "P8_1cAU6wuE",
+      "title": "لعبت فيفا المتهكرة واستلمت مليار إف سي بوينت ومليار جوهره 🤯🔥 !!",
+      "channel": "Mohamed Adel  TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T06:22:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/P8_1cAU6wuE/maxresdefault.jpg",
+      "views": 133571,
+      "url": "https://www.youtube.com/watch?v=P8_1cAU6wuE"
+    },
+    {
+      "id": "gKwEoy67v2w",
+      "title": "توته توته خلصت الحدوته",
+      "channel": "القشاش برودكشن - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-22T14:37:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/gKwEoy67v2w/maxresdefault.jpg",
+      "views": 16321,
+      "url": "https://www.youtube.com/watch?v=gKwEoy67v2w"
     },
     {
       "id": "h12zXW0_n_o",
@@ -1189,8 +1109,178 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T15:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/h12zXW0_n_o/maxresdefault.jpg",
-      "views": 38106,
+      "views": 54118,
       "url": "https://www.youtube.com/watch?v=h12zXW0_n_o"
+    },
+    {
+      "id": "lIe8RO0xPoE",
+      "title": "أنا بعشقك",
+      "channel": "Nostalgia Tarab - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-16T10:54:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/lIe8RO0xPoE/maxresdefault.jpg",
+      "views": 289991,
+      "url": "https://www.youtube.com/watch?v=lIe8RO0xPoE"
+    },
+    {
+      "id": "-8058Db33xo",
+      "title": "إكتشفت أكتر لعبه مصرية بتضحك🇪🇬(عريس الجنة والرجل العناب😂)",
+      "channel": "HikaGaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T14:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/-8058Db33xo/maxresdefault.jpg",
+      "views": 29210,
+      "url": "https://www.youtube.com/watch?v=-8058Db33xo"
+    },
+    {
+      "id": "J83GZRtuVLk",
+      "title": "كل البكجات القادمة 😱 ومين بيج تايم رأس السنة؟ ميسي ولا مارادونا | eFootball 2027",
+      "channel": "Dr eFootball ",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T16:02:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/J83GZRtuVLk/maxresdefault.jpg",
+      "views": 12229,
+      "url": "https://www.youtube.com/watch?v=J83GZRtuVLk"
+    },
+    {
+      "id": "uAfMBKAf3PU",
+      "title": "ازاي تخبي جثة مع صحابك 😂 مع اسماعيلز | We're in Trouble",
+      "channel": "بثوث بيستي - Pisty's Streams",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T16:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/uAfMBKAf3PU/maxresdefault.jpg",
+      "views": 18023,
+      "url": "https://www.youtube.com/watch?v=uAfMBKAf3PU"
+    },
+    {
+      "id": "46wt_Yquifc",
+      "title": "شونق ورايد في كود نيمز! 🧠🔥",
+      "channel": "SXB",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-26T11:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/46wt_Yquifc/maxresdefault.jpg",
+      "views": 269964,
+      "url": "https://www.youtube.com/watch?v=46wt_Yquifc"
+    },
+    {
+      "id": "TiIcCkXErzk",
+      "title": "اسوء ألعاب مصارعة في التاريخ",
+      "channel": "Wrestling Arts",
+      "category": "Sports",
+      "publishedAt": "2026-12-26T15:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/TiIcCkXErzk/sddefault.jpg",
+      "views": 10865,
+      "url": "https://www.youtube.com/watch?v=TiIcCkXErzk"
+    },
+    {
+      "id": "IGwn5xVYCi0",
+      "title": "PELEA Como un ROBOT GIGANTE en Minecraft!",
+      "channel": "Nacho",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T21:18:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/IGwn5xVYCi0/maxresdefault.jpg",
+      "views": 230314,
+      "url": "https://www.youtube.com/watch?v=IGwn5xVYCi0"
+    },
+    {
+      "id": "6OucyOlf9_g",
+      "title": "15 Monsters Try to DESTROY My Supra! (Sonic.EXE, Tung Tung Sahur, Siren Head) | BeamNG Drive #111",
+      "channel": "MelisDrive",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T12:57:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/6OucyOlf9_g/maxresdefault.jpg",
+      "views": 666232,
+      "url": "https://www.youtube.com/watch?v=6OucyOlf9_g"
+    },
+    {
+      "id": "rATo3DvLblE",
+      "title": "فيلم روبلوكس : ماذا لو تيته عجيبة دربتنى فى عالم ال ليفيل اب level up..!🔥😱",
+      "channel": "Migo9",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T00:15:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/rATo3DvLblE/maxresdefault.jpg",
+      "views": 58943,
+      "url": "https://www.youtube.com/watch?v=rATo3DvLblE"
+    },
+    {
+      "id": "QVX_5L4tu_E",
+      "title": "لعبة أطفال بريئة تسببت في موت عائلة كاملة! | Andy's Apple Farm القصة الكاملة",
+      "channel": "BLACK BON BON",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T13:50:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/QVX_5L4tu_E/maxresdefault.jpg",
+      "views": 75191,
+      "url": "https://www.youtube.com/watch?v=QVX_5L4tu_E"
+    },
+    {
+      "id": "Oo99olT-dZo",
+      "title": "ببجي مع العيلة",
+      "channel": "ZIZOGAMING",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T01:32:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/Oo99olT-dZo/maxresdefault.jpg",
+      "views": 180802,
+      "url": "https://www.youtube.com/watch?v=Oo99olT-dZo"
+    },
+    {
+      "id": "ItYXYhZN27Q",
+      "title": "I Turned the BOSSES Into SUPERHEROES",
+      "channel": "Silver",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T11:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/ItYXYhZN27Q/maxresdefault.jpg",
+      "views": 332339,
+      "url": "https://www.youtube.com/watch?v=ItYXYhZN27Q"
+    },
+    {
+      "id": "hQQCAKS4fns",
+      "title": "ازاي جمعت كل الصناديق دي وانا على البث المباشر ! اخيرا 🔥😱",
+      "channel": "3nbora TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T22:14:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/hQQCAKS4fns/maxresdefault.jpg",
+      "views": 1847,
+      "url": "https://www.youtube.com/watch?v=hQQCAKS4fns"
+    },
+    {
+      "id": "k7_M3_E5EUg",
+      "title": "😱🥕Sheru Arrives at the House to Meet Riya and Muli🧜🙋‍♀️INDIAN THEFT AURA SIMULATER GAME VIDEO",
+      "channel": "Immu Gamerz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T11:30:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/k7_M3_E5EUg/maxresdefault.jpg",
+      "views": 382746,
+      "url": "https://www.youtube.com/watch?v=k7_M3_E5EUg"
+    },
+    {
+      "id": "v7gbpzyRqD4",
+      "title": "لعبة GTA 6 اتدمرت بسبب الـ PC 💀 .. وإضافة نيكو بيليك 2028! 🐸🔥",
+      "channel": "Games 2 Egypt",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T14:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/v7gbpzyRqD4/maxresdefault.jpg",
+      "views": 39245,
+      "url": "https://www.youtube.com/watch?v=v7gbpzyRqD4"
+    },
+    {
+      "id": "rutQ8x1ferk",
+      "title": "ليه لسة بنشتري بلايستيشن؟ ومفيش حصريات ",
+      "channel": "1st Step Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T14:18:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/rutQ8x1ferk/maxresdefault.jpg",
+      "views": 78745,
+      "url": "https://www.youtube.com/watch?v=rutQ8x1ferk"
+    },
+    {
+      "id": "DAu6_XR9FLg",
+      "title": "كفاية ولاد حرام كده والله  | FC 27",
+      "channel": "Ody",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T17:17:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/DAu6_XR9FLg/maxresdefault.jpg",
+      "views": 5361,
+      "url": "https://www.youtube.com/watch?v=DAu6_XR9FLg"
     },
     {
       "id": "IQR9xSjHWg0",
@@ -1199,7 +1289,7 @@
       "category": "Music",
       "publishedAt": "2026-12-25T10:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/IQR9xSjHWg0/maxresdefault.jpg",
-      "views": 1443628,
+      "views": 1500410,
       "url": "https://www.youtube.com/watch?v=IQR9xSjHWg0"
     },
     {
@@ -1209,18 +1299,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T11:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/g8rf2xYZpws/maxresdefault.jpg",
-      "views": 291001,
+      "views": 324849,
       "url": "https://www.youtube.com/watch?v=g8rf2xYZpws"
-    },
-    {
-      "id": "DpW_ksY5D70",
-      "title": "😱 أخيراً FC MOBILE المهكرة؟! 🔥 إحذر من هذا الخطأ قبل ما تخسر حسابك نهائياً! 🚨!",
-      "channel": "MASTER OF GAMES",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T16:48:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/DpW_ksY5D70/maxresdefault.jpg",
-      "views": 14683,
-      "url": "https://www.youtube.com/watch?v=DpW_ksY5D70"
     },
     {
       "id": "wMsuDu8cH10",
@@ -1229,68 +1309,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T15:50:45Z",
       "thumbnail": "https://i.ytimg.com/vi/wMsuDu8cH10/maxresdefault.jpg",
-      "views": 150202,
+      "views": 152196,
       "url": "https://www.youtube.com/watch?v=wMsuDu8cH10"
-    },
-    {
-      "id": "J83GZRtuVLk",
-      "title": "كل البكجات القادمة 😱 ومين بيج تايم رأس السنة؟ ميسي ولا مارادونا | eFootball 2027",
-      "channel": "Dr eFootball ",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T16:02:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/J83GZRtuVLk/maxresdefault.jpg",
-      "views": 5467,
-      "url": "https://www.youtube.com/watch?v=J83GZRtuVLk"
-    },
-    {
-      "id": "TiIcCkXErzk",
-      "title": "اسوء ألعاب مصارعة في التاريخ",
-      "channel": "Wrestling Arts",
-      "category": "Sports",
-      "publishedAt": "2026-12-26T15:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/TiIcCkXErzk/sddefault.jpg",
-      "views": 6469,
-      "url": "https://www.youtube.com/watch?v=TiIcCkXErzk"
-    },
-    {
-      "id": "Eauf5e0KdsA",
-      "title": "سرقت أندر 5 سيارات في GTA 6 وخبيتها في جراج سري! 😈",
-      "channel": "Abo Saged_أبو ساجد",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T14:55:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/Eauf5e0KdsA/maxresdefault.jpg",
-      "views": 4160,
-      "url": "https://www.youtube.com/watch?v=Eauf5e0KdsA"
-    },
-    {
-      "id": "aTrgA2XZn0Y",
-      "title": "فيلم | انا السبب في حريق بيتنا",
-      "channel": "Aly & Toty Gaming",
-      "category": "Movies",
-      "publishedAt": "2026-12-25T17:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/aTrgA2XZn0Y/maxresdefault.jpg",
-      "views": 28122,
-      "url": "https://www.youtube.com/watch?v=aTrgA2XZn0Y"
-    },
-    {
-      "id": "46wt_Yquifc",
-      "title": "شونق ورايد في كود نيمز! 🧠🔥",
-      "channel": "SXB",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-26T11:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/46wt_Yquifc/maxresdefault.jpg",
-      "views": 187011,
-      "url": "https://www.youtube.com/watch?v=46wt_Yquifc"
-    },
-    {
-      "id": "DlnfwV0HfRA",
-      "title": "اكبر عملية هجوم علي عصابات S4S في GTA 6 🤯🐸 (اصبحت شرطي فاسد)",
-      "channel": "Dotc",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T16:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/DlnfwV0HfRA/maxresdefault.jpg",
-      "views": 6554,
-      "url": "https://www.youtube.com/watch?v=DlnfwV0HfRA"
     },
     {
       "id": "XeYq9moTX00",
@@ -1299,8 +1319,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T10:33:11Z",
       "thumbnail": "https://i.ytimg.com/vi/XeYq9moTX00/maxresdefault.jpg",
-      "views": 1141660,
+      "views": 1224091,
       "url": "https://www.youtube.com/watch?v=XeYq9moTX00"
+    },
+    {
+      "id": "aTrgA2XZn0Y",
+      "title": "فيلم | انا السبب في حريق بيتنا",
+      "channel": "Aly & Toty Gaming",
+      "category": "Movies",
+      "publishedAt": "2026-12-25T17:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/aTrgA2XZn0Y/maxresdefault.jpg",
+      "views": 30243,
+      "url": "https://www.youtube.com/watch?v=aTrgA2XZn0Y"
     },
     {
       "id": "7AuihGRoXkk",
@@ -1309,18 +1339,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T10:00:16Z",
       "thumbnail": "https://i.ytimg.com/vi/7AuihGRoXkk/maxresdefault.jpg",
-      "views": 1005373,
+      "views": 1033488,
       "url": "https://www.youtube.com/watch?v=7AuihGRoXkk"
     },
     {
-      "id": "v7gbpzyRqD4",
-      "title": "لعبة GTA 6 اتدمرت بسبب الـ PC 💀 .. وإضافة نيكو بيليك 2028! 🐸🔥",
-      "channel": "Games 2 Egypt",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T14:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/v7gbpzyRqD4/maxresdefault.jpg",
-      "views": 29036,
-      "url": "https://www.youtube.com/watch?v=v7gbpzyRqD4"
+      "id": "hwQcpNVA9fY",
+      "title": "WORLD CHESS CHAMPIONSHIP DRAMA",
+      "channel": "GothamChess",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T19:07:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/hwQcpNVA9fY/maxresdefault.jpg",
+      "views": 467687,
+      "url": "https://www.youtube.com/watch?v=hwQcpNVA9fY"
     },
     {
       "id": "LCPdcyHtsko",
@@ -1329,7 +1359,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T18:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/LCPdcyHtsko/maxresdefault.jpg",
-      "views": 255478,
+      "views": 269468,
       "url": "https://www.youtube.com/watch?v=LCPdcyHtsko"
     },
     {
@@ -1339,8 +1369,18 @@
       "category": "Howto & Style",
       "publishedAt": "2026-12-24T11:45:09Z",
       "thumbnail": "https://i.ytimg.com/vi/RvwO7ICDDMc/maxresdefault.jpg",
-      "views": 182567,
+      "views": 184258,
       "url": "https://www.youtube.com/watch?v=RvwO7ICDDMc"
+    },
+    {
+      "id": "F9VBvD4c7S0",
+      "title": "1000 Hunters vs Minecraft's Best Trappers",
+      "channel": "Karl",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T18:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/F9VBvD4c7S0/maxresdefault.jpg",
+      "views": 771677,
+      "url": "https://www.youtube.com/watch?v=F9VBvD4c7S0"
     },
     {
       "id": "B66cM4qoc5A",
@@ -1349,7 +1389,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T12:16:27Z",
       "thumbnail": "https://i.ytimg.com/vi/B66cM4qoc5A/maxresdefault.jpg",
-      "views": 8946,
+      "views": 12659,
       "url": "https://www.youtube.com/watch?v=B66cM4qoc5A"
     },
     {
@@ -1359,7 +1399,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T18:33:39Z",
       "thumbnail": "https://i.ytimg.com/vi/FFb2UXY9xDk/maxresdefault.jpg",
-      "views": 4629346,
+      "views": 4630109,
       "url": "https://www.youtube.com/watch?v=FFb2UXY9xDk"
     },
     {
@@ -1369,8 +1409,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-26T11:59:51Z",
       "thumbnail": "https://i.ytimg.com/vi/Y6yG2wAE_aI/maxresdefault.jpg",
-      "views": 4950,
+      "views": 6720,
       "url": "https://www.youtube.com/watch?v=Y6yG2wAE_aI"
+    },
+    {
+      "id": "WztECtMSUEo",
+      "title": "فضيحه!!رسميا تهكير فيفا موبايل😱😱",
+      "channel": "Mo Falcon",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T17:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/WztECtMSUEo/maxresdefault.jpg",
+      "views": 5596,
+      "url": "https://www.youtube.com/watch?v=WztECtMSUEo"
     },
     {
       "id": "1S962pCRjog",
@@ -1379,8 +1429,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T18:34:41Z",
       "thumbnail": "https://i.ytimg.com/vi/1S962pCRjog/maxresdefault.jpg",
-      "views": 49851,
+      "views": 53093,
       "url": "https://www.youtube.com/watch?v=1S962pCRjog"
+    },
+    {
+      "id": "p6XBt0WZw3U",
+      "title": "Usé un IMÁN para Conseguir TESOROS BAJO el LAGO en Roblox",
+      "channel": "Nacho Roblox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T18:20:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/p6XBt0WZw3U/maxresdefault.jpg",
+      "views": 212276,
+      "url": "https://www.youtube.com/watch?v=p6XBt0WZw3U"
     },
     {
       "id": "lUyoTwEqsvY",
@@ -1389,7 +1449,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T12:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/lUyoTwEqsvY/maxresdefault.jpg",
-      "views": 474186,
+      "views": 687355,
       "url": "https://www.youtube.com/watch?v=lUyoTwEqsvY"
     },
     {
@@ -1399,28 +1459,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T01:07:50Z",
       "thumbnail": "https://i.ytimg.com/vi/PTSNjy0YSes/maxresdefault.jpg",
-      "views": 242319,
+      "views": 250838,
       "url": "https://www.youtube.com/watch?v=PTSNjy0YSes"
     },
     {
-      "id": "p6XBt0WZw3U",
-      "title": "Usé un IMÁN para Conseguir TESOROS BAJO el LAGO en Roblox",
-      "channel": "Nacho Roblox",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T18:20:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/p6XBt0WZw3U/maxresdefault.jpg",
-      "views": 74082,
-      "url": "https://www.youtube.com/watch?v=p6XBt0WZw3U"
-    },
-    {
-      "id": "mUvyFO_OSLI",
-      "title": "चूल्हे का खाना #rajasthani food and farming",
-      "channel": "RADHA SEERVI'S DIARIES",
+      "id": "YnHrckGNCBY",
+      "title": "هلا وغلا",
+      "channel": "يوميات ميرو",
       "category": "People & Blogs",
-      "publishedAt": "2026-12-26T19:49:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/mUvyFO_OSLI/sddefault.jpg",
-      "views": 7530496,
-      "url": "https://www.youtube.com/watch?v=mUvyFO_OSLI"
+      "publishedAt": "2026-12-26T17:40:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/YnHrckGNCBY/sddefault.jpg?v=6b2ffc33",
+      "views": 110077,
+      "url": "https://www.youtube.com/watch?v=YnHrckGNCBY"
     },
     {
       "id": "K2Mjp-tJ_40",
@@ -1429,7 +1479,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T15:10:25Z",
       "thumbnail": "https://i.ytimg.com/vi/K2Mjp-tJ_40/maxresdefault.jpg",
-      "views": 59222,
+      "views": 63036,
       "url": "https://www.youtube.com/watch?v=K2Mjp-tJ_40"
     },
     {
@@ -1439,7 +1489,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T12:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/PtqT0z65O7Y/maxresdefault.jpg",
-      "views": 70641,
+      "views": 72482,
       "url": "https://www.youtube.com/watch?v=PtqT0z65O7Y"
     },
     {
@@ -1449,8 +1499,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T14:21:19Z",
       "thumbnail": "https://i.ytimg.com/vi/HE75GFeDoTE/maxresdefault.jpg",
-      "views": 5506,
+      "views": 7977,
       "url": "https://www.youtube.com/watch?v=HE75GFeDoTE"
+    },
+    {
+      "id": "42VLXA7SI84",
+      "title": "اليوم فوووزات كثير!!",
+      "channel": "Maz Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T22:13:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/42VLXA7SI84/maxresdefault.jpg",
+      "views": 43997,
+      "url": "https://www.youtube.com/watch?v=42VLXA7SI84"
     },
     {
       "id": "FBLWuJKD3wc",
@@ -1459,7 +1519,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T15:36:51Z",
       "thumbnail": "https://i.ytimg.com/vi/FBLWuJKD3wc/maxresdefault.jpg",
-      "views": 33522,
+      "views": 35981,
       "url": "https://www.youtube.com/watch?v=FBLWuJKD3wc"
     },
     {
@@ -1469,7 +1529,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-25T12:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/2OymjztnWQQ/maxresdefault.jpg",
-      "views": 164417,
+      "views": 165006,
       "url": "https://www.youtube.com/watch?v=2OymjztnWQQ"
     },
     {
@@ -1479,8 +1539,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T17:14:31Z",
       "thumbnail": "https://i.ytimg.com/vi/C9gIretD2xI/maxresdefault.jpg",
-      "views": 7586,
+      "views": 8088,
       "url": "https://www.youtube.com/watch?v=C9gIretD2xI"
+    },
+    {
+      "id": "QuiS2hgzWLE",
+      "title": "ليه ألعاب سبايدرمان بتنجح أكتر من باقي أبطال مارفل؟",
+      "channel": "ابو النجا | ABO AL NAGA",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T15:42:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/QuiS2hgzWLE/maxresdefault.jpg",
+      "views": 75630,
+      "url": "https://www.youtube.com/watch?v=QuiS2hgzWLE"
     },
     {
       "id": "bXQ3zELPQR0",
@@ -1489,7 +1559,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T03:36:02Z",
       "thumbnail": "https://i.ytimg.com/vi/bXQ3zELPQR0/maxresdefault.jpg",
-      "views": 53496,
+      "views": 55821,
       "url": "https://www.youtube.com/watch?v=bXQ3zELPQR0"
     },
     {
@@ -1499,7 +1569,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T12:01:01Z",
       "thumbnail": "https://i.ytimg.com/vi/aJKsiq1ebrQ/maxresdefault.jpg",
-      "views": 118795,
+      "views": 143939,
       "url": "https://www.youtube.com/watch?v=aJKsiq1ebrQ"
     },
     {
@@ -1509,7 +1579,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T14:33:10Z",
       "thumbnail": "https://i.ytimg.com/vi/n6KYyKNnXCE/maxresdefault.jpg",
-      "views": 38357,
+      "views": 40124,
       "url": "https://www.youtube.com/watch?v=n6KYyKNnXCE"
     },
     {
@@ -1519,7 +1589,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T12:47:46Z",
       "thumbnail": "https://i.ytimg.com/vi/Lifm6txGR3I/maxresdefault.jpg",
-      "views": 64945,
+      "views": 84567,
       "url": "https://www.youtube.com/watch?v=Lifm6txGR3I"
     },
     {
@@ -1529,18 +1599,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T11:00:35Z",
       "thumbnail": "https://i.ytimg.com/vi/Qcz6E4r84NU/maxresdefault.jpg",
-      "views": 26306,
+      "views": 28213,
       "url": "https://www.youtube.com/watch?v=Qcz6E4r84NU"
-    },
-    {
-      "id": "MjadgkqoWzs",
-      "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
-      "channel": "GothamChess",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-24T18:40:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/MjadgkqoWzs/maxresdefault.jpg",
-      "views": 3107151,
-      "url": "https://www.youtube.com/watch?v=MjadgkqoWzs"
     },
     {
       "id": "HcsRuW4unt0",
@@ -1549,18 +1609,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-20T12:40:44Z",
       "thumbnail": "https://i.ytimg.com/vi/HcsRuW4unt0/maxresdefault.jpg",
-      "views": 256341,
+      "views": 261742,
       "url": "https://www.youtube.com/watch?v=HcsRuW4unt0"
-    },
-    {
-      "id": "QuiS2hgzWLE",
-      "title": "ليه ألعاب سبايدرمان بتنجح أكتر من باقي أبطال مارفل؟",
-      "channel": "ابو النجا | ABO AL NAGA",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T15:42:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/QuiS2hgzWLE/maxresdefault.jpg",
-      "views": 60786,
-      "url": "https://www.youtube.com/watch?v=QuiS2hgzWLE"
     },
     {
       "id": "cSx2Wjuxy5U",
@@ -1569,7 +1619,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-26T15:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/cSx2Wjuxy5U/maxresdefault.jpg",
-      "views": 240015,
+      "views": 387924,
       "url": "https://www.youtube.com/watch?v=cSx2Wjuxy5U"
     },
     {
@@ -1579,7 +1629,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T14:01:01Z",
       "thumbnail": "https://i.ytimg.com/vi/JGC4vjKVOyY/maxresdefault.jpg",
-      "views": 43090,
+      "views": 44854,
       "url": "https://www.youtube.com/watch?v=JGC4vjKVOyY"
     },
     {
@@ -1589,7 +1639,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T19:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/m3mFqWyf9_4/maxresdefault.jpg",
-      "views": 567270,
+      "views": 615204,
       "url": "https://www.youtube.com/watch?v=m3mFqWyf9_4"
     },
     {
@@ -1599,7 +1649,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T13:36:40Z",
       "thumbnail": "https://i.ytimg.com/vi/UQT8mwTSocY/maxresdefault.jpg",
-      "views": 5181,
+      "views": 7278,
       "url": "https://www.youtube.com/watch?v=UQT8mwTSocY"
     },
     {
@@ -1609,7 +1659,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T14:46:49Z",
       "thumbnail": "https://i.ytimg.com/vi/RxBIZAocjs0/maxresdefault.jpg",
-      "views": 148999,
+      "views": 154908,
       "url": "https://www.youtube.com/watch?v=RxBIZAocjs0"
     },
     {
@@ -1619,8 +1669,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-26T10:25:29Z",
       "thumbnail": "https://i.ytimg.com/vi/Lkvt4TanSso/maxresdefault.jpg",
-      "views": 14969,
+      "views": 16532,
       "url": "https://www.youtube.com/watch?v=Lkvt4TanSso"
+    },
+    {
+      "id": "C1orDJMBaxg",
+      "title": "يلا بينا افضل لعبه في العالم 🤣 #freefire",
+      "channel": "مودي - MODY FF",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T19:53:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/C1orDJMBaxg/maxresdefault.jpg?v=6b301b32",
+      "views": 7382,
+      "url": "https://www.youtube.com/watch?v=C1orDJMBaxg"
     },
     {
       "id": "vqhJsrESpFk",
@@ -1629,7 +1689,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T13:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/vqhJsrESpFk/maxresdefault.jpg",
-      "views": 160197,
+      "views": 200656,
       "url": "https://www.youtube.com/watch?v=vqhJsrESpFk"
     },
     {
@@ -1639,7 +1699,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-26T12:01:01Z",
       "thumbnail": "https://i.ytimg.com/vi/R_QLQKcCXvE/maxresdefault.jpg",
-      "views": 452021,
+      "views": 469904,
       "url": "https://www.youtube.com/watch?v=R_QLQKcCXvE"
     },
     {
@@ -1649,7 +1709,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-24T15:58:30Z",
       "thumbnail": "https://i.ytimg.com/vi/HhB16K7_Dw8/maxresdefault.jpg",
-      "views": 761408,
+      "views": 790705,
       "url": "https://www.youtube.com/watch?v=HhB16K7_Dw8"
     },
     {
@@ -1659,7 +1719,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T14:54:28Z",
       "thumbnail": "https://i.ytimg.com/vi/kY5Rb9wlWz4/maxresdefault.jpg",
-      "views": 431387,
+      "views": 462794,
       "url": "https://www.youtube.com/watch?v=kY5Rb9wlWz4"
     },
     {
@@ -1669,7 +1729,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-24T07:42:30Z",
       "thumbnail": "https://i.ytimg.com/vi/7vgKEI22HvA/maxresdefault.jpg",
-      "views": 2103708,
+      "views": 2105445,
       "url": "https://www.youtube.com/watch?v=7vgKEI22HvA"
     },
     {
@@ -1679,18 +1739,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T12:21:12Z",
       "thumbnail": "https://i.ytimg.com/vi/wIU2GaS8MPM/sddefault.jpg",
-      "views": 5419653,
+      "views": 5420014,
       "url": "https://www.youtube.com/watch?v=wIU2GaS8MPM"
-    },
-    {
-      "id": "WztECtMSUEo",
-      "title": "فضيحه!!رسميا تهكير فيفا موبايل😱😱",
-      "channel": "Mo Falcon",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T17:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/WztECtMSUEo/maxresdefault.jpg",
-      "views": 1976,
-      "url": "https://www.youtube.com/watch?v=WztECtMSUEo"
     },
     {
       "id": "JZwlRZS24bc",
@@ -1699,8 +1749,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T15:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/JZwlRZS24bc/maxresdefault.jpg",
-      "views": 15315,
+      "views": 25841,
       "url": "https://www.youtube.com/watch?v=JZwlRZS24bc"
+    },
+    {
+      "id": "whzdcNw9iKE",
+      "title": "Granny Horror Game Live | Full Gameplay #granny",
+      "channel": "FALCON FIRE",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T22:32:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/whzdcNw9iKE/hqdefault.jpg",
+      "views": 414406,
+      "url": "https://www.youtube.com/watch?v=whzdcNw9iKE"
     },
     {
       "id": "aIyo8hL1dtU",
@@ -1709,18 +1769,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T15:15:39Z",
       "thumbnail": "https://i.ytimg.com/vi/aIyo8hL1dtU/maxresdefault.jpg",
-      "views": 383885,
+      "views": 393156,
       "url": "https://www.youtube.com/watch?v=aIyo8hL1dtU"
-    },
-    {
-      "id": "DAu6_XR9FLg",
-      "title": "كفاية ولاد حرام كده والله  | FC 27",
-      "channel": "Ody",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T17:17:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/DAu6_XR9FLg/maxresdefault.jpg",
-      "views": 1755,
-      "url": "https://www.youtube.com/watch?v=DAu6_XR9FLg"
     },
     {
       "id": "30N3B2RLCTA",
@@ -1729,7 +1779,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T14:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/30N3B2RLCTA/maxresdefault.jpg",
-      "views": 466902,
+      "views": 477360,
       "url": "https://www.youtube.com/watch?v=30N3B2RLCTA"
     },
     {
@@ -1739,7 +1789,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T16:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/bQnoBT4aqTw/maxresdefault.jpg",
-      "views": 361651,
+      "views": 393122,
       "url": "https://www.youtube.com/watch?v=bQnoBT4aqTw"
     },
     {
@@ -1749,7 +1799,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T08:00:16Z",
       "thumbnail": "https://i.ytimg.com/vi/QoGROF9y5ng/maxresdefault.jpg",
-      "views": 450113,
+      "views": 480125,
       "url": "https://www.youtube.com/watch?v=QoGROF9y5ng"
     },
     {
@@ -1759,18 +1809,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-24T15:40:13Z",
       "thumbnail": "https://i.ytimg.com/vi/wo11-MpKEgk/maxresdefault.jpg",
-      "views": 98445,
+      "views": 103566,
       "url": "https://www.youtube.com/watch?v=wo11-MpKEgk"
-    },
-    {
-      "id": "MGo77iHQeG8",
-      "title": "Sobrevivimos como MILITARES en UN CHUNK en Minecraft!",
-      "channel": "Nacho",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T20:04:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/MGo77iHQeG8/maxresdefault.jpg",
-      "views": 1594374,
-      "url": "https://www.youtube.com/watch?v=MGo77iHQeG8"
     },
     {
       "id": "0gQbG0wBAmQ",
@@ -1779,7 +1819,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-25T15:30:18Z",
       "thumbnail": "https://i.ytimg.com/vi/0gQbG0wBAmQ/maxresdefault.jpg",
-      "views": 133179,
+      "views": 151023,
       "url": "https://www.youtube.com/watch?v=0gQbG0wBAmQ"
     },
     {
@@ -1789,8 +1829,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T19:11:28Z",
       "thumbnail": "https://i.ytimg.com/vi/veZcUi7c6Lw/maxresdefault.jpg",
-      "views": 2615495,
+      "views": 2628930,
       "url": "https://www.youtube.com/watch?v=veZcUi7c6Lw"
+    },
+    {
+      "id": "4i48O1445gA",
+      "title": "وحشتك ولا عادي",
+      "channel": "Sara53 - سارة",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T22:15:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/4i48O1445gA/maxresdefault.jpg",
+      "views": 48419,
+      "url": "https://www.youtube.com/watch?v=4i48O1445gA"
     },
     {
       "id": "k6_S-HHGoDg",
@@ -1799,7 +1849,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T02:02:05Z",
       "thumbnail": "https://i.ytimg.com/vi/k6_S-HHGoDg/sddefault.jpg",
-      "views": 12171,
+      "views": 12590,
       "url": "https://www.youtube.com/watch?v=k6_S-HHGoDg"
     },
     {
@@ -1809,7 +1859,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T03:25:47Z",
       "thumbnail": "https://i.ytimg.com/vi/OpjQ6Ilb0qA/maxresdefault.jpg",
-      "views": 292754,
+      "views": 292763,
       "url": "https://www.youtube.com/watch?v=OpjQ6Ilb0qA"
     },
     {
@@ -1819,7 +1869,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T13:05:09Z",
       "thumbnail": "https://i.ytimg.com/vi/YKlSxyZz8-Q/maxresdefault.jpg",
-      "views": 23736,
+      "views": 30069,
       "url": "https://www.youtube.com/watch?v=YKlSxyZz8-Q"
     },
     {
@@ -1829,7 +1879,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T17:39:49Z",
       "thumbnail": "https://i.ytimg.com/vi/2jmqg--7pKQ/maxresdefault.jpg",
-      "views": 10942,
+      "views": 11850,
       "url": "https://www.youtube.com/watch?v=2jmqg--7pKQ"
     },
     {
@@ -1839,7 +1889,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T18:25:48Z",
       "thumbnail": "https://i.ytimg.com/vi/B6IKT4h0Mh4/maxresdefault.jpg",
-      "views": 6081,
+      "views": 6503,
       "url": "https://www.youtube.com/watch?v=B6IKT4h0Mh4"
     },
     {
@@ -1847,10 +1897,20 @@
       "title": "🧿🔥Granny Live🔥Thriller🔥 |🔴Horror Gameplay🔴|⚡ GRANNY⚡#granny #grannygame #horror",
       "channel": "Riyaislive",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T17:08:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/nZk8lt8bkxc/maxresdefault.jpg?v=6b2ff4a4",
-      "views": 371111,
+      "publishedAt": "2026-12-26T21:39:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/nZk8lt8bkxc/maxresdefault.jpg",
+      "views": 537607,
       "url": "https://www.youtube.com/watch?v=nZk8lt8bkxc"
+    },
+    {
+      "id": "RbWWUZT7EqY",
+      "title": "Don't WASTE your FREE Brawl Pass Plus",
+      "channel": "KairosTime Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T19:42:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/RbWWUZT7EqY/maxresdefault.jpg",
+      "views": 118296,
+      "url": "https://www.youtube.com/watch?v=RbWWUZT7EqY"
     },
     {
       "id": "Xq7BpQWcHUk",
@@ -1859,18 +1919,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T21:58:42Z",
       "thumbnail": "https://i.ytimg.com/vi/Xq7BpQWcHUk/maxresdefault.jpg",
-      "views": 71775,
+      "views": 71801,
       "url": "https://www.youtube.com/watch?v=Xq7BpQWcHUk"
-    },
-    {
-      "id": "F9VBvD4c7S0",
-      "title": "1000 Hunters vs Minecraft's Best Trappers",
-      "channel": "Karl",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T18:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/F9VBvD4c7S0/maxresdefault.jpg",
-      "views": 60810,
-      "url": "https://www.youtube.com/watch?v=F9VBvD4c7S0"
     },
     {
       "id": "BOYGxYqvesQ",
@@ -1879,7 +1929,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T15:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/BOYGxYqvesQ/maxresdefault.jpg",
-      "views": 33827,
+      "views": 34884,
       "url": "https://www.youtube.com/watch?v=BOYGxYqvesQ"
     },
     {
@@ -1889,8 +1939,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T16:29:49Z",
       "thumbnail": "https://i.ytimg.com/vi/VHULWlYWq0c/maxresdefault.jpg",
-      "views": 48913,
+      "views": 50034,
       "url": "https://www.youtube.com/watch?v=VHULWlYWq0c"
+    },
+    {
+      "id": "yfKG61Dr-4c",
+      "title": "نهائي بطولة SC ESPORT PUBG Mobile 651 🔴",
+      "channel": "SC Esport",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T18:56:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/yfKG61Dr-4c/maxresdefault.jpg?v=6b300df1",
+      "views": 9031,
+      "url": "https://www.youtube.com/watch?v=yfKG61Dr-4c"
     },
     {
       "id": "GBY4ohrA4Ao",
@@ -1899,78 +1959,8 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T11:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/GBY4ohrA4Ao/maxresdefault.jpg",
-      "views": 8272,
+      "views": 9211,
       "url": "https://www.youtube.com/watch?v=GBY4ohrA4Ao"
-    },
-    {
-      "id": "-iztkNmKNPo",
-      "title": "Me Hice pasar por NOOB, después USÉ FUERZA INFINITA para SORPRENDER A LAS CHICAS en Roblox!",
-      "channel": "Dagar Roblox",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T15:55:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/-iztkNmKNPo/maxresdefault.jpg",
-      "views": 636841,
-      "url": "https://www.youtube.com/watch?v=-iztkNmKNPo"
-    },
-    {
-      "id": "M3ppBkH_WVI",
-      "title": "تعال العب مع اخوك مودي ❤ #freefire",
-      "channel": "مودي - MODY FF",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T22:15:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/M3ppBkH_WVI/maxresdefault.jpg",
-      "views": 21172,
-      "url": "https://www.youtube.com/watch?v=M3ppBkH_WVI"
-    },
-    {
-      "id": "r98eFaPRswo",
-      "title": "جربت تنسيقات المتابعين (الجزء التاني) ... رهيبة🔥!",
-      "channel": "STING YT",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T16:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/r98eFaPRswo/maxresdefault.jpg",
-      "views": 9170,
-      "url": "https://www.youtube.com/watch?v=r98eFaPRswo"
-    },
-    {
-      "id": "wNJE97TS82E",
-      "title": "جربت تحديث بلوكس فروت الجديد بالكامل!! الفينوم صار مجنون 😱",
-      "channel": "luf | لوف⠀",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T17:30:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/wNJE97TS82E/maxresdefault.jpg",
-      "views": 172789,
-      "url": "https://www.youtube.com/watch?v=wNJE97TS82E"
-    },
-    {
-      "id": "1C62DNSzR4s",
-      "title": "البحث عن مدافعين اوروبا🤯مهارة جديد مؤثرة  ولا حشو من كونامي؟🔥| efootball 2027",
-      "channel": "كابتن ماجد Gaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T12:39:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/1C62DNSzR4s/maxresdefault.jpg",
-      "views": 60908,
-      "url": "https://www.youtube.com/watch?v=1C62DNSzR4s"
-    },
-    {
-      "id": "o1JNqAGbdLs",
-      "title": "اغرب بيضه في ماب سرقه البيض روبلوكس 🫥",
-      "channel": "Abo Alzoz",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:38:45Z",
-      "thumbnail": "https://i.ytimg.com/vi/o1JNqAGbdLs/maxresdefault.jpg",
-      "views": 166433,
-      "url": "https://www.youtube.com/watch?v=o1JNqAGbdLs"
-    },
-    {
-      "id": "6gVBKhnZmOw",
-      "title": "وحشتك ولا عادي",
-      "channel": "Sara53 - سارة",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T07:56:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/6gVBKhnZmOw/maxresdefault.jpg",
-      "views": 51101,
-      "url": "https://www.youtube.com/watch?v=6gVBKhnZmOw"
     }
   ],
   "error": ""
