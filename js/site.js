@@ -1309,6 +1309,34 @@
   const feedStreamEl = byId('feed-stream');
   if (feedStreamEl) {
     feedStreamEl.addEventListener('click', event => {
+      /* Share: copy link */
+      const copyBtn = event.target.closest('[data-share-copy]');
+      if (copyBtn) {
+        event.preventDefault();
+        copyText(copyBtn.dataset.shareCopy).then(ok => {
+          showToast(ok ? 'Link copied' : 'Could not copy link');
+        });
+        return;
+      }
+
+      /* Share: native share / fallback copy */
+      const nativeBtn = event.target.closest('[data-share-native]');
+      if (nativeBtn) {
+        event.preventDefault();
+        const url = nativeBtn.dataset.shareUrl;
+        const text = nativeBtn.dataset.shareText;
+
+        if (navigator.share) {
+          navigator.share({ title: 'World Signal', text, url }).catch(() => {});
+        } else {
+          copyText(url).then(ok => {
+            showToast(ok ? 'Link copied' : 'Could not copy link');
+          });
+        }
+        return;
+      }
+
+      /* Play YouTube video inside a feed card */
       const button = event.target.closest('[data-play-video]');
       if (!button) return;
 
