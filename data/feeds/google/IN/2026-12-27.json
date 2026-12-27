@@ -743,6 +743,261 @@
           "news": []
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T18:38:26.239Z",
+      "items": [
+        {
+          "title": "patrick dorgu",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T18:20:00.000Z",
+          "news": [
+            {
+              "title": "Juventus asks Manchester United for information on signing winger",
+              "url": "https://sports.yahoo.com/soccer/articles/juventus-asks-manchester-united-information-160000450.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Roma try to anticipate Juve’s competition for Dorgu",
+              "url": "https://onefootball.com/en/news/roma-try-to-anticipate-juves-competition-for-dorgu-44029789",
+              "source": "OneFootball"
+            },
+            {
+              "title": "Sky Sports: Man Utd willing to offload Carrick favourite in January on one condition as Juventus join the race",
+              "url": "https://utdreport.co.uk/2026/12/26/fabrizio-romanp-man-utd-partick-dorgu-juventus/",
+              "source": "utdreport"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRhF7m22dL1ioxy76_1N9WQIZgmV8g_459Wc1LjevzAXzDroc2y69GbJFr4Rng",
+          "imageSource": "Yahoo Sports"
+        },
+        {
+          "title": "palace vs arsenal",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-27T18:10:00.000Z",
+          "news": [
+            {
+              "title": "Crystal Palace v Arsenal: Premier League – live",
+              "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Crystal Palace vs. Arsenal LIVE: Premier League updates, score and commentary",
+              "url": "https://www.espn.in/football/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
+              "source": "ESPN India"
+            },
+            {
+              "title": "Preview: Crystal Palace v Arsenal",
+              "url": "https://www.arsenal.com/news/preview-crystal-palace-v-arsenal-aCR755K7hsl8",
+              "source": "Arsenal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdmBC19h3P5S7pm239WWx6YmrTlabipgNVvBBMLO_E53ABrfmfZcoJCJ3dEpg",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "bruno fernandes",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T17:50:00.000Z",
+          "news": [
+            {
+              "title": "Chelsea get approval to sign Bruno Fernandes if Man Utd relegated",
+              "url": "https://www.mirror.co.uk/sport/football/news/fernandes-manchester-united-transfer-chelsea-38016278",
+              "source": "The Mirror"
+            },
+            {
+              "title": "Bruno Fernandes to Chelsea if Man Utd are relegated, says Sinclair",
+              "url": "https://www.tufutbolero.com/en/news/bruno-fernandes-to-chelsea-if-man-utd-are-relegated-says-68bdd7",
+              "source": "Tu Futbolero"
+            },
+            {
+              "title": "Chelsea tipped to make shock Bruno Fernandes transfer if Man Utd are relegated and squad falls apart",
+              "url": "https://www.thesun.co.uk/sport/41525619/chelsea-bruno-fernandes-man-utd-relegation-frank-sinclair/",
+              "source": "The Sun"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuJOJXvehX-mTi4GKmf0eKrw3OcZKn8y1sf-PdDUgf6RlgEDn0OPdU99eGuaU",
+          "imageSource": "The Mirror"
+        },
+        {
+          "title": "wwe smackdown",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T17:50:00.000Z",
+          "news": [
+            {
+              "title": "SmackDown results, Dec. 25, 2026: Danhausen punishes Ricky Saints in a Very Naughty Very Nice Street Fight",
+              "url": "https://www.wwe.com/shows/smackdown/2026-12-25",
+              "source": "WWE"
+            },
+            {
+              "title": "WWE SmackDown Live Updates, Results and Highlights From December 25",
+              "url": "https://bleacherreport.com/liveblogs/25548966-wwe-smackdown-live-updates-results-and-highlights-december-25",
+              "source": "Bleacher Report"
+            },
+            {
+              "title": "Hornswoggle and WWE Hall of Famer Hacksaw Jim Duggan make surprise returns during SmackDown Christmas day",
+              "url": "https://timesofindia.indiatimes.com/sports/wwe/hornswoggle-and-wwe-hall-of-famer-hacksaw-jim-duggan-make-surprise-returns-during-smackdown-christmas-day-special/articleshow/137056734.cms",
+              "source": "The Times of India"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxh0glira8UJqgFHIOCQ2KpY0IMsdJ0d23b5pL9W_b6ek5XRpJs-yp05LI2uk",
+          "imageSource": "WWE"
+        },
+        {
+          "title": "ind vs zim",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T17:50:00.000Z",
+          "news": [
+            {
+              "title": "India’s ODI squad vs Zimbabwe announced; Shreyas back as captain",
+              "url": "https://www.cricbuzz.com/cricket-videos/226049/indias-odi-squad-vs-zimbabwe-announced-shreyas-back-as-captain",
+              "source": "Cricbuzz"
+            },
+            {
+              "title": "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT",
+              "url": "https://www.cricinfo.com/story/shreyas-iyer-to-lead-india-in-zimbabwe-odis-selectors-resist-temptation-to-include-vaibhav-sooryavanshi-1568097",
+              "source": "Cricinfo"
+            },
+            {
+              "title": "5 Indian cricketers who deserve more chances in 2027",
+              "url": "https://www.crictracker.com/cricket-appeal/5-indian-cricketers-who-deserve-more-chances-in-2027-9708/",
+              "source": "CricTracker"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRpokDqruWZzNiCdlouYixBF8aam4odo9L5LmkqbR6mccpBxUffQnSx69QiA3M",
+          "imageSource": "Cricbuzz"
+        },
+        {
+          "title": "sunil gavaskar",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T17:50:00.000Z",
+          "news": [
+            {
+              "title": "Shreyas Iyer's short-ball troubles in focus as India eye series sweep",
+              "url": "https://www.cricbuzz.com/cricket-news/141434/sri-lanka-tour-of-india-3rd-t20i-pune-match-preview-captain-shreyas-iyers-short-ball-troubles-in-focus-as-india-eye-series-sweep-cricbuzzcom",
+              "source": "Cricbuzz"
+            },
+            {
+              "title": "Tilak: Working on my bowling, ready for the opportunity",
+              "url": "https://www.cricinfo.com/cricket-videos/ind-vs-sl-tilak-varma-says-he-is-working-on-his-bowling-ready-for-the-opportunity-1568385",
+              "source": "Cricinfo"
+            },
+            {
+              "title": "Series won, but Shreyas Iyer faces scrutiny over batting form ahead of final Sri Lanka T20I",
+              "url": "https://www.telegraphindia.com/sports/shreyas-iyers-batting-form-under-scrutiny-despite-indias-winning-run-as-t20i-captain-prnt/cid/2196278",
+              "source": "Telegraph India"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTlsRomkZAHUjXaxHauSY5snNaC8WA3Mz85B57Bkyrr-XqnSL8dXb8FVq3byo",
+          "imageSource": "Cricbuzz"
+        },
+        {
+          "title": "dhanush manjunath",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T17:40:00.000Z",
+          "news": [
+            {
+              "title": "ಸೈಕಲ್ ಹೊಡೆದವನಿಗೆ ಟ್ರೋಫಿ ಕೊಡಿಸಿದ ಕರ್ನಾಟಕ ಜನತೆ: 50 ಲಕ್ಷ ಗೆದ್ದ ಕಾಮನ್ ಮ್ಯಾನ್ ಧನುಷ್",
+              "url": "https://kannada.asianetnews.com/entertainment/bigg-boss-kannada-season-13-winner-common-man-dhanush-lifts-the-trophy-in-grand-finale/articleshow-27twgrf",
+              "source": "Asianet News Kannada"
+            },
+            {
+              "title": "ಕಾಮನ್ ಮ್ಯಾನ್‌ ಧನುಷ್‌ಗೆ ಬಿಗ್ ಬಾಸ್ ಟ್ರೋಫಿ? : ಸೈಕಲ್‌ ಹಿಡಿದು ಬಂದವನಿಗೆ ಗೆಲುವಿನ ‘ಅಗ್ನಿಪರೀಕ್ಷೆ’ ಪಾಸ್‌ ಮಾಡಲು ಸಾಧ್ಯವೇ?",
+              "url": "https://vijaykarnataka.com/tv/bigg-boss-kannada/is-it-possible-for-common-man-dhanush-manjunath-to-win-the-bigg-boss-kannada-season-13-trophy/articleshow/137047556.cms",
+              "source": "Vijay Karnataka"
+            },
+            {
+              "title": "Dhanush Manjunath: BBK13: ಸಾಕ್ಷಿ ಸಮೇತ ಬರ್ತೀನಿ... ಧನುಷ್ ವಿರುದ್ಧ ಆರೋಪ ಮಾಡಿದ್ರಾ ಗೆಳತಿ?",
+              "url": "https://www.prajavani.net/entertainment/tv/bigg-boss-13-dhanush-manjunath-friend-allegations-bhoomi-kimavat-4483512",
+              "source": "Prajavani"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4ZBjVBveQlvRXXwrxO5TT87hCDiFhdEp2u4DoYTmbTq0Q7GkZsr94CypEmV4",
+          "imageSource": "Asianet News Kannada"
+        },
+        {
+          "title": "asiya firdose",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T17:40:00.000Z",
+          "news": [
+            {
+              "title": "ಬಿಗ್‌ಬಾಸ್‌ ಫೈನಲ್|‌ ಆಸಿಯಾ ಫಿರ್ದೋಸ್‌ಗೆ ರನ್ನರ್ ಅಪ್ ಪಟ್ಟ",
+              "url": "https://publictv.in/bigg-boss-kannada-13-asiya-firdose-wins-millions-of-hearts-takes-home-the-runner-up-spot/",
+              "source": "Public TV"
+            },
+            {
+              "title": "BBK 13: \"ನಾನು ಆಚೆ ಬಂದಿದ್ದು ಅದೊಂದೇ ಕಾರಣಕ್ಕೆ, ಆದರೆ ಈ ಸೀಸನ್ ಗೆಲ್ಲೋದು ಆಸಿಯಾ\" ಎಂದ ಸಹ ಸ್ಪರ್ಧಿ",
+              "url": "https://kannada.asianetnews.com/tv-talk/aasiya-will-win-this-season-says-recently-exited-bb-contestant/articleshow-iprscfs",
+              "source": "Asianet News Kannada"
+            },
+            {
+              "title": "ಆಸಿಯಾ ಫಿರ್ದೋಸ್‌ಗೆ ಬಿಗ್‌ ಬಾಸ್‌ ಟ್ರೋಫಿ? : ಗೆಲುವಿನ ಗದ್ದುಗೆ ಏರಲು ಪ್ಲಸ್‌–ಮೈನಸ್‌ ಆಗುವ ಅಂಶಗಳು ಯಾವುವು?",
+              "url": "https://vijaykarnataka.com/tv/bigg-boss-kannada/what-are-the-factors-that-could-work-for-asiya-firdose-in-winning-the-bbk-13-trophy/articleshow/137031039.cms",
+              "source": "Vijay Karnataka"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG6vQaGoplWtY_oHTw2ddcdf4fWMH87CypUmpiC46NQFqMMv3CF9nuT6XWpDM",
+          "imageSource": "Public TV"
+        },
+        {
+          "title": "gulmarg weather",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Snowfall sparks winter tourism boost; Gulmarg sold out for Christmas & New Year",
+              "url": "https://www.newindianexpress.com/india/2026/Dec/26/snowfall-sparks-winter-tourism-boost-gulmarg-sold-out-for-christmas-new-year",
+              "source": "The New Indian Express"
+            },
+            {
+              "title": "Gondola services in Gulmarg suspended for second day amid snowfall",
+              "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gondola-services-in-gulmarg-suspended-for-second-day-amid-snowfall/article71858493.ece",
+              "source": "The Hindu"
+            },
+            {
+              "title": "Video | White Christmas In Gulmarg: Thousands Of Tourists Rush To Kashmir's Winter Wonderland",
+              "url": "https://www.ndtv.com/video/white-christmas-in-gulmarg-thousands-of-tourists-rush-to-kashmir-s-winter-wonderland-1215629",
+              "source": "NDTV"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQU79stn-Xb7d49I78iay5hvHi79bPzqbPQXIAV-7c2huLgdEIYD2JvmdWc-Hk",
+          "imageSource": "The New Indian Express"
+        },
+        {
+          "title": "kashmir temperature",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Rising Temperatures Strip Nearly a Third of Jammu and Kashmir’s Snow Cover",
+              "url": "https://kashmirlife.net/rising-temperatures-strip-nearly-a-third-of-jammu-and-kashmirs-snow-cover-467334/",
+              "source": "Kashmir Life"
+            },
+            {
+              "title": "Heavy snowfall and record December rains leave Kashmir cut off for third day, at least six dead",
+              "url": "https://www.newindianexpress.com/india/2026/Dec/27/heavy-snowfall-and-record-december-rains-leave-kashmir-cut-off-for-third-day-at-least-six-dead",
+              "source": "The New Indian Express"
+            },
+            {
+              "title": "Kashmir snowfall grounds all Srinagar flights, shuts Jammu highway for third day; 1,100 take special train",
+              "url": "https://www.telegraphindia.com/gallery/kashmir-snowfall-grounds-all-srinagar-flights-shuts-jammu-highway-for-third-day-photogallery/cid/2196343",
+              "source": "Telegraph India"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgr5GBtY7u5cJloVDo4hT4Q4k9xaQKSx9Jv1N2GYF3_Nz8XqdLsqAUpnAMzEM",
+          "imageSource": "Kashmir Life"
+        }
+      ]
     }
   ]
 }
