@@ -256,6 +256,261 @@
           "imageSource": "BBC"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T06:11:04.833Z",
+      "items": [
+        {
+          "title": "weather tomorrow",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-26T20:50:00.000Z",
+          "news": [
+            {
+              "title": "UAE weather: Light rain expected; temperatures to dip to 10°C in Sharjah",
+              "url": "https://www.khaleejtimes.com/uae/weather/december-26-2026",
+              "source": "Khaleej Times"
+            },
+            {
+              "title": "NCM forecasts fair to partly cloudy skies, chance of light rain on Saturday",
+              "url": "https://www.wam.ae/en/article/c3xhben-ncm-forecasts-fair-partly-cloudy-skies-chance",
+              "source": "www.wam.ae"
+            },
+            {
+              "title": "UAE records 4.2°C at Jebel Jais as more rain is forecast",
+              "url": "https://www.gulftoday.ae/news/2026/12/25/uae-records-42c-at-jebel-jais-as-more-rain-is-forecast",
+              "source": "Gulf Today"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcROhhFAcWnzsz0pzb3Zq7JtKP0TGFDyuqJWW7qt7f3Rwl4WFLNkUwK-d_RC3Z8",
+          "imageSource": "Maui Now"
+        },
+        {
+          "title": "man city",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-26T20:20:00.000Z",
+          "news": [
+            {
+              "title": "Tony Pulis column: Manchester City's Donnarumma problem",
+              "url": "https://www.bbc.com/sport/football/articles/cm4gg503g18yo",
+              "source": "BBC"
+            },
+            {
+              "title": "Silly goals! - Maresca ready to rest blunder-prone Donnarumma as Doku defends Man City keeper",
+              "url": "https://www.goal.com/en-gh/news/enzo-maresca-drop-gianluigi-donnarumma-jeremy-doku-man-city/blt9c933fd689f981a2",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Gianluigi Donnarumma: Should Man City goalkeeper be replaced after several high-profile mistakes?",
+              "url": "https://www.skysports.com/football/news/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+              "source": "Sky Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJVq4ng6SXKCocztHcFZBUyEBcuqaltsEC_oLmi4uHCecHseUwgU2NC9P99l4",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "al-nassr fc",
+          "traffic": "200+",
+          "category": "Sports",
+          "started": "2026-12-26T19:20:00.000Z",
+          "news": [
+            {
+              "title": "Al-Hilal Coach: Bounou Left Game Due to Slight Fatigue",
+              "url": "https://www.moroccoworldnews.com/2026/12/352231/al-hilal-coach-bounou-left-game-due-to-slight-fatigue/",
+              "source": "Morocco World News"
+            },
+            {
+              "title": "Verdict reached on Bounou's availability for Al-Nassr derby",
+              "url": "https://www.livescore.com/en/news/football/more/verdict-reached-on-bounous-availability-for-al-nassr-derby-goal/",
+              "source": "LiveScore"
+            },
+            {
+              "title": "Inzaghi reveals reason for Bounou's substitution a… | Yalla Shoot",
+              "url": "https://www.ysscores.com/en/news/14130095/inzaghi-reveals-reason-for-bounous-substitution-and-preparations-for-riyadh-derby",
+              "source": "YSscores"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmHha0yOn6iSL4veatfD8IgaUk_Z3_WVoACKqi_CaZQrbjBj3U8u7hLmwhZFc",
+          "imageSource": "LiveScore"
+        },
+        {
+          "title": "newcastle vs man city",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-26T19:10:00.000Z",
+          "news": [
+            {
+              "title": "Newcastle vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+              "url": "https://www.skysports.com/football/live-blog/13626773/newcastle-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
+              "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Man City XI vs Newcastle: Starting lineup and confirmed team news",
+              "url": "https://www.standard.co.uk/sport/football/man-city-xi-vs-newcastle-starting-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1309945.html",
+              "source": "London Evening Standard"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt4DLMQ2c0Vxo7vkFjHc13oK3KAMIJSYBgZMv4yeJlSodVMbVpEJ94mvCinik",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "woman",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-26T18:50:00.000Z",
+          "news": [
+            {
+              "title": "Suspect in Florida stabbing that killed 3 children and woman had filed for divorce, records show",
+              "url": "https://www.cnn.com/2026/12/26/us/st-petersburg-florida-apartment-stabbing",
+              "source": "CNN"
+            },
+            {
+              "title": "4 dead, including children, in domestic incident in St. Petersburg, police say",
+              "url": "https://baynews9.com/fl/tampa/news/2026/12/26/multiple-deaths-st--petersburg-apartment",
+              "source": "Bay News 9"
+            },
+            {
+              "title": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+              "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
+              "source": "The New York Times"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRKHWG6tlHZDf0Ll2kJjXO1NpWO9Zs-mIsfA8aREr2Q-msRbWOjHJY3tz7Jwk",
+          "imageSource": "wtsp.com"
+        },
+        {
+          "title": "snake",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T17:40:00.000Z",
+          "news": [
+            {
+              "title": "New Snake Species From Mexico's Cloud Forest Discovered By Student In 60-Year-Old Museum Collection",
+              "url": "https://www.iflscience.com/new-snake-species-from-mexicos-cloud-forest-discovered-by-student-in-60-year-old-museum-collection-85515",
+              "source": "IFLScience"
+            },
+            {
+              "title": "Trump's year in 'OUT OF TOUCH' Scandals | WATCH Nicolle's Best Takes of 2026 | Part 1",
+              "url": "https://www.modernghana.com/videonews/nbc/11/774651",
+              "source": "Modern Ghana"
+            },
+            {
+              "title": "Donald Trump made 4 moves in 2026 that 'prove he's disgusting'",
+              "url": "https://www.themirror.com/news/politics/donald-trump-made-4-moves-2122574",
+              "source": "The Mirror US - News, Sports, Celebrities and Showbiz"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw0Ct9O46FdCl60tdHb8mcYIrVByrrS8cE81CFfpyBGUrV6G7sYjStqFBpWgQ",
+          "imageSource": "IFLScience"
+        },
+        {
+          "title": "squishy",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T17:30:00.000Z",
+          "news": [
+            {
+              "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy",
+              "url": "https://www.bbc.com/news/articles/cq4ggljrrd01o",
+              "source": "BBC"
+            },
+            {
+              "title": "The NeeDoh-Obsessed Are Swarming Children’s Hospital Gift Shops",
+              "url": "https://www.nytimes.com/2026/12/25/us/needoh-squishy-toys-hospital-gift-shops.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "How 2026 became the year of the squishy toy",
+              "url": "https://www.modernretail.co/operations/how-2026-became-the-year-of-the-squishy-toy/",
+              "source": "Modern Retail"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTaYgzOI8p-8Gs8T9iIWALvoig3v47DyKowVhE00pDEFL417GEaGHerZ6xBjdE",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "arrest",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-26T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Police arrest 300 suspects in Christmas swoops across Greater Accra",
+              "url": "https://www.graphic.com.gh/news/general-news/police-arrest-300-suspects-in-christmas-swoops-across-greater-accra.html",
+              "source": "Graphic Online"
+            },
+            {
+              "title": "119 suspects arrested in Christmas operations in Ashanti Region",
+              "url": "https://ghanaiantimes.com.gh/119-suspects-arrested-in-christmas-operations-in-ashanti-region/",
+              "source": "Ghanaian Times"
+            },
+            {
+              "title": "Ashanti South Police Declare War On Criminals Ahead Of Xmas",
+              "url": "https://www.modernghana.com/news/1554063/ashanti-south-police-declare-war-on-criminals-ahea.html",
+              "source": "Modern Ghana"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN94FOE-TkwPrHJVX1WuLu_ZB7nifF-rO5B2fUQCJZwqfYshFIhR348FqFqjw",
+          "imageSource": "Instagram"
+        },
+        {
+          "title": "pygmy hippopotamus",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-26T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Rare pygmy hippo born at Virginia zoo days before Christmas",
+              "url": "https://www.bbc.com/news/videos/c5zjjde47nwno",
+              "source": "BBC"
+            },
+            {
+              "title": "Virginia zoo welcomes baby hippo in time for Christmas",
+              "url": "https://www.modernghana.com/videonews/nbc/1/778062",
+              "source": "Modern Ghana"
+            },
+            {
+              "title": "'Name him Jesus': fans theorise over Poppy the pygmy hippo's unnamed baby brother — will the Virginia zoo listen?",
+              "url": "https://www.mcgoo.com.au/hippo/",
+              "source": "www.mcgoo.com.au"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVWVrc6pAYKzSUUUOHNvTpisPdksYY48-wp9jgSRdKb4azFhzCd8_DN53yjm4",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "wolves vs swansea",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T16:50:00.000Z",
+          "news": [
+            {
+              "title": "Wolverhampton Wanderers 2-2 Swansea City: Wolves denied as Swans twice come from behind",
+              "url": "https://www.bbc.com/sport/football/live/cmrrr5l497v4t",
+              "source": "BBC"
+            },
+            {
+              "title": "Peixoto | 'I felt the team had too many emotions' | Men's First-Team | Latest News",
+              "url": "https://www.wolves.co.uk/news/mens-first-team/20261226-peixoto-i-felt-the-team-had-too-many-emotions/",
+              "source": "Wolverhampton Wanderers FC"
+            },
+            {
+              "title": "WOLVES LEFT TO WOUNDS AFTER NURSE THEIR OPOKU BLOW",
+              "url": "https://sports.yahoo.com/soccer/articles/wolves-left-wounds-nurse-opoku-000000421.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUTRgb4C9NhJbrt3arG_oHRptbNAskS3UKuPbCp9WiF_LUBZ5JmV9zc-7eA7k",
+          "imageSource": "BBC"
+        }
+      ]
     }
   ]
 }

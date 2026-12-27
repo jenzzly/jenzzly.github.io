@@ -238,6 +238,261 @@
           "imageSource": "IMDb"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T06:11:04.833Z",
+      "items": [
+        {
+          "title": "аэрофлот",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T05:30:00.000Z",
+          "news": [
+            {
+              "title": "«Аэрофлот» отменяет рейсы в соседнее государство",
+              "url": "https://www.banki.ru/news/lenta/?id=11030256",
+              "source": "Банки.ру"
+            },
+            {
+              "title": "\"Аэрофлот\" прекратит полеты в Шымкент и временно приостановит рейсы в Актау",
+              "url": "https://www.nur.kz/society/2472474-aeroflot-prekratit-polety-v-shymkent-i-vremenno-priostanovit-reysy-v-aktau/",
+              "source": "NUR.KZ"
+            },
+            {
+              "title": "Российская авиакомпания отменяет рейсы в Шымкент и временно приостанавливает полеты в Актау",
+              "url": "https://www.zakon.kz/obshestvo/6543449-rossiyskaya-aviakompaniya-otmenyaet-reysy-v-shymkent-i-vremenno-priostanavlivaet-polety-v-aktau.html",
+              "source": "Zakon.kz"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzFfGJdVW0e9CJofy0FIyDkd_U9YShxEB5cXuKin8LKB2kN2t3G6ZfffyTX7Q",
+          "imageSource": "Банки.ру"
+        },
+        {
+          "title": "amazon",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T03:40:00.000Z",
+          "news": [
+            {
+              "title": "I found the 20 best after-Christmas deals from Amazon’s holiday sale",
+              "url": "https://www.cnn.com/cnn-underscored/deals/amazon-after-christmas-sale-2026-12-26",
+              "source": "CNN"
+            },
+            {
+              "title": "I Thought I Was Done Shopping After The Holidays, But These 50 Amazon After-Christmas Sales Changed My Mind",
+              "url": "https://www.southernliving.com/best-amazon-after-christmas-sales-december-2026-12289610",
+              "source": "Southern Living"
+            },
+            {
+              "title": "The best deals to shop during the Amazon Winter Sale: Score major discounts on top brands like Apple, Ninja, Shark and more for up to 60% off",
+              "url": "https://shopping.yahoo.com/deals/breaking-news/article/the-best-deals-to-shop-during-the-amazon-winter-sale-score-major-discounts-on-top-brands-like-apple-ninja-shark-and-more-for-up-to-60-off-121435355.html",
+              "source": "Yahoo"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-Vh5YuU6ddoULU_bww1J9p5XIS2aRNkAd7GIl3NpLZqid7K7Yo15sN6SYStM",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "australia vs new zealand",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Australia v New Zealand: third men’s Test, day two – live",
+              "url": "https://www.theguardian.com/sport/live/2026/dec/27/australia-v-new-zealand-third-test-boxing-day-two-cricket-mcg-live-updates",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Black Caps lose first wicket after openers add 50 stand in reply to Australia",
+              "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/boxing-day-test-live-updates-black-caps-v-australia-third-test-day-two-from-melbourne/K5FO2A7DHFDPTCHVBSP5J7GXM4/",
+              "source": "NZ Herald"
+            },
+            {
+              "title": "Live: Australia hunting quick wickets after being rolled for 228",
+              "url": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+              "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIV48GcUTjy2xGEpIQPT401QqljKgalNZqPXmvQWCwZ9ewZ9nhugbQ1DQb38E",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "รถไฟไทย",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T01:40:00.000Z",
+          "news": [
+            {
+              "title": "ผู้ว่าฯรฟท.ตรวจความพร้อมรับเดินทางปีใหม่ 70 – เดินรถข้ามภาค’อู่ตะเภา – อุบลราชธานี’ วันแรกเต็มทุกที่นั่ง",
+              "url": "https://mgronline.com/business/detail/9690000121320",
+              "source": "ผู้จัดการออนไลน์"
+            },
+            {
+              "title": "รฟท.เข้มปลอดภัยปีใหม่ เปิดรถอู่ตะเภา–อุบลฯ วันแรกเต็มทุกที่นั่ง",
+              "url": "https://www.thaipbs.or.th/news/content/574838",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "แห่ต้อนรับ “คิฮะ 183” รถไฟฮอกไกโดญี่ปุ่น น่ารักมาก",
+              "url": "https://www.amarintv.com/video/news/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%93%E0%B8%AD%E0%B8%A1%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C/561303",
+              "source": "อมรินทร์ทีวี ช่อง 34"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQXzlsMB38KDANjD1pwb2oeQtPUbeQXeniV4aQ72xXH5tstxFYbXmxI_Zgyb80",
+          "imageSource": "ผู้จัดการออนไลน์"
+        },
+        {
+          "title": "ทางด่วนฟรีวันไหน",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T01:30:00.000Z",
+          "news": [
+            {
+              "title": "เปิด M6 ตลอดสายเห็นผล! ยอดรถขาออกแซงถนนมิตรภาพเป็นครั้งแรก ช่วยแบ่งเบาการจราจรได้ถึง 54% | สวพ.FM91",
+              "url": "https://today.line.me/th/v3/article/YarPmkN",
+              "source": "LINE TODAY"
+            },
+            {
+              "title": "เดินทางปีใหม่แนะ 4 เส้นทางเลี่ยงขาออกต่างจังหวัด",
+              "url": "https://www.thaipbs.or.th/news/content/574848",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "ปีใหม่ 2570 ออกวันไหนไม่ติดพีค 30 ธ.ค. วันโหดสุดของคนกลับบ้าน",
+              "url": "https://news.trueid.net/detail/5QDzaGjx35Eq",
+              "source": "TrueID"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpxuUx5sLB3Dzim1Ih3ZL63TcRMqM4yz44macMwYW9fkpOCqJZG99oRyHrlmE",
+          "imageSource": "LINE TODAY"
+        },
+        {
+          "title": "bangkok weather",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T01:10:00.000Z",
+          "news": [
+            {
+              "title": "Upper Thailand faces temperature drop of up to 8°C as Gulf turns rough",
+              "url": "https://www.nationthailand.com/news/general/40075069",
+              "source": "Nation Thailand"
+            },
+            {
+              "title": "Colder air will be back this weekend: weathermen",
+              "url": "https://www.bangkokpost.com/thailand/general/3377709/colder-air-will-be-back-this-weekend-weathermen",
+              "source": "Bangkok Post"
+            },
+            {
+              "title": "Thailand weather today, 27 December: heavy rain in 4 provinces",
+              "url": "https://thethaiger.com/hot-news/weather/thailand-weather-today-27-december-2026",
+              "source": "Thaiger"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6Zb6TKSTJ13qDThpoGok6k8xX89ZTqdnezkNPySzCjU4LCm6DzeRRxoAD_9E",
+          "imageSource": "Nation Thailand"
+        },
+        {
+          "title": "artificial intelligence",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T01:10:00.000Z",
+          "news": [
+            {
+              "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+              "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+              "source": "Fox News"
+            },
+            {
+              "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+              "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+              "source": "The Hill"
+            },
+            {
+              "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+              "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake",
+              "source": "Al Jazeera"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFPTWcBTPfYAfrLDh9zckqLJJ0kY6hU52Vukdasl3hYHdkc4J9vaehXTuqvmk",
+          "imageSource": "Fox News"
+        },
+        {
+          "title": "погода",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Почти весна: какой будет погода на Новый год и в праздничные дни",
+              "url": "https://www.forbes.ru/society/575474-pocti-vesna-kakoj-budet-pogoda-na-novyj-god-i-v-prazdnicnye-dni",
+              "source": "Forbes.ru"
+            },
+            {
+              "title": "В Москве в новогоднюю ночь ожидается до двух градусов тепла",
+              "url": "https://snob.ru/news/v-moskve-v-novogodniuiu-noch-ozhidaetsia-do-dvukh-gradusov-tepla/",
+              "source": "Сноб"
+            },
+            {
+              "title": "Москвичей расстроили прогнозом погоды на первый день 2027 года",
+              "url": "https://ura.news/news/1053156576",
+              "source": "URA.RU"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR0ERP_ki6TMku__48js6Psk5ONA1J5_tcAFkq6LMKd3MM3o9s0yn_2rKjruLc",
+          "imageSource": "Forbes.ru"
+        },
+        {
+          "title": "newcastle united f.c. vs man city standings",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-26T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Newcastle 1-2 Man City: How the players rated",
+              "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
+              "source": "BBC"
+            },
+            {
+              "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+              "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401878732",
+              "source": "ESPN"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSt4DLMQ2c0Vxo7vkFjHc13oK3KAMIJSYBgZMv4yeJlSodVMbVpEJ94mvCinik",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "line",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-26T21:40:00.000Z",
+          "news": [
+            {
+              "title": "Two injured in crash on Pole Line Road",
+              "url": "https://www.kmvt.com/two-injured-in-crash-on-pole-line-road",
+              "source": "KMVT"
+            },
+            {
+              "title": "‘I’m so happy’: DC-area shoppers hunt for deals and make returns the day after Christmas",
+              "url": "https://wtop.com/local/2026/12/im-so-happy-dc-area-shoppers-hunt-for-deals-and-make-returns-the-day-after-christmas/",
+              "source": "WTOP News"
+            },
+            {
+              "title": "Video Post holiday returns and deals",
+              "url": "https://abcnews.com/video/139184753/",
+              "source": "ABC News - Breaking News, Latest News and Videos"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG7WHuOPTH_pvr3Ut-JP7yDCFefW0Fb9fyd2dFhnMyggNgkqUn69hs4_rgk34",
+          "imageSource": "KMVT"
+        }
+      ]
     }
   ]
 }

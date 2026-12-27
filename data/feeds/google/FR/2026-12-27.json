@@ -256,6 +256,261 @@
           "imageSource": "BBC"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T06:11:04.833Z",
+      "items": [
+        {
+          "title": "prime star academy",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Star Academy 2026 : qui est parti lors du prime 12 des évals en direct le samedi 26 décembre ?",
+              "url": "https://www.tf1.fr/tf1/star-academy/news/star-academy-2026-qui-est-parti-lors-du-prime-12-des-evals-en-direct-le-samedi-26-decembre-40376801.html",
+              "source": "TF1+"
+            },
+            {
+              "title": "« Artiste avec un grand A », à la Star Academy, elle brille et se révèle",
+              "url": "https://www.20minutes.fr/arts-stars/television/4272164-20261226-star-academy-2026-artiste-grand",
+              "source": "20 Minutes"
+            },
+            {
+              "title": "Star Academy : Maud, la Bretonne, quitte l’aventure après « un prime et une saison de haut vol »",
+              "url": "https://actu.fr/bretagne/serent_56244/star-academy-maud-la-bretonne-quitte-laventure-apres-un-prime-et-une-saison-de-haut-vol_65223653.html",
+              "source": "Actu.fr"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROlG5ln4Ar3rb4u5GD9jMek35ZDnglqSHQxDTG0sZmAydIS2Vj9pDuxBZsK-Y",
+          "imageSource": "TF1+"
+        },
+        {
+          "title": "stellantis",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Plus de 1 500 voitures neuves bloquées chez un distributeur de Stellantis vont enfin pouvoir être livrées",
+              "url": "https://www.autoplus.fr/actualite/concessionnaire-redressement-1565-clients-vont-recevoir-leur-voiture-1486542.html",
+              "source": "Auto Plus"
+            },
+            {
+              "title": "Grand Est Automobiles : 1 565 voitures bloquées vont être livrées aux clients",
+              "url": "https://journalauto.com/distribution/grand-est-automobiles-1-565-voitures-bloquees-vont-etre-livrees-aux-clients/",
+              "source": "Journal Auto"
+            },
+            {
+              "title": "Près de 7 000 € impayés, 24 400 € réclamés indûment : des clients de Grand Est Automobiles dans la tourmente",
+              "url": "https://www.vosgesmatin.fr/economie/2026/12/22/pres-de-7-000-impayes-24-400-reclames-indument-des-clients-de-grand-est-automobiles-dans-la-tourmente",
+              "source": "Vosges Matin"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoXMOQ70Hpo4gjxiCwj-R4qgvdRMCoVVYtAnZWFtVJl9vsGeijRhLJLmY0tBE",
+          "imageSource": "Auto Plus"
+        },
+        {
+          "title": "cuba",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Cuba : l’armée américaine repositionne une vingtaine d’avions ravitailleurs en Floride",
+              "url": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+              "source": "Le Monde.fr"
+            },
+            {
+              "title": "« Cuba n'a pas de pétrole » : Trump joue avec l'idée d'une opération armée pour faire tomber le régime communiste cubain",
+              "url": "https://www.lesechos.fr/monde/etats-unis/cuba-na-pas-de-petrole-trump-joue-avec-lidee-dune-operation-armee-pour-faire-tomber-le-regime-communiste-cubain-2269497",
+              "source": "Les Echos"
+            },
+            {
+              "title": "Menace d'intervention militaire à Cuba : un navire de guerre américain repéré au large de l'île",
+              "url": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
+              "source": "France 24"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcST-re38Lh2t--oLZW63PWc-FAOKqCPdLUVRTv9MbBY6mMLxb1XxNgcfSeLpa8",
+          "imageSource": "Le Monde.fr"
+        },
+        {
+          "title": "weather",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Early preview of the New Year's Eve forecast",
+              "url": "https://www.foxweather.com/watch/fmc-50vyxz87hklj8tt4",
+              "source": "FOX Weather"
+            },
+            {
+              "title": "New Year's week has three storms we're watching across the country",
+              "url": "https://weather.com/2026/12/26/forecast/national/video/new-years-week-weather-early-forecast-US",
+              "source": "The Weather Channel"
+            },
+            {
+              "title": "New Year’s Eve Weather Map: Where Rain, Snow Could Disrupt Celebrations",
+              "url": "https://www.newsweek.com/new-years-eve-weather-map-where-rain-snow-could-disrupt-celebrations-12876449",
+              "source": "Newsweek"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3Rjoi-qKUICQyK9Ta15hU46KPOu7WY8MGdUplWPBGPn8zsDDvjyVqMmQNAhs",
+          "imageSource": "FOX Weather"
+        },
+        {
+          "title": "personnalité préférée des français",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "EXCLUSIF. Découvrez le Top 50 2026 des personnalités préférées des Français",
+              "url": "https://www.lejdd.fr/Societe/exclusif-decouvrez-le-top-50-2026-des-personnalites-preferees-des-francais-192225",
+              "source": "lejdd.fr"
+            },
+            {
+              "title": "Top 50 du JDD : de Goldman à Mbappé, le grand fossé culturel des générations",
+              "url": "https://www.lejdd.fr/culture/top-50-du-jdd-de-goldman-a-mbappe-le-grand-fosse-culturel-des-generations-192297",
+              "source": "lejdd.fr"
+            },
+            {
+              "title": "Coup dur pour Teddy Riner : après une 3e place en 2024, il ne fait plus du tout partie des personnalités préférées des Français en 2026",
+              "url": "https://www.gala.fr/politique/coup-dur-pour-teddy-riner-apres-une-3e-place-en-2024-il-ne-fait-plus-du-tout-partie-des-personnalites-preferees-des-francais-en-2026-20261226",
+              "source": "Gala"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtotgNEqjhZx32B5N4PVYdz_Ae7Jj0wba-vaIM143_0pMnhUSujgA5pr7tcOE",
+          "imageSource": "lejdd.fr"
+        },
+        {
+          "title": "olympique de marseille",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "OM : Gouiri, Paixao, Hojbjerg... quel serait un mercato réussi à Marseille ?",
+              "url": "https://rmcsport.bfmtv.com/replay-emissions/after-foot/video-om-gouiri-paixao-hojbjerg-quel-serait-un-mercato-reussi-a-marseille_VN-202612260244.html",
+              "source": "RMC Sport"
+            },
+            {
+              "title": "OM : Genesio a choisi se première recrue de l’hiver !",
+              "url": "https://www.sport.fr/football/om-genesio-a-choisi-se-premiere-recrue-de-lhiver-1513206.shtm",
+              "source": "Sport.fr"
+            },
+            {
+              "title": "OM : Zéro recrutement, la meilleure idée de Marseille",
+              "url": "https://www.foot01.com/marseille/om-zero-recrutement-la-meilleure-idee-de-marseille",
+              "source": "Foot01"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG8zLGJ6PyCcVofG4yuMdzoSlrbI5HhkvZspjbsV8JTWCF6Qy0U0SfKD42emE",
+          "imageSource": "RMC Sport"
+        },
+        {
+          "title": "gianluigi donnarumma",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "« On ne peut pas continuer à concéder des buts bêtes comme ça » : malgré la victoire de Manchester City à Newcastle, les erreurs à répétition de Gianluigi Donnarumma font débat",
+              "url": "https://www.lequipe.fr/Football/Article/-on-ne-peut-pas-continuer-a-conceder-des-buts-betes-comme-ca-malgre-la-victoire-de-manchester-city-a-newcastle-les-erreurs-a-repetition-de-gianluigi-donnarumma-font-debat/1753351",
+              "source": "L'Équipe"
+            },
+            {
+              "title": "Maresca veut l'envoyer \"au repos\" : Donnarumma, l'erreur de trop",
+              "url": "https://www.eurosport.fr/football/premier-league/2026-2027/premier-league-i-enzo-maresca-veut-lenvoyer-au-repos-gianluigi-donnarumma-lerreur-de-trop-avec-manchester-city-face-a-newcastle_sto23367746/story.shtml",
+              "source": "Eurosport"
+            },
+            {
+              "title": "Manchester City-Newcastle: la nouvelle grosse boulette de Donnarumma en vidéo",
+              "url": "https://rmcsport.bfmtv.com/football/premier-league/manchester-city-newcastle-la-nouvelle-grosse-boulette-de-donnaruma-en-video_AV-202612260241.html",
+              "source": "RMC Sport"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRqVnJ_vSXIYN5xQx5mw6JbB20_Ryx1-OfvdGAN6LvCA8svjxKSkde1dI50WI8",
+          "imageSource": "L'Équipe"
+        },
+        {
+          "title": "nagui",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Marie (N’oubliez pas les paroles) ex-aequo avec Renaud ! La maestro grimpe encore dans le classement des plus grands champions de Nagui - Télé-Loisirs",
+              "url": "https://www.programme-tv.net/news/tv/412963-marie-noubliez-pas-les-paroles-ex-aequo-avec-renaud-la-maestro-grimpe-encore-dans-le-classement-des-plus-grands-champions-de-nagui/",
+              "source": "Télé-Loisirs"
+            },
+            {
+              "title": "« Il y avait une forme de lassitude » : après des audiences en baisse, « N’oubliez pas les paroles » de Nagui change ses règles",
+              "url": "https://www.leparisien.fr/culture-loisirs/tv/il-y-avait-une-forme-de-lassitude-apres-des-audiences-en-baisse-noubliez-pas-les-paroles-de-nagui-change-ses-regles-21-12-2026-IOVHOSSL3VCZRJVMIHSKDE7FNY.php",
+              "source": "Le Parisien"
+            },
+            {
+              "title": "\"C'est très chouette pour l'émission d'avoir du renouveau\" : Marie défend les nouvelles règles de \"N'oubliez pas les paroles\" sur France 2",
+              "url": "https://www.ozap.com/actu/cest-tres-chouette-pour-lemission-davoir-du-renouveau-marie-defend-les-nouvelles-regles-de-noubliez-pas-les-paroles-sur-france-2/658592",
+              "source": "Ozap"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwWtqb6obhmTnAa79kgYejjajuWbEN_lz2P_5DomjEYb9sigo7d67qy6jmtko",
+          "imageSource": "Télé-Loisirs"
+        },
+        {
+          "title": "donald trump",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Cuba vows resistance as Trump weighs possible military action against island",
+              "url": "https://www.lemonde.fr/en/international/article/2026/12/27/cuba-vows-resistance-as-trump-weighs-possible-military-action-against-island_6813787_4.html",
+              "source": "Le Monde.fr"
+            },
+            {
+              "title": "US flexes military muscle amid talk of potential Cuba attack",
+              "url": "https://www.cnn.com/2026/12/26/politics/us-military-cuba",
+              "source": "CNN"
+            },
+            {
+              "title": "US warship spotted off Cuba as fears of military strike mount",
+              "url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+              "source": "Reuters"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-WcVxII1v7vjv_nsux_cntXKX4Aw4tcgVmLizPVQqjesdt4EDjgccL2iwp7s",
+          "imageSource": "Le Monde.fr"
+        },
+        {
+          "title": "chasse",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Somme : un jeune de 17 ans meurt lors d'une partie de chasse",
+              "url": "https://www.ici.fr/hauts-de-france/somme-80/cannessieres/somme-un-jeune-de-17-ans-meurt-lors-d-une-partie-de-chasse-4878248",
+              "source": "ici.fr"
+            },
+            {
+              "title": "Un jeune homme de 17 ans décédé lors d'une partie de chasse dans la Somme",
+              "url": "https://france3-regions.franceinfo.fr/hauts-de-france/somme/un-jeune-homme-de-17-ans-decede-lors-d-une-partie-de-chasse-dans-la-somme-3471917.html",
+              "source": "France 3 Régions"
+            },
+            {
+              "title": "Un adolescent meurt accidentellement lors d'une partie de chasse en famille dans la Somme",
+              "url": "https://www.bfmtv.com/police-justice/faits-divers/un-adolescent-meurt-accidentellement-lors-d-une-partie-de-chasse-en-famille-dans-la-somme_AN-202612260242.html",
+              "source": "BFM"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaMtE-RNeV2ETXvpe6BoVJ4VZvcBwHYCz35ZphWy9QbxfDhNJSYWug5mYwkVQ",
+          "imageSource": "ici.fr"
+        }
+      ]
     }
   ]
 }

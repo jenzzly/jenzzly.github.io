@@ -256,6 +256,261 @@
           "imageSource": "Deadline"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T06:11:04.833Z",
+      "items": [
+        {
+          "title": "ntv nachrichten",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:50:00.000Z",
+          "news": [
+            {
+              "title": "\"Übrigens, frohe Weihnachten\", sagte Sergey - jetzt ist er tot.",
+              "url": "https://www.n-tv.de/politik/Uebrigens-frohe-Weihnachten-sagte-Sergey-jetzt-ist-er-tot-id31679758.html",
+              "source": "n-tv.de"
+            },
+            {
+              "title": "BR24 - Ukraine: Weihnachten im Krieg - hier anschauen",
+              "url": "https://www.ardmediathek.de/video/br24/ukraine-weihnachten-im-krieg/br/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdC9GMjAyNVdPMDE5MDc3QTAvc2VjdGlvbi9hYTAxY2E2NC1iZWI3LTQxZDctYjAzMi00YTJlZjczNDBhZmY",
+              "source": "ARD Mediathek"
+            },
+            {
+              "title": "Ukrainer fliegen Weihnachtsbaum mit Heli an Kriegsfront",
+              "url": "https://www.focus.de/politik/ausland/ukrainer-fliegen-weihnachtsbaum-mit-heli-an-kriegsfront_8a0dfad4-01f3-455e-a0a0-685ed5af0598.html",
+              "source": "FOCUS online"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtHNXhZosMMigtFi14NefqIq5Y5vYztr7iGBurYNNibeWDG6iCTFVXENaHPyA",
+          "imageSource": "n-tv.de"
+        },
+        {
+          "title": "polen",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Polen fängt Aufklärungsflieger Russlands über der Ostsee ab",
+              "url": "https://www.spiegel.de/ausland/polen-faengt-aufklaerungsflieger-russlands-ueber-der-ostsee-ab-a-a03755de-c264-4f56-8240-587caeead8ad",
+              "source": "Spiegel"
+            },
+            {
+              "title": "Ukraine News: Polnische Luftwaffe fängt russisches Aufklärungsflugzeug ab - Politik - SZ.de",
+              "url": "https://www.sueddeutsche.de/politik/ukraine-krieg-newsblog-polen-russland-nato-luftraum-verletzt-ostsee-li.3597521",
+              "source": "SZ.de"
+            },
+            {
+              "title": "Nach Vorfall über Ostsee: Nun russische Drohne im polnischen Luftraum",
+              "url": "https://www.t-online.de/nachrichten/ukraine/id_101587250/ukraine-krieg-aktuell-russische-drohne-dringt-in-polnischen-luftraum-ein.html",
+              "source": "T-Online"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKzRB6vSaMskEzWvjCRVpED5S9YnWSyB1sQDgYnPEtHDZl_yZjLQanHNdNM8U",
+          "imageSource": "Spiegel"
+        },
+        {
+          "title": "blockbuster",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Heute im TV: Einer der größten Blockbuster der 1990er – 2,5 Stunden Sci-Fi-Kult vom Feinsten!",
+              "url": "https://www.filmstarts.de/nachrichten/1000237404.html",
+              "source": "Filmstarts"
+            },
+            {
+              "title": "Independence Day am 01. Januar 2027 um 22:10 Uhr auf SAT.1",
+              "url": "https://www.tvmovie.de/tv/independence-day-epg-240793476",
+              "source": "TV Movie"
+            },
+            {
+              "title": "Independence Day am 27. Dezember 2026 um 20:15 Uhr auf SAT.1",
+              "url": "https://www.tvmovie.de/tv/independence-day-epg-240790915",
+              "source": "TV Movie"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTfIDvzAfJL1cPfMHSzFqy9O4LB0H0gLwOqeCdvNPR7e6XYHlv9XD4eaZvdSsg",
+          "imageSource": "Filmstarts"
+        },
+        {
+          "title": "stürmer",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Stürmer und Funktionäre: Wer hat bei Union überzeugt – und wer nicht?",
+              "url": "https://www.berliner-zeitung.de/article/stuermer-und-funktionaere-wer-hat-bei-union-ueberzeugt-und-wer-nicht-10728357",
+              "source": "Berliner Zeitung"
+            },
+            {
+              "title": "Mittelfeldspieler: Wer hat bei Union überzeugt – und wer nicht?",
+              "url": "https://www.berliner-kurier.de/article/mittelfeldspieler-wer-hat-bei-union-ueberzeugt-und-wer-nicht-10731878",
+              "source": "Berliner Kurier"
+            },
+            {
+              "title": "Torhüter und Abwehr: Wer hat bei Union überzeugt – und wer nicht?",
+              "url": "https://www.berliner-kurier.de/article/torhueter-und-abwehr-wer-hat-bei-union-ueberzeugt-und-wer-nicht-10731718",
+              "source": "Berliner Kurier"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrG2eOUPsaT4dPlgllvK3Kod6liMOoedwdv5XFs43etZX4GTZ2dFg16k4HuR0",
+          "imageSource": "Berliner Zeitung"
+        },
+        {
+          "title": "silvester",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:10:00.000Z",
+          "news": [
+            {
+              "title": "Kältewelle im Anmarsch: Bis Silvester rutschen die Temperaturen nach unten",
+              "url": "https://www.bild.de/news/wetter/kaeltewelle-im-anmarsch-bis-silvester-rutschen-die-temperaturen-nach-unten-6b2e1c355a25007e0a36acab",
+              "source": "BILD"
+            },
+            {
+              "title": "16 Tage: Atlantische Tiefs kommen im Gänsemarsch",
+              "url": "https://www.wetter.com/videos/kolumnen/16-tage-wetter-deutschland-atlantische-tiefs-kommen-im-gaensemarsch/6b2e67e8779b75fe2407c969",
+              "source": "wetter.com"
+            },
+            {
+              "title": "Polarluft rollt an: Erst 13 Grad, dann Schnee – in dieser Nacht kippt das Wetter",
+              "url": "https://www.berliner-zeitung.de/article/13-grad-am-mittwoch-schnee-an-silvester-eine-nacht-dreht-das-wetter-10736109",
+              "source": "Berliner Zeitung"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ491dPFy0r_6ycSA_hov5Afox85Za2binf483ZX8nHyV9KqUl7d8cHo-qmVUY",
+          "imageSource": "BILD"
+        },
+        {
+          "title": "köln hauptbahnhof",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T04:50:00.000Z",
+          "news": [
+            {
+              "title": "Tausende Arbeiter bauen Chinas Bahnknoten in sieben Stunden um",
+              "url": "https://www.forschung-und-wissen.de/nachrichten/technik/tausende-arbeiter-bauen-chinas-bahnknoten-in-sieben-stunden-um-133718032",
+              "source": "Forschung und Wissen"
+            },
+            {
+              "title": "Warum wird der Kölner Hauptbahnhof im Januar gesperrt und worauf müssen Sie sich einstellen?",
+              "url": "https://www1.wdr.de/nrw/koeln/koeln-hauptbahnhof-bahn-sperrung-100.html",
+              "source": "WDR"
+            },
+            {
+              "title": "Sieben Stunden in China, elf Tage in Köln: Dieser Bahn-Vergleich tut weh",
+              "url": "https://www.berliner-zeitung.de/article/sieben-stunden-in-china-elf-tage-in-koeln-dieser-bahn-vergleich-tut-weh-10734429",
+              "source": "Berliner Zeitung"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQBUMyKl_SyWtUE_1gAw24-o-_bvjXEStBLk231UbnSV6u4OesE5JTbk_UA4b0",
+          "imageSource": "Forschung und Wissen"
+        },
+        {
+          "title": "schlüssel",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T04:40:00.000Z",
+          "news": [
+            {
+              "title": "Schlüssel zweimal im Schloss drehen? Schlüsseldienst verrät, warum viele ihre Tür falsch abschließen",
+              "url": "https://www.wa.de/nordrhein-westfalen/schluessel-zweimal-im-schloss-drehen-schluesseldienst-verraet-warum-viele-ihre-tuer-falsch-abschliessen-zr-94511280.html",
+              "source": "WA.de"
+            },
+            {
+              "title": "Ungewöhnlicher Kriminalfall: Täter stehlen Porsche – und hinterlassen Zettel mit Botschaft",
+              "url": "https://www.fr.de/hessen/porsche-diebstahl-gross-gerau-taeter-blaulicht-polizei-94654196.html",
+              "source": "Frankfurter Rundschau"
+            },
+            {
+              "title": "Porsche in Rüsselsheim geklaut Diebe sorgen für kuriose Überraschung",
+              "url": "https://www.ffh.de/nachrichten/hessen/suedhessen/488008-porsche-diebe-in-ruesselsheim-sorgen-fuer-kuriose-ueberraschung.html",
+              "source": "Hit Radio FFH"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-KpshhC4lhOfMkE93pAUIB7qRt4Q1VKf-I4Yy-_pyFsS5OwAQhfLxKXlEzgI",
+          "imageSource": "WA.de"
+        },
+        {
+          "title": "2027",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T04:40:00.000Z",
+          "news": [
+            {
+              "title": "Biggest International Media Stories Of 2027 Predictions",
+              "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/",
+              "source": "Deadline"
+            },
+            {
+              "title": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
+              "url": "https://www.imdb.com/news/ni66168164/?ref_=nmnw_art_perm",
+              "source": "IMDb"
+            },
+            {
+              "title": "The Biggest International Film and TV Stories Set to Shape 2027, From Skydance International to Sky and ITV",
+              "url": "https://www.highonfilms.com/biggest-international-film-tv-stories-2027/",
+              "source": "High On Films"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKxA44t-h2gHVH0ebLsJBT5W6bN0rjkR7dSs3UfIixv_ebYkghLMfKaBgmOig",
+          "imageSource": "Deadline"
+        },
+        {
+          "title": "günther jauch wer wird millionär",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-27T04:30:00.000Z",
+          "news": [
+            {
+              "title": "„Wer wird Millionär? Weihnachts-Special“ – hier gibt’s alle Originalfragen vom 25. Dezember 2026",
+              "url": "https://www.rtl.de/sendungen/wer-wird-millionaer/wer-wird-millionaer-weihnachts-special-hier-gibt-s-alle-originalfragen-vom-25-dezember-2026-id31676531.html",
+              "source": "RTL.de"
+            },
+            {
+              "title": "Günther Jauch bei „Wer wird Millionär“: „Ich werde morgen entlassen“",
+              "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/guenther-jauch-bei-wer-wird-millionaer-ich-werde-morgen-entlassen-6b27da688046f03a1d38e9a5",
+              "source": "BILD"
+            },
+            {
+              "title": "Böse Bescherung: Kandidatin muss mit 500 Euro nach Hause gehen",
+              "url": "https://web.de/magazine/unterhaltung/tv-shows/wwm/boese-bescherung-kandidatin-500-euro-hause-43083148",
+              "source": "WEB.DE"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTP4hupeUYyZf64UZ1R5IcG6QbF-Uw2s_ozdi1I9wvuaJfjSZ5Ffz2JSpe2sUs",
+          "imageSource": "RTL.de"
+        },
+        {
+          "title": "vignette österreich",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T04:20:00.000Z",
+          "news": [
+            {
+              "title": "»Aus« für Klebe-Vignette – Statt Pickerl nur mehr Kennzeichen-Erfassung",
+              "url": "https://www.berchtesgadener-anzeiger.de/startseite_artikel,-aus-fuer-klebevignette-statt-pickerl-nur-mehr-kennzeichenerfassung-_arid,1033319.html",
+              "source": "Berchtesgadener-Anzeiger.de"
+            },
+            {
+              "title": "Österreich und Schweiz: Das ändert sich 2027 im Straßenverkehr",
+              "url": "https://www.motorradundreisen.de/technik-ratgeber/oesterreich-schweiz-aendert-2027-strassenverkehr/12576/",
+              "source": "Motorrad & Reisen"
+            },
+            {
+              "title": "Bezahlt heißt nicht gültig – Kennzeichen entscheidet – Fehler kostet Autofahrer Geld",
+              "url": "https://www.heute.at/s/kennzeichen-entscheidet-fehler-kostet-autofahrer-geld-120301187",
+              "source": "Heute"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTG28ftCNVv6-7OkjrbE14CYGkEfeHeiqR75SaWmdMvyQFAdcrpxAUALtxmBnA",
+          "imageSource": "Berchtesgadener-Anzeiger.de"
+        }
+      ]
     }
   ]
 }

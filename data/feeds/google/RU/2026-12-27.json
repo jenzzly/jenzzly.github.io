@@ -256,6 +256,243 @@
           "imageSource": "Sport24.ru"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-27T06:11:04.833Z",
+      "items": [
+        {
+          "title": "пенсия",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-27T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Миллионы россиян порадует рост пенсий",
+              "url": "https://ura.news/news/1053156459",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Нижегородских пенсионеров в 2027 году ждут две индексации страховых пенсий",
+              "url": "https://www.opennov.ru/articles/obshchestvo/nizhegorodskikh-pensionerov-v-2027-godu-zhdut-dve-indeksatsii-strakhovykh-pensiy.html",
+              "source": "Открытый Нижний"
+            },
+            {
+              "title": "Пенсии, маткапитал и более 40 видов пособий могут доиндексировать в 2027 году",
+              "url": "https://bank.yuga.ru/newsfeed/13846/",
+              "source": "Банки Юга.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJTIRyQpybRE-d_axvtvrHdvZphTFyiLw_e5fZTIf_6dJUqm62klL4YRmiIkI",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "облигация",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Parisien: француженка подала иск на €74 млн из-за облигаций царской России",
+              "url": "https://finance.mail.ru/article/parisien-frantsuzhenka-podala-isk-na-74-mln-iz-za-obligatsij-tsarskoj-rossii-69244584/",
+              "source": "Финансы Mail"
+            },
+            {
+              "title": "Пожилая француженка захотела взыскать 74 миллиона евро за облигации Российской империи - Версия",
+              "url": "https://versia.ru/pozhilaya-frantsuzhenka-zahotela-vzyskat-74-milliona-evro-za-obligatsii-rossiyskoy-imperii",
+              "source": "versia.ru"
+            },
+            {
+              "title": "Пенсионерка из Франции потребовала деньги за облигации займов Российской империи",
+              "url": "https://78.ru/news/2026-12-26/pensionerka-iz-francii-potrebovala-dengi-za-obligacii-zaimov-rossiiskoi-imperii",
+              "source": "78.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSU99oDPnsckzJrYtQ905nTBHpIS88wc_qyQS__Y5Gajm9Y5MjN6lHHl2_8xqk",
+          "imageSource": "Финансы Mail"
+        },
+        {
+          "title": "лизинг",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Облигации Балтийский лизинг",
+              "url": "https://smart-lab.ru/bonds/BalticLeasing/page339/",
+              "source": "Smart-Lab"
+            },
+            {
+              "title": "Почему Балтийский лизинг с рейтингом A торгуется под 159.6%, а Европлан дает 16.31%: разбор МСФО 10 лизинговых компаний",
+              "url": "https://smart-lab.ru/blog/1392327.php",
+              "source": "Smart-Lab"
+            },
+            {
+              "title": "Облигации Балтийский лизинг",
+              "url": "https://smart-lab.ru/bonds/BalticLeasing/page296/",
+              "source": "Smart-Lab"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcThcqczix5zI36y_5UNRh5-pgi69hSfFhcMM_FcSB6R4jmuDPiD43sFlbw-KYg",
+          "imageSource": "Smart-Lab"
+        },
+        {
+          "title": "вячеслав володин",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Более 82 тысяч мигрантов выдворены из России",
+              "url": "https://ura.news/news/1053156705",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Вячеслав Володин: в РФ созданы механизмы, позволяющие оперативно пресекать неправомерные действия иностранных граждан",
+              "url": "http://duma.gov.ru/news/64830/",
+              "source": "Государственная Дума"
+            },
+            {
+              "title": "Володин: в 2026 году из России принудительно выдворено более 82 000 мигрантов",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/27/1424267-volodin-v-2026",
+              "source": "Ведомости"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToxdUJd2LNFkFdSOg3l_b3bEbKwr3_ks_tCtL15NaN4ZkQQjJ6l0jw6oCR7b4",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "аэропорт",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Аэропорты Москвы, Калуги и Тамбова вернулись к штатной работе",
+              "url": "https://www.interfax.ru/moscow/1139136",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Закрыты все московские аэропорты. В Тульской области — ракетная опасность",
+              "url": "https://www.fontanka.ru/2026/12/27/76861498/",
+              "source": "ФОНТАНКА.ру"
+            },
+            {
+              "title": "Все аэропорты Москвы закрылись",
+              "url": "https://news.ru/moskva/vse-aeroporty-moskvy-zakrylis-na-priem-i-vypusk-aviarejsov",
+              "source": "NEWS.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTAZ-ZKoNKvmUglz48sCAx5TtvDdi9uThvyoEnimaM6txHr7sol6V6E0NLaZoA",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "новороссийск",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T05:30:00.000Z",
+          "news": [
+            {
+              "title": "В результате ночной атаки на Краснодарский край ранены два человека",
+              "url": "https://www.interfax.ru/russia/1139159",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Детский сад загорелся после атаки ВСУ на Новороссийск",
+              "url": "https://ura.news/news/1053156701",
+              "source": "URA.RU"
+            },
+            {
+              "title": "В Новороссийске отражают атаку БПЛА",
+              "url": "https://newizv.ru/news/2026-12-27/v-novorossiyske-otrazhayut-ataku-bpla-451089",
+              "source": "newizv.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQqNiF3-OfL0J-Tow8tPSRWSj33GJ6i9TLf0tPmjNEciBE6MoEsWqcTR69IlI",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "конфликт",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Шредер призвал к миру в Украине, не назвав Россию и Путина. В СвДП его обвинили в глумлении над жертвами",
+              "url": "https://www.dw.com/ru/rozdestvenskij-prizyv-sredera-k-miru-v-ukraine-raskolol-politikov-frg/a-80296176",
+              "source": "DW.com"
+            },
+            {
+              "title": "Видео Шредера о войне в Украине без упоминания РФ вызвало дискуссию в Германии",
+              "url": "https://www.eurointegration.com.ua/rus/news/2026/12/25/7252816/",
+              "source": "Європейська правда"
+            },
+            {
+              "title": "В Германии пришли в ужас от планов Мерца по Украине",
+              "url": "https://lenta.news/news/2026/12/26/vagenkneht/",
+              "source": "Lenta News"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQupRZbee2cLFsfqrGSZBbXfndEr5AVZ2wZZu2rnJmesD9qU43Az6czHZesEQA",
+          "imageSource": "DW.com"
+        },
+        {
+          "title": "совет управляющих магатэ",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T05:20:00.000Z",
+          "news": [
+            {
+              "title": "Украина потерпела неудачу в попытке не пустить Россию в Совет МАГАТЭ: мнение Ульянова",
+              "url": "https://ura.news/news/1053156664",
+              "source": "URA.RU"
+            },
+            {
+              "title": "МИД РФ: Украина пыталась ограничить права России в МАГАТЭ",
+              "url": "https://nsn.fm/policy/mid-rf-ukraina-pytalas-ogranichit-prava-rossii-v-magate",
+              "source": "Национальная Служба Новостей"
+            },
+            {
+              "title": "Россия сохранила позиции в МАГАТЭ вопреки попыткам Украины",
+              "url": "https://news.ru/world/rossiya-sohranila-pozicii-v-magate-vopreki-popytkam-ukrainy",
+              "source": "NEWS.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnH1op2mA3ED6GGzRwFiAkPMGskVXQJc4piX5YjZDPy1BWfr1OokzAYFkV-Kg",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "чемпионат европы по фигурному катанию 2027",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T05:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "день спасателя 2026",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T04:30:00.000Z",
+          "news": [
+            {
+              "title": "«Единая Россия» в Майме поздравила сотрудников пожарно-спасательной части с Днём спасателя",
+              "url": "https://www.gorno-altaisk.info/news/199279",
+              "source": "Новости Горного Алтая"
+            },
+            {
+              "title": "В Алтайском крае отметили День спасателя и 36-летие МЧС",
+              "url": "https://www.ap22.ru/paper/V-Altayskom-krae-otmetili-Den-spasatelya-i-36-letie-MChS.html",
+              "source": "Алтайская правда"
+            },
+            {
+              "title": "Виктор Томенко и Александр Романенко поздравили спасателей Алтайского края с праздником",
+              "url": "https://katun24.ru/news/viktor-tomenko-i-aleksandr-romanenko-pozdravili-spasateley-altayskogo-kraya-s-prazdnikom",
+              "source": "Катунь 24"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk0N1hGIrADLP0EdRX5-CiEWEmt5W33_0w67aMqXVYvLhxyafYDBGBGiFfjIs",
+          "imageSource": "Новости Горного Алтая"
+        }
+      ]
     }
   ]
 }
