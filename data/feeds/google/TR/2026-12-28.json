@@ -1,0 +1,243 @@
+{
+  "country": "TR",
+  "date": "2026-12-28",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-28T02:30:45.070Z",
+      "items": [
+        {
+          "title": "batman hava durumu",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-28T00:30:00.000Z",
+          "news": []
+        },
+        {
+          "title": "airbnb",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T23:20:00.000Z",
+          "news": [
+            {
+              "title": "Airbnb cracks down on New Year’s bookings",
+              "url": "https://www.theaustralian.com.au/breaking-news/thousands-of-bookings-blocked-as-airbnb-ramps-up-security-screening-ahead-of-new-years-eve-parties/news-story/c329eca2b0e2f129317d4536f674bdb6",
+              "source": "The Australian"
+            },
+            {
+              "title": "Little known Airbnb rule you should be aware of before booking New Year's trip",
+              "url": "https://www.hexham-courant.co.uk/news/national/uk-today/26833724.airbnb-rule-aware-booking-trip/",
+              "source": "Hexham Courant"
+            },
+            {
+              "title": "Airbnb (NASDAQ:ABNB) Is Quietly Blocking Party Bookings For The Biggest Night",
+              "url": "https://kalkinemedia.com/us/stocks/consumer/airbnb-nasdaqabnb-is-quietly-blocking-party-bookings-for-the-biggest-night",
+              "source": "Kalkine Media"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDy_SrDSjOJwrOTTcylP1Fr7rD-x27tW6jy0OelN8is3DDOQ7Cu4rhyeCjupA",
+          "imageSource": "The Australian"
+        },
+        {
+          "title": "muğla deprem",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Ege Denizinde deprem hareketliği",
+              "url": "https://www.hurriyet.com.tr/gundem/ege-denizinde-deprem-hareketligi-43429114",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Ege Denizi'nde 5 büyüklüğünde deprem",
+              "url": "https://www.aa.com.tr/tr/gundem/ege-denizinde-5-buyuklugunde-deprem/4172804",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "title": "Ege'de art arda depremler",
+              "url": "https://www.ntv.com.tr/dunya/egede-5-buyuklugunde-deprem-1757547",
+              "source": "NTV Haber"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDWgyGtGtyCHGRuuwmlC0iRmKyILS84yFCaa7-IOI7aefaS0GZFfY-vEt3yCU",
+          "imageSource": "Hürriyet"
+        },
+        {
+          "title": "lobotka",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T22:50:00.000Z",
+          "news": [
+            {
+              "title": "Napoli, André için Corinthians’a 13 milyon euro teklif etti",
+              "url": "https://www.tufutbolero.com/tr/haberler/napoli-andre-icin-corinthians-a-13-milyon-euro-teklif-etti-bf8de4",
+              "source": "Tu Futbolero"
+            },
+            {
+              "title": "Napoli'de Lobotka ve Anguissa Bilmecesi: Ocak Ayrılığı Kapıda",
+              "url": "https://dosyahaber.com/post/napoli-de-lobotka-ve-anguissa-bilmecesi-ocak-ayriligi-kapida-1798415686",
+              "source": "Dosya Haber"
+            },
+            {
+              "title": "Napoli, André için Corinthians ile anlaştı: 31 Aralık'a kadar sağlık kontrolü",
+              "url": "https://www.tufutbolero.com/tr/haberler/napoli-andre-icin-corinthians-ile-anlasti-31-aralik-a-kadar-703155",
+              "source": "Tu Futbolero"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScg-eROhZmSiV2K7mBdzZA1Y5S0V5tOGKCxlQyZiHClPtppj6rMg9biE0ZnB4",
+          "imageSource": "Tu Futbolero"
+        },
+        {
+          "title": "bennett stirtz",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-27T22:50:00.000Z",
+          "news": [
+            {
+              "title": "Bennett Stirtz just emerged as wildcard threat to replace Ajay Mitchell",
+              "url": "https://thunderousintentions.com/okc-thunder-bennett-stirtz-just-emerged-wildcard-threat-to-replace-ajay-mitchell",
+              "source": "Thunderous Intentions"
+            },
+            {
+              "title": "Thunder's Nique Clifford: Entering starting lineup Sunday",
+              "url": "https://www.cbssports.com/fantasy/basketball/news/thunders-nique-clifford-entering-starting-lineup-sunday/",
+              "source": "CBS Sports"
+            },
+            {
+              "title": "OKC starts Stirtz, SGA, McCain, Kenrich, iHart",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-20/okc-starts-stirtz-sga-mccain-kenrich-ihart",
+              "source": "NBC Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ61IqkmPqxFg8ZY5RUJcGj7hR3h6rqCm5FzTrrdG1aEkCGktcH0aa6A93xDPQ",
+          "imageSource": "Thunderous Intentions"
+        },
+        {
+          "title": "chris hemsworth",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T22:20:00.000Z",
+          "news": [
+            {
+              "title": "Elsa Pataky Shares Rare Family Photo with Husband Chris Hemsworth and All 3 of Their Kids on Christmas Morning",
+              "url": "https://people.com/chris-hemsworths-wife-shares-rare-family-photo-with-3-kids-christmas-12415171",
+              "source": "People.com"
+            },
+            {
+              "title": "Hemsworth and Pataky Celebrate Christmas Amid Split Rumors",
+              "url": "https://cwibc.co.id/en/hemsworth-pataky-christmas-celebration",
+              "source": "cwibc.co.id"
+            },
+            {
+              "title": "Elsa Pataky shares the rule her family follows when celebrating Christmas in Australia",
+              "url": "https://www.hola.com/us/celebrities/20261223942809/elsa-pataky-family-christmas-rule-australia-no-swimsuits/",
+              "source": "HOLA"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSHVOWCauCnGpi1LMCs_IlfHEo26R_l9mujEOeSNZw5caENScuU8PMwSAMBjIw",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "eşref tek 3 bölüm",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T22:10:00.000Z",
+          "news": [
+            {
+              "title": "EŞREF TEK 3. BÖLÜM NE ZAMAN? Eşref Tek yeni bölüm hangi gün? Eşref Tek saat kaçta, hangi platformda yayınlanacak? Amazon Prime Video yeni bölüm tarihi belli oldu mu?",
+              "url": "https://www.posta.com.tr/galeri/esref-tek-3-bolum-ne-zaman-esref-tek-yeni-bolum-hangi-gun-esref-tek-saat-kacta-hangi-platformda-yayinlanacak-amazon-prime-video-3081113",
+              "source": "Posta"
+            },
+            {
+              "title": "Eşref Tek Sadi öldü mü? 2. bölüm finalinde ne oldu, Mustafa Açılan diziden ayrıldı mı?",
+              "url": "https://www.sporx.com/esref-tek-sadi-oldu-mu-2-bolum-finalinde-ne-oldu-mustafa-acilan-diziden-ayrildi-mi-SXHBQ1188733SXQ",
+              "source": "Sporx.com"
+            },
+            {
+              "title": "Yalnızca 2 bölüm yeterli oldu: Çağatay Ulusoy'lu Eşref Tek 27 ülke ve bölgede zirveye yükseldi",
+              "url": "https://www.internethaber.com/yalnizca-2-bolum-yeterli-oldu-cagatay-ulusoylu-esref-tek-27-ulke-ve-bolgede-zirveye-yukseldi-2473536h.htm",
+              "source": "İnternet Haber"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSDiKAkQK2cCwRtT680qSd0gjnZFt0e3eugdx6daI4d3Sbpbce6Vkiol8H4ZHA",
+          "imageSource": "Posta"
+        },
+        {
+          "title": "alperen şengün",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T21:50:00.000Z",
+          "news": [
+            {
+              "title": "Alperen’in 2 Kariyer Rekorlu Gecesi Yetmedi; Rockets, Thunder’a Farklı Mağlup Oldu",
+              "url": "https://www.eurohoops.net/tr/nba-news-tr/2056321/alperenin-2-kariyer-rekorlu-gecesi-yetmedi-rockets-thundera-farkli-maglup-oldu/",
+              "source": "Eurohoops"
+            },
+            {
+              "title": "Alperen Şengün'den, Philadelphia 76ers'a karşı double double!",
+              "url": "https://www.hurriyet.com.tr/sporarena/alperen-sengunden-philadelphia-76ersa-karsi-double-double-43425128",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "NBA All-Star oylamasında kritik gün! Kullanılan her oy...",
+              "url": "https://www.aspor.com.tr/basketbol/2026/12/25/nba-all-star-oylamasinda-kritik-gun-kullanilan-her-oy",
+              "source": "A Spor"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzE6cDrKMCS-Z7yGuG_LkdEF6OCrmPSH27RvL8lHWtk1oq0-H69DEcYZKFMBs",
+          "imageSource": "Eurohoops"
+        },
+        {
+          "title": "merkezi atama sonuçları",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T21:40:00.000Z",
+          "news": [
+            {
+              "title": "KPSS tercih sonuçları açıklandı mı, ne zaman açıklanacak? KPSS 2026/2 merkezi atama sonuç tarihi",
+              "url": "https://www.cumhuriyet.com.tr/turkiye/kpss-tercih-sonuclari-aciklandi-mi-ne-zaman-aciklanacak-kpss-2026-2-merkezi-atama-sonuc-tarihi-2568316",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "MERKEZİ ATAMA SONUÇLARI BEKLENİYOR ⏳ KPSS tercih sonuçları açıklandı mı, tarihi belli mi? KPSS tercih atamaları ne zaman yapılacak?",
+              "url": "https://www.milliyet.com.tr/galeri/merkezi-atama-sonuclari-bekleniyor-kpss-tercih-sonuclari-aciklandi-mi-tarihi-belli-mi-kpss-tercih-atamalari-ne-zaman-yapilacak-7827388",
+              "source": "Milliyet"
+            },
+            {
+              "title": "BARTIN'A ALIM YAPILACAK!",
+              "url": "https://www.bartinhalkgazetesi.com.tr/bartina-alim-yapilacak/58005",
+              "source": "BARTIN HALK GAZETESİ"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdqFo-FxSqmjO9H03O4_WwWRQ4t3e3qfpSnARIEi2RzkXz0OtoBE9u5nzjLrI",
+          "imageSource": "Cumhuriyet"
+        },
+        {
+          "title": "masterchef kim kazandı",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-27T21:30:00.000Z",
+          "news": [
+            {
+              "title": "MASTERCHEF KİM KAZANDI (27 Aralık 2026 Pazar Son Bölüm) | Dün akşam MasterChef 2. yarı finalist kim oldu? Ayşe, Bahar, Tolğa ve Armağan arasında kıyasıya rekabet! İşte MasterChef puan durumu!",
+              "url": "https://www.hurriyet.com.tr/galeri-masterchef-kim-kazandi-27-aralik-2026-pazar-son-bolum-dun-aksam-masterchef-2-yari-finalist-kim-oldu-ayse-bahar-tolga-43429110",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "MasterChef'te ilk yarı finalist kim oldu? 70 puanla ilk kaşığı alan isim belli oldu!",
+              "url": "https://www.sozcu.com.tr/masterchef-te-ilk-yari-finalist-kim-oldu-70-puanla-ilk-kasigi-alan-isim-belli-oldu-p393967",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Şampiyonluk yolunda son viraj! MasterChef'te Muhammed'in ardından yarı finale yükselen ikinci isim...",
+              "url": "https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-turkiye-de-27-aralik-ta-kim-kazandi-ikinci-yari-finalist-kim-oldu-2568549",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzBvSMxk8YyD4ZgsgO0Y-YS93yYz0pFWJz50QhxvYGOZOYoQ8SkhVrVOwYiSA",
+          "imageSource": "Hürriyet"
+        }
+      ]
+    }
+  ]
+}

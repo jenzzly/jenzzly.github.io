@@ -1,0 +1,243 @@
+{
+  "country": "RU",
+  "date": "2026-12-28",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-28T02:30:45.070Z",
+      "items": [
+        {
+          "title": "белоусов",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T01:50:00.000Z",
+          "news": [
+            {
+              "title": "Белоусов подписал приказ о призыве россиян на военную службу в 2027 году",
+              "url": "https://www.interfax.ru/russia/1139256",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Президент РФ подписал указ о призыве 286 тыс. граждан на срочную военную службу",
+              "url": "https://www.garant.ru/news/2357766/",
+              "source": "гарант.ру"
+            },
+            {
+              "title": "Численность призывников в следующем году увеличится на 10% по сравнению с текущим",
+              "url": "https://www.forbes.ru/society/575405-cislennost-prizyvnikov-v-sleduusem-godu-uvelicitsa-na-10-po-sravneniu-s-tekusim",
+              "source": "Forbes.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQVhehy14K-zmrT5R3rzJ1RcGMTgeGgCVrku4zP_uYN914dLNoxZB9N0Z6TYG4",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "спортивная лига",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-28T01:40:00.000Z",
+          "news": []
+        },
+        {
+          "title": "минимальный размер оплаты труда в россии",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Зарплаты в 2027 году: в каких профессиях стоит ждать роста, а где конкуренция будет только усиливаться",
+              "url": "https://bank.yuga.ru/newsfeed/13858/",
+              "source": "Банки Юга.ру"
+            },
+            {
+              "title": "МРОТ вырастет до 28 935 рублей: на что реально повлияет прибавка в 1 842 рубля",
+              "url": "https://ura.news/news/1053156632",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Зарплатная революция с января: новые суммы МРОТ удивят работников",
+              "url": "https://www.pravda.ru/news/economics/2467954-new-mrot-salary-rules/",
+              "source": "Правда.Ру"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQkNToc-XDRhJB4w6Qkc2v7b2iEyEMJUGbqzQ9-WGiSgmqYNqXrLq5R28N4Yc",
+          "imageSource": "Банки Юга.ру"
+        },
+        {
+          "title": "краснодарский край",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-27T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Атака на Краснодарский край и Брянскую область. Есть пострадавшие",
+              "url": "https://www.svoboda.org/a/ataka-na-krasnodarskiy-kray-i-bryanskuyu-oblastj-estj-postradavshie/33928585.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Украина запустила беспилотники по Краснодарскому краю, под удар попали два военных аэродрома. В Брянской области ракетами атакован завод",
+              "url": "https://meduza.io/news/2026/12/27/ukraina-zapustila-bespilotniki-po-krasnodarskomu-krayu-pod-udar-popali-dva-voennyh-aerodroma-v-bryanskoy-oblasti-raketami-atakovan-zavod",
+              "source": "Meduza"
+            },
+            {
+              "title": "Военные аэродромы в Краснодарском крае и Адыгее, вероятно, атакованы ВСУ",
+              "url": "https://www.dw.com/ru/voennye-aerodromy-v-krasnodarskom-krae-i-adygee-atakovany-vsu/a-80300465",
+              "source": "DW.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPyy-FhFwJEfOoQPjw-T6TsqIWbzjBBurH73Mj1Ix0xYZqpV2fXpeJMUtvud8",
+          "imageSource": "Радио Свобода"
+        },
+        {
+          "title": "политика",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-27T22:40:00.000Z",
+          "news": [
+            {
+              "title": "Канцлер Австрии призвал готовиться к войне с Россией",
+              "url": "https://www.rtvi.com/news/kanczler-avstrii-prizval-gotovitsya-k-vojne-s-rossiej/",
+              "source": "RTVI"
+            },
+            {
+              "title": "Канцлер Австрии призвал готовиться к возможной войне с Россией",
+              "url": "https://www.svoboda.org/a/kantsler-avstrii-prizval-gotovitjsya-k-vozmozhnoy-voyne-s-rossiey/33928733.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Штокер: Австрия усиливает оборону на случай конфликта c Россией",
+              "url": "https://vfokuse.mail.ru/articles/69657919-kantsler-avstrii-shtoker-prizval-gotovitsya-k-vozmozhnomu-konfliktu-es-s-rossiej/",
+              "source": "ВФокусе Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy_jFgkO2tWOU0TQqdhHS6l09CSLQMmqAMCg1OLvEXwF-C0g5GTuKp2KpA5SA",
+          "imageSource": "RTVI"
+        },
+        {
+          "title": "юлия мендель",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Мендель заявила, что Зеленский нормализует бедность на Украине",
+              "url": "https://vfokuse.mail.ru/news/69657955-mendel-zayavila-chto-zelenskij-normalizuet-bednost-na-ukraine/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Бывший секретарь Зеленского раскрыла всю правду о выплатах украинцам",
+              "url": "https://ura.news/news/1053156808",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Доплаты к пенсиям в январе: кто из украинцев получит новые надбавки",
+              "url": "https://24tv.ua/economy/ru/doplaty-k-pensijam-zimoj-2027-goda-kto-poluchit-novye-nadbavki-v-janvare_n3233320",
+              "source": "24 Канал"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw6Hyu1jpv5XprrvUcKKnBJfLIbm2V-FACM3at0WGxGp3oAoKO5EOiruaBfJ8",
+          "imageSource": "ВФокусе Mail"
+        },
+        {
+          "title": "смоленск",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-27T22:20:00.000Z",
+          "news": [
+            {
+              "title": "В РФ ракеты атаковали Смоленск: горит авиазавод",
+              "url": "https://korrespondent.net/world/russia/4940809-v-rf-rakety-atakovaly-smolensk-horyt-avyazavod",
+              "source": "Korrespondent.net"
+            },
+            {
+              "title": "После ракетного удара в российском Смоленске горит авиазавод – паблики",
+              "url": "https://www.pravda.com.ua/rus/news/2026/12/28/8069660/",
+              "source": "Українська правда"
+            },
+            {
+              "title": "Украинская баллистика прилетела на Смоленский авиазавод, там пожар, – OSINT (видео)",
+              "url": "https://www.unian.net/war/smolenskiy-aviazavod-gorit-posle-udara-rakety-smi-13604508.html",
+              "source": "УНИАН"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREyQl5qkvmOLf8OcDlZom-_pQqhiOH4rT4Mm4e2d2FhiZpDKgF42l9O9YsVmw",
+          "imageSource": "Korrespondent.net"
+        },
+        {
+          "title": "рокетс – тандер",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T21:10:00.000Z",
+          "news": [
+            {
+              "title": "Thunder crush Rockets as 17.5-point dogs in season's largest upset",
+              "url": "https://www.espn.com/nba/story/_/id/50896265/okc-crushes-rockets-175-point-dogs-season-best-upset",
+              "source": "ESPN"
+            },
+            {
+              "title": "Injury Notes: Thunder, Wemby, Hornets, Wizards",
+              "url": "https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html",
+              "source": "Hoops Rumors"
+            },
+            {
+              "title": "Thunder Hit With Sobering Injury Report Ahead of Rockets Game",
+              "url": "https://sports.yahoo.com/nba/articles/thunder-hit-sobering-injury-report-080052213.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCq6_wMuKQhxfTjsCYbVSRB_eNx4MHHv09SXIx18HfI-QhZF2Kho-JMnJ_E1M",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "радомир саичич",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T21:10:00.000Z",
+          "news": [
+            {
+              "title": "На выборах президента Сербии победил кандидат «Студенческого списка» Радомир Саичич",
+              "url": "https://www.bbc.com/russian/articles/c6wyy13d91w2o",
+              "source": "BBC"
+            },
+            {
+              "title": "Избирком Сербии подтвердил лидерство Саичича на выборах президента",
+              "url": "https://www.interfax.ru/world/1139271",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Радомир Саичич побеждает на президентских выборах в Сербии",
+              "url": "https://www.svoboda.org/a/radomir-saichich-pobezhdaet-na-prezidentskih-vyborah-v-serbii/33928775.html",
+              "source": "Радио Свобода"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVQ8jKqOoP-KP20LI0P4YO1b8zFeSmnxKLrl_nZpa8Azc2hZ7o79lsBxx5Nyw",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "таблица апл",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-27T21:10:00.000Z",
+          "news": [
+            {
+              "title": "«На арбитра оказали давление». Тренер «Ливерпуля» раскритиковал судейство матча АПЛ против «Халла»",
+              "url": "https://matchtv.ru/football/matchtvnews_NI2399815_Na_arbitra_okazali_davlenije_Trener_Liverpula_raskritikoval_sudejstvo_matcha_APL_protiv_Khalla",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "«Ливерпуль» сыграл вничью с «Халл Сити» в матче чемпионата Англии",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Futbol/spbnews_NI2399791_Liverpul_sygral_vnichju_s_Khall_Siti_v_matche_chempionata_Anglii",
+              "source": "Sportbox"
+            },
+            {
+              "title": "«Халл Сити» первым в АПЛ может пробить предсезонный букмекерский тотал очков",
+              "url": "https://bookmaker-ratings.ru/news/hull-city-premier-league-2026-27-season-points-total-over-24-5-liverpool/",
+              "source": "Рейтинг Букмекеров"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpvY5_baCpKvwI_NDFbUQPcVNBNOFP7KtUEiWmVpOzc2yBtv62oL1SIrtZxFA",
+          "imageSource": "Матч ТВ"
+        }
+      ]
+    }
+  ]
+}
