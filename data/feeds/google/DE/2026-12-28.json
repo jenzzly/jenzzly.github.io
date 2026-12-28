@@ -256,6 +256,261 @@
           "imageSource": "ESPN"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-28T10:34:56.411Z",
+      "items": [
+        {
+          "title": "ingolf winter prowin",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T10:10:00.000Z",
+          "news": [
+            {
+              "title": "proWIN Winter GmbH: Trauer um proWIN-Firmengründer Ingolf Winter",
+              "url": "https://www.volksfreund.de/pr/presseportal/trauer-um-prowin-firmengruender-ingolf-winter_aid-160661853",
+              "source": "Volksfreund"
+            },
+            {
+              "title": "Ingolf Winter (†72) ist gestorben",
+              "url": "https://familienunternehmen.eu/prowin-ingolf-winter-nachruf/",
+              "source": "FAMILIENUNTERNEHMEN im FOKUS"
+            },
+            {
+              "title": "Saarländische Unternehmerlegende gestorben: proWIN-Gründer Ingolf Winter ist tot",
+              "url": "https://breaking-news-saarland.de/saarlaendische-unternehmerlegende-gestorben-prowin-gruender-ingolf-winter-ist-tot/",
+              "source": "Breaking News Saarland"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtwc1UJprE7YLJXyjJQ3xHvjtFNsWg2W2aB9_nCExAa08xtVtfcET--gruaPI",
+          "imageSource": "Volksfreund"
+        },
+        {
+          "title": "marvel studios",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T10:00:00.000Z",
+          "news": [
+            {
+              "title": "With partners like Dave & Buster's, Jeep, KFC, Dr. Squatch, 'Avengers: Doomsday' saw the biggest promo partner campaign at $355M for Hollywood movie. \n\nRead more below.",
+              "url": "https://www.facebook.com/deadline/posts/with-partners-like-dave-busters-jeep-kfc-dr-squatch-avengers-doomsday-saw-the-bi/1531704422163226/",
+              "source": "Facebook"
+            },
+            {
+              "title": "Marvel Studios Celebrates Doomsday Hype Machine as Film Continues Breaking Box Office Records - WATCH",
+              "url": "https://comicbook.com/movies/news/marvel-studios-celebrates-doomsday-hype-machine-as-film-continues-breaking-box-office-records-watch/",
+              "source": "ComicBook.com"
+            },
+            {
+              "title": "Florence Pugh leads stars at the 'Avengers: Doomsday' premiere",
+              "url": "https://www.newsbreak.com/daily-mail-560402/5071266980207-florence-pugh-leads-stars-at-the-avengers-doomsday-premiere",
+              "source": "NewsBreak: Local News & Alerts"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRswdSgNHQk0vav7aLMcXuh1DY1jc0t7RJn_XbBLwV6LzQlNzGlKYkyS6-zUY",
+          "imageSource": "Facebook"
+        },
+        {
+          "title": "hallescher fc",
+          "traffic": "100+",
+          "category": "Sports",
+          "started": "2026-12-28T10:00:00.000Z",
+          "news": [
+            {
+              "title": "„Robert hat ...“: Das berichtet Co-Trainer Prüfer zum Abschied vom HFC über seine Beziehung zu Chefcoach Schröder",
+              "url": "https://www.mz.de/sport/hallescher-fc/robert-hat-das-berichtet-co-trainer-prufer-zum-abschied-vom-hfc-uber-seine-beziehung-zu-chefcoach-schroder-4380267",
+              "source": "Mitteldeutsche Zeitung"
+            },
+            {
+              "title": "Für Prüfer geht beim FSV ein Traum in Erfüllung: \"Ich wusste, das musst du jetzt machen\"",
+              "url": "https://www.tag24.de/sport/fussball/verein/fsv-zwickau/fuer-pruefer-geht-beim-fsv-ein-traum-in-erfuellung-ich-wusste-das-musst-du-jetzt-machen-3559650",
+              "source": "TAG24"
+            },
+            {
+              "title": "Hallescher FC: Schröder bedauert Prüfers Wechsel nach Zwickau",
+              "url": "https://www.bild.de/sport/fussball/hallescher-fc-schroeder-bedauert-pruefers-wechsel-nach-zwickau-6b28fbe1d2f7b28c0d09f4ea",
+              "source": "BILD"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSiSNlw1CMPq09N6yfjoqAbn3_fMSr3ap_QSW91jphzovjDr5-T7bDKuc5dQdQ",
+          "imageSource": "Mitteldeutsche Zeitung"
+        },
+        {
+          "title": "krankenhaus",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T09:50:00.000Z",
+          "news": [
+            {
+              "title": "Thüringer Krankenhaus als das beste der Welt ausgezeichnet",
+              "url": "https://www.thueringer-allgemeine.de/panorama/article414018114/thueringer-krankenhaus-als-das-beste-der-welt-ausgezeichnet.html",
+              "source": "Thüringer Allgemeine"
+            },
+            {
+              "title": "Was macht die Waldkliniken Eisenberg zum besten Krankenhaus der Welt, Herr Professor?",
+              "url": "https://www.berliner-zeitung.de/article/was-macht-die-waldkliniken-eisenberg-zum-besten-krankenhaus-der-welt-herr-professor-10663193",
+              "source": "Berliner Zeitung"
+            },
+            {
+              "title": "Bestes Krankenhaus der Welt steht im Osten: Was diese Klinik besonders macht",
+              "url": "https://www.berliner-kurier.de/article/bestes-krankenhaus-der-welt-thueringen-waldkliniken-eisenberg-10735988",
+              "source": "Berliner Kurier"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj1eBGs_ISuDj-bbJZV8F8T1ESorZNsIh1kMiy3bQmBCN_3HaEO0opsY_zsw4",
+          "imageSource": "Thüringer Allgemeine"
+        },
+        {
+          "title": "oktagon 100",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-28T09:50:00.000Z",
+          "news": [
+            {
+              "title": "OKTAGON co-founder previews 100th event, considers position among top promotions",
+              "url": "https://mmajunkie.usatoday.com/story/sports/mma/2026/12/27/oktagon-co-founder-previews-100th-event-considers-position-among-top-promotions/93383921007/",
+              "source": "MMA Junkie"
+            },
+            {
+              "title": "OKTAGON 100 fight card, start time, date and location | Jotko vs. Muradov",
+              "url": "https://sports.yahoo.com/mma/articles/oktagon-100-fight-card-start-221300441.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "MMA Parlay of the Week: Oktagon 100",
+              "url": "https://www.sportsgamblingpodcast.com/2026/12/26/mma-parlay-of-the-week-oktagon-100/",
+              "source": "Sports Gambling Podcast"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQox2nm0j-HO4eju244wdK8g0GUnrGtELPp4R_iQQz2N9QF-GAUBnVLlhVYPGs",
+          "imageSource": "MMA Junkie"
+        },
+        {
+          "title": "digi 24",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T09:40:00.000Z",
+          "news": [
+            {
+              "title": "Statele Unite au atacat Cuba. Trump: „Am distrus baza militară și șantierul naval din portul Havana”. Prima reacție a unui oficial cubanez",
+              "url": "https://hotnews.ro/trump-statele-unite-au-desfasurat-un-atac-de-precizie-contra-cubei-am-distrus-baza-militara-si-santierul-naval-din-portul-havana-2443530",
+              "source": "HotNews.ro"
+            },
+            {
+              "title": "Prima țară care critică atacul SUA asupra Cubei: „Asistăm la aplicarea legii junglei”",
+              "url": "https://ziare.com/cuba/atacata-sua-reactie-iran-2056007",
+              "source": "Ziare.com"
+            },
+            {
+              "title": "Rupturi diplomatice, rachete și amenințări: aproape șapte decenii de ostilitate între Cuba și Statele Unite",
+              "url": "https://adevarul.ro/stiri-externe/sua/rupturi-diplomatice-rachete-si-amenintari-2582166.html",
+              "source": "Adevarul.ro"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTrifPcPl-ogA213q9VP6vlrmf-rOk2S_4K5-y8OWUgAZQ5whqxiuVEOp91V7k",
+          "imageSource": "HotNews.ro"
+        },
+        {
+          "title": "juri knorr",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Deutsche Hiobsbotschaft vor Heim-WM: Häseler muss operiert werden",
+              "url": "https://www.sport1.de/news/handball/2026/12/schwere-fussverletzung-wm-aus-fuer-haeseler",
+              "source": "SPORT1"
+            },
+            {
+              "title": "Nächster Rückschlag für Deutschland? Jetzt auch Sorgen um Knorr vor Handball-WM 2027",
+              "url": "https://www.handball-world.news/artikel/naechster-rueckschlag-fuer-den-dhb-jetzt-auch-wm-sorgen-um-knorr-1284517",
+              "source": "Handball-World"
+            },
+            {
+              "title": "Handball - Kurz vor Heim-WM: Sorgen um Spielmacher Juri Knorr - Sport - SZ.de",
+              "url": "https://www.sueddeutsche.de/sport/handball-kurz-vor-heim-wm-sorgen-um-spielmacher-juri-knorr-dpa.urn-newsml-dpa-com-20090101-261228-930-208095",
+              "source": "SZ.de"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtW5ekqDWJoVd37ueyWmWW2CZ1iIyuedn8yptN5fN6IWRvTghes99dlLHQR8w",
+          "imageSource": "SPORT1"
+        },
+        {
+          "title": "klaas-jan huntelaar",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Huntelaar reveals updates on his health after stru… | Yalla Shoot",
+              "url": "https://www.ysscores.com/en/news/14135282/huntelaar-reveals-updates-on-his-health-after-struggling-with-burnout",
+              "source": "YSscores"
+            },
+            {
+              "title": "How football's once most in-demand striker became unrecognisable and burnt out: Klaas-Jan Huntelaar returns to public life and is 'slowly improving' after he quit his job and disappeared",
+              "url": "https://b-c-e.us/news/soccer/article.php?id=how-football-s-once-most-in-demand-striker-became-unrecognisable-and-burnt-out-klaas-jan-huntelaar-returns-to-public-life-and-is-slowly-improving-after-he-quit-his-job-and-disappeared",
+              "source": "b-c-e.us"
+            },
+            {
+              "title": "Huntelaar takes first steps back into football after leaving Ajax role in 2023",
+              "url": "https://tribuna.com/en/news/2026-12-27-huntelaar-takes-first-steps-back-into-football-after-leaving-ajax-role-in-2023/",
+              "source": "Tribuna.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbJBJCqy4tu7KIo_TOORAtryMdvY5PdeFL1dYTHktNv-O28pmslGugaVbdt3Q",
+          "imageSource": "YSscores"
+        },
+        {
+          "title": "silvester",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-28T09:10:00.000Z",
+          "news": [
+            {
+              "title": "Böllerverbot: Wo ihr an Silvester 2026 in NRW besser kein Feuerwerk zündet",
+              "url": "https://www1.wdr.de/nrw/boeller-verbotszonen-nrw-silvester-2026-100.html",
+              "source": "WDR"
+            },
+            {
+              "title": "Mit Freude und Rücksicht gemeinsam ins neue Jahr",
+              "url": "https://sozialministerium.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/mit-freude-und-ruecksicht-gemeinsam-ins-neue-jahr-2",
+              "source": "Ministerium für Soziales, Arbeit und Gesundheit Baden-Württemberg"
+            },
+            {
+              "title": "Silvester in Hessen: Sozialministerium gibt Tipps zum Umgang mit Feuerwerk",
+              "url": "https://www.hessenschau.de/panorama/silvester-in-hessen-sozialministerium-gibt-tipps-zum-umgang-mit-feuerwerk-v1,silvester-hessen-feuerwerk-100.html",
+              "source": "hessenschau.de"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQh-CBWGEBAsZty0MK8HeiajMwXqK3vur-DhGpNbQAsBIPskTPv3UZTmKtPKkc",
+          "imageSource": "WDR"
+        },
+        {
+          "title": "kulmbach",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T09:10:00.000Z",
+          "news": [
+            {
+              "title": "Landkreis Kulmbach: Große Suche mit Drohne und Hunden nach Vermisster",
+              "url": "https://www.frankenpost.de/inhalt.landkreis-kulmbach-grosse-suche-mit-drohne-und-hunden-nach-vermisster.64a68692-b9be-481f-97a6-9017d07a677c.html",
+              "source": "Frankenpost"
+            },
+            {
+              "title": "Frau vermisst: Statusvideo löst in Oberfranken eine große Suche aus",
+              "url": "https://www.infranken.de/lk/kulmbach/blaulicht/frau-vermisst-statusvideo-loest-im-kreis-kulmbach-eine-grosse-suche-aus-art-6421372",
+              "source": "inFranken.de"
+            },
+            {
+              "title": "Suchaktion in Franken: Vermisste Frau in Waldgebiet aufgefunden - Drohnen und Hunde im Einsatz",
+              "url": "https://www.nordbayern.de/polizeiberichte/drohnen-und-hunde-im-einsatz-vermisste-frau-nach-stundenlanger-suche-in-waldgebiet-aufgefunden-polizei-1.15407942",
+              "source": "Nordbayern"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTTTijJiG80kjObHBlSRplB-HMzq4xpubtJyAJ-fa2ITVIQfF_B2uUrnHA_UU",
+          "imageSource": "Frankenpost"
+        }
+      ]
     }
   ]
 }

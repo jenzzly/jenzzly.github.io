@@ -256,6 +256,256 @@
           "imageSource": "ESPN"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-28T10:34:56.411Z",
+      "items": [
+        {
+          "title": "nayef aguerd",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T10:20:00.000Z",
+          "news": [
+            {
+              "title": "OM ou Sporting, Aguerd a fait son choix",
+              "url": "https://www.foot01.com/marseille/om-ou-sporting-aguerd-a-fait-son-choix",
+              "source": "Foot01"
+            },
+            {
+              "title": "Sporting : 3 défenseurs de L1 sur les tablettes",
+              "url": "https://news.maxifoot.fr/sporting/3-defenseurs-de-l1-sur-les-tablettes-foot-470247.htm",
+              "source": "Maxifoot"
+            },
+            {
+              "title": "OL – Mercato : pas de départ prévu pour Moussa Niakhaté ?",
+              "url": "https://www.olympique-et-lyonnais.com/ol-mercato-pas-de-depart-prevu-pour-moussa-niakhate,417913.html",
+              "source": "Olympique & Lyonnais"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3HdPjYvZz1l7PtYrlTq4GuoltnuBMnT_cEPa8Fn7vdfGBDFQ1cnjWnm4vt68",
+          "imageSource": "Foot01"
+        },
+        {
+          "title": "isak jensen",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Lorient va casser le prêt d’Isak Jensen",
+              "url": "https://www.footmercato.net/a3709736404109755494-lorient-va-casser-le-pret-disak-jensen",
+              "source": "Foot Mercato"
+            },
+            {
+              "title": "Mercato Lorient - Arrivé l'été dernier, cet attaquant va déjà quitter les Merlus",
+              "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lorient-arrive-l-ete-dernier-cet-attaquant-va-deja-quitter-les-merlus-550357.html",
+              "source": "MadeInFoot"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTcGZ0OREjmxSSPLddYZknkw7BfQ2daE3h8CQZk9j7PaOcKEoncAW8kz-hy3pE",
+          "imageSource": "Foot Mercato"
+        },
+        {
+          "title": "assurance vie",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-28T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Assurance vie : un premier fonds en euros annonce 3,40% pour 2026, ce que les autres devraient rapporter",
+              "url": "https://www.capital.fr/votre-argent/assurance-vie-un-premier-fonds-en-euros-annonce-340-pour-2026-ce-que-les-autres-devraient-rapporter-1532920",
+              "source": "Capital.fr"
+            },
+            {
+              "title": "22 janvier 2027 : Assurance vie : publication des taux des fonds euros 2026 SURAVENIR",
+              "url": "https://www.francetransactions.com/evenement/assurance-vie-publication-des-taux-des-fonds-euros-2026-suravenir.html",
+              "source": "FranceTransactions.com"
+            },
+            {
+              "title": "Assurance-vie : pourquoi les rendements garantis s’envolent et ce que cela change pour votre épargne",
+              "url": "https://www.nextplz.fr/societe/605456-assurance-vie-pourquoi-les-rendements-garantis-senvolent-et-ce-que-cela-change-pour-votre-epargne",
+              "source": "NextPlz"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXNuw9QCt7fq7_JofR67_5Fqna23dgYle3rGOxbOiHPcR6D1LAJGAdSvWPbU8",
+          "imageSource": "Capital.fr"
+        },
+        {
+          "title": "jody scheckter",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Former Ferrari world champion would 'fire one driver' amid recent clashes",
+              "url": "https://www.gpblog.com/en/news/ferrari-world-champion-would-fire-one-of-the-drivers-it-wouldnt-be-hamilton",
+              "source": "GPblog"
+            },
+            {
+              "title": "Lewis Hamilton vs Charles Leclerc: Has Rosberg found Ferrari’s solution?",
+              "url": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-versus-charles-leclerc-ferrari-rivalry",
+              "source": "PlanetF1"
+            },
+            {
+              "title": "‘I Was a Ferrari F1 Champion - Here’s Who I’d Fire Out of Hamilton & Leclerc'",
+              "url": "https://www.yardbarker.com/formula_one/articles/i_was_a_ferrari_f1_champion_heres_who_id_fire_out_of_hamilton/s1_17898_44753573",
+              "source": "Yardbarker"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8RI1tcqHAvc1TXKNJHhAx_zGKbFoRH4pdHSQve3woDrRjjAZJUpLc3FPQCWA",
+          "imageSource": "GPblog"
+        },
+        {
+          "title": "vidange",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-28T09:50:00.000Z",
+          "news": [
+            {
+              "title": "Disparition de Joy Valentin en Meurthe-et-Moselle : les plongeurs reprennent les recherches",
+              "url": "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-en-meurthe-et-moselle-les-plongeurs-reprennent-les-recherches_6826048_3224.html",
+              "source": "Le Monde.fr"
+            },
+            {
+              "title": "Disparition de Joy Valentin : un canal vidangé pour tenter de retrouver des indices",
+              "url": "https://www.franceinfo.fr/faits-divers/disparition-de-joy-valentin-en-meurthe-et-moselle/disparition-de-joy-valentin-un-canal-vidange-pour-tenter-de-retrouver-des-indices_8346764.html",
+              "source": "franceinfo"
+            },
+            {
+              "title": "Vaste opération de vidange d'un canal pour retrouver une adolescente disparue en Meurthe-et-Moselle",
+              "url": "https://actu.orange.fr/france/vaste-operation-de-vidange-d-un-canal-pour-retrouver-une-adolescente-disparue-en-meurthe-et-moselle-CNT000002ujlai.html",
+              "source": "Orange Actualités"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5Fz4rvKe3A8mphNCk0837m5-CZ19bdjnhiIAmC-CxDMjvbEcYkvVlUi6f7Xg",
+          "imageSource": "Le Monde.fr"
+        },
+        {
+          "title": "morgan eastwood",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T09:30:00.000Z",
+          "news": [
+            {
+              "title": "The six best Clint Eastwood films",
+              "url": "https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films",
+              "source": "The Economist"
+            },
+            {
+              "title": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/",
+              "source": "The Hollywood Reporter"
+            },
+            {
+              "title": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+              "url": "https://people.com/clint-eastwood-daughter-morgan-reflects-on-unspoken-bond-after-his-death-12421854",
+              "source": "People.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSu8EYVjQRK5CcbUnUKAh2YopLd3aCG4VdhtFu_KLmHzdpdBS4ELY01ieoR_hE",
+          "imageSource": "The Economist"
+        },
+        {
+          "title": "waldemar kita",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T08:50:00.000Z",
+          "news": [
+            {
+              "title": "LFP - Michael Gerlinger et Jean-Marc Gallot postulent pour rejoindre le CA de la LFP",
+              "url": "https://madeinfoot.ouest-france.fr/infos/article-lfp-michael-gerlinger-et-jean-marc-gallot-postulent-pour-rejoindre-le-ca-de-la-lfp-550165.html",
+              "source": "MadeInFoot"
+            },
+            {
+              "title": "Un duel OL-Paris FC pour remplacer Al-Khelaïfi... quelques semaines ? Les coulisses de l'élection de la LFP",
+              "url": "https://www.onzemondial.com/ligue-1/un-duel-ol-paris-fc-pour-remplacer-al-khelaifi-quelques-semaines-les-coulisses-de-lelection-de-la-lfp-1017284",
+              "source": "Onze Mondial"
+            },
+            {
+              "title": "FC Nantes : un départ majeur et une seule recrue cet hiver ?",
+              "url": "https://www.sport.fr/football/fc-nantes-un-depart-majeur-et-une-seule-recrue-cet-hiver-1513728.shtm",
+              "source": "Sport.fr"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-SuYzn2KOBV0NFshipBqdJJZ4IrayD1p2PxMNwBq_NkovAUte-wIZzsKEw_E",
+          "imageSource": "MadeInFoot"
+        },
+        {
+          "title": "françois cros",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T08:50:00.000Z",
+          "news": [
+            {
+              "title": "Cros, Capilla, Nouchi ou Ollivon... Beaucoup de talents pour peu d’élus en troisième ligne chez les Bleus...",
+              "url": "https://www.rugbyrama.fr/2026/12/28/xv-de-france-francois-cros-anthony-jelonch-esteban-capilla-lenni-nouchi-ou-encore-charles-ollivon-beaucoup-de-talents-pour-peu-delus-en-troisieme-13721874.php",
+              "source": "Rugbyrama"
+            },
+            {
+              "title": "Poussif d'abord, conquérant ensuite : le Stade Toulousain a montré deux visages mais a finalement bouclé l'année sur une victoire sans appel contre Toulon",
+              "url": "https://www.lequipe.fr/Rugby/Article/Poussif-puis-un-peu-plus-conquerant-le-stade-toulousain-conforte-sa-deuxieme-place-en-battant-toulon-mais-laisse-le-titre-de-champion-d-automne-a-pau/1753459",
+              "source": "L'Équipe"
+            },
+            {
+              "title": "Top 14 : Pau champion d'automne... \"le chemin est long\" relativise Thuéry (Stade Toulousain)",
+              "url": "https://rmcsport.bfmtv.com/rugby/top-14/video-top-14-pau-champion-d-automne-le-chemin-est-long-relativise-thuery-stade-toulousain_VN-202612280192.html",
+              "source": "RMC Sport"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNYgqWCHXeXMqGN6j2T_WEvXb0scLT4UuRmIw1wrb5ecp3tUVjmDbJTMqk0iE",
+          "imageSource": "Rugbyrama"
+        },
+        {
+          "title": "prix du gaz",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T08:50:00.000Z",
+          "news": [
+            {
+              "title": "Gaz : des stocks bas mais un répit inattendu",
+              "url": "https://www.lesechos.fr/industrie-services/energie-environnement/gaz-des-stocks-bas-mais-un-repit-inattendu-2269505",
+              "source": "Les Echos"
+            },
+            {
+              "title": "Le prix du gaz touche son plancher du mois sur le marché ce 28 décembre : jusqu'où peut-il descendre ?",
+              "url": "https://selectra.info/energie/actualites/prix-gaz/2026-12-28",
+              "source": "Selectra"
+            },
+            {
+              "title": "Stocks de gaz dans l'UE: «L'Allemagne est le cancre énergétique de l'Europe»",
+              "url": "https://www.rfi.fr/fr/%C3%A9conomie/20261227-stocks-de-gaz-dans-l-ue-l-allemagne-est-le-cancre-%C3%A9nerg%C3%A9tique-de-l-europe",
+              "source": "RFI"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwTyA1zZSLfdPi_ZXp8B3HZc8sj6fL4mvv_9L35WnzbHgZkXHnXf5nNfSvFww",
+          "imageSource": "Les Echos"
+        },
+        {
+          "title": "vendée",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-28T08:40:00.000Z",
+          "news": [
+            {
+              "title": "Une personne décédée, une jeune conductrice en urgence absolue et deux blessés dans un accident de la route en Vendée",
+              "url": "https://actu.fr/pays-de-la-loire/chanverrie_85302/une-personne-decedee-une-jeune-conductrice-en-urgence-absolue-et-deux-blesses-dans-un-accident-de-la-route-en-vendee_65224320.html",
+              "source": "Actu.fr"
+            },
+            {
+              "title": "Une femme de 71 ans décédée et trois personnes blessées dans un accident de la route impliquant deux voitures en Vendée",
+              "url": "https://www.ouest-france.fr/faits-divers/accidents/trois-personnes-blessees-et-une-femme-decedee-dans-un-accident-de-la-route-impliquant-entre-deux-vehicules-en-vendee-b9658c98-0202-11f2-8655-5e6c9321deed",
+              "source": "Ouest-France"
+            },
+            {
+              "title": "Collision non loin des Deux-Sèvres : une femme de 71 ans décède, une jeune femme de 18 ans héliportée en \"urgence absolue\"",
+              "url": "https://www.lanouvellerepublique.fr/deux-sevres/collision-pres-des-deux-sevres-une-femme-de-71-ans-decede-une-jeune-femme-de-18-ans-heliportee-en-urgence-absolue-1798394468",
+              "source": "lanouvellerepublique.fr"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6Zg8sFveU5VtCdXd6jhqv3vQhZFnZHrPOqu7TPa4J19RXUNOeArW_nPRwA3s",
+          "imageSource": "Actu.fr"
+        }
+      ]
     }
   ]
 }
