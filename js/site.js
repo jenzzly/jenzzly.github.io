@@ -68,7 +68,57 @@
   const isMobileViewport = () => window.matchMedia('(max-width: 760px)').matches;
 
   /* ------------------------------------------------------------------
-     Earth "O" SVG (used inside the WORLD SIGNAL wordmark)
+     Helpers: compact numbers + source labels
+     ------------------------------------------------------------------ */
+  function formatCompactCount(value) {
+    if (value === null || value === undefined || value === '') return '—';
+    if (typeof value === 'string') {
+      const trimmed = value.trim();
+      if (!trimmed) return '—';
+      if (/[a-zA-Z+]/.test(trimmed)) return trimmed;
+      const numeric = Number(trimmed.replace(/,/g, ''));
+      if (!Number.isFinite(numeric)) return trimmed;
+      value = numeric;
+    }
+    const num = Number(value);
+    if (!Number.isFinite(num)) return '—';
+    if (num >= 1e6) return `${(num / 1e6).toFixed(1).replace(/\.0$/, '')}M`;
+    if (num >= 1e3) return `${(num / 1e3).toFixed(1).replace(/\.0$/, '')}K`;
+    return String(num);
+  }
+
+  function sourceLabelFor(item) {
+    if (item.kind === 'video') return item.channel || 'YouTube';
+    if (item.kind === 'x') return 'X Trends';
+    return item.news?.[0]?.source || 'Google Trends';
+  }
+
+  function sourceHandleFor(item) {
+    const label = sourceLabelFor(item);
+    return '@' + String(label).toLowerCase().replace(/[^a-z0-9]+/g, '').slice(0, 22);
+  }
+
+  function sourceInitials(label) {
+    const clean = String(label || '').replace(/[^A-Za-z0-9 ]/g, ' ').trim();
+    if (!clean) return 'WS';
+    const parts = clean.split(/\s+/).filter(Boolean);
+    if (parts.length >= 2) return (parts[0][0] + parts[1][0]).toUpperCase();
+    return clean.slice(0, 2).toUpperCase();
+  }
+
+  function statLabelFor(item) {
+    if (item.kind === 'video') {
+      const views = Number(item.views || 0);
+      return views > 0 ? formatCompactCount(views) : 'Video';
+    }
+    if (item.kind === 'x') {
+      return item.tweetCount ? formatCompactCount(item.tweetCount) : 'Trend';
+    }
+    return formatCompactCount(item.traffic || '');
+  }
+
+  /* ------------------------------------------------------------------
+     Earth "O" SVG
      ------------------------------------------------------------------ */
   function earthSvg(prefix = 'e') {
     const tile = `
@@ -157,7 +207,7 @@
 
   const select = (id, options, selected) => `
     <label class="sr-only" for="${id}">${id.replaceAll('-', ' ')}</label>
-    <select id="${id}" class="filter-control">
+    <select id="${id}" class="filter-control" title="Choose country">
       ${options.map(option => {
         const value = Array.isArray(option) ? option[0] : option;
         const text = Array.isArray(option) ? option[1] : option;
@@ -189,6 +239,10 @@
         </a>
 
         <div class="masthead-actions">
+          <div class="top-country">
+            ${select('country-filter', countries, state.country)}
+          </div>
+
           <form class="search-form masthead-search" id="search-form" role="search">
             <input class="search-input" id="search-input" type="search"
                    placeholder="Search trends, videos and headlines…"
@@ -196,6 +250,7 @@
             <button class="search-submit" type="submit">Search</button>
             <button class="search-clear" id="search-clear" type="button" hidden>Clear</button>
           </form>
+
           <button id="tv-toggle" class="tv-toggle" type="button" aria-pressed="false" title="Toggle TV Mode (T)">
             <span class="tv-toggle-icon" aria-hidden="true">📺</span>
             <span class="tv-toggle-label">TV Mode</span>
@@ -213,7 +268,6 @@
         </nav>
 
         <div class="controls">
-          ${select('country-filter', countries, state.country)}
           <div class="platforms" role="group" aria-label="Choose platform">
             <button class="platform" type="button" data-platform="Google Search">Google</button>
             <button class="platform" type="button" data-platform="YouTube">YouTube</button>
@@ -498,7 +552,7 @@
   }
 
   /* ------------------------------------------------------------------
-     TV Mode — YouTube only, video left + scrollable full list right
+     TV Mode
      ------------------------------------------------------------------ */
   function updateClock() {
     const el = byId('tv-clock');
@@ -762,7 +816,7 @@
   }
 
   /* ------------------------------------------------------------------
-     Lead video — video only, no title
+     Lead video
      ------------------------------------------------------------------ */
   async function loadFeaturedVideo(version) {
     const path = countryFeed()?.youtubePath;
@@ -816,7 +870,6 @@
 
   /* ------------------------------------------------------------------
      Compact list (right side)
-     In TV mode: show the entire list, scrollable.
      ------------------------------------------------------------------ */
   function renderCompact(items) {
     const list = byId('trend-list');
@@ -910,7 +963,7 @@
   }
 
   /* ------------------------------------------------------------------
-     Magazine cards
+     Magazine cards (with TikTok rail markup for mobile)
      ------------------------------------------------------------------ */
   function cardMarkup(item, index) {
     const number = String(index + 1).padStart(2, '0');
@@ -928,6 +981,12 @@
       : item.kind === 'x'
         ? item.url
         : item.news?.[0]?.url || explore;
+
+    const sourceLabel = sourceLabelFor(item);
+    const handle = sourceHandleFor(item);
+    const initials = sourceInitials(sourceLabel);
+    const statLabel = statLabelFor(item);
+    const countryLabel = countryName(state.country);
 
     let media = '';
 
@@ -959,6 +1018,10 @@
 
     if (item.kind === 'video') {
       body = `
+        <div class="tt-head">
+          <span class="tt-handle">${esc(handle)}</span>
+          <span class="tt-loc">· ${esc(countryLabel)}</span>
+        </div>
         <span class="tag">YOUTUBE · ${esc(item.category || 'POPULAR')}</span>
         <h3><button class="title-play" type="button" data-play-video="${esc(item.id)}">${esc(item.title)}</button></h3>
         <p class="card-dek">${esc(item.channel || '')} · ${countText(item.views)} views</p>
@@ -970,9 +1033,13 @@
       `;
     } else if (item.kind === 'x') {
       body = `
-        <span class="tag">X · ${esc(countryName(state.country))} TREND</span>
+        <div class="tt-head">
+          <span class="tt-handle">${esc(handle)}</span>
+          <span class="tt-loc">· ${esc(countryLabel)}</span>
+        </div>
+        <span class="tag">X · ${esc(countryLabel)} TREND</span>
         <h3><a href="${esc(item.url)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
-        <p class="card-dek">${item.tweetCount ? `${countText(item.tweetCount)} posts` : 'Trending on X'} · trending in ${esc(countryName(state.country))}</p>
+        <p class="card-dek">${item.tweetCount ? `${countText(item.tweetCount)} posts` : 'Trending on X'} · trending in ${esc(countryLabel)}</p>
         ${buildShare(item, destination)}
         <div class="card-meta">
           <span>X / Twitter</span>
@@ -981,11 +1048,15 @@
       `;
     } else {
       body = `
+        <div class="tt-head">
+          <span class="tt-handle">${esc(handle)}</span>
+          <span class="tt-loc">· ${esc(countryLabel)}</span>
+        </div>
         <span class="tag">GOOGLE SEARCH · ${esc(item.category || 'TRENDING')}</span>
         <h3><a href="${esc(destination)}" target="_blank" rel="noreferrer">${esc(item.title)}</a></h3>
         <p class="card-dek">
           ${esc(item.traffic || 'Approximate traffic unavailable')} estimated searches ·
-          trending in ${esc(countryName(state.country))}
+          trending in ${esc(countryLabel)}
         </p>
         ${buildContext(item)}
         ${buildShare(item, destination)}
@@ -996,11 +1067,54 @@
       `;
     }
 
-    return `<article class="stream-card magazine-card ${kindClass}">${media}<div class="stream-copy card-body">${body}</div></article>`;
+    /* TikTok mobile right rail:
+       - Avatar = where the link is from (source)
+       - Heart = amount of searches/views as likes
+       - Comment bubble = sharing for us
+       - Spinning Earth disc
+    */
+    const rail = `
+      <aside class="tt-rail" aria-label="Trend actions">
+        <a class="tt-avatar" href="${esc(destination)}" target="_blank" rel="noreferrer"
+           title="Source: ${esc(sourceLabel)}"
+           aria-label="Open source: ${esc(sourceLabel)}">
+          <span>${esc(initials)}</span>
+          <i class="tt-link-badge" aria-hidden="true">↗</i>
+        </a>
+
+        <button class="tt-action tt-likes" type="button"
+                data-share-copy="${esc(destination)}"
+                title="${esc(statLabel)} searches — copy trend link"
+                aria-label="${esc(statLabel)} searches">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span>${esc(statLabel)}</span>
+        </button>
+
+        <button class="tt-action tt-share" type="button"
+                data-share-native
+                data-share-url="${esc(destination)}"
+                data-share-text="${esc(`${item.title} is trending in ${countryLabel} — via World Signal`)}"
+                title="Share this trend"
+                aria-label="Share this trend">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4l4 4 4-4h4a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-6 10H7v-2h7v2zm3-4H7V6h10v2z"/>
+          </svg>
+          <span>Share</span>
+        </button>
+
+        <div class="tt-disc" aria-hidden="true">
+          ${earthSvg('disc' + index)}
+        </div>
+      </aside>
+    `;
+
+    return `<article class="stream-card magazine-card ${kindClass}">${media}<div class="stream-copy card-body">${body}</div>${rail}</article>`;
   }
 
   /* ------------------------------------------------------------------
-     Pagination — 12 items per page + mobile append
+     Pagination
      ------------------------------------------------------------------ */
   function updateResultCount() {
     const result = byId('result-count');
@@ -1359,7 +1473,6 @@
     };
 
     intro.addEventListener('click', finish);
-
     intro.addEventListener('touchstart', finish, { passive: true });
 
     document.addEventListener('keydown', (event) => {
@@ -1649,7 +1762,6 @@
   const nextBtn = byId('feed-next');
   if (nextBtn) nextBtn.addEventListener('click', goNextPage);
 
-  /* Initialize TV mode if ?tv=1 */
   if (state.tvMode) {
     state.preTvPlatform = state.platform;
     state.preTvCategory = state.category;

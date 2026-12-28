@@ -1,5 +1,5 @@
 /* ==========================================================================
-   World Signal — magazine layout + TV Mode + Mobile swipe + Intro + Earth O
+   World Signal — magazine + TV Mode + TikTok mobile + Intro + Earth O
    ========================================================================== */
 
 /* ---------- Earth O animation ---------- */
@@ -117,13 +117,36 @@
   flex:0 1 auto;
 }
 
+/* Country on top */
+.top-country{
+  display:flex;
+  align-items:center;
+  flex:none;
+}
+
+.top-country .filter-control{
+  min-width:150px;
+  padding:10px 36px 10px 15px;
+  border:1px solid var(--line-2);
+  border-radius:999px;
+  background-color:var(--paper-2);
+  color:var(--ink);
+  font-size:12px;
+  font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+
+.top-country .filter-control:hover{
+  border-color:var(--teal);
+}
+
 /* ---------- Search in masthead ---------- */
 .masthead-search{
   display:flex;
   align-items:center;
   gap:8px;
-  flex:0 1 380px;
-  min-width:240px;
+  flex:0 1 340px;
+  min-width:220px;
 }
 
 .search-input{
@@ -287,6 +310,7 @@
   align-items:center;
   gap:10px;
   flex-wrap:wrap;
+  margin-left:auto;
 }
 
 .filter-control{
@@ -888,6 +912,35 @@
   text-transform:uppercase;
 }
 
+/* TikTok handle line (hidden on desktop, shown on mobile) */
+.tt-head{
+  display:none;
+  align-items:center;
+  gap:6px;
+  margin-bottom:8px;
+  font-size:13px;
+  color:#fff;
+}
+
+.tt-handle{
+  font-weight:800;
+  letter-spacing:-.1px;
+  text-shadow:0 1px 4px rgba(0,0,0,.6);
+  max-width:170px;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.tt-loc{
+  font-weight:500;
+  opacity:.8;
+  white-space:nowrap;
+}
+
+/* TikTok rail (hidden on desktop) */
+.tt-rail{display:none}
+
 /* Full title — no truncation */
 .magazine-card .stream-copy h3{
   margin:8px 0 6px;
@@ -1181,7 +1234,7 @@
 }
 
 /* ==========================================================================
-   INTRO SPLASH — plays before the page is revealed
+   INTRO SPLASH
    ========================================================================== */
 
 body.intro-active{
@@ -1581,7 +1634,7 @@ body.tv-mode .updated{
 }
 
 /* ==========================================================================
-   MOBILE (≤760px) — Full-page TikTok-style vertical swipe feed
+   MOBILE (≤760px) — Full-page TikTok-style vertical swipe
    ========================================================================== */
 
 @media (max-width: 760px) {
@@ -1615,14 +1668,15 @@ body.tv-mode .updated{
     display:none !important;
   }
 
+  /* Top bar: Brand + Country on top + TV */
   .masthead{
     flex:none;
     flex-direction:row;
     align-items:center;
     justify-content:space-between;
-    gap:10px;
+    gap:8px;
     min-height:0;
-    padding:10px 14px;
+    padding:8px 10px;
     margin:0;
     background:linear-gradient(180deg,#04121a,#071a22);
     border-bottom:1px solid rgba(255,255,255,.12);
@@ -1630,10 +1684,11 @@ body.tv-mode .updated{
   }
 
   .brand{
-    font-size:24px;
-    letter-spacing:-1.1px;
+    font-size:21px;
+    letter-spacing:-1px;
     color:#fff;
-    flex:none;
+    flex:0 1 auto;
+    min-width:0;
   }
 
   .brand-earth{
@@ -1648,16 +1703,41 @@ body.tv-mode .updated{
   }
 
   .masthead-actions{
-    flex:0 0 auto;
+    flex:1 1 auto;
+    justify-content:flex-end;
     gap:6px;
+    min-width:0;
+    flex-wrap:nowrap;
   }
 
-  .masthead-search{
-    display:none;
+  .top-country{
+    flex:0 1 auto;
+    min-width:0;
   }
+
+  .top-country .filter-control{
+    min-width:0;
+    max-width:128px;
+    padding:7px 24px 7px 10px;
+    font-size:10.5px;
+    font-weight:700;
+    background-color:rgba(255,255,255,.09);
+    border-color:rgba(255,255,255,.22);
+    color:#fff;
+    box-shadow:none;
+    text-overflow:ellipsis;
+  }
+
+  .top-country .filter-control option{
+    color:#12242c;
+    background:#fff;
+  }
+
+  .masthead-search{display:none}
 
   .tv-toggle{
-    padding:7px 11px;
+    flex:none;
+    padding:7px 9px;
     font-size:10px;
     background:rgba(255,255,255,.08);
     border-color:rgba(255,255,255,.22);
@@ -1666,12 +1746,14 @@ body.tv-mode .updated{
 
   .tv-toggle-icon{font-size:12px}
 
+  /* Platform tabs row */
   .control-bar{
     flex:none;
     flex-direction:row;
     align-items:center;
+    justify-content:center;
     gap:8px;
-    padding:8px 12px;
+    padding:7px 12px;
     margin:0;
     background:#071a22;
     border-bottom:1px solid rgba(255,255,255,.12);
@@ -1688,21 +1770,7 @@ body.tv-mode .updated{
     flex:none;
     flex-wrap:nowrap;
     gap:6px;
-  }
-
-  .filter-control{
-    flex:none;
-    min-width:118px;
-    padding:6px 26px 6px 10px;
-    font-size:11px;
-    background-color:rgba(255,255,255,.08);
-    border-color:rgba(255,255,255,.2);
-    color:#fff;
-  }
-
-  .filter-control option{
-    color:#12242c;
-    background:#fff;
+    margin-left:0;
   }
 
   .platforms{
@@ -1715,7 +1783,7 @@ body.tv-mode .updated{
 
   .platform{
     flex:none;
-    padding:6px 10px;
+    padding:6px 11px;
     font-size:10px;
     color:#cfe0df;
   }
@@ -1755,6 +1823,7 @@ body.tv-mode .updated{
 
   #feed-stream.feed-stream::-webkit-scrollbar{display:none}
 
+  /* Full-screen TikTok slide */
   .feed-stream .magazine-card{
     position:relative;
     display:block;
@@ -1811,7 +1880,7 @@ body.tv-mode .updated{
   }
 
   .feed-stream .magazine-card .card-media::after{
-    background:linear-gradient(180deg, rgba(0,0,0,.22) 0%, transparent 28%, rgba(0,0,0,.55) 62%, rgba(0,0,0,.92) 100%);
+    background:linear-gradient(180deg, rgba(0,0,0,.22) 0%, transparent 28%, rgba(0,0,0,.55) 60%, rgba(0,0,0,.94) 100%);
   }
 
   .feed-stream .magazine-card .card-index{
@@ -1830,6 +1899,7 @@ body.tv-mode .updated{
     font-size:18px;
   }
 
+  /* Bottom-left caption area (click-through to video behind) */
   .feed-stream .magazine-card .card-body{
     position:relative;
     z-index:2;
@@ -1839,9 +1909,21 @@ body.tv-mode .updated{
     display:flex;
     flex-direction:column;
     justify-content:flex-end;
-    padding:56px 16px 26px;
-    background:linear-gradient(180deg, transparent 42%, rgba(0,0,0,.78) 74%, #000 100%);
+    padding:70px 78px 28px 16px;
+    background:linear-gradient(180deg, transparent 36%, rgba(0,0,0,.78) 70%, #000 100%);
     color:#fff;
+    pointer-events:none;
+  }
+
+  .feed-stream .magazine-card .card-body > *{
+    pointer-events:auto;
+  }
+
+  .feed-stream .magazine-card .tt-head{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    margin-bottom:7px;
   }
 
   .feed-stream .magazine-card .tag{
@@ -1849,13 +1931,14 @@ body.tv-mode .updated{
     background:rgba(255,255,255,.16);
     color:#fff;
     backdrop-filter:blur(6px);
-    padding:5px 10px;
-    font-size:9px;
+    padding:4px 9px;
+    font-size:8.5px;
+    margin-bottom:6px;
   }
 
   .feed-stream .magazine-card .stream-copy h3{
-    margin:8px 0 6px;
-    font-size:clamp(22px,6vw,28px);
+    margin:6px 0 6px;
+    font-size:clamp(21px,5.8vw,27px);
     line-height:1.16;
     color:#fff;
     text-shadow:0 2px 14px rgba(0,0,0,.65);
@@ -1871,16 +1954,16 @@ body.tv-mode .updated{
   }
 
   .feed-stream .magazine-card .card-dek{
-    margin:0 0 8px;
+    margin:0 0 7px;
     font-size:13px;
-    line-height:1.45;
+    line-height:1.42;
     color:rgba(255,255,255,.92);
     text-shadow:0 1px 8px rgba(0,0,0,.55);
   }
 
   .feed-stream .magazine-card .news-links{
-    margin:0 0 10px;
-    gap:5px;
+    margin:0 0 8px;
+    gap:4px;
   }
 
   .feed-stream .magazine-card .news-link{
@@ -1894,36 +1977,124 @@ body.tv-mode .updated{
   }
 
   .feed-stream .magazine-card .trend-explore-link{
-    color:#ff9c99;
-    margin-bottom:10px;
+    display:none;
   }
 
   .feed-stream .magazine-card .card-share{
-    margin:0 0 4px;
-    gap:6px;
-  }
-
-  .feed-stream .magazine-card .share-btn{
-    background:rgba(255,255,255,.16);
-    border-color:rgba(255,255,255,.24);
-    color:#fff;
-    padding:5px 10px;
-    font-size:10px;
-    backdrop-filter:blur(6px);
-  }
-
-  .feed-stream .magazine-card .share-btn:hover{
-    background:rgba(255,255,255,.28);
-    color:#fff;
-  }
-
-  .feed-stream .magazine-card .share-native{
-    background:rgba(255,94,91,.35);
-    color:#fff;
+    display:none;
   }
 
   .feed-stream .magazine-card .card-meta{
     display:none;
+  }
+
+  /* TikTok right-side action rail */
+  .feed-stream .magazine-card .tt-rail{
+    display:flex;
+    position:absolute;
+    right:10px;
+    bottom:88px;
+    z-index:6;
+    flex-direction:column;
+    align-items:center;
+    gap:18px;
+  }
+
+  .tt-avatar{
+    position:relative;
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    border:2px solid #fff;
+    background:linear-gradient(135deg,#ff5e5b,#8b5cf6);
+    color:#fff;
+    font-size:14px;
+    font-weight:800;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    box-shadow:0 6px 18px rgba(0,0,0,.55);
+  }
+
+  .tt-link-badge{
+    position:absolute;
+    bottom:-7px;
+    left:50%;
+    transform:translateX(-50%);
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#ff5e5b;
+    color:#fff;
+    font-style:normal;
+    font-size:10px;
+    font-weight:800;
+    display:grid;
+    place-items:center;
+    border:1.5px solid #fff;
+  }
+
+  .tt-action{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    border:0;
+    background:none;
+    padding:0;
+    color:#fff;
+    font-family:inherit;
+    text-decoration:none;
+    cursor:pointer;
+  }
+
+  .tt-action svg{
+    width:30px;
+    height:30px;
+    fill:#fff;
+    filter:drop-shadow(0 2px 6px rgba(0,0,0,.65));
+    transition:transform .15s;
+  }
+
+  .tt-action:active svg{
+    transform:scale(.88);
+  }
+
+  .tt-action span{
+    font-size:11px;
+    font-weight:800;
+    text-shadow:0 1px 5px rgba(0,0,0,.9);
+    white-space:nowrap;
+    max-width:68px;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+
+  .tt-likes svg{
+    fill:#ff5e5b;
+  }
+
+  .tt-disc{
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    overflow:hidden;
+    background:#111;
+    border:2px solid rgba(255,255,255,.4);
+    box-shadow:0 6px 18px rgba(0,0,0,.65);
+    animation:tt-spin 9s linear infinite;
+    margin-top:2px;
+  }
+
+  .tt-disc .earth-svg{
+    width:100%;
+    height:100%;
+    display:block;
+  }
+
+  @keyframes tt-spin{
+    to{ transform:rotate(360deg); }
   }
 
   .feed-stream .magazine-empty{
@@ -1982,7 +2153,6 @@ body.tv-mode .updated{
     font-size:10px;
   }
 
-  /* Intro responsive */
   .intro{padding:20px}
   .intro-wordmark{font-size:clamp(34px,10vw,54px)}
   .intro-tagline{letter-spacing:.28em}
@@ -2014,9 +2184,9 @@ body.tv-mode .intro-wordmark{
   }
 }
 
-/* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce){
   .earth-map{animation:none}
+  .tt-disc{animation:none}
   .intro-letter,
   .intro-signal,
   .intro-earth,
