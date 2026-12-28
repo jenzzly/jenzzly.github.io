@@ -40,7 +40,10 @@
     activeVideoId: null,
     featuredVideoId: null,
     tvMode: pageParams.get('tv') === '1' || pageParams.get('tv') === 'true',
-    tvUsedFullscreen: false
+    tvUsedFullscreen: false,
+    preTvPlatform: null,
+    preTvCategory: null,
+    mobileLoadingMore: false
   };
 
   let trendData = null;
@@ -65,6 +68,7 @@
   };
 
   const isValidVideoId = id => /^[\w-]{11}$/.test(String(id || ''));
+  const isMobileViewport = () => window.matchMedia('(max-width: 760px)').matches;
 
   function showToast(message) {
     let toast = document.querySelector('.ws-toast');
@@ -125,6 +129,10 @@
           <span class="topline-live"><i class="live-dot"></i> Live trend desk</span>
         </span>
       </div>
+
+      <button id="tv-exit-floating" class="tv-exit-floating" type="button">
+        Exit TV
+      </button>
 
       <header class="masthead">
         <a class="brand" href="index.html" aria-label="World Signal home">
@@ -462,7 +470,7 @@
   }
 
   /* ------------------------------------------------------------------
-     TV Mode
+     TV Mode — YouTube only, video left + scrollable full list right
      ------------------------------------------------------------------ */
   function updateClock() {
     const el = byId('tv-clock');
@@ -496,8 +504,29 @@
   }
 
   function setTvMode(enabled, options = {}) {
-    state.tvMode = !!enabled;
+    const next = !!enabled;
+    if (next === state.tvMode && !options.force) {
+      document.body.classList.toggle('tv-mode', state.tvMode);
+      syncTvToggleButton();
+      return;
+    }
 
+    if (next && !state.tvMode) {
+      state.preTvPlatform = state.platform;
+      state.preTvCategory = state.category;
+      state.platform = 'YouTube';
+      state.category = 'All sections';
+      searchQuery = '';
+      const searchInput = byId('search-input');
+      if (searchInput) searchInput.value = '';
+      const clearBtn = byId('search-clear');
+      if (clearBtn) clearBtn.hidden = true;
+    } else if (!next && state.tvMode) {
+      state.platform = state.preTvPlatform || 'Google Search';
+      state.category = state.preTvCategory || 'All sections';
+    }
+
+    state.tvMode = next;
     document.body.classList.toggle('tv-mode', state.tvMode);
     syncTvToggleButton();
 
@@ -513,17 +542,6 @@
           }
         } catch {}
       }
-
-      /* Auto-play the country's top video muted so the TV display is live */
-      const hero = byId('lead-video');
-      const lead = document.querySelector('.lead');
-      const hasIframe = hero && hero.querySelector('iframe');
-      if (lead && !lead.classList.contains('is-playing') && !hasIframe) {
-        const id = state.activeVideoId || state.featuredVideoId;
-        if (isValidVideoId(id)) {
-          playLeadVideo(id, { muted: true, scroll: false });
-        }
-      }
     } else {
       stopTvClock();
 
@@ -531,6 +549,10 @@
         document.exitFullscreen().catch(() => {});
       }
       state.tvUsedFullscreen = false;
+    }
+
+    if (trendData) {
+      render();
     }
   }
 
@@ -599,7 +621,7 @@
   }
 
   /* ------------------------------------------------------------------
-     Related headlines + share links (clean, no "Why" label)
+     Related headlines + share links
      ------------------------------------------------------------------ */
   function buildContext(item) {
     const stories = (item.news || []).filter(
@@ -766,12 +788,15 @@
 
   /* ------------------------------------------------------------------
      Compact list (right side)
+     In TV mode: show the entire list, scrollable.
      ------------------------------------------------------------------ */
   function renderCompact(items) {
     const list = byId('trend-list');
     if (!list) return;
 
-    list.innerHTML = items.slice(0, 5).map((item, index) => {
+    const limit = state.tvMode ? items.length : 5;
+
+    list.innerHTML = items.slice(0, limit).map((item, index) => {
       const secondary = item.kind === 'video'
         ? `${esc(item.category || 'YouTube')} · ${esc(item.channel || '')}`
         : item.kind === 'manual'
@@ -970,7 +995,7 @@
   }
 
   /* ------------------------------------------------------------------
-     Pagination — 12 items per page
+     Pagination — 12 items per page + mobile append
      ------------------------------------------------------------------ */
   function updateResultCount() {
     const result = byId('result-count');
@@ -1033,37 +1058,65 @@
     updatePagination();
   }
 
+  function appendFeedPageMobile() {
+    const stream = byId('feed-stream');
+    if (!stream) return;
+
+    const visible = visibleFeed();
+    const start = feedPage * ITEMS_PER_PAGE;
+    const pageItems = visible.slice(start, start + ITEMS_PER_PAGE);
+    if (!pageItems.length) return;
+
+    stream.insertAdjacentHTML(
+      'beforeend',
+      pageItems.map((item, index) => cardMarkup(item, start + index)).join('')
+    );
+    hydrateImages(stream);
+    updatePagination();
+  }
+
   async function goNextPage() {
-    const version = selectionVersion;
-    let visible = visibleFeed();
-    const nextStart = (feedPage + 1) * ITEMS_PER_PAGE;
+    if (state.mobileLoadingMore) return;
+    state.mobileLoadingMore = true;
 
-    if (nextStart >= visible.length &&
-        state.platform === 'Google Search' &&
-        googleDayIndex < googleDays.length - 1) {
-      while (googleDayIndex < googleDays.length - 1) {
-        googleDayIndex++;
+    try {
+      const version = selectionVersion;
+      let visible = visibleFeed();
+      const nextStart = (feedPage + 1) * ITEMS_PER_PAGE;
 
-        try {
-          const older = await fetchGoogleDay(googleDays[googleDayIndex], version);
-          if (version !== selectionVersion) return;
+      if (nextStart >= visible.length &&
+          state.platform === 'Google Search' &&
+          googleDayIndex < googleDays.length - 1) {
+        while (googleDayIndex < googleDays.length - 1) {
+          googleDayIndex++;
 
-          if (older.length) {
-            feedQueue.push(...older);
-            visible = visibleFeed();
-            break;
+          try {
+            const older = await fetchGoogleDay(googleDays[googleDayIndex], version);
+            if (version !== selectionVersion) return;
+
+            if (older.length) {
+              feedQueue.push(...older);
+              visible = visibleFeed();
+              break;
+            }
+          } catch (error) {
+            const pageEl = byId('feed-page');
+            if (pageEl) pageEl.textContent = `Could not load another page: ${error.message}`;
+            return;
           }
-        } catch (error) {
-          const pageEl = byId('feed-page');
-          if (pageEl) pageEl.textContent = `Could not load another page: ${error.message}`;
-          return;
         }
       }
-    }
 
-    if (nextStart < visible.length) {
-      feedPage++;
-      renderFeedPage();
+      if (nextStart < visible.length) {
+        feedPage++;
+        if (isMobileViewport() && !state.tvMode) {
+          appendFeedPageMobile();
+        } else {
+          renderFeedPage();
+        }
+      }
+    } finally {
+      state.mobileLoadingMore = false;
     }
   }
 
@@ -1258,6 +1311,9 @@
       button.classList.toggle('active', button.dataset.platform === state.platform);
     });
 
+    const countrySelect = byId('country-filter');
+    if (countrySelect) countrySelect.value = state.country;
+
     const feed = countryFeed();
     const sourceLink = byId('source-link');
     if (sourceLink) sourceLink.href = platformUrl(state.platform);
@@ -1369,6 +1425,10 @@
     platformsEl.addEventListener('click', event => {
       const button = event.target.closest('[data-platform]');
       if (!button) return;
+      if (state.tvMode) {
+        showToast('TV Mode is locked to YouTube');
+        return;
+      }
       state.platform = button.dataset.platform;
       render();
     });
@@ -1448,6 +1508,13 @@
   if (tvToggleBtn) {
     tvToggleBtn.addEventListener('click', () => {
       toggleTvMode();
+    });
+  }
+
+  const tvExitFloating = byId('tv-exit-floating');
+  if (tvExitFloating) {
+    tvExitFloating.addEventListener('click', () => {
+      setTvMode(false);
     });
   }
 
@@ -1583,6 +1650,18 @@
         </div>
       `;
     });
+
+    /* Mobile TikTok swipe: auto-load more near bottom */
+    feedStreamEl.addEventListener('scroll', () => {
+      if (!isMobileViewport() || state.tvMode) return;
+      const nearBottom =
+        feedStreamEl.scrollTop + feedStreamEl.clientHeight >=
+        feedStreamEl.scrollHeight - 260;
+
+      if (nearBottom && !state.mobileLoadingMore) {
+        goNextPage();
+      }
+    }, { passive: true });
   }
 
   const prevBtn = byId('feed-prev');
@@ -1591,6 +1670,7 @@
       if (feedPage > 0) {
         feedPage--;
         renderFeedPage();
+        feedStreamEl?.scrollTo({ top: 0, behavior: 'auto' });
       }
     });
   }
@@ -1598,12 +1678,16 @@
   const nextBtn = byId('feed-next');
   if (nextBtn) nextBtn.addEventListener('click', goNextPage);
 
-  /* Initialize TV mode if ?tv=1 in URL */
-  syncTvToggleButton();
+  /* Initialize TV mode if ?tv=1 */
   if (state.tvMode) {
+    state.preTvPlatform = state.platform;
+    state.preTvCategory = state.category;
+    state.platform = 'YouTube';
+    state.category = 'All sections';
     document.body.classList.add('tv-mode');
     startTvClock();
   }
+  syncTvToggleButton();
 
   loadTrends();
 })();
