@@ -20,15 +20,12 @@
   const editionParam = pageParams.get('edition');
   const hasEditionParam = countries.some(([code]) => code === editionParam);
 
-  const initialCountry = hasEditionParam
-    ? editionParam
-    : (location.pathname.endsWith('/rwanda.html') ? 'RW' : 'US');
+  const initialCountry = hasEditionParam ? editionParam : 'US';
 
   const initialCategory = categories.includes(pageParams.get('category'))
     ? pageParams.get('category')
     : 'All sections';
 
-  const isRwandaPage = location.pathname.endsWith('/rwanda.html');
   const navHome = 'index.html#top';
   const navCategory = category =>
     `index.html?edition=${encodeURIComponent(initialCountry)}&category=${encodeURIComponent(category)}#${category === 'All sections' ? 'top' : 'live-stream'}`;
@@ -70,6 +67,58 @@
   const isValidVideoId = id => /^[\w-]{11}$/.test(String(id || ''));
   const isMobileViewport = () => window.matchMedia('(max-width: 760px)').matches;
 
+  /* ------------------------------------------------------------------
+     Earth "O" SVG (used inside the WORLD SIGNAL wordmark)
+     ------------------------------------------------------------------ */
+  function earthSvg(prefix = 'e') {
+    const tile = `
+      <g fill="url(#${prefix}-l)" opacity=".95">
+        <path d="M8 22c5-5 13-5 18-1s7 6 5 11-6 8-12 8-10-2-12-6-2-7 1-12z"/>
+        <path d="M38 30c6-4 13-3 17 2s4 9 1 14-8 7-13 5-8-4-9-9-1-9 4-12z"/>
+        <path d="M46 12c3-2 7-1 8 2s0 6-3 7-6 0-7-3 0-5 2-6z"/>
+        <path d="M12 47c4-3 10-2 14 1s6 6 3 9-8 3-12 1-7-4-7-7 1-3 2-4z"/>
+      </g>
+    `;
+
+    return `
+      <svg class="earth-svg" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="${prefix}-o" cx="35%" cy="30%" r="78%">
+            <stop offset="0%" stop-color="#7fe3ff"/>
+            <stop offset="42%" stop-color="#29a3f2"/>
+            <stop offset="100%" stop-color="#0a3a8a"/>
+          </radialGradient>
+          <linearGradient id="${prefix}-l" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#9cf07a"/>
+            <stop offset="100%" stop-color="#1f8a55"/>
+          </linearGradient>
+          <radialGradient id="${prefix}-s" cx="50%" cy="45%" r="55%">
+            <stop offset="65%" stop-color="rgba(0,0,0,0)"/>
+            <stop offset="100%" stop-color="rgba(0,10,30,.55)"/>
+          </radialGradient>
+          <clipPath id="${prefix}-c"><circle cx="32" cy="32" r="30"/></clipPath>
+        </defs>
+
+        <circle cx="32" cy="32" r="30" fill="url(#${prefix}-o)"/>
+
+        <g clip-path="url(#${prefix}-c)">
+          <g class="earth-map">
+            ${tile}
+            <g transform="translate(64 0)">${tile}</g>
+          </g>
+          <path d="M18 15c8-4 18-4 26 1" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="30" fill="url(#${prefix}-s)"/>
+        </g>
+
+        <circle cx="32" cy="32" r="30" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="1.2"/>
+        <ellipse cx="21" cy="19" rx="10" ry="6" fill="rgba(255,255,255,.35)" transform="rotate(-28 21 19)"/>
+      </svg>
+    `;
+  }
+
+  /* ------------------------------------------------------------------
+     Toast / copy
+     ------------------------------------------------------------------ */
   function showToast(message) {
     let toast = document.querySelector('.ws-toast');
     if (!toast) {
@@ -136,15 +185,7 @@
 
       <header class="masthead">
         <a class="brand" href="index.html" aria-label="World Signal home">
-          <span class="brand-orbit" aria-hidden="true">
-            <svg viewBox="0 0 44 44">
-              <circle cx="22" cy="22" r="18"/>
-              <ellipse cx="22" cy="22" rx="8" ry="18"/>
-              <path d="M5 22h34M9 13h26M9 31h26"/>
-              <circle class="brand-beacon" cx="31" cy="12" r="3"/>
-            </svg>
-          </span>
-          WORLD <em>SIGNAL</em>
+          W<span class="brand-earth" aria-hidden="true">${earthSvg('b')}</span>RLD <em>SIGNAL</em>
         </a>
 
         <div class="masthead-actions">
@@ -164,12 +205,11 @@
 
       <div class="control-bar">
         <nav class="nav" aria-label="Sections">
-          <a class="${initialCategory === 'All sections' && !isRwandaPage ? 'active' : ''}" href="${navHome}" data-category="All sections">HOME</a>
+          <a class="${initialCategory === 'All sections' ? 'active' : ''}" href="${navHome}" data-category="All sections">HOME</a>
           <a class="${initialCategory === 'News' ? 'active' : ''}" href="${navCategory('News')}" data-category="News">WORLD</a>
           <a class="${initialCategory === 'Sports' ? 'active' : ''}" href="${navCategory('Sports')}" data-category="Sports">SPORT</a>
           <a class="${initialCategory === 'Music' ? 'active' : ''}" href="${navCategory('Music')}" data-category="Music">CULTURE</a>
           <a class="${initialCategory === 'Technology' ? 'active' : ''}" href="${navCategory('Technology')}" data-category="Technology">TECHNOLOGY</a>
-          <a class="${isRwandaPage ? 'active' : ''}" href="rwanda.html">RWANDA</a>
         </nav>
 
         <div class="controls">
@@ -182,18 +222,6 @@
           </div>
         </div>
       </div>
-
-      <section id="rwanda-scraps" class="rwanda-scraps" hidden>
-        <div class="scraps-head">
-          <div>
-            <span class="eyebrow">THE RWANDA EDITION</span>
-            <h2>Notes from Rwanda</h2>
-            <p>Manually curated newsroom scraps · reviewed by the editor</p>
-          </div>
-          <span class="manual-stamp">EDITOR’S NOTEBOOK</span>
-        </div>
-        <div id="rwanda-notes" class="rwanda-notes"></div>
-      </section>
 
       <main class="layout" id="top">
         <section class="lead-column" aria-label="Top video">
@@ -224,9 +252,9 @@
           <div class="panel-title">
             <i class="live-dot"></i>
             <span class="eyebrow">LIVE TRENDS</span>
-            <a class="subtle" id="source-link" href="https://trends.google.com/trending?geo=RW" target="_blank" rel="noreferrer">OPEN SOURCE ↗</a>
+            <a class="subtle" id="source-link" href="https://trends.google.com/trending?geo=US" target="_blank" rel="noreferrer">OPEN SOURCE ↗</a>
           </div>
-          <h2 class="panel-heading">Top <span id="panel-kind">searches</span> in <span id="country-heading">Rwanda</span></h2>
+          <h2 class="panel-heading">Top <span id="panel-kind">searches</span> in <span id="country-heading">United States</span></h2>
           <p class="panel-desc" id="panel-desc">Google Trends · Trending Now</p>
 
           <div class="list-head">
@@ -245,7 +273,7 @@
           <section class="region">
             <div class="region-head">
               <strong>REGION PULSE</strong>
-              <a id="country-source-link" href="https://trends.google.com/trending?geo=RW" target="_blank" rel="noreferrer">EXPLORE MAP →</a>
+              <a id="country-source-link" href="https://trends.google.com/trending?geo=US" target="_blank" rel="noreferrer">EXPLORE MAP →</a>
             </div>
             <div class="region-body">
               <div class="globe" aria-hidden="true">🌍</div>
@@ -291,7 +319,7 @@
   `;
 
   const countryName = code =>
-    countries.find(([c]) => c === code)?.[1] || 'Rwanda';
+    countries.find(([c]) => c === code)?.[1] || 'United States';
 
   const countryFeed = () => trendData?.countries?.[state.country];
   const countText = value => new Intl.NumberFormat().format(Number(value) || 0);
@@ -799,19 +827,15 @@
     list.innerHTML = items.slice(0, limit).map((item, index) => {
       const secondary = item.kind === 'video'
         ? `${esc(item.category || 'YouTube')} · ${esc(item.channel || '')}`
-        : item.kind === 'manual'
-          ? `${esc(item.category || 'Google Trends')} · Google Trends`
-          : item.kind === 'x'
-            ? 'X / Twitter · Trending topic'
-            : `${esc(item.category || 'Search trend')} · Google Search`;
+        : item.kind === 'x'
+          ? 'X / Twitter · Trending topic'
+          : `${esc(item.category || 'Search trend')} · Google Search`;
 
       const volume = item.kind === 'video'
         ? `${countText(item.views)} views`
-        : item.kind === 'manual'
-          ? `${item.searchInterest ?? '—'} / 100`
-          : item.kind === 'x' && item.tweetCount
-            ? `${countText(item.tweetCount)} posts`
-            : esc(item.traffic || '—');
+        : item.kind === 'x' && item.tweetCount
+          ? `${countText(item.tweetCount)} posts`
+          : esc(item.traffic || '—');
 
       const destination = item.kind === 'video'
         ? item.url
@@ -860,7 +884,6 @@
 
       const status = item.kind === 'video' ? 'VIDEO'
         : item.kind === 'x' ? 'X'
-        : item.kind === 'manual' ? esc(item.change || 'SIGNAL')
         : 'TREND';
 
       const isActive = playable && state.activeVideoId === item.id;
@@ -897,18 +920,14 @@
       ? 'video-card'
       : item.kind === 'x'
         ? 'x-card'
-        : item.kind === 'manual'
-          ? 'manual-card'
-          : 'search-card';
+        : 'search-card';
 
     const explore = `https://trends.google.com/explore?geo=${encodeURIComponent(state.country)}&q=${encodeURIComponent(item.title)}`;
     const destination = item.kind === 'video'
       ? item.url
       : item.kind === 'x'
         ? item.url
-        : item.kind === 'manual'
-          ? item.sourceUrl
-          : item.news?.[0]?.url || explore;
+        : item.news?.[0]?.url || explore;
 
     let media = '';
 
@@ -931,12 +950,9 @@
                 data-wiki-alt="${esc(item.news?.[0]?.title || '')}"
                 alt="" src="${BLANK_IMG}">`;
 
-      const open = item.kind === 'manual'
-        ? `<div class="card-media" style="--fh:${hue}">`
-        : `<a class="card-media" href="${esc(destination)}" target="_blank" rel="noreferrer" style="--fh:${hue}">`;
-      const close = item.kind === 'manual' ? '</div>' : '</a>';
+      const open = `<a class="card-media" href="${esc(destination)}" target="_blank" rel="noreferrer" style="--fh:${hue}">`;
 
-      media = `${open}${inner}<span class="card-index">${number}</span>${close}`;
+      media = `${open}${inner}<span class="card-index">${number}</span></a>`;
     }
 
     let body = '';
@@ -961,17 +977,6 @@
         <div class="card-meta">
           <span>X / Twitter</span>
           <span>${esc(itemTime(item))}</span>
-        </div>
-      `;
-    } else if (item.kind === 'manual') {
-      body = `
-        <span class="tag">GOOGLE TRENDS RWANDA · ${esc(item.category || 'SEARCH')}</span>
-        <h3>${esc(item.title)}</h3>
-        <p class="card-dek">${esc(item.body || '')}</p>
-        ${buildShare(item, destination)}
-        <div class="card-meta">
-          <span>Google Trends</span>
-          <a href="${esc(item.sourceUrl)}" target="_blank" rel="noreferrer">Open Explore ↗</a>
         </div>
       `;
     } else {
@@ -1053,6 +1058,10 @@
            <strong>${searchQuery ? 'No matching stories' : 'No stories loaded'}</strong>
            <p>${searchQuery ? 'Try a shorter keyword or clear the search.' : 'Choose another country or platform.'}</p>
          </div>`;
+
+    if (isMobileViewport() && !state.tvMode) {
+      stream.scrollTop = 0;
+    }
 
     hydrateImages(stream);
     updatePagination();
@@ -1155,93 +1164,26 @@
     const feed = countryFeed();
 
     try {
-      if (state.country === 'RW' && state.platform === 'Google Search') {
-        let notes = null;
-
-        try {
-          const response = await fetch('data/rwanda-notes.json', { cache: 'no-store' });
-          if (response.ok) notes = await response.json();
-        } catch (error) {
-          console.warn('Rwanda notes unavailable, falling back to Google feed:', error);
+      if (state.platform === 'Google Search') {
+        if (!googleDays.length) {
+          throw new Error(feed?.googleError || 'No Google Trends history has been published yet.');
         }
-
-        const notesItems = (notes?.items || []).map(item => ({
-          kind: 'manual',
-          ...item,
-          capturedAt: notes?.capturedAt || new Date().toISOString()
-        }));
-
-        if (notesItems.length) {
-          feedQueue = filtered(notesItems);
-
-          const scraps = byId('rwanda-scraps');
-          if (scraps) scraps.hidden = false;
-
-          const scrapsEyebrow = document.querySelector('#rwanda-scraps .eyebrow');
-          if (scrapsEyebrow) scrapsEyebrow.textContent = 'GOOGLE TRENDS · RWANDA';
-
-          const scrapsTitle = document.querySelector('#rwanda-scraps .scraps-head h2');
-          if (scrapsTitle) scrapsTitle.textContent = 'Top and rising searches';
-
-          const stamp = document.querySelector('#rwanda-scraps .manual-stamp');
-          if (stamp) stamp.textContent = (notes?.timeframe || '').toUpperCase();
-
-          const scrapsDesc = document.querySelector('#rwanda-scraps .scraps-head p');
-          if (scrapsDesc) {
-            const captured = notes?.capturedAt
-              ? new Date(notes.capturedAt).toLocaleString()
-              : 'recently';
-            scrapsDesc.textContent = `${notes?.editorialNote || ''} · captured ${captured}`;
-          }
-
-          const notesEl = byId('rwanda-notes');
-          if (notesEl) {
-            notesEl.innerHTML = (notes?.editorNotes || []).map(item => `
-              <article class="scrap">
-                <span>EDITOR’S READ · ${esc(item.category || 'RWANDA')}</span>
-                <h3>${esc(item.title || '')}</h3>
-                <p>${esc(item.body || '')}</p>
-              </article>
-            `).join('');
-          }
-        } else {
-          const scraps = byId('rwanda-scraps');
-          if (scraps) scraps.hidden = true;
-
-          if (!googleDays.length) {
-            throw new Error(feed?.googleError || 'No Google Trends history has been published yet for Rwanda.');
-          }
-
-          feedQueue = await fetchGoogleDay(googleDays[0], version);
-        }
-      } else if (state.platform === 'Google Search') {
-        const scraps = byId('rwanda-scraps');
-        if (scraps) scraps.hidden = true;
-        if (!googleDays.length) throw new Error(feed?.googleError || 'No Google Trends history has been published yet.');
         feedQueue = await fetchGoogleDay(googleDays[0], version);
       } else if (state.platform === 'YouTube') {
-        const scraps = byId('rwanda-scraps');
-        if (scraps) scraps.hidden = true;
         feedQueue = await fetchYouTubeFeed(version);
       } else if (state.platform === 'X / Twitter') {
-        const scraps = byId('rwanda-scraps');
-        if (scraps) scraps.hidden = true;
         feedQueue = await fetchXFeed(version);
       } else {
-        const scraps = byId('rwanda-scraps');
-        if (scraps) scraps.hidden = state.country !== 'RW';
         throw new Error(`${state.platform} does not have an approved data feed connected.`);
       }
 
       if (version !== selectionVersion) return;
 
-      const update = state.country === 'RW' && state.platform === 'Google Search'
-        ? feedQueue[0]?.capturedAt
-        : state.platform === 'YouTube'
-          ? feed?.youtubeUpdatedAt
-          : state.platform === 'X / Twitter'
-            ? feed?.xUpdatedAt
-            : feed?.googleUpdatedAt;
+      const update = state.platform === 'YouTube'
+        ? feed?.youtubeUpdatedAt
+        : state.platform === 'X / Twitter'
+          ? feed?.xUpdatedAt
+          : feed?.googleUpdatedAt;
 
       lastUpdate = update || '';
 
@@ -1293,12 +1235,10 @@
       state.platform === 'X / Twitter' ? 'topics' : 'searches');
 
     setText('volume-label',
-      state.country === 'RW' && state.platform === 'Google Search' ? 'INDEX' :
       state.platform === 'YouTube' ? 'VIEWS' :
       state.platform === 'X / Twitter' ? 'POSTS' : 'SEARCHES');
 
     setText('table-label',
-      state.country === 'RW' && state.platform === 'Google Search' ? 'GOOGLE QUERY' :
       state.platform === 'YouTube' ? 'POPULAR VIDEO' :
       state.platform === 'X / Twitter' ? 'X TREND' : 'TRENDING QUERY');
 
@@ -1318,30 +1258,21 @@
     const sourceLink = byId('source-link');
     if (sourceLink) sourceLink.href = platformUrl(state.platform);
 
-    const scraps = byId('rwanda-scraps');
-    if (scraps) {
-      scraps.hidden = state.country !== 'RW' || state.platform !== 'Google Search';
-    }
-
     setText('panel-desc',
-      state.country === 'RW' && state.platform === 'Google Search'
-        ? 'Google Trends Explore · Past year · manually captured snapshot'
-        : state.platform === 'YouTube'
-          ? 'YouTube · Most popular chart by country'
-          : state.platform === 'X / Twitter'
-            ? 'X API · country trends · updated on manual refresh'
-            : 'Google Trends · Explore and Trending Now');
+      state.platform === 'YouTube'
+        ? 'YouTube · Most popular chart by country'
+        : state.platform === 'X / Twitter'
+          ? 'X API · country trends · updated on manual refresh'
+          : 'Google Trends · Explore and Trending Now');
 
     setText('stream-description',
       state.platform === 'X / Twitter'
         ? `X trend topics for ${name} · select a topic to view it on X.`
         : state.category === 'Technology'
           ? 'Live technology stories and videos, filtered from connected country feeds.'
-          : state.country === 'RW' && state.platform === 'Google Search'
-            ? 'Google Trends Explore past-year snapshot · top and rising searches, twelve entries per page.'
-            : state.platform === 'YouTube'
-              ? 'YouTube country chart · select a video to play it here.'
-              : 'Latest Google Trends snapshot · magazine cards, twelve stories at a time.');
+          : state.platform === 'YouTube'
+            ? 'YouTube country chart · select a video to play it here.'
+            : 'Latest Google Trends snapshot · magazine cards, twelve stories at a time.');
 
     const streamHeading = byId('stream-heading');
     if (streamHeading) {
@@ -1349,8 +1280,6 @@
         streamHeading.textContent = `X trends · ${name}`;
       } else if (state.category === 'Technology') {
         streamHeading.textContent = 'The Technology Desk';
-      } else if (state.country === 'RW' && state.platform === 'Google Search') {
-        streamHeading.textContent = 'Rwanda · Google Trends signals';
       } else {
         streamHeading.innerHTML = `More from <span id="stream-country">${esc(name)}</span>`;
       }
@@ -1359,13 +1288,11 @@
     setText('stream-country', name);
 
     setText('source-note',
-      state.country === 'RW' && state.platform === 'Google Search'
-        ? 'Source: Google Trends Explore · Rwanda · Past year. Search-interest indices are relative to the selected timeframe and are not search counts.'
-        : state.platform === 'YouTube'
-          ? 'Source: YouTube Data API · country-specific mostPopular chart. Video details are returned by YouTube.'
-          : state.platform === 'X / Twitter'
-            ? 'Source: X Trends API · country-level trending topics, refreshed manually.'
-            : 'Source: Google Trends RSS. Each query opens its Google Explore country view; traffic is approximate.');
+      state.platform === 'YouTube'
+        ? 'Source: YouTube Data API · country-specific mostPopular chart. Video details are returned by YouTube.'
+        : state.platform === 'X / Twitter'
+          ? 'Source: X Trends API · country-level trending topics, refreshed manually.'
+          : 'Source: Google Trends RSS. Each query opens its Google Explore country view; traffic is approximate.');
 
     setText('feed-state',
       state.platform === 'X / Twitter'
@@ -1399,6 +1326,50 @@
       }
       render();
     }
+  }
+
+  /* ------------------------------------------------------------------
+     Intro splash
+     ------------------------------------------------------------------ */
+  function initIntro() {
+    const intro = byId('intro');
+    if (!intro) {
+      document.body.classList.remove('intro-active');
+      return;
+    }
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const skip = reduceMotion || pageParams.get('skipintro') === '1';
+
+    if (skip) {
+      intro.remove();
+      document.body.classList.remove('intro-active');
+      return;
+    }
+
+    document.body.classList.add('intro-active');
+    let finished = false;
+
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      intro.classList.add('is-done');
+      document.body.classList.remove('intro-active');
+      setTimeout(() => intro.remove(), 650);
+    };
+
+    intro.addEventListener('click', finish);
+
+    intro.addEventListener('touchstart', finish, { passive: true });
+
+    document.addEventListener('keydown', (event) => {
+      if (finished) return;
+      if (event.key === 'Escape' || event.key === 'Enter' || event.key === ' ') {
+        finish();
+      }
+    });
+
+    setTimeout(finish, 2300);
   }
 
   /* ------------------------------------------------------------------
@@ -1463,7 +1434,6 @@
   document.querySelectorAll('[data-category]').forEach(link => {
     link.addEventListener('click', event => {
       const inNav = !!link.closest('.nav');
-      if (inNav && isRwandaPage) return;
 
       if (inNav) {
         event.preventDefault();
@@ -1519,6 +1489,8 @@
   }
 
   document.addEventListener('keydown', event => {
+    if (document.body.classList.contains('intro-active')) return;
+
     const target = event.target;
     const typing = target && (
       target.tagName === 'INPUT' ||
@@ -1651,7 +1623,6 @@
       `;
     });
 
-    /* Mobile TikTok swipe: auto-load more near bottom */
     feedStreamEl.addEventListener('scroll', () => {
       if (!isMobileViewport() || state.tvMode) return;
       const nearBottom =
@@ -1690,4 +1661,5 @@
   syncTvToggleButton();
 
   loadTrends();
+  initIntro();
 })();
