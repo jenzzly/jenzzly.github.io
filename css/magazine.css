@@ -1,5 +1,5 @@
 /* ==========================================================================
-   World Signal — magazine layout + simplified header
+   World Signal — magazine layout + simplified header + TV Mode
    ========================================================================== */
 
 /* ---------- Top line ---------- */
@@ -17,6 +17,12 @@
   border-bottom:1px solid var(--line);
 }
 
+.topline-right{
+  display:inline-flex;
+  align-items:center;
+  gap:16px;
+}
+
 .topline-live{
   display:inline-flex;
   align-items:center;
@@ -31,6 +37,8 @@
 }
 
 .topline-live .live-dot::after{display:none}
+
+.tv-clock-wrap{display:none}
 
 /* ---------- Masthead ---------- */
 .masthead{
@@ -97,6 +105,14 @@
 .brand .brand-sub,
 .brand-sub{display:none}
 
+.masthead-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  flex:0 1 auto;
+}
+
 /* ---------- Search in masthead ---------- */
 .masthead-search{
   display:flex;
@@ -153,6 +169,40 @@
 }
 
 .search-clear[hidden]{display:none}
+
+/* ---------- TV Mode toggle button ---------- */
+.tv-toggle{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:10px 14px;
+  border:1px solid var(--line-2);
+  border-radius:999px;
+  background:var(--paper-2);
+  color:var(--ink);
+  font-family:inherit;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.3px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:transform .18s,border-color .18s,background .18s,color .18s;
+}
+
+.tv-toggle:hover{
+  transform:translateY(-1px);
+  border-color:var(--violet);
+  color:var(--violet);
+}
+
+.tv-toggle.is-active{
+  background:linear-gradient(120deg,var(--coral),var(--violet));
+  border-color:transparent;
+  color:#fff;
+  box-shadow:0 8px 18px -12px rgba(139,92,246,.9);
+}
+
+.tv-toggle-icon{font-size:13px;line-height:1}
 
 /* ---------- Unified control bar ---------- */
 .control-bar{
@@ -1180,6 +1230,423 @@
   text-transform:uppercase;
 }
 
+/* ==========================================================================
+   TV MODE — Dark broadcast layout for 16:9 screens
+   ========================================================================== */
+
+body.tv-mode{
+  background:
+    radial-gradient(900px 520px at 12% 0%, rgba(18,184,166,.22), transparent 60%),
+    radial-gradient(820px 520px at 88% 100%, rgba(168,85,247,.22), transparent 60%),
+    #04121a;
+  color:#eaf5f2;
+}
+
+body.tv-mode .page{
+  max-width:none;
+  height:100vh;
+  padding:12px 18px 14px;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+/* Topline with live clock */
+body.tv-mode .topline{
+  border-bottom-color:rgba(255,255,255,.12);
+  color:#9fb7ba;
+  padding:6px 2px;
+  font-size:11px;
+  flex:none;
+}
+
+body.tv-mode .topline-live{display:none}
+
+body.tv-mode .tv-clock-wrap{
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  color:#fff;
+}
+
+body.tv-mode .tv-live-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:4px 10px;
+  border-radius:999px;
+  background:rgba(255,94,91,.18);
+  border:1px solid rgba(255,94,91,.45);
+  color:#ffb3b1;
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:1.1px;
+}
+
+body.tv-mode .tv-live-tag .live-dot{
+  --dot-color:#ff5e5b;
+  width:6px;
+  height:6px;
+}
+
+body.tv-mode #tv-clock{
+  font-variant-numeric:tabular-nums;
+  font-size:16px;
+  font-weight:800;
+  letter-spacing:1.2px;
+  color:#fff;
+}
+
+/* Masthead compact in TV mode */
+body.tv-mode .masthead{
+  padding:8px 2px;
+  border-bottom:1px solid rgba(255,255,255,.12);
+  flex:none;
+}
+
+body.tv-mode .brand{
+  color:#fff;
+  font-size:clamp(22px,2.2vw,32px);
+  letter-spacing:-1.4px;
+  padding-left:38px;
+}
+
+body.tv-mode .brand-orbit{
+  width:28px;
+  height:28px;
+}
+
+body.tv-mode .brand em{
+  background:linear-gradient(100deg,#ff6b68,#ff5da2 50%,#a78bfa);
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+
+body.tv-mode .masthead-search{display:none}
+
+body.tv-mode .tv-toggle{
+  background:rgba(255,255,255,.08);
+  border-color:rgba(255,255,255,.22);
+  color:#fff;
+}
+
+body.tv-mode .tv-toggle:hover{
+  border-color:#ff5e5b;
+  color:#ffb3b1;
+}
+
+body.tv-mode .tv-toggle.is-active{
+  background:linear-gradient(120deg,#ff5e5b,#a855f7);
+  color:#fff;
+}
+
+/* Control bar in TV mode: keep country + platform, hide category nav */
+body.tv-mode .control-bar{
+  padding:8px 2px;
+  border-bottom:1px solid rgba(255,255,255,.1);
+  flex:none;
+}
+
+body.tv-mode .nav{display:none}
+
+body.tv-mode .controls{
+  width:100%;
+  justify-content:flex-end;
+}
+
+body.tv-mode .filter-control{
+  background-color:rgba(255,255,255,.08);
+  border-color:rgba(255,255,255,.2);
+  color:#fff;
+}
+
+body.tv-mode .filter-control option{
+  color:#12242c;
+  background:#fff;
+}
+
+body.tv-mode .platforms{
+  background:rgba(255,255,255,.06);
+  border-color:rgba(255,255,255,.15);
+}
+
+body.tv-mode .platform{
+  color:#cfe0df;
+}
+
+body.tv-mode .platform:hover{color:#fff}
+
+body.tv-mode .platform.active{
+  background:linear-gradient(120deg,#ff5e5b,#ff5da2);
+  color:#fff;
+}
+
+/* Main layout fills remaining height */
+body.tv-mode .layout{
+  flex:1 1 auto;
+  min-height:0;
+  margin-top:12px;
+  gap:18px;
+  grid-template-columns:minmax(0,1.58fr) minmax(380px,1fr);
+  align-items:stretch;
+}
+
+body.tv-mode .lead{
+  height:100%;
+  border-radius:20px;
+  box-shadow:0 0 0 1px rgba(87,220,169,.22), 0 24px 60px -30px rgba(0,0,0,.9);
+}
+
+body.tv-mode .trend-panel{
+  padding:18px 20px;
+  background:rgba(8,29,38,.92);
+  border:1px solid rgba(87,220,169,.25);
+  border-radius:20px;
+  box-shadow:0 20px 50px -28px rgba(0,0,0,.85);
+  color:#eaf5f2;
+}
+
+body.tv-mode .panel-title .eyebrow{color:#ff8a87}
+
+body.tv-mode .panel-heading{
+  font-size:clamp(24px,2.2vw,34px);
+  color:#fff;
+  margin:6px 0 2px;
+}
+
+body.tv-mode .panel-heading span{
+  background:linear-gradient(120deg,#ff7b78,#c084fc);
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+
+body.tv-mode .panel-desc{
+  color:#8fa9ab;
+  font-size:12px;
+  margin-bottom:12px;
+}
+
+body.tv-mode .list-head{
+  border-top-color:rgba(255,255,255,.4);
+  color:#8fa9ab;
+  font-size:9.5px;
+}
+
+body.tv-mode .list-head,
+body.tv-mode .trend-row{
+  grid-template-columns:minmax(0,1fr) 86px 78px 76px;
+  column-gap:10px;
+}
+
+body.tv-mode .trend-row{
+  min-height:72px;
+  border-top-color:rgba(255,255,255,.12);
+}
+
+body.tv-mode .trend-row:hover{
+  background:rgba(255,255,255,.06);
+}
+
+body.tv-mode .trend-row.is-active-video{
+  background:rgba(255,94,91,.14);
+  box-shadow:inset 4px 0 0 #ff5e5b;
+}
+
+body.tv-mode .trend-row.is-active-video .term strong a{
+  color:#ff9c99;
+}
+
+body.tv-mode .rank{
+  font-size:18px;
+  width:24px;
+  background:linear-gradient(135deg,#ffb020,#ff5e5b);
+  -webkit-background-clip:text;
+  background-clip:text;
+}
+
+body.tv-mode .term strong{
+  font-size:15px;
+  line-height:1.25;
+  color:#fff;
+}
+
+body.tv-mode .term strong a{
+  color:#fff;
+}
+
+body.tv-mode .trend-term-link:hover{
+  color:#ff9c99;
+}
+
+body.tv-mode .term small{
+  font-size:10.5px;
+  color:#8fa9ab;
+}
+
+body.tv-mode .trend-photo-link{
+  flex:0 0 64px;
+  width:64px;
+  height:46px;
+  border-radius:8px;
+}
+
+body.tv-mode .volume{
+  font-size:13px;
+  color:#fff;
+}
+
+body.tv-mode .live-status{
+  padding:5px 8px;
+  background:rgba(0,184,169,.2);
+  color:#7ef0dc;
+  font-size:9.5px;
+}
+
+body.tv-mode .updated{
+  font-size:10px;
+  color:#8fa9ab;
+}
+
+body.tv-mode .trend-bottom{
+  color:#8fa9ab;
+  border-top:1px solid rgba(255,255,255,.1);
+  margin-top:6px;
+}
+
+body.tv-mode .trend-bottom button{display:none}
+
+body.tv-mode .region{
+  margin-top:auto;
+  background:linear-gradient(135deg,rgba(0,184,169,.16),rgba(139,92,246,.14));
+  border-color:rgba(255,255,255,.14);
+}
+
+body.tv-mode .region-head strong{color:#fff}
+body.tv-mode .region-head a{color:#9fb7ba}
+
+body.tv-mode .region-copy strong{color:#fff;font-size:13px}
+body.tv-mode .region-copy span{color:#9fb7ba;font-size:10px}
+
+body.tv-mode .region-rise{
+  background:rgba(255,94,91,.22);
+  color:#ffb3b1;
+}
+
+body.tv-mode .source-note,
+body.tv-mode .feed-pagination,
+body.tv-mode .footer,
+body.tv-mode .rwanda-scraps,
+body.tv-mode .card-share,
+body.tv-mode .trend-explore-link,
+body.tv-mode .news-links{
+  display:none;
+}
+
+/* Bottom live stream strip: 4 cards, single row, no scroll */
+body.tv-mode .more-feed{
+  flex:none;
+  margin-top:12px;
+  padding-top:10px;
+  border-top:1px solid rgba(255,255,255,.16);
+  content-visibility:visible;
+  contain-intrinsic-size:auto;
+}
+
+body.tv-mode .more-feed-head{
+  display:none;
+}
+
+body.tv-mode .feed-stream{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+}
+
+body.tv-mode .feed-stream .magazine-card:nth-child(n+5){
+  display:none;
+}
+
+body.tv-mode .magazine-card{
+  flex-direction:row;
+  align-items:stretch;
+  height:118px;
+  background:rgba(8,29,38,.9);
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;
+  overflow:hidden;
+  transform:none !important;
+  box-shadow:none;
+}
+
+body.tv-mode .magazine-card:hover{
+  border-color:rgba(87,220,169,.45);
+}
+
+body.tv-mode .magazine-card .card-media{
+  width:132px;
+  flex:0 0 132px;
+  height:100%;
+  aspect-ratio:auto;
+}
+
+body.tv-mode .magazine-card .card-index{
+  left:8px;
+  top:8px;
+  font-size:9px;
+  padding:3px 6px;
+}
+
+body.tv-mode .magazine-card .card-body{
+  padding:10px 12px;
+  justify-content:center;
+}
+
+body.tv-mode .magazine-card .tag{
+  background:rgba(255,255,255,.1);
+  color:#b8d0cf;
+  font-size:7.5px;
+  padding:3px 7px;
+}
+
+body.tv-mode .magazine-card .stream-copy h3{
+  margin:5px 0 4px;
+  font-size:15px;
+  line-height:1.18;
+  color:#fff;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+
+body.tv-mode .magazine-card .stream-copy h3 a,
+body.tv-mode .magazine-card .stream-copy h3 button{
+  color:#fff;
+}
+
+body.tv-mode .magazine-card .card-dek{
+  margin:0;
+  font-size:10.5px;
+  line-height:1.35;
+  color:#9fb7ba;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+
+body.tv-mode .magazine-card .card-meta{
+  display:none;
+}
+
+body.tv-mode .magazine-empty{
+  background:rgba(8,29,38,.9);
+  border-color:rgba(255,255,255,.2);
+  color:#eaf5f2;
+  padding:18px;
+}
+
+body.tv-mode .magazine-empty p{color:#9fb7ba}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1100px){
   .feed-stream{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1222,6 +1689,12 @@
 
   .brand-orbit{width:28px;height:28px}
 
+  .masthead-actions{
+    width:100%;
+    flex-direction:column;
+    align-items:stretch;
+  }
+
   .masthead-search{
     flex:1 1 auto;
     min-width:0;
@@ -1229,6 +1702,10 @@
   }
 
   .search-submit{padding:10px 12px}
+
+  .tv-toggle{
+    align-self:flex-start;
+  }
 
   .control-bar{
     flex-direction:column;
@@ -1279,4 +1756,39 @@
 
   .rwanda-notes{grid-template-columns:1fr}
   .scraps-head h2{font-size:24px}
+
+  /* TV mode on small screens: allow vertical scrolling fallback */
+  body.tv-mode .page{
+    height:auto;
+    min-height:100vh;
+    overflow:auto;
+  }
+
+  body.tv-mode .layout{
+    grid-template-columns:1fr;
+  }
+
+  body.tv-mode .lead{
+    aspect-ratio:16/9;
+    height:auto;
+  }
+
+  body.tv-mode .feed-stream{
+    grid-template-columns:1fr;
+  }
+
+  body.tv-mode .feed-stream .magazine-card:nth-child(n+5){
+    display:flex;
+  }
+
+  body.tv-mode .magazine-card{
+    height:auto;
+    flex-direction:column;
+  }
+
+  body.tv-mode .magazine-card .card-media{
+    width:100%;
+    flex:none;
+    aspect-ratio:16/10;
+  }
 }

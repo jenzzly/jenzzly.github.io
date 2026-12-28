@@ -37,7 +37,10 @@
     country: initialCountry,
     platform: initialCategory === 'Technology' ? 'YouTube' : 'Google Search',
     category: initialCategory,
-    activeVideoId: null
+    activeVideoId: null,
+    featuredVideoId: null,
+    tvMode: pageParams.get('tv') === '1' || pageParams.get('tv') === 'true',
+    tvUsedFullscreen: false
   };
 
   let trendData = null;
@@ -49,6 +52,7 @@
   let googleDayIndex = 0;
   let selectionVersion = 0;
   let toastTimer = null;
+  let tvClockTimer = null;
 
   const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
@@ -113,7 +117,13 @@
     <div class="page">
       <div class="topline">
         <span id="today"></span>
-        <span class="topline-live"><i class="live-dot"></i> Live trend desk</span>
+        <span class="topline-right">
+          <span class="tv-clock-wrap" aria-live="off">
+            <span class="tv-live-tag"><i class="live-dot"></i> TV · ON AIR</span>
+            <span id="tv-clock">00:00:00</span>
+          </span>
+          <span class="topline-live"><i class="live-dot"></i> Live trend desk</span>
+        </span>
       </div>
 
       <header class="masthead">
@@ -129,13 +139,19 @@
           WORLD <em>SIGNAL</em>
         </a>
 
-        <form class="search-form masthead-search" id="search-form" role="search">
-          <input class="search-input" id="search-input" type="search"
-                 placeholder="Search trends, videos and headlines…"
-                 autocomplete="off" aria-label="Search loaded trends">
-          <button class="search-submit" type="submit">Search</button>
-          <button class="search-clear" id="search-clear" type="button" hidden>Clear</button>
-        </form>
+        <div class="masthead-actions">
+          <form class="search-form masthead-search" id="search-form" role="search">
+            <input class="search-input" id="search-input" type="search"
+                   placeholder="Search trends, videos and headlines…"
+                   autocomplete="off" aria-label="Search loaded trends">
+            <button class="search-submit" type="submit">Search</button>
+            <button class="search-clear" id="search-clear" type="button" hidden>Clear</button>
+          </form>
+          <button id="tv-toggle" class="tv-toggle" type="button" aria-pressed="false" title="Toggle TV Mode (T)">
+            <span class="tv-toggle-icon" aria-hidden="true">📺</span>
+            <span class="tv-toggle-label">TV Mode</span>
+          </button>
+        </div>
       </header>
 
       <div class="control-bar">
@@ -446,7 +462,84 @@
   }
 
   /* ------------------------------------------------------------------
-     Lead player control (click right-side YouTube item -> play left)
+     TV Mode
+     ------------------------------------------------------------------ */
+  function updateClock() {
+    const el = byId('tv-clock');
+    if (!el) return;
+    el.textContent = new Date().toLocaleTimeString([], {
+      hour: '2-digit',
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false
+    });
+  }
+
+  function startTvClock() {
+    updateClock();
+    clearInterval(tvClockTimer);
+    tvClockTimer = setInterval(updateClock, 1000);
+  }
+
+  function stopTvClock() {
+    clearInterval(tvClockTimer);
+    tvClockTimer = null;
+  }
+
+  function syncTvToggleButton() {
+    const btn = byId('tv-toggle');
+    if (!btn) return;
+    btn.setAttribute('aria-pressed', state.tvMode ? 'true' : 'false');
+    btn.classList.toggle('is-active', state.tvMode);
+    const label = btn.querySelector('.tv-toggle-label');
+    if (label) label.textContent = state.tvMode ? 'Exit TV' : 'TV Mode';
+  }
+
+  function setTvMode(enabled, options = {}) {
+    state.tvMode = !!enabled;
+
+    document.body.classList.toggle('tv-mode', state.tvMode);
+    syncTvToggleButton();
+
+    if (state.tvMode) {
+      startTvClock();
+
+      if (!options.skipFullscreen) {
+        try {
+          if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+            document.documentElement.requestFullscreen()
+              .then(() => { state.tvUsedFullscreen = true; })
+              .catch(() => {});
+          }
+        } catch {}
+      }
+
+      /* Auto-play the country's top video muted so the TV display is live */
+      const hero = byId('lead-video');
+      const lead = document.querySelector('.lead');
+      const hasIframe = hero && hero.querySelector('iframe');
+      if (lead && !lead.classList.contains('is-playing') && !hasIframe) {
+        const id = state.activeVideoId || state.featuredVideoId;
+        if (isValidVideoId(id)) {
+          playLeadVideo(id, { muted: true, scroll: false });
+        }
+      }
+    } else {
+      stopTvClock();
+
+      if (state.tvUsedFullscreen && document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+      state.tvUsedFullscreen = false;
+    }
+  }
+
+  function toggleTvMode() {
+    setTvMode(!state.tvMode);
+  }
+
+  /* ------------------------------------------------------------------
+     Lead player control
      ------------------------------------------------------------------ */
   function syncActiveVideoRow() {
     document.querySelectorAll('#trend-list .trend-row').forEach(row => {
@@ -467,17 +560,28 @@
     const alreadyPlayingSame =
       state.activeVideoId === id &&
       lead.classList.contains('is-playing') &&
-      hero.querySelector('iframe');
+      hero.querySelector('iframe') &&
+      !options.muted &&
+      !options.restart;
 
     state.activeVideoId = id;
     syncActiveVideoRow();
 
-    if (alreadyPlayingSame && !options.restart) return;
+    if (alreadyPlayingSame) return;
+
+    const params = new URLSearchParams({
+      autoplay: '1',
+      controls: '1',
+      rel: '0',
+      playsinline: '1'
+    });
+
+    if (options.muted) params.set('mute', '1');
 
     hero.hidden = false;
     hero.innerHTML = `
       <div class="featured-player">
-        <iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1"
+        <iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?${params.toString()}"
                 title="Playing trending YouTube video"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
@@ -619,6 +723,7 @@
     hero.hidden = true;
     hero.innerHTML = '';
     lead.classList.remove('has-feature-video', 'is-playing');
+    state.featuredVideoId = null;
 
     if (!path) return;
 
@@ -635,6 +740,7 @@
       }
 
       state.activeVideoId = video.id;
+      state.featuredVideoId = video.id;
 
       hero.hidden = false;
       hero.innerHTML = `
@@ -648,6 +754,10 @@
       `;
       lead.classList.add('has-feature-video');
       syncActiveVideoRow();
+
+      if (state.tvMode) {
+        playLeadVideo(video.id, { muted: true, scroll: false });
+      }
     } catch (error) {
       if (version !== selectionVersion) return;
       console.warn('Could not load featured YouTube video:', error);
@@ -1334,6 +1444,39 @@
   const refreshBtn = byId('refresh-trends');
   if (refreshBtn) refreshBtn.addEventListener('click', loadTrends);
 
+  const tvToggleBtn = byId('tv-toggle');
+  if (tvToggleBtn) {
+    tvToggleBtn.addEventListener('click', () => {
+      toggleTvMode();
+    });
+  }
+
+  document.addEventListener('keydown', event => {
+    const target = event.target;
+    const typing = target && (
+      target.tagName === 'INPUT' ||
+      target.tagName === 'TEXTAREA' ||
+      target.tagName === 'SELECT' ||
+      target.isContentEditable
+    );
+
+    if (!typing && (event.key === 't' || event.key === 'T')) {
+      event.preventDefault();
+      toggleTvMode();
+      return;
+    }
+
+    if (event.key === 'Escape' && state.tvMode) {
+      setTvMode(false);
+    }
+  });
+
+  document.addEventListener('fullscreenchange', () => {
+    if (!document.fullscreenElement && state.tvMode && state.tvUsedFullscreen) {
+      setTvMode(false, { skipFullscreen: true });
+    }
+  });
+
   const trendListEl = byId('trend-list');
   if (trendListEl) {
     trendListEl.addEventListener('click', event => {
@@ -1346,7 +1489,7 @@
       if (!isValidVideoId(id)) return;
 
       event.preventDefault();
-      playLeadVideo(id, { scroll: true });
+      playLeadVideo(id, { scroll: !state.tvMode });
     });
   }
 
@@ -1454,6 +1597,13 @@
 
   const nextBtn = byId('feed-next');
   if (nextBtn) nextBtn.addEventListener('click', goNextPage);
+
+  /* Initialize TV mode if ?tv=1 in URL */
+  syncTvToggleButton();
+  if (state.tvMode) {
+    document.body.classList.add('tv-mode');
+    startTvClock();
+  }
 
   loadTrends();
 })();
