@@ -256,6 +256,256 @@
           "imageSource": "연합뉴스"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-28T10:34:56.411Z",
+      "items": [
+        {
+          "title": "여운국",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T09:30:00.000Z",
+          "news": [
+            {
+              "title": "이재명 정부 첫 검찰총장 후보 추천위 시작",
+              "url": "https://imnews.imbc.com/news/2026/society/article/10003636_36918.html",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "이재명 정부 첫 검찰총장 후보 4명 압축…박철우·성창익·여운국·이정현",
+              "url": "https://www.yonhapnewstv.co.kr/news/MYH202612281923489ka",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "[1보] 검찰총장 후보에 이정현·박철우·여운국·성창익",
+              "url": "https://www.yna.co.kr/view/AKR20261228140200004",
+              "source": "연합뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR5gIJ6IqE9MC80xEVBWGprW5F8mqRin0E5_J78iwJyyBiE8bmoahYC05SINEo",
+          "imageSource": "MBC 뉴스"
+        },
+        {
+          "title": "편의점",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T09:30:00.000Z",
+          "news": [
+            {
+              "title": "CU 점주·근무자 4만8천명 개인정보 유출…이달 들어 두 번째(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261228055151030",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "[단독] 고객정보 털려 128억 과징금 맞았는데…GS25, 이번엔 점주 정보 샜다",
+              "url": "https://www.mk.co.kr/news/business/12244213",
+              "source": "매일경제"
+            },
+            {
+              "title": "BGF리테일, 점포 관리 앱 'CU스쿨' 개인정보유출…점주·근무자 4만8469명",
+              "url": "https://www.etnews.com/20261228000203",
+              "source": "전자신문"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzIBudb5Kb98d49yKRY0uUzuNxJAtrQhIucGVpbaEs-6VcvIoygv5IKHszAbM",
+          "imageSource": "연합뉴스"
+        },
+        {
+          "title": "준장",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T09:30:00.000Z",
+          "news": [
+            {
+              "title": "[단독] 육군 준장 심사위원 3개반, 특정 출신은 '절반 이하'",
+              "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548428",
+              "source": "OBS경인TV"
+            },
+            {
+              "title": "육군 장성 진급 인사 앞두고 준장 심사위원 '육사 2·비육사 3' 편성…ROTC 배출 확대 주목",
+              "url": "https://rotcnews.co.kr/View.aspx?No=4376038",
+              "source": "ROTC뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqp_jeui_eL5lV3oXqSnuG_Y5fp5AzE3lMhgrkGXcEL9RF93YKRS9g2eV_swA",
+          "imageSource": "OBS경인TV"
+        },
+        {
+          "title": "노종면",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-28T09:10:00.000Z",
+          "news": [
+            {
+              "title": "노종면 \"李 파기환송 때‥판사 탄핵해 손발 묶자는 얘기 나와\"",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/10003618_36911.html",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "與, 李 재판 막으려 고법 판사 탄핵까지 논의 했다 … \"판사 '손발' 묶어야\"",
+              "url": "https://www.newdaily.co.kr/site/data/html/2026/12/28/2026122850140.html",
+              "source": "뉴데일리"
+            },
+            {
+              "title": "노종면 “이재명 파기환송 당시 ‘고법 판사 탄핵’ 당내 주장도”",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8749737",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScQmk5Q_0ycZD3_FfgU90wBHoCcGD8-M3G0rE91hdmesYpYnDQfM_Ys-p2rRk",
+          "imageSource": "MBC 뉴스"
+        },
+        {
+          "title": "장동혁",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T08:40:00.000Z",
+          "news": [
+            {
+              "title": "[단독] 여당 최고위서 “탄핵소추·법률대리인단, 정치적 메시지·SNS 자제해야”…여론전 속 내부 단속",
+              "url": "https://www.khan.co.kr/article/202612281728001",
+              "source": "경향신문"
+            },
+            {
+              "title": "190㎞ 도보행진 마친 장동혁 “헌재, 권력 눈치 보지 말아야”",
+              "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=00&key=20261229.22005009160",
+              "source": "국제신문"
+            },
+            {
+              "title": "4박 5일 도보투쟁 마친 장동혁 \"커다란 들불 만들 때\"",
+              "url": "https://www.chosun.com/politics/assembly/2026/12/28/67BYMQ3HFFBQDNAOHEWZCWGNUI/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRtL7q03WcoI9Yh6UgX1zz4r9IwwHzgPRNH0c5jrqRFvFqOvEU4-0x-PO7oIoE",
+          "imageSource": "경향신문"
+        },
+        {
+          "title": "이스라엘",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T08:10:00.000Z",
+          "news": [
+            {
+              "title": "추경호 대구광역시장, 이스라엘 신임 대사 접견...경제·문화 교류 논의",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3794461",
+              "source": "국제뉴스"
+            },
+            {
+              "title": "대구시·이스라엘, AI·사이버보안·반도체·바이오 기술 협력 확대 논의",
+              "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095834",
+              "source": "경북일보"
+            },
+            {
+              "title": "추경호 대구시장, 주한 이스라엘 대사 접견… 첨단산업·문화예술 교류 확대 논의",
+              "url": "https://www.omate.kr/news/articleView.html?idxno=60703",
+              "source": "OMATE 시니어"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQsu7WmSeRNotGSJsQTqGAVJjRq6Df2OFs7XSkzHMLrqRgyYoLUPwvY9ziN2gU",
+          "imageSource": "국제뉴스"
+        },
+        {
+          "title": "강남구",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-28T08:00:00.000Z",
+          "news": [
+            {
+              "title": "고가 아파트 톱50, 47개월 만에 최대 하락",
+              "url": "https://www.chosun.com/economy/real_estate/2026/12/28/GEMQIAECPJBS3G2FPY4ZEC64GE/",
+              "source": "조선일보"
+            },
+            {
+              "title": "[포토]서울 아파트값 상승 둔화",
+              "url": "https://www.edaily.co.kr/News/Read?newsId=04050806645683112&mediaCodeNo=257",
+              "source": "이데일리"
+            },
+            {
+              "title": "서울 아파트값, 3주째 내리고 전셋값은 97주째 올랐다",
+              "url": "https://story.pay.naver.com/content/4272",
+              "source": "네이버페이 머니스토리"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjOqHFtDnxTRCbrWLzOgyKLIGlLT9UvXQ_Jb9C4z304uAnRQFPvF-UpKnmBeQ",
+          "imageSource": "조선일보"
+        },
+        {
+          "title": "탄핵",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-28T08:00:00.000Z",
+          "news": [
+            {
+              "title": "\"집중 심리로 3월 선고\"‥\"무리한 소추 각하해야\"",
+              "url": "https://imnews.imbc.com/replay/2026/nw1400/article/10003599_36974.html",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "曺탄핵심판 재판관 회피 없이 진행키로…\"현재 구성대로\"(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261228154351004",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "탄핵소추단 “대법관들 증언해야”…조희대 측 “재판관 2명 회피해야”",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8749749",
+              "source": "KBS 뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbenmDS-6n0N494QSZy7xM8YkhRNggghSum1UF7g_Bqc5jg9QYbLGf3fQX4Rw",
+          "imageSource": "MBC 뉴스"
+        },
+        {
+          "title": "파라타항공",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T08:00:00.000Z",
+          "news": [
+            {
+              "title": "진격의 파라타항공…대한항공 다음으로 국제선 손님 늘었다",
+              "url": "https://www.fnnews.com/news/202612271259243664",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "파라타항공, 국제선 운항 신뢰성 ‘A+’… 취항 1년여 만에 국적사 평균 상회",
+              "url": "https://www.viva100.com/article/20261227500472",
+              "source": "브릿지경제"
+            },
+            {
+              "title": "파라타항공, 정시성·운항 신뢰성 입증…국제선 A+·국내선 A 등급",
+              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261227010010578",
+              "source": "아시아투데이"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMmtvcXOADcoAW-yTO4NvsQWos_2zzpcqPkONnljXezicpI9ffd-0c-K0pBMM",
+          "imageSource": "파이낸셜뉴스"
+        },
+        {
+          "title": "권력 분립",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-28T07:40:00.000Z",
+          "news": [
+            {
+              "title": "與 만난 대학생들, '조희대 탄핵' 쓴소리 \"청취가 소통인 건 아냐\"",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/10003615_36911.html",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "“햄버거에 양심 팔아” “윤어게인 안 하냐”…진보·보수 양측서 공격받는 대학생",
+              "url": "https://www.sedaily.com/article/20131838",
+              "source": "서울경제"
+            },
+            {
+              "title": "오늘도 40여곳 동시다발 학생총회…이 시각 세종대",
+              "url": "https://www.yonhapnewstv.co.kr/news/MYH20261228152232osm",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTT2F2uJRNpjNDGuxxmeLTL_ns9Yl_WAumfRXmKNNTW77yltfp-EzFHHdxlwpk",
+          "imageSource": "MBC 뉴스"
+        }
+      ]
     }
   ]
 }

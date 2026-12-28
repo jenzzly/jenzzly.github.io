@@ -238,6 +238,261 @@
           "imageSource": "Матч ТВ"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-28T10:34:56.411Z",
+      "items": [
+        {
+          "title": "румыния",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-28T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Российская разведка выступила с четким предостережением Польше и Румынии из-за НАТО и Украины",
+              "url": "https://ura.news/news/1053156950",
+              "source": "URA.RU"
+            },
+            {
+              "title": "СВР предупредила о последствиях размещения германо-израильских РЛС в Польше и Румынии",
+              "url": "https://www.interfax.ru/russia/1139338",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "СВР: Германия хочет обезопасить себя за счет Польши и Румынии",
+              "url": "https://vfokuse.mail.ru/articles/69657997-svr-germaniya-hochet-obezopasit-sebya-za-schet-polshi-i-rumynii/",
+              "source": "ВФокусе Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfBR_5F03WUu3Fg0P6w7YnY57vjOrRB0EN0cU8S3JqIWUYpWYLKdIt_gf_vvk",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "керченский пролив",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T10:20:00.000Z",
+          "news": [
+            {
+              "title": "На Крымском мосту возобновили автомобильное движение",
+              "url": "https://www.forbes.ru/society/575348-na-krymskom-mostu-vozobnovili-avtomobil-noe-dvizenie",
+              "source": "Forbes.ru"
+            },
+            {
+              "title": "Движение по Крымскому мосту временно перекрыли",
+              "url": "https://www.fontanka.ru/2026/12/28/76862276/",
+              "source": "ФОНТАНКА.ру"
+            },
+            {
+              "title": "На Крымском мосту второй раз за день восстановили движение",
+              "url": "https://newizv.ru/news/2026-12-25/na-krymskom-mostu-vtoroy-raz-za-den-vosstanovili-dvizhenie-451016",
+              "source": "newizv.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAxBEojQ6mSszG6yJVBT_kOvXb0v6ZqZZo0vAn0Mu3NE0xCh7VKMf7twcNROg",
+          "imageSource": "Forbes.ru"
+        },
+        {
+          "title": "1 января",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Володин перечислил все изменения для россиян с 1 января",
+              "url": "https://ura.news/news/1053156873",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Что изменится для россиян в январе",
+              "url": "https://www.vedomosti.ru/society/articles/2026/12/27/1423214-chto-izmenitsya-v-yanvare",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Увеличен размер страхового возмещения по долгосрочным вкладам и счетам эскроу",
+              "url": "https://sochi.ru/press-sluzhba/novosti/13/301671/",
+              "source": "Администрация города Сочи -"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQk2FQYl7b01enPJbZdMqvr_VBb3p2by43IXrr9qnnzzgWwS5G5X1t30UImXJU",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "проспект шолохова",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Шесть человек пострадали при ночной атаке БПЛА на Ростов-на-Дону",
+              "url": "https://www.interfax.ru/russia/1139286",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "В Смоленской, Ростовской областях и Ставропольском крае звучали взрывы",
+              "url": "https://www.currenttime.tv/a/vzryvy-rossiya-aviazavod-smolensk/33929098.html",
+              "source": "Настоящее Время"
+            },
+            {
+              "title": "На юге России 12 человек пострадали из-за атак ВСУ",
+              "url": "https://www.svoboda.org/a/na-yuge-rossii-devyatj-chelovek-postradali-iz-za-atak-vsu/33929057.html",
+              "source": "Радио Свобода"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRt2Q_Y7RL5Wp9oNrEGxt2b11Uez4Z4513lzrIkqwoChXGdtTHlYYrgAZeQYT0",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "ромелу лукаку",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T10:10:00.000Z",
+          "news": [
+            {
+              "title": "«Сельта» сделала предложение о переходе Ромелу Лукаку — Сабунджуоглу",
+              "url": "https://www.championat.ru/football/news-6757398-selta-sdelala-predlozhenie-o-perehode-romelu-lukaku-sabundzhuoglu.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Лукаку может перейти в клуб РПЛ",
+              "url": "https://www.sportsdaily.ru/news/lukaku-mozhet-perejti-v-klub-rpl/",
+              "source": "Спорт день за днем"
+            },
+            {
+              "title": "ПФК ЦСКА принял решение по трансферу Ромелу Лукаку",
+              "url": "https://football24.ru/allnews/russia/rpl-premier-league/308434-pfk-cska-prinjal-reshenie-po-transferu-romelu-lukaku.html",
+              "source": "Football24.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR6xkVeWc2eQXmDIIw-WUWDQd_ukWRy7lej6R5e7KNFP_AKZ9GMLgDobskHp7s",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "магнитные бури",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-28T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Расписание магнитных бурь с 28 по 31 декабря 2026 года — прогноз по дням",
+              "url": "https://gorod55.ru/news/2026-12-28/raspisanie-magnitnyh-bur-s-28-po-31-dekabrya-2026-goda-prognoz-po-dnyam-5769328",
+              "source": "gorod55.ru"
+            },
+            {
+              "title": "Магнитные бури 27 декабря: что ожидается в Нижнем Новгороде — буря не ожидается",
+              "url": "https://www.opennov.ru/articles/obshchestvo/magnitnye-buri-27-dekabrya-chto-ozhidaetsya-v-nizhnem-novgorode-burya-ne-ozhidaetsya.html",
+              "source": "Открытый Нижний"
+            },
+            {
+              "title": "После шторма — тишина: прогноз магнитных бурь на 26 и 27 декабря 2026",
+              "url": "https://www.rosbalt.ru/news/2026-12-25/posle-shtorma-tishina-prognoz-magnitnyh-bur-na-26-i-27-dekabrya-2026-5767861",
+              "source": "rosbalt.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4arOVhPEUEGsWSSl63WwHjd0V3RdWJa0JmOnhfRGiLela9bMztztYWwDqK4g",
+          "imageSource": "gorod55.ru"
+        },
+        {
+          "title": "тимоти шаламе",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-28T10:00:00.000Z",
+          "news": [
+            {
+              "title": "Тимоти Шаламе поблагодарил поклонников за поздравления с днём рождения и поделился редкими детскими фото",
+              "url": "https://hellomagrussia.ru/zvezdy/novosti-o-zvezdakh/69436-timoti-shalame-poblagodaril-poklonnikov-za-pozdravleniya-s-dnm-rozhdeniya-i-podelilsya-redkimi-detskimi-foto.html",
+              "source": "HELLO! Russia"
+            },
+            {
+              "title": "Финальный трейлер фильма «Не один» демонстрирует аварийную посадку с участием Клебсов.",
+              "url": "https://www.animationmagazine.net/ru/2026/12/not-alone-final-trailer-crash-lands-with-the-klebs/",
+              "source": "Animation Magazine"
+            },
+            {
+              "title": "«Не одни». Трейлер на английском языке",
+              "url": "https://www.kino-teatr.ru/video/66070/",
+              "source": "Кино-Театр.Ру"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ70RGqfd3uGwyZYLNjDYYtiRnOjI5pTJkgp2Fh0XYfOiBIOpabEYLk8FJVLHs",
+          "imageSource": "HELLO! Russia"
+        },
+        {
+          "title": "claude",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T09:50:00.000Z",
+          "news": [
+            {
+              "title": "Anthropic quietly spied on Claude Desktop accounts to hunt resellers, and now it's in damage-control mode",
+              "url": "https://www.digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode/",
+              "source": "Digital Trends"
+            },
+            {
+              "title": "Anthropic disables hidden Claude Desktop 'umber-finch' device check",
+              "url": "https://mlq.ai/news/anthropic-disables-hidden-claude-desktop-umber-finch-device-check/",
+              "source": "MLQ.ai"
+            },
+            {
+              "title": "Anthropic Confirms Claude Desktop Spying Was A Test",
+              "url": "https://www.searchenginejournal.com/anthropic-confirms-claude-desktop-spying-was-a-test/603119/",
+              "source": "Search Engine Journal"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQexcESDDwE44C9439w-Z5Gkj6nQ9rFmc0zsZ-F23v2QL-4nW_7-sj4-jb6it0",
+          "imageSource": "Digital Trends"
+        },
+        {
+          "title": "футбольные трансферы",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T09:40:00.000Z",
+          "news": [
+            {
+              "title": "В «Галатасарай» Батракова перейдет звезда РПЛ, «Динамо» перехватит игрока у «Спартака». Трансферы и слухи дня",
+              "url": "https://sport24.ru/football/article-908635-v-galatasaray-batrakova-pereydet-zvezda-rpl-dinamo-perekhvatit-igroka-u-spartaka-transfery-i-slukhi-dnya",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "Трансферы и слухи за неделю. Внезапная опция «Баварии», сага Винисиуса, россияне в Европе",
+              "url": "https://www.championat.ru/football/article-6756530-futbolnye-transfery-i-sluhi-21-27-dekabrya-2026-kislyak-vinisius-rashford-endrik-myu-real-barselona-bavariya-cska.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Мировые звёзды готовят трансферный бум. В опасности даже «Бавария», «Сити» и «Реал» — блог",
+              "url": "https://www.soccer.ru/blogs/record/1445813/olise-maykl-arsenal",
+              "source": "Soccer.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeBjtWyMcDjpMmLjL_lS35C_A6FNtwOz748hswh_3N2vGxnFNtJOkkZIYjjlE",
+          "imageSource": "Sport24.ru"
+        },
+        {
+          "title": "30 декабря",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-28T09:30:00.000Z",
+          "news": [
+            {
+              "title": "В России началась короткая рабочая неделя",
+              "url": "https://ura.news/news/1053156834",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Жителей Башкирии ждут 11 дней отдыха",
+              "url": "https://bash.news/news/277097-zitelei-baskirii-zdut-11-dnei-otdyxa",
+              "source": "Bash.News"
+            },
+            {
+              "title": "30 декабря не будет сокращенным днем",
+              "url": "https://ykt.ru/a/work30122026",
+              "source": "Ykt.Ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTdw-WymxWiL1Xe9zPYOnbKAntM9ihuzWH6cFjfwJPeAAzPuC1Ou8kIGavVP4o",
+          "imageSource": "URA.RU"
+        }
+      ]
     }
   ]
 }
