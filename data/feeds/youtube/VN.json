@@ -1,6 +1,6 @@
 {
   "country": "VN",
-  "updatedAt": "2026-12-28T21:15:38.226Z",
+  "updatedAt": "2026-12-29T03:49:10.606Z",
   "items": [
     {
       "id": "0yrBnQjpEcc",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2026-12-17T13:09:59Z",
       "thumbnail": "https://i.ytimg.com/vi/0yrBnQjpEcc/maxresdefault.jpg",
-      "views": 6016596,
+      "views": 6112622,
       "url": "https://www.youtube.com/watch?v=0yrBnQjpEcc"
     },
     {
@@ -19,7 +19,7 @@
       "category": "Movies",
       "publishedAt": "2026-12-28T00:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/SN-eNfJ9WuU/maxresdefault.jpg",
-      "views": 77761,
+      "views": 85659,
       "url": "https://www.youtube.com/watch?v=SN-eNfJ9WuU"
     },
     {
@@ -29,7 +29,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T06:14:57Z",
       "thumbnail": "https://i.ytimg.com/vi/fJ_F304ah60/maxresdefault.jpg",
-      "views": 2595832,
+      "views": 2607242,
       "url": "https://www.youtube.com/watch?v=fJ_F304ah60"
     },
     {
@@ -39,7 +39,7 @@
       "category": "Music",
       "publishedAt": "2026-12-09T11:30:20Z",
       "thumbnail": "https://i.ytimg.com/vi/7ysU2cMcmQs/maxresdefault.jpg",
-      "views": 2946938,
+      "views": 3051653,
       "url": "https://www.youtube.com/watch?v=7ysU2cMcmQs"
     },
     {
@@ -49,7 +49,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T15:35:48Z",
       "thumbnail": "https://i.ytimg.com/vi/VhW_eFKwawg/maxresdefault.jpg",
-      "views": 2708764,
+      "views": 2710118,
       "url": "https://www.youtube.com/watch?v=VhW_eFKwawg"
     },
     {
@@ -59,7 +59,7 @@
       "category": "Music",
       "publishedAt": "2026-12-19T10:45:12Z",
       "thumbnail": "https://i.ytimg.com/vi/_5VPYXUK3ow/maxresdefault.jpg",
-      "views": 1291495,
+      "views": 1352562,
       "url": "https://www.youtube.com/watch?v=_5VPYXUK3ow"
     },
     {
@@ -69,28 +69,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T10:00:13Z",
       "thumbnail": "https://i.ytimg.com/vi/pqJ9PoZ0Pr4/maxresdefault.jpg",
-      "views": 1550292,
+      "views": 1559205,
       "url": "https://www.youtube.com/watch?v=pqJ9PoZ0Pr4"
-    },
-    {
-      "id": "xMic80orLIc",
-      "title": "CHẤN ĐỘNG! Ông Lão U70 Hát Đám Cưới – Bước Vào Đường Yêu | Bolero Buồn Thấm Từng Câu",
-      "channel": "ANH BA TRỨNG",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-24T12:30:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/xMic80orLIc/maxresdefault.jpg",
-      "views": 825939,
-      "url": "https://www.youtube.com/watch?v=xMic80orLIc"
-    },
-    {
-      "id": "jF7UkXN-MbM",
-      "title": "(Restream) Vòng quay định mệnh phân chia đội hình Ao Làng DF và trải nghiệm loạt game do fan tự làm.",
-      "channel": "MixiGaming",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T21:39:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/jF7UkXN-MbM/maxresdefault.jpg",
-      "views": 1134759,
-      "url": "https://www.youtube.com/watch?v=jF7UkXN-MbM"
     },
     {
       "id": "Z7AVXHNSbuo",
@@ -99,8 +79,28 @@
       "category": "Music",
       "publishedAt": "2026-12-20T23:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/Z7AVXHNSbuo/maxresdefault.jpg",
-      "views": 1161068,
+      "views": 1255638,
       "url": "https://www.youtube.com/watch?v=Z7AVXHNSbuo"
+    },
+    {
+      "id": "jF7UkXN-MbM",
+      "title": "(Restream) Vòng quay định mệnh phân chia đội hình Ao Làng DF và trải nghiệm loạt game do fan tự làm.",
+      "channel": "MixiGaming",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T21:39:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/jF7UkXN-MbM/maxresdefault.jpg",
+      "views": 1137749,
+      "url": "https://www.youtube.com/watch?v=jF7UkXN-MbM"
+    },
+    {
+      "id": "xMic80orLIc",
+      "title": "CHẤN ĐỘNG! Ông Lão U70 Hát Đám Cưới – Bước Vào Đường Yêu | Bolero Buồn Thấm Từng Câu",
+      "channel": "ANH BA TRỨNG",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-24T12:30:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/xMic80orLIc/maxresdefault.jpg",
+      "views": 852499,
+      "url": "https://www.youtube.com/watch?v=xMic80orLIc"
     },
     {
       "id": "0dGIM0tEGU8",
@@ -109,7 +109,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-27T01:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/0dGIM0tEGU8/maxresdefault.jpg",
-      "views": 435205,
+      "views": 440583,
       "url": "https://www.youtube.com/watch?v=0dGIM0tEGU8"
     },
     {
@@ -119,7 +119,7 @@
       "category": "Music",
       "publishedAt": "2026-12-12T11:15:07Z",
       "thumbnail": "https://i.ytimg.com/vi/EH5SSkLAkCc/maxresdefault.jpg",
-      "views": 5942062,
+      "views": 5982625,
       "url": "https://www.youtube.com/watch?v=EH5SSkLAkCc"
     },
     {
@@ -129,7 +129,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T10:32:02Z",
       "thumbnail": "https://i.ytimg.com/vi/Fn1paz1B7jk/maxresdefault.jpg",
-      "views": 447129,
+      "views": 447483,
       "url": "https://www.youtube.com/watch?v=Fn1paz1B7jk"
     },
     {
@@ -139,7 +139,7 @@
       "category": "Music",
       "publishedAt": "2026-12-16T13:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/oq9xaVm4-rc/maxresdefault.jpg",
-      "views": 2874313,
+      "views": 2906275,
       "url": "https://www.youtube.com/watch?v=oq9xaVm4-rc"
     },
     {
@@ -149,48 +149,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T15:11:29Z",
       "thumbnail": "https://i.ytimg.com/vi/-IFdaDl46EU/maxresdefault.jpg",
-      "views": 408863,
+      "views": 409365,
       "url": "https://www.youtube.com/watch?v=-IFdaDl46EU"
-    },
-    {
-      "id": "XE8y_9oGD2Y",
-      "title": "Mashup: GIÁ NHƯ ANH LÀ EM x ANH ĐAU TỪ LÚC EM ĐI - BÁO BERRY, THIÊN NGA ĐEN aka Lệ Quyên",
-      "channel": "Vie Channel - MUSIC",
-      "category": "Music",
-      "publishedAt": "2026-12-20T04:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/XE8y_9oGD2Y/maxresdefault.jpg",
-      "views": 1145041,
-      "url": "https://www.youtube.com/watch?v=XE8y_9oGD2Y"
-    },
-    {
-      "id": "vKhEwAI9WzY",
-      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
-      "channel": "Gamer Robot",
-      "category": "Gaming",
-      "publishedAt": "2026-12-22T03:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
-      "views": 7793007,
-      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
-    },
-    {
-      "id": "i2YzS34csfs",
-      "title": "MASHUP 3 IN1 - Xin Đừng Rời Xa Anh x Yêu Bằng Mắt x Em Ơi Đừng Sầu (Orinn Remix)",
-      "channel": "Orinn Mix",
-      "category": "Music",
-      "publishedAt": "2026-12-20T11:06:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/i2YzS34csfs/maxresdefault.jpg",
-      "views": 390485,
-      "url": "https://www.youtube.com/watch?v=i2YzS34csfs"
-    },
-    {
-      "id": "H-51aBj8Hgo",
-      "title": "Chơi HE ATE THEM Phần 3 Gặp Quái Vật Ma Heo Ám bqThanh & Ốc Sợ Khóc Thét",
-      "channel": "bqThanh",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T10:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/H-51aBj8Hgo/maxresdefault.jpg",
-      "views": 491993,
-      "url": "https://www.youtube.com/watch?v=H-51aBj8Hgo"
     },
     {
       "id": "sVdAbjsnIH4",
@@ -199,8 +159,48 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-22T22:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/sVdAbjsnIH4/maxresdefault.jpg",
-      "views": 205277,
+      "views": 234399,
       "url": "https://www.youtube.com/watch?v=sVdAbjsnIH4"
+    },
+    {
+      "id": "vKhEwAI9WzY",
+      "title": "VENOM REWORK TRAILER + SHOWCASE | Blox Fruits",
+      "channel": "Gamer Robot",
+      "category": "Gaming",
+      "publishedAt": "2026-12-22T03:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/vKhEwAI9WzY/maxresdefault.jpg",
+      "views": 7806429,
+      "url": "https://www.youtube.com/watch?v=vKhEwAI9WzY"
+    },
+    {
+      "id": "XE8y_9oGD2Y",
+      "title": "Mashup: GIÁ NHƯ ANH LÀ EM x ANH ĐAU TỪ LÚC EM ĐI - BÁO BERRY, THIÊN NGA ĐEN aka Lệ Quyên",
+      "channel": "Vie Channel - MUSIC",
+      "category": "Music",
+      "publishedAt": "2026-12-20T04:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/XE8y_9oGD2Y/maxresdefault.jpg",
+      "views": 1158983,
+      "url": "https://www.youtube.com/watch?v=XE8y_9oGD2Y"
+    },
+    {
+      "id": "H-51aBj8Hgo",
+      "title": "Chơi HE ATE THEM Phần 3 Gặp Quái Vật Ma Heo Ám bqThanh & Ốc Sợ Khóc Thét",
+      "channel": "bqThanh",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T10:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/H-51aBj8Hgo/maxresdefault.jpg",
+      "views": 497045,
+      "url": "https://www.youtube.com/watch?v=H-51aBj8Hgo"
+    },
+    {
+      "id": "i2YzS34csfs",
+      "title": "MASHUP 3 IN1 - Xin Đừng Rời Xa Anh x Yêu Bằng Mắt x Em Ơi Đừng Sầu (Orinn Remix)",
+      "channel": "Orinn Mix",
+      "category": "Music",
+      "publishedAt": "2026-12-20T11:06:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/i2YzS34csfs/maxresdefault.jpg",
+      "views": 407415,
+      "url": "https://www.youtube.com/watch?v=i2YzS34csfs"
     },
     {
       "id": "WkO7vJ-SCbQ",
@@ -209,7 +209,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-26T09:45:26Z",
       "thumbnail": "https://i.ytimg.com/vi/WkO7vJ-SCbQ/maxresdefault.jpg",
-      "views": 777333,
+      "views": 783289,
       "url": "https://www.youtube.com/watch?v=WkO7vJ-SCbQ"
     },
     {
@@ -219,7 +219,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-21T01:15:43Z",
       "thumbnail": "https://i.ytimg.com/vi/2vyquYUOpEQ/maxresdefault.jpg",
-      "views": 596196,
+      "views": 627694,
       "url": "https://www.youtube.com/watch?v=2vyquYUOpEQ"
     },
     {
@@ -229,7 +229,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T08:44:36Z",
       "thumbnail": "https://i.ytimg.com/vi/cJRgU21UD74/maxresdefault.jpg",
-      "views": 2460519,
+      "views": 2486772,
       "url": "https://www.youtube.com/watch?v=cJRgU21UD74"
     },
     {
@@ -239,28 +239,8 @@
       "category": "Music",
       "publishedAt": "2026-12-23T04:00:55Z",
       "thumbnail": "https://i.ytimg.com/vi/_gH3ZlYIyds/maxresdefault.jpg",
-      "views": 278968,
+      "views": 291626,
       "url": "https://www.youtube.com/watch?v=_gH3ZlYIyds"
-    },
-    {
-      "id": "McoxmtWCFnU",
-      "title": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
-      "channel": "Garena Liên Quân Mobile",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T15:33:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/McoxmtWCFnU/maxresdefault.jpg",
-      "views": 836677,
-      "url": "https://www.youtube.com/watch?v=McoxmtWCFnU"
-    },
-    {
-      "id": "WT6i8fmTsHU",
-      "title": "THÊM MỘT CHÚT - WILL ft THỎ DA LAB (Official Music Video)",
-      "channel": "Will Official",
-      "category": "Music",
-      "publishedAt": "2026-12-25T12:59:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/WT6i8fmTsHU/maxresdefault.jpg",
-      "views": 402502,
-      "url": "https://www.youtube.com/watch?v=WT6i8fmTsHU"
     },
     {
       "id": "VlakyosYoak",
@@ -269,18 +249,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T13:14:17Z",
       "thumbnail": "https://i.ytimg.com/vi/VlakyosYoak/maxresdefault.jpg",
-      "views": 324349,
+      "views": 333322,
       "url": "https://www.youtube.com/watch?v=VlakyosYoak"
     },
     {
-      "id": "VX_6k5Hwu2U",
-      "title": "NEGAV - Anh Đã Xứng Đáng Với Em Chưa? (prod. by KADO) | OFFICIAL MUSIC VIDEO",
-      "channel": "Negav",
+      "id": "WT6i8fmTsHU",
+      "title": "THÊM MỘT CHÚT - WILL ft THỎ DA LAB (Official Music Video)",
+      "channel": "Will Official",
       "category": "Music",
-      "publishedAt": "2026-12-17T13:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/VX_6k5Hwu2U/maxresdefault.jpg",
-      "views": 1666058,
-      "url": "https://www.youtube.com/watch?v=VX_6k5Hwu2U"
+      "publishedAt": "2026-12-25T12:59:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/WT6i8fmTsHU/maxresdefault.jpg",
+      "views": 415647,
+      "url": "https://www.youtube.com/watch?v=WT6i8fmTsHU"
+    },
+    {
+      "id": "McoxmtWCFnU",
+      "title": "🔴 TRỰC TIẾP: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "channel": "Garena Liên Quân Mobile",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T15:33:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/McoxmtWCFnU/maxresdefault.jpg",
+      "views": 836908,
+      "url": "https://www.youtube.com/watch?v=McoxmtWCFnU"
+    },
+    {
+      "id": "FsC4_f2eRGc",
+      "title": "JACK - J97 | NGÀY LÀNH THÁNG TỐT | Lyric Video",
+      "channel": "J97",
+      "category": "Music",
+      "publishedAt": "2026-12-28T13:09:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/FsC4_f2eRGc/maxresdefault.jpg",
+      "views": 419937,
+      "url": "https://www.youtube.com/watch?v=FsC4_f2eRGc"
     },
     {
       "id": "z2rZ1IOmSz4",
@@ -289,18 +289,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T11:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/z2rZ1IOmSz4/maxresdefault.jpg",
-      "views": 378268,
+      "views": 380291,
       "url": "https://www.youtube.com/watch?v=z2rZ1IOmSz4"
     },
     {
-      "id": "vapbGmiF7I0",
-      "title": "NHẠC REMIX TIKTOK TRIỆU VIEW - BXH Nhạc Trẻ Remix Hay Nhất Hiện Nay - Top 20 Nhạc Hot TikTok 2027",
-      "channel": "Ness Remix",
+      "id": "VX_6k5Hwu2U",
+      "title": "NEGAV - Anh Đã Xứng Đáng Với Em Chưa? (prod. by KADO) | OFFICIAL MUSIC VIDEO",
+      "channel": "Negav",
       "category": "Music",
-      "publishedAt": "2026-12-27T00:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/vapbGmiF7I0/maxresdefault.jpg",
-      "views": 395097,
-      "url": "https://www.youtube.com/watch?v=vapbGmiF7I0"
+      "publishedAt": "2026-12-17T13:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/VX_6k5Hwu2U/maxresdefault.jpg",
+      "views": 1678982,
+      "url": "https://www.youtube.com/watch?v=VX_6k5Hwu2U"
     },
     {
       "id": "-v7OuzBpZWk",
@@ -309,7 +309,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-25T12:10:05Z",
       "thumbnail": "https://i.ytimg.com/vi/-v7OuzBpZWk/maxresdefault.jpg",
-      "views": 302975,
+      "views": 304947,
       "url": "https://www.youtube.com/watch?v=-v7OuzBpZWk"
     },
     {
@@ -319,7 +319,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-16T10:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/Q4m2MrmOmSg/maxresdefault.jpg",
-      "views": 596117,
+      "views": 609194,
       "url": "https://www.youtube.com/watch?v=Q4m2MrmOmSg"
     },
     {
@@ -329,18 +329,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T13:02:22Z",
       "thumbnail": "https://i.ytimg.com/vi/g1LdIqnrF9g/maxresdefault.jpg",
-      "views": 215800,
+      "views": 217772,
       "url": "https://www.youtube.com/watch?v=g1LdIqnrF9g"
     },
     {
-      "id": "jXztUISndbE",
-      "title": "Đặc Quyền - Thỏ Da LAB x Hà An Huy (Lyrics Video)",
-      "channel": "Da LAB Official",
+      "id": "vapbGmiF7I0",
+      "title": "NHẠC REMIX TIKTOK TRIỆU VIEW - BXH Nhạc Trẻ Remix Hay Nhất Hiện Nay - Top 20 Nhạc Hot TikTok 2027",
+      "channel": "Ness Remix",
       "category": "Music",
-      "publishedAt": "2026-12-21T14:12:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/jXztUISndbE/maxresdefault.jpg",
-      "views": 772702,
-      "url": "https://www.youtube.com/watch?v=jXztUISndbE"
+      "publishedAt": "2026-12-27T00:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/vapbGmiF7I0/maxresdefault.jpg",
+      "views": 398336,
+      "url": "https://www.youtube.com/watch?v=vapbGmiF7I0"
     },
     {
       "id": "gjGWk0R1uqs",
@@ -349,7 +349,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T03:20:24Z",
       "thumbnail": "https://i.ytimg.com/vi/gjGWk0R1uqs/maxresdefault.jpg",
-      "views": 419625,
+      "views": 422315,
       "url": "https://www.youtube.com/watch?v=gjGWk0R1uqs"
     },
     {
@@ -359,7 +359,7 @@
       "category": "Music",
       "publishedAt": "2026-12-18T02:39:18Z",
       "thumbnail": "https://i.ytimg.com/vi/mjKAnoTiamc/maxresdefault.jpg",
-      "views": 407335,
+      "views": 420664,
       "url": "https://www.youtube.com/watch?v=mjKAnoTiamc"
     },
     {
@@ -369,28 +369,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T22:27:58Z",
       "thumbnail": "https://i.ytimg.com/vi/ibPOA1I6cO8/maxresdefault.jpg",
-      "views": 517627,
+      "views": 519037,
       "url": "https://www.youtube.com/watch?v=ibPOA1I6cO8"
     },
     {
-      "id": "FsC4_f2eRGc",
-      "title": "JACK - J97 | NGÀY LÀNH THÁNG TỐT | Lyric Video",
-      "channel": "J97",
+      "id": "jXztUISndbE",
+      "title": "Đặc Quyền - Thỏ Da LAB x Hà An Huy (Lyrics Video)",
+      "channel": "Da LAB Official",
       "category": "Music",
-      "publishedAt": "2026-12-28T13:09:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/FsC4_f2eRGc/maxresdefault.jpg",
-      "views": 343042,
-      "url": "https://www.youtube.com/watch?v=FsC4_f2eRGc"
+      "publishedAt": "2026-12-21T14:12:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/jXztUISndbE/maxresdefault.jpg",
+      "views": 776698,
+      "url": "https://www.youtube.com/watch?v=jXztUISndbE"
     },
     {
-      "id": "cX5GUjmLfuU",
-      "title": "[GAME CẤM] Đừng Xin Quà Ông Già Noel Này🙏💀JayGray Bỏ Chạy Lúc 12:00 Đêm Khỏi Kẻ Giả Mạo Trong ROBLOX",
-      "channel": "JayGrayVN",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T11:36:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/cX5GUjmLfuU/maxresdefault.jpg",
-      "views": 286093,
-      "url": "https://www.youtube.com/watch?v=cX5GUjmLfuU"
+      "id": "fGgIe4W4LcY",
+      "title": "[Free Fire] Leo Top Súng Bằng “Skin Chim Bói Cá Hừng Đông Mới Ra” Gánh Team Thế Giới Top 1 26Kill !",
+      "channel": "CULÌ VLog",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-26T04:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/fGgIe4W4LcY/maxresdefault.jpg",
+      "views": 343954,
+      "url": "https://www.youtube.com/watch?v=fGgIe4W4LcY"
     },
     {
       "id": "YHRwhV-h5m8",
@@ -399,18 +399,18 @@
       "category": "Music",
       "publishedAt": "2026-12-22T04:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/YHRwhV-h5m8/maxresdefault.jpg",
-      "views": 449620,
+      "views": 461344,
       "url": "https://www.youtube.com/watch?v=YHRwhV-h5m8"
     },
     {
-      "id": "2KvvCU4-Ng8",
-      "title": "Nó Có Cắn Không Vậy ?",
-      "channel": "HK15",
+      "id": "cX5GUjmLfuU",
+      "title": "[GAME CẤM] Đừng Xin Quà Ông Già Noel Này🙏💀JayGray Bỏ Chạy Lúc 12:00 Đêm Khỏi Kẻ Giả Mạo Trong ROBLOX",
+      "channel": "JayGrayVN",
       "category": "Gaming",
-      "publishedAt": "2026-12-25T11:30:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/2KvvCU4-Ng8/maxresdefault.jpg",
-      "views": 348386,
-      "url": "https://www.youtube.com/watch?v=2KvvCU4-Ng8"
+      "publishedAt": "2026-12-25T11:36:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/cX5GUjmLfuU/maxresdefault.jpg",
+      "views": 287871,
+      "url": "https://www.youtube.com/watch?v=cX5GUjmLfuU"
     },
     {
       "id": "70r_9ENVIyE",
@@ -419,8 +419,28 @@
       "category": "Music",
       "publishedAt": "2026-12-17T13:13:32Z",
       "thumbnail": "https://i.ytimg.com/vi/70r_9ENVIyE/maxresdefault.jpg",
-      "views": 973648,
+      "views": 981169,
       "url": "https://www.youtube.com/watch?v=70r_9ENVIyE"
+    },
+    {
+      "id": "2KvvCU4-Ng8",
+      "title": "Nó Có Cắn Không Vậy ?",
+      "channel": "HK15",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T11:30:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/2KvvCU4-Ng8/maxresdefault.jpg",
+      "views": 349584,
+      "url": "https://www.youtube.com/watch?v=2KvvCU4-Ng8"
+    },
+    {
+      "id": "kq89amGv93Y",
+      "title": "Người Tình Mùa Đông | Tuyệt Phẩm Trữ Tình | Thanh Tú [Phố Nhạc Việt] Hát Rất Hay",
+      "channel": "PHỐ NHẠC VIỆT",
+      "category": "Music",
+      "publishedAt": "2026-12-23T12:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/kq89amGv93Y/maxresdefault.jpg",
+      "views": 401401,
+      "url": "https://www.youtube.com/watch?v=kq89amGv93Y"
     },
     {
       "id": "WcF3jDeaoVs",
@@ -429,7 +449,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T10:45:23Z",
       "thumbnail": "https://i.ytimg.com/vi/WcF3jDeaoVs/maxresdefault.jpg",
-      "views": 277679,
+      "views": 278675,
       "url": "https://www.youtube.com/watch?v=WcF3jDeaoVs"
     },
     {
@@ -439,28 +459,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-25T10:22:09Z",
       "thumbnail": "https://i.ytimg.com/vi/FJM61ZjqZlY/maxresdefault.jpg",
-      "views": 342453,
+      "views": 346163,
       "url": "https://www.youtube.com/watch?v=FJM61ZjqZlY"
-    },
-    {
-      "id": "fGgIe4W4LcY",
-      "title": "[Free Fire] Leo Top Súng Bằng “Skin Chim Bói Cá Hừng Đông Mới Ra” Gánh Team Thế Giới Top 1 26Kill !",
-      "channel": "CULÌ VLog",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-26T04:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/fGgIe4W4LcY/maxresdefault.jpg",
-      "views": 341314,
-      "url": "https://www.youtube.com/watch?v=fGgIe4W4LcY"
-    },
-    {
-      "id": "v2m2QlBJZuQ",
-      "title": "Chạm Khẽ Tim Anh Một Chút Thôi (ST: Tăng Nhật Tuệ) | Remake by MarchGMusic #MGM",
-      "channel": "MarchGMusic",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-16T12:15:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/v2m2QlBJZuQ/maxresdefault.jpg",
-      "views": 300582,
-      "url": "https://www.youtube.com/watch?v=v2m2QlBJZuQ"
     },
     {
       "id": "f6Ov6fDB5fo",
@@ -469,18 +469,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T04:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/f6Ov6fDB5fo/maxresdefault.jpg",
-      "views": 350098,
+      "views": 352784,
       "url": "https://www.youtube.com/watch?v=f6Ov6fDB5fo"
     },
     {
-      "id": "kq89amGv93Y",
-      "title": "Người Tình Mùa Đông | Tuyệt Phẩm Trữ Tình | Thanh Tú [Phố Nhạc Việt] Hát Rất Hay",
-      "channel": "PHỐ NHẠC VIỆT",
-      "category": "Music",
-      "publishedAt": "2026-12-23T12:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/kq89amGv93Y/maxresdefault.jpg",
-      "views": 380396,
-      "url": "https://www.youtube.com/watch?v=kq89amGv93Y"
+      "id": "v2m2QlBJZuQ",
+      "title": "Chạm Khẽ Tim Anh Một Chút Thôi (ST: Tăng Nhật Tuệ) | Remake by MarchGMusic #MGM",
+      "channel": "MarchGMusic",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-16T12:15:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/v2m2QlBJZuQ/maxresdefault.jpg",
+      "views": 307956,
+      "url": "https://www.youtube.com/watch?v=v2m2QlBJZuQ"
     },
     {
       "id": "GfuOWwb5IXQ",
@@ -489,28 +489,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T08:36:49Z",
       "thumbnail": "https://i.ytimg.com/vi/GfuOWwb5IXQ/maxresdefault.jpg",
-      "views": 169519,
+      "views": 169632,
       "url": "https://www.youtube.com/watch?v=GfuOWwb5IXQ"
-    },
-    {
-      "id": "vs5vbXL7Yf0",
-      "title": "Em Giờ Là Vợ Người Ta - Đi Hát Đám Cưới… Ai Ngờ Cô Dâu Là Người Yêu Cũ | Hoàng K Official",
-      "channel": "Hoàng K Official",
-      "category": "Music",
-      "publishedAt": "2026-12-19T12:54:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/vs5vbXL7Yf0/maxresdefault.jpg",
-      "views": 634533,
-      "url": "https://www.youtube.com/watch?v=vs5vbXL7Yf0"
-    },
-    {
-      "id": "LSKR1NUtAM4",
-      "title": "$100 Every Second You Survive 6 Stars",
-      "channel": "MrBeast Gaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-19T17:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/maxresdefault.jpg",
-      "views": 45842595,
-      "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
     },
     {
       "id": "3FwsSkEui6Q",
@@ -519,118 +499,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-25T10:00:17Z",
       "thumbnail": "https://i.ytimg.com/vi/3FwsSkEui6Q/maxresdefault.jpg",
-      "views": 122387,
+      "views": 142974,
       "url": "https://www.youtube.com/watch?v=3FwsSkEui6Q"
     },
     {
-      "id": "gSCwIGKXgeI",
-      "title": "[NGÀY 4] CHUNG KẾT FC PRO ALL-STAR 2026 | 3 VIỆT NAM – 1 HÀN QUỐC: QUYẾT CHIẾN NGÔI VƯƠNG!",
-      "channel": "EA Sports FC Online Vietnam",
+      "id": "LSKR1NUtAM4",
+      "title": "$100 Every Second You Survive 6 Stars",
+      "channel": "MrBeast Gaming",
       "category": "Gaming",
-      "publishedAt": "2026-12-20T10:39:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/gSCwIGKXgeI/maxresdefault.jpg",
-      "views": 883877,
-      "url": "https://www.youtube.com/watch?v=gSCwIGKXgeI"
-    },
-    {
-      "id": "0o6fXL-j-ZE",
-      "title": "SỢI NHỚ SỢI THƯƠNG (Phối Mới Cực Hay) | Tình Xa Mà Thương Lại Gần | Sáng tác: Phan Huỳnh Điểu",
-      "channel": "2032 Studio",
-      "category": "Music",
-      "publishedAt": "2026-12-15T11:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/0o6fXL-j-ZE/maxresdefault.jpg",
-      "views": 605914,
-      "url": "https://www.youtube.com/watch?v=0o6fXL-j-ZE"
-    },
-    {
-      "id": "Fq5xG1TWfA4",
-      "title": "Chủ nhật phải 1000đ: 200đ hoặc 8 tiếng",
-      "channel": "Em Chè ĐTCL",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T09:37:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/Fq5xG1TWfA4/maxresdefault.jpg",
-      "views": 205659,
-      "url": "https://www.youtube.com/watch?v=Fq5xG1TWfA4"
-    },
-    {
-      "id": "bKJHKgKvXtg",
-      "title": "Họ Nói Thương Em Remix (Bản Hot TikTok) - Lương Quý Tuấn | Họ Nói Sẽ Xây Lâu Đài Nơi Hành Trang...",
-      "channel": "VuNhann Music",
-      "category": "Music",
-      "publishedAt": "2026-12-12T05:06:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/bKJHKgKvXtg/maxresdefault.jpg",
-      "views": 1734938,
-      "url": "https://www.youtube.com/watch?v=bKJHKgKvXtg"
-    },
-    {
-      "id": "9CjvXfRK684",
-      "title": "100 HÌNH DẠNG GILLA VR THE HOB VÀ 2011 JUPITER INCIDENT BỊ BỎ RƠI ĐƯỢC SLENDERMAN TÌM THẤY",
-      "channel": "SlenderMan™",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T11:00:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/9CjvXfRK684/maxresdefault.jpg",
-      "views": 251489,
-      "url": "https://www.youtube.com/watch?v=9CjvXfRK684"
-    },
-    {
-      "id": "D9g-9qLPL3E",
-      "title": "Không Môn Đăng Hộ Đối Remix | Nguyễn Vĩ| Lưu Chí Vỹ Cover ",
-      "channel": "Lưu Chí Vỹ Official",
-      "category": "Music",
-      "publishedAt": "2026-12-23T12:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/D9g-9qLPL3E/maxresdefault.jpg",
-      "views": 272845,
-      "url": "https://www.youtube.com/watch?v=D9g-9qLPL3E"
-    },
-    {
-      "id": "Dy1dwW1F9GQ",
-      "title": "Tìm Kẻ Ngố Tàu",
-      "channel": "HK15 plays",
-      "category": "Music",
-      "publishedAt": "2026-12-25T04:30:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/Dy1dwW1F9GQ/maxresdefault.jpg",
-      "views": 385517,
-      "url": "https://www.youtube.com/watch?v=Dy1dwW1F9GQ"
-    },
-    {
-      "id": "ecu83VE2Keo",
-      "title": "Vườn Lửa Địa Đàng - Đạt G ft. Song Luân | Chapter 4: \"Những Đứa Trẻ Vỡ Tim\"",
-      "channel": "DatG Music",
-      "category": "Music",
-      "publishedAt": "2026-12-18T13:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/ecu83VE2Keo/maxresdefault.jpg",
-      "views": 566699,
-      "url": "https://www.youtube.com/watch?v=ecu83VE2Keo"
-    },
-    {
-      "id": "1h5LmwbFsKI",
-      "title": "Trọn bộ phá đảo 100% GTA 6!",
-      "channel": "Cá Khô",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T13:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/1h5LmwbFsKI/sddefault.jpg",
-      "views": 236412,
-      "url": "https://www.youtube.com/watch?v=1h5LmwbFsKI"
-    },
-    {
-      "id": "mNXuYCru-pc",
-      "title": "Xích Linh ( 赤伶 ) - Kasber Remix | Nhạc Trung Remix Hot TikTok Tu Tiên 2026",
-      "channel": "Kasber",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-15T10:24:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/mNXuYCru-pc/maxresdefault.jpg",
-      "views": 700542,
-      "url": "https://www.youtube.com/watch?v=mNXuYCru-pc"
-    },
-    {
-      "id": "6fqXc5raTmo",
-      "title": "TẤT CẢ MỌI THỨ VỀ UPDATE BLOXFRUIT | REWORK SEA EVENT, DUNGEON VÀ NHỮNG DỰ ÁN MA TRONG TƯƠNG LAI ?",
-      "channel": "Noop BloxFruit",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:26:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/6fqXc5raTmo/maxresdefault.jpg",
-      "views": 293766,
-      "url": "https://www.youtube.com/watch?v=6fqXc5raTmo"
+      "publishedAt": "2026-12-19T17:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/LSKR1NUtAM4/maxresdefault.jpg",
+      "views": 46052871,
+      "url": "https://www.youtube.com/watch?v=LSKR1NUtAM4"
     },
     {
       "id": "GB1Gd1bljV8",
@@ -639,18 +519,18 @@
       "category": "Music",
       "publishedAt": "2026-12-23T02:57:22Z",
       "thumbnail": "https://i.ytimg.com/vi/GB1Gd1bljV8/maxresdefault.jpg",
-      "views": 115516,
+      "views": 126231,
       "url": "https://www.youtube.com/watch?v=GB1Gd1bljV8"
     },
     {
-      "id": "ZqCjH-OKuAE",
-      "title": "Ils Pensaient que j'étais Faible, jusqu'à ce que j'enlève ma Veste de 1 000 KG...",
-      "channel": "Shado Roblox",
+      "id": "gSCwIGKXgeI",
+      "title": "[NGÀY 4] CHUNG KẾT FC PRO ALL-STAR 2026 | 3 VIỆT NAM – 1 HÀN QUỐC: QUYẾT CHIẾN NGÔI VƯƠNG!",
+      "channel": "EA Sports FC Online Vietnam",
       "category": "Gaming",
-      "publishedAt": "2026-12-24T11:05:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZqCjH-OKuAE/maxresdefault.jpg",
-      "views": 2334786,
-      "url": "https://www.youtube.com/watch?v=ZqCjH-OKuAE"
+      "publishedAt": "2026-12-20T10:39:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/gSCwIGKXgeI/maxresdefault.jpg",
+      "views": 884067,
+      "url": "https://www.youtube.com/watch?v=gSCwIGKXgeI"
     },
     {
       "id": "7paXVgQchyw",
@@ -659,18 +539,78 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-18T09:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/7paXVgQchyw/maxresdefault.jpg",
-      "views": 180433,
+      "views": 196503,
       "url": "https://www.youtube.com/watch?v=7paXVgQchyw"
     },
     {
-      "id": "hOjw_VKYGj4",
-      "title": "MINECRAFT LUYỆN THÚ SƯ * TẬP 18 | BỘ TỨ LINH THÚ MỚI CHÍNH THỨC VỀ ĐỘI VỚI NHIỀU NĂNG LỰC MỚI😎🤩",
-      "channel": "Lộc Zutaki",
+      "id": "Fq5xG1TWfA4",
+      "title": "Chủ nhật phải 1000đ: 200đ hoặc 8 tiếng",
+      "channel": "Em Chè ĐTCL",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T03:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/hOjw_VKYGj4/maxresdefault.jpg",
-      "views": 208179,
-      "url": "https://www.youtube.com/watch?v=hOjw_VKYGj4"
+      "publishedAt": "2026-12-28T09:37:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/Fq5xG1TWfA4/maxresdefault.jpg",
+      "views": 207805,
+      "url": "https://www.youtube.com/watch?v=Fq5xG1TWfA4"
+    },
+    {
+      "id": "vs5vbXL7Yf0",
+      "title": "Em Giờ Là Vợ Người Ta - Đi Hát Đám Cưới… Ai Ngờ Cô Dâu Là Người Yêu Cũ | Hoàng K Official",
+      "channel": "Hoàng K Official",
+      "category": "Music",
+      "publishedAt": "2026-12-19T12:54:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/vs5vbXL7Yf0/maxresdefault.jpg",
+      "views": 644496,
+      "url": "https://www.youtube.com/watch?v=vs5vbXL7Yf0"
+    },
+    {
+      "id": "9CjvXfRK684",
+      "title": "100 HÌNH DẠNG GILLA VR THE HOB VÀ 2011 JUPITER INCIDENT BỊ BỎ RƠI ĐƯỢC SLENDERMAN TÌM THẤY",
+      "channel": "SlenderMan™",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T11:00:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/9CjvXfRK684/maxresdefault.jpg",
+      "views": 252634,
+      "url": "https://www.youtube.com/watch?v=9CjvXfRK684"
+    },
+    {
+      "id": "0o6fXL-j-ZE",
+      "title": "SỢI NHỚ SỢI THƯƠNG (Phối Mới Cực Hay) | Tình Xa Mà Thương Lại Gần | Sáng tác: Phan Huỳnh Điểu",
+      "channel": "2032 Studio",
+      "category": "Music",
+      "publishedAt": "2026-12-15T11:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/0o6fXL-j-ZE/maxresdefault.jpg",
+      "views": 619228,
+      "url": "https://www.youtube.com/watch?v=0o6fXL-j-ZE"
+    },
+    {
+      "id": "Dy1dwW1F9GQ",
+      "title": "Tìm Kẻ Ngố Tàu",
+      "channel": "HK15 plays",
+      "category": "Music",
+      "publishedAt": "2026-12-25T04:30:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/Dy1dwW1F9GQ/maxresdefault.jpg",
+      "views": 387041,
+      "url": "https://www.youtube.com/watch?v=Dy1dwW1F9GQ"
+    },
+    {
+      "id": "D9g-9qLPL3E",
+      "title": "Không Môn Đăng Hộ Đối Remix | Nguyễn Vĩ| Lưu Chí Vỹ Cover ",
+      "channel": "Lưu Chí Vỹ Official",
+      "category": "Music",
+      "publishedAt": "2026-12-23T12:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/D9g-9qLPL3E/maxresdefault.jpg",
+      "views": 282337,
+      "url": "https://www.youtube.com/watch?v=D9g-9qLPL3E"
+    },
+    {
+      "id": "1h5LmwbFsKI",
+      "title": "Trọn bộ phá đảo 100% GTA 6!",
+      "channel": "Cá Khô",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T13:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/1h5LmwbFsKI/sddefault.jpg",
+      "views": 239787,
+      "url": "https://www.youtube.com/watch?v=1h5LmwbFsKI"
     },
     {
       "id": "RO4rU1Crs9Q",
@@ -679,8 +619,68 @@
       "category": "Music",
       "publishedAt": "2026-12-25T23:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/RO4rU1Crs9Q/maxresdefault.jpg",
-      "views": 246778,
+      "views": 262135,
       "url": "https://www.youtube.com/watch?v=RO4rU1Crs9Q"
+    },
+    {
+      "id": "ZqCjH-OKuAE",
+      "title": "Ils Pensaient que j'étais Faible, jusqu'à ce que j'enlève ma Veste de 1 000 KG...",
+      "channel": "Shado Roblox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T11:05:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZqCjH-OKuAE/maxresdefault.jpg",
+      "views": 2380530,
+      "url": "https://www.youtube.com/watch?v=ZqCjH-OKuAE"
+    },
+    {
+      "id": "bKJHKgKvXtg",
+      "title": "Họ Nói Thương Em Remix (Bản Hot TikTok) - Lương Quý Tuấn | Họ Nói Sẽ Xây Lâu Đài Nơi Hành Trang...",
+      "channel": "VuNhann Music",
+      "category": "Music",
+      "publishedAt": "2026-12-12T05:06:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/bKJHKgKvXtg/maxresdefault.jpg",
+      "views": 1759273,
+      "url": "https://www.youtube.com/watch?v=bKJHKgKvXtg"
+    },
+    {
+      "id": "6fqXc5raTmo",
+      "title": "TẤT CẢ MỌI THỨ VỀ UPDATE BLOXFRUIT | REWORK SEA EVENT, DUNGEON VÀ NHỮNG DỰ ÁN MA TRONG TƯƠNG LAI ?",
+      "channel": "Noop BloxFruit",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T11:26:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/6fqXc5raTmo/maxresdefault.jpg",
+      "views": 294496,
+      "url": "https://www.youtube.com/watch?v=6fqXc5raTmo"
+    },
+    {
+      "id": "ecu83VE2Keo",
+      "title": "Vườn Lửa Địa Đàng - Đạt G ft. Song Luân | Chapter 4: \"Những Đứa Trẻ Vỡ Tim\"",
+      "channel": "DatG Music",
+      "category": "Music",
+      "publishedAt": "2026-12-18T13:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/ecu83VE2Keo/maxresdefault.jpg",
+      "views": 573625,
+      "url": "https://www.youtube.com/watch?v=ecu83VE2Keo"
+    },
+    {
+      "id": "hOjw_VKYGj4",
+      "title": "MINECRAFT LUYỆN THÚ SƯ * TẬP 18 | BỘ TỨ LINH THÚ MỚI CHÍNH THỨC VỀ ĐỘI VỚI NHIỀU NĂNG LỰC MỚI😎🤩",
+      "channel": "Lộc Zutaki",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T03:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/hOjw_VKYGj4/maxresdefault.jpg",
+      "views": 209042,
+      "url": "https://www.youtube.com/watch?v=hOjw_VKYGj4"
+    },
+    {
+      "id": "mNXuYCru-pc",
+      "title": "Xích Linh ( 赤伶 ) - Kasber Remix | Nhạc Trung Remix Hot TikTok Tu Tiên 2026",
+      "channel": "Kasber",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-15T10:24:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/mNXuYCru-pc/maxresdefault.jpg",
+      "views": 708826,
+      "url": "https://www.youtube.com/watch?v=mNXuYCru-pc"
     },
     {
       "id": "AlBKZzRTZfI",
@@ -689,28 +689,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-18T09:45:02Z",
       "thumbnail": "https://i.ytimg.com/vi/AlBKZzRTZfI/maxresdefault.jpg",
-      "views": 939473,
+      "views": 943632,
       "url": "https://www.youtube.com/watch?v=AlBKZzRTZfI"
-    },
-    {
-      "id": "7qZMuUPFeGg",
-      "title": "500K NHẠC LỘN XỘN SIÊU PEAK: Thương Nhau Đến Thế x Mưa Đợi Chờ x Chấp Niệm Trong Em ♫ Mike Remix",
-      "channel": "Mike Remix",
-      "category": "People & Blogs",
-      "publishedAt": "2026-11-30T09:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/7qZMuUPFeGg/maxresdefault.jpg",
-      "views": 2787981,
-      "url": "https://www.youtube.com/watch?v=7qZMuUPFeGg"
-    },
-    {
-      "id": "q61jLJg797A",
-      "title": "Đây Không Phải Là Nabee Và Toga Trong Minecraft...!!! ❌😈😨",
-      "channel": "Nabee",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T10:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/q61jLJg797A/maxresdefault.jpg",
-      "views": 298609,
-      "url": "https://www.youtube.com/watch?v=q61jLJg797A"
     },
     {
       "id": "DupFYVdA0qQ",
@@ -719,28 +699,28 @@
       "category": "Music",
       "publishedAt": "2026-12-19T08:00:39Z",
       "thumbnail": "https://i.ytimg.com/vi/DupFYVdA0qQ/maxresdefault.jpg",
-      "views": 554977,
+      "views": 566232,
       "url": "https://www.youtube.com/watch?v=DupFYVdA0qQ"
     },
     {
-      "id": "uvzAs-h19kQ",
-      "title": "GTA 6 #9: ĐÊM KINH HOÀNG TRÊN ĐẢO TỬ THẦN !!! BỊ SĂN LÙNG NHƯ 1 CON MỒI !!!",
-      "channel": "Trực Tiếp Game",
+      "id": "q61jLJg797A",
+      "title": "Đây Không Phải Là Nabee Và Toga Trong Minecraft...!!! ❌😈😨",
+      "channel": "Nabee",
       "category": "Gaming",
-      "publishedAt": "2026-12-25T18:08:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/uvzAs-h19kQ/maxresdefault.jpg",
-      "views": 284340,
-      "url": "https://www.youtube.com/watch?v=uvzAs-h19kQ"
+      "publishedAt": "2026-12-23T10:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/q61jLJg797A/maxresdefault.jpg",
+      "views": 299301,
+      "url": "https://www.youtube.com/watch?v=q61jLJg797A"
     },
     {
-      "id": "PqXP0n_-mIk",
-      "title": "CHỈ CẦN MỘT NGƯỜI THÔI – GIA HUY | SÁNG TÁC LỆ QUÂN",
-      "channel": "Lệ Quân Bolero",
-      "category": "Music",
-      "publishedAt": "2026-12-11T10:17:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/PqXP0n_-mIk/maxresdefault.jpg",
-      "views": 1372596,
-      "url": "https://www.youtube.com/watch?v=PqXP0n_-mIk"
+      "id": "7qZMuUPFeGg",
+      "title": "500K NHẠC LỘN XỘN SIÊU PEAK: Thương Nhau Đến Thế x Mưa Đợi Chờ x Chấp Niệm Trong Em ♫ Mike Remix",
+      "channel": "Mike Remix",
+      "category": "People & Blogs",
+      "publishedAt": "2026-11-30T09:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/7qZMuUPFeGg/maxresdefault.jpg",
+      "views": 2825089,
+      "url": "https://www.youtube.com/watch?v=7qZMuUPFeGg"
     },
     {
       "id": "fa5riLkbl4k",
@@ -749,8 +729,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T11:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/fa5riLkbl4k/maxresdefault.jpg",
-      "views": 319924,
+      "views": 322175,
       "url": "https://www.youtube.com/watch?v=fa5riLkbl4k"
+    },
+    {
+      "id": "PqXP0n_-mIk",
+      "title": "CHỈ CẦN MỘT NGƯỜI THÔI – GIA HUY | SÁNG TÁC LỆ QUÂN",
+      "channel": "Lệ Quân Bolero",
+      "category": "Music",
+      "publishedAt": "2026-12-11T10:17:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/PqXP0n_-mIk/maxresdefault.jpg",
+      "views": 1412131,
+      "url": "https://www.youtube.com/watch?v=PqXP0n_-mIk"
+    },
+    {
+      "id": "uvzAs-h19kQ",
+      "title": "GTA 6 #9: ĐÊM KINH HOÀNG TRÊN ĐẢO TỬ THẦN !!! BỊ SĂN LÙNG NHƯ 1 CON MỒI !!!",
+      "channel": "Trực Tiếp Game",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T18:08:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/uvzAs-h19kQ/maxresdefault.jpg",
+      "views": 285793,
+      "url": "https://www.youtube.com/watch?v=uvzAs-h19kQ"
     },
     {
       "id": "dQCZ0uYEXxE",
@@ -759,7 +759,7 @@
       "category": "Music",
       "publishedAt": "2026-12-24T23:00:49Z",
       "thumbnail": "https://i.ytimg.com/vi/dQCZ0uYEXxE/maxresdefault.jpg",
-      "views": 233035,
+      "views": 239212,
       "url": "https://www.youtube.com/watch?v=dQCZ0uYEXxE"
     },
     {
@@ -769,7 +769,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-24T12:16:09Z",
       "thumbnail": "https://i.ytimg.com/vi/sPVeBIIZLcQ/maxresdefault.jpg",
-      "views": 290757,
+      "views": 292175,
       "url": "https://www.youtube.com/watch?v=sPVeBIIZLcQ"
     },
     {
@@ -779,18 +779,18 @@
       "category": "Music",
       "publishedAt": "2026-12-25T22:20:23Z",
       "thumbnail": "https://i.ytimg.com/vi/cVgeB91LQ8Q/maxresdefault.jpg",
-      "views": 193817,
+      "views": 200727,
       "url": "https://www.youtube.com/watch?v=cVgeB91LQ8Q"
     },
     {
-      "id": "fRxHp1pOd64",
-      "title": "tôi yêu VALORANT, nhưng VALORANT có yêu tôi không? tôi không biết",
-      "channel": "sangtraan",
+      "id": "WECBqrQwc5w",
+      "title": "ĐỪNG ĐỂ NÓ VÀO THANG MÁY💀| The Last Elevator",
+      "channel": "ManDk",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T11:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/fRxHp1pOd64/maxresdefault.jpg",
-      "views": 193340,
-      "url": "https://www.youtube.com/watch?v=fRxHp1pOd64"
+      "publishedAt": "2026-12-27T10:06:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/WECBqrQwc5w/maxresdefault.jpg",
+      "views": 202182,
+      "url": "https://www.youtube.com/watch?v=WECBqrQwc5w"
     },
     {
       "id": "DXM7mR6c8n0",
@@ -799,18 +799,18 @@
       "category": "Music",
       "publishedAt": "2026-12-04T11:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/DXM7mR6c8n0/maxresdefault.jpg",
-      "views": 307521,
+      "views": 310908,
       "url": "https://www.youtube.com/watch?v=DXM7mR6c8n0"
     },
     {
-      "id": "JuAcIYfl0uc",
-      "title": "[ROBLOX] JayGray Trộm Trứng Steal An Egg 54🐣🤪Cướp 0.25% DIVINE Troll Bạn Bè Siêu Hài Hước ADMIN BEN",
-      "channel": "JayGray Roblox",
+      "id": "fRxHp1pOd64",
+      "title": "tôi yêu VALORANT, nhưng VALORANT có yêu tôi không? tôi không biết",
+      "channel": "sangtraan",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T09:12:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/JuAcIYfl0uc/maxresdefault.jpg",
-      "views": 227535,
-      "url": "https://www.youtube.com/watch?v=JuAcIYfl0uc"
+      "publishedAt": "2026-12-26T11:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/fRxHp1pOd64/maxresdefault.jpg",
+      "views": 194373,
+      "url": "https://www.youtube.com/watch?v=fRxHp1pOd64"
     },
     {
       "id": "ViW94WvJKfE",
@@ -819,8 +819,28 @@
       "category": "Music",
       "publishedAt": "2026-12-17T02:20:01Z",
       "thumbnail": "https://i.ytimg.com/vi/ViW94WvJKfE/maxresdefault.jpg",
-      "views": 258233,
+      "views": 263541,
       "url": "https://www.youtube.com/watch?v=ViW94WvJKfE"
+    },
+    {
+      "id": "JuAcIYfl0uc",
+      "title": "[ROBLOX] JayGray Trộm Trứng Steal An Egg 54🐣🤪Cướp 0.25% DIVINE Troll Bạn Bè Siêu Hài Hước ADMIN BEN",
+      "channel": "JayGray Roblox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T09:12:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/JuAcIYfl0uc/maxresdefault.jpg",
+      "views": 228350,
+      "url": "https://www.youtube.com/watch?v=JuAcIYfl0uc"
+    },
+    {
+      "id": "55Nn-oTeYBM",
+      "title": "Mùa Xuân Đó Có Em | Nhạc Tết 2027 Hay Nhất , Nghe Là Thấy Tết Đến Xuân Về | Thanh Hiền",
+      "channel": "Giọng Ca Thanh Hiền",
+      "category": "Music",
+      "publishedAt": "2026-12-17T00:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/55Nn-oTeYBM/maxresdefault.jpg",
+      "views": 498433,
+      "url": "https://www.youtube.com/watch?v=55Nn-oTeYBM"
     },
     {
       "id": "vnlQpUuys38",
@@ -829,7 +849,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T09:09:35Z",
       "thumbnail": "https://i.ytimg.com/vi/vnlQpUuys38/maxresdefault.jpg",
-      "views": 256171,
+      "views": 256961,
       "url": "https://www.youtube.com/watch?v=vnlQpUuys38"
     },
     {
@@ -839,108 +859,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-22T00:00:04Z",
       "thumbnail": "https://i.ytimg.com/vi/SOjrrSFUffs/maxresdefault.jpg",
-      "views": 1094435,
+      "views": 1106141,
       "url": "https://www.youtube.com/watch?v=SOjrrSFUffs"
-    },
-    {
-      "id": "WECBqrQwc5w",
-      "title": "ĐỪNG ĐỂ NÓ VÀO THANG MÁY💀| The Last Elevator",
-      "channel": "ManDk",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T10:06:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/WECBqrQwc5w/maxresdefault.jpg",
-      "views": 197053,
-      "url": "https://www.youtube.com/watch?v=WECBqrQwc5w"
-    },
-    {
-      "id": "55Nn-oTeYBM",
-      "title": "Mùa Xuân Đó Có Em | Nhạc Tết 2027 Hay Nhất , Nghe Là Thấy Tết Đến Xuân Về | Thanh Hiền",
-      "channel": "Giọng Ca Thanh Hiền",
-      "category": "Music",
-      "publishedAt": "2026-12-17T00:00:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/55Nn-oTeYBM/maxresdefault.jpg",
-      "views": 489849,
-      "url": "https://www.youtube.com/watch?v=55Nn-oTeYBM"
-    },
-    {
-      "id": "ZKpQHirxCJg",
-      "title": "Ông Ba Bị + Thầy Pháp VS 4 SCP | Đêm Của Thầy Pháp – Ma Việt vs SCP",
-      "channel": "Hai Cánh Cửa",
-      "category": "Movies",
-      "publishedAt": "2026-12-14T13:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZKpQHirxCJg/maxresdefault.jpg",
-      "views": 1814076,
-      "url": "https://www.youtube.com/watch?v=ZKpQHirxCJg"
-    },
-    {
-      "id": "RPqxZTp56jc",
-      "title": "Mashup Nhạc Lộn Xộn 6IN1 Siêu Peak: Ngày Mình Chia Tay x Vỡ Kịch Của Em x Thích Thì Đến x Trả Cho Em",
-      "channel": "BEN REMIX",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-02T09:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/RPqxZTp56jc/maxresdefault.jpg",
-      "views": 937645,
-      "url": "https://www.youtube.com/watch?v=RPqxZTp56jc"
-    },
-    {
-      "id": "MoTaipbhCsM",
-      "title": "249 SỰ THẬT THÚ VỊ Trong Minecraft",
-      "channel": "Hungg VN",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T11:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/MoTaipbhCsM/maxresdefault.jpg",
-      "views": 180158,
-      "url": "https://www.youtube.com/watch?v=MoTaipbhCsM"
-    },
-    {
-      "id": "ZIvMpMInvDc",
-      "title": "KẺ CÔ ĐƠN | ANH TÚ | OFFICIAL MUSIC VIDEO",
-      "channel": "Anh Tú Official",
-      "category": "Music",
-      "publishedAt": "2026-12-16T11:18:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZIvMpMInvDc/maxresdefault.jpg",
-      "views": 917815,
-      "url": "https://www.youtube.com/watch?v=ZIvMpMInvDc"
-    },
-    {
-      "id": "WuNzw14rIrg",
-      "title": "Ứng Dụng Này Bị Cấm Toàn Cầu Vì Quá Nguy Hiểm Và Ám Ảnh Talking Babsy",
-      "channel": "bqThanh TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/WuNzw14rIrg/maxresdefault.jpg",
-      "views": 320848,
-      "url": "https://www.youtube.com/watch?v=WuNzw14rIrg"
-    },
-    {
-      "id": "SBw7UaTkE_Y",
-      "title": "LK NOEL SÔI ĐỘNG 2027 - LK Nhạc Giáng Sinh Sôi Động, Nhạc Noel - Nghe Là Nghiện Từng Bài 2027",
-      "channel": "Thương Quá Việt Nam",
-      "category": "Music",
-      "publishedAt": "2026-12-22T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/SBw7UaTkE_Y/maxresdefault.jpg",
-      "views": 374118,
-      "url": "https://www.youtube.com/watch?v=SBw7UaTkE_Y"
-    },
-    {
-      "id": "KFDAYPoRL8U",
-      "title": "Trực tiếp | 2v2 Random | Chim Sẻ Đi Nắng - Xuân Thứ vs BiBi - Hồng Anh | Ngày 23/12/2026",
-      "channel": "ChimSeDiNang AOE",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T16:03:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/KFDAYPoRL8U/maxresdefault.jpg",
-      "views": 256842,
-      "url": "https://www.youtube.com/watch?v=KFDAYPoRL8U"
-    },
-    {
-      "id": "jkL2dzHdYy0",
-      "title": "MỸ VỊ CUỘC ĐỜI - TÙNG DƯƠNG DTD MUSIC - ST: ĐÔNG THIÊN ĐỨC",
-      "channel": "Tùng Dương DTD Music",
-      "category": "Music",
-      "publishedAt": "2026-12-25T02:57:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/jkL2dzHdYy0/maxresdefault.jpg",
-      "views": 89502,
-      "url": "https://www.youtube.com/watch?v=jkL2dzHdYy0"
     },
     {
       "id": "Va5yUUeaaQI",
@@ -949,108 +869,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-27T11:30:50Z",
       "thumbnail": "https://i.ytimg.com/vi/Va5yUUeaaQI/maxresdefault.jpg",
-      "views": 1277197,
+      "views": 1388669,
       "url": "https://www.youtube.com/watch?v=Va5yUUeaaQI"
-    },
-    {
-      "id": "KIvToUOc2Tc",
-      "title": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
-      "channel": "Sơn Tùng M-TP Official",
-      "category": "Music",
-      "publishedAt": "2026-12-03T13:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/KIvToUOc2Tc/maxresdefault.jpg",
-      "views": 12470201,
-      "url": "https://www.youtube.com/watch?v=KIvToUOc2Tc"
-    },
-    {
-      "id": "Qbg7-wqPG-0",
-      "title": "28/12/2026 RRQ YBY1 -  FAST FAST FAST !datatft !group !flex",
-      "channel": "YBY1",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T16:29:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/Qbg7-wqPG-0/maxresdefault.jpg",
-      "views": 121705,
-      "url": "https://www.youtube.com/watch?v=Qbg7-wqPG-0"
-    },
-    {
-      "id": "TXVTIJTjg34",
-      "title": "Bản CHACHACHA hot TikTok | KHỐ RÁCH ÁO ÔM | HỒ GIA KHÁNH - Em nào đâu quyền canh thiếu trước hụt sau",
-      "channel": "Hồ Gia Khánh Official",
-      "category": "Music",
-      "publishedAt": "2026-12-16T22:57:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/TXVTIJTjg34/maxresdefault.jpg",
-      "views": 189094,
-      "url": "https://www.youtube.com/watch?v=TXVTIJTjg34"
-    },
-    {
-      "id": "wIBB-4y75nA",
-      "title": "(Restream) ABEN lần đầu vào trải nghiệm Vịt hội 4 phương",
-      "channel": "Levi",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T12:15:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/wIBB-4y75nA/maxresdefault.jpg",
-      "views": 229664,
-      "url": "https://www.youtube.com/watch?v=wIBB-4y75nA"
-    },
-    {
-      "id": "kv58zzQe3X8",
-      "title": "Cô Gái Cất Giọng Hát Nghe Nổi Da Gà | PHẬN NGHÈO TRÁCH AI | VY THUÝ HẰNG AI",
-      "channel": "Vy Thúy Hằng Dân Ca",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-25T11:30:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/kv58zzQe3X8/maxresdefault.jpg",
-      "views": 121838,
-      "url": "https://www.youtube.com/watch?v=kv58zzQe3X8"
-    },
-    {
-      "id": "YdVgdyKQp5k",
-      "title": "Kary Thử Thách Hành Trình Từ Đồng Lên Chiến Tướng Bằng Skin Chế Trong Liên Quân P1",
-      "channel": "Kary Florentino",
-      "category": "Gaming",
-      "publishedAt": "2026-12-24T11:15:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/YdVgdyKQp5k/maxresdefault.jpg",
-      "views": 267862,
-      "url": "https://www.youtube.com/watch?v=YdVgdyKQp5k"
-    },
-    {
-      "id": "Jy61IYDvwxM",
-      "title": "SANG NGANG | Nhạc Trịnh Được Làm Mới - Cực Hay Và Cuốn Hút Hơn Bao Giờ Hết | (MV 4K) Phương Thảo",
-      "channel": "Nhạc Tình Vibes",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-19T10:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/Jy61IYDvwxM/maxresdefault.jpg",
-      "views": 268440,
-      "url": "https://www.youtube.com/watch?v=Jy61IYDvwxM"
-    },
-    {
-      "id": "qF-kiDhhMUo",
-      "title": "VinhTheGamer DÙNG TRÁI VENOM ĐƯỢC REWORK ĐỂ SĂN BOUNTY TRONG BLOX FRUIT...",
-      "channel": "Vinh Đờ Gamer",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T00:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/qF-kiDhhMUo/maxresdefault.jpg",
-      "views": 281340,
-      "url": "https://www.youtube.com/watch?v=qF-kiDhhMUo"
-    },
-    {
-      "id": "nYG_Dl-bb94",
-      "title": "Uống Nhầm Ánh Mắt Remix - Lương Bích Hữu x Zyno Remix | Uống Nhầm Ánh Mắt Cơn Say Theo Cả Một Đời",
-      "channel": "Zyno Official",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T04:59:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/nYG_Dl-bb94/maxresdefault.jpg",
-      "views": 139209,
-      "url": "https://www.youtube.com/watch?v=nYG_Dl-bb94"
-    },
-    {
-      "id": "b3LiEPcFq1k",
-      "title": "HÀNH TRÌNH TRADE LẠI TỪ SỐ 0 CHO ĐẾN KHI ĐƯỢC 10B /NGÀY 2-3/",
-      "channel": "Roblox Kandy 2",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T08:57:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/b3LiEPcFq1k/maxresdefault.jpg",
-      "views": 169134,
-      "url": "https://www.youtube.com/watch?v=b3LiEPcFq1k"
     },
     {
       "id": "XYAICdqMoHI",
@@ -1059,8 +879,168 @@
       "category": "Music",
       "publishedAt": "2026-12-23T12:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/XYAICdqMoHI/maxresdefault.jpg",
-      "views": 121532,
+      "views": 138524,
       "url": "https://www.youtube.com/watch?v=XYAICdqMoHI"
+    },
+    {
+      "id": "ZKpQHirxCJg",
+      "title": "Ông Ba Bị + Thầy Pháp VS 4 SCP | Đêm Của Thầy Pháp – Ma Việt vs SCP",
+      "channel": "Hai Cánh Cửa",
+      "category": "Movies",
+      "publishedAt": "2026-12-14T13:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZKpQHirxCJg/maxresdefault.jpg",
+      "views": 1815578,
+      "url": "https://www.youtube.com/watch?v=ZKpQHirxCJg"
+    },
+    {
+      "id": "kv58zzQe3X8",
+      "title": "Cô Gái Cất Giọng Hát Nghe Nổi Da Gà | PHẬN NGHÈO TRÁCH AI | VY THUÝ HẰNG AI",
+      "channel": "Vy Thúy Hằng Dân Ca",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-25T11:30:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/kv58zzQe3X8/maxresdefault.jpg",
+      "views": 137121,
+      "url": "https://www.youtube.com/watch?v=kv58zzQe3X8"
+    },
+    {
+      "id": "WuNzw14rIrg",
+      "title": "Ứng Dụng Này Bị Cấm Toàn Cầu Vì Quá Nguy Hiểm Và Ám Ảnh Talking Babsy",
+      "channel": "bqThanh TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T11:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/WuNzw14rIrg/maxresdefault.jpg",
+      "views": 323014,
+      "url": "https://www.youtube.com/watch?v=WuNzw14rIrg"
+    },
+    {
+      "id": "jkL2dzHdYy0",
+      "title": "MỸ VỊ CUỘC ĐỜI - TÙNG DƯƠNG DTD MUSIC - ST: ĐÔNG THIÊN ĐỨC",
+      "channel": "Tùng Dương DTD Music",
+      "category": "Music",
+      "publishedAt": "2026-12-25T02:57:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/jkL2dzHdYy0/maxresdefault.jpg",
+      "views": 95547,
+      "url": "https://www.youtube.com/watch?v=jkL2dzHdYy0"
+    },
+    {
+      "id": "Qbg7-wqPG-0",
+      "title": "28/12/2026 RRQ YBY1 -  FAST FAST FAST !datatft !group !flex",
+      "channel": "YBY1",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T16:29:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/Qbg7-wqPG-0/maxresdefault.jpg",
+      "views": 126124,
+      "url": "https://www.youtube.com/watch?v=Qbg7-wqPG-0"
+    },
+    {
+      "id": "ZIvMpMInvDc",
+      "title": "KẺ CÔ ĐƠN | ANH TÚ | OFFICIAL MUSIC VIDEO",
+      "channel": "Anh Tú Official",
+      "category": "Music",
+      "publishedAt": "2026-12-16T11:18:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZIvMpMInvDc/maxresdefault.jpg",
+      "views": 925108,
+      "url": "https://www.youtube.com/watch?v=ZIvMpMInvDc"
+    },
+    {
+      "id": "MoTaipbhCsM",
+      "title": "249 SỰ THẬT THÚ VỊ Trong Minecraft",
+      "channel": "Hungg VN",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T11:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/MoTaipbhCsM/maxresdefault.jpg",
+      "views": 182267,
+      "url": "https://www.youtube.com/watch?v=MoTaipbhCsM"
+    },
+    {
+      "id": "RPqxZTp56jc",
+      "title": "Mashup Nhạc Lộn Xộn 6IN1 Siêu Peak: Ngày Mình Chia Tay x Vỡ Kịch Của Em x Thích Thì Đến x Trả Cho Em",
+      "channel": "BEN REMIX",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-02T09:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/RPqxZTp56jc/maxresdefault.jpg",
+      "views": 944749,
+      "url": "https://www.youtube.com/watch?v=RPqxZTp56jc"
+    },
+    {
+      "id": "KFDAYPoRL8U",
+      "title": "Trực tiếp | 2v2 Random | Chim Sẻ Đi Nắng - Xuân Thứ vs BiBi - Hồng Anh | Ngày 23/12/2026",
+      "channel": "ChimSeDiNang AOE",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T16:03:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/KFDAYPoRL8U/maxresdefault.jpg",
+      "views": 257405,
+      "url": "https://www.youtube.com/watch?v=KFDAYPoRL8U"
+    },
+    {
+      "id": "TXVTIJTjg34",
+      "title": "Bản CHACHACHA hot TikTok | KHỐ RÁCH ÁO ÔM | HỒ GIA KHÁNH - Em nào đâu quyền canh thiếu trước hụt sau",
+      "channel": "Hồ Gia Khánh Official",
+      "category": "Music",
+      "publishedAt": "2026-12-16T22:57:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/TXVTIJTjg34/maxresdefault.jpg",
+      "views": 199330,
+      "url": "https://www.youtube.com/watch?v=TXVTIJTjg34"
+    },
+    {
+      "id": "YdVgdyKQp5k",
+      "title": "Kary Thử Thách Hành Trình Từ Đồng Lên Chiến Tướng Bằng Skin Chế Trong Liên Quân P1",
+      "channel": "Kary Florentino",
+      "category": "Gaming",
+      "publishedAt": "2026-12-24T11:15:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/YdVgdyKQp5k/maxresdefault.jpg",
+      "views": 270991,
+      "url": "https://www.youtube.com/watch?v=YdVgdyKQp5k"
+    },
+    {
+      "id": "SBw7UaTkE_Y",
+      "title": "LK NOEL SÔI ĐỘNG 2027 - LK Nhạc Giáng Sinh Sôi Động, Nhạc Noel - Nghe Là Nghiện Từng Bài 2027",
+      "channel": "Thương Quá Việt Nam",
+      "category": "Music",
+      "publishedAt": "2026-12-22T10:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/SBw7UaTkE_Y/maxresdefault.jpg",
+      "views": 374932,
+      "url": "https://www.youtube.com/watch?v=SBw7UaTkE_Y"
+    },
+    {
+      "id": "wIBB-4y75nA",
+      "title": "(Restream) ABEN lần đầu vào trải nghiệm Vịt hội 4 phương",
+      "channel": "Levi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:15:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/wIBB-4y75nA/maxresdefault.jpg",
+      "views": 229991,
+      "url": "https://www.youtube.com/watch?v=wIBB-4y75nA"
+    },
+    {
+      "id": "nYG_Dl-bb94",
+      "title": "Uống Nhầm Ánh Mắt Remix - Lương Bích Hữu x Zyno Remix | Uống Nhầm Ánh Mắt Cơn Say Theo Cả Một Đời",
+      "channel": "Zyno Official",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-22T04:59:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/nYG_Dl-bb94/maxresdefault.jpg",
+      "views": 147226,
+      "url": "https://www.youtube.com/watch?v=nYG_Dl-bb94"
+    },
+    {
+      "id": "qF-kiDhhMUo",
+      "title": "VinhTheGamer DÙNG TRÁI VENOM ĐƯỢC REWORK ĐỂ SĂN BOUNTY TRONG BLOX FRUIT...",
+      "channel": "Vinh Đờ Gamer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T00:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/qF-kiDhhMUo/maxresdefault.jpg",
+      "views": 282466,
+      "url": "https://www.youtube.com/watch?v=qF-kiDhhMUo"
+    },
+    {
+      "id": "Jy61IYDvwxM",
+      "title": "SANG NGANG | Nhạc Trịnh Được Làm Mới - Cực Hay Và Cuốn Hút Hơn Bao Giờ Hết | (MV 4K) Phương Thảo",
+      "channel": "Nhạc Tình Vibes",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-19T10:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/Jy61IYDvwxM/maxresdefault.jpg",
+      "views": 279904,
+      "url": "https://www.youtube.com/watch?v=Jy61IYDvwxM"
     },
     {
       "id": "LafKDsuVb10",
@@ -1069,8 +1049,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T11:16:49Z",
       "thumbnail": "https://i.ytimg.com/vi/LafKDsuVb10/maxresdefault.jpg",
-      "views": 259673,
+      "views": 266517,
       "url": "https://www.youtube.com/watch?v=LafKDsuVb10"
+    },
+    {
+      "id": "KIvToUOc2Tc",
+      "title": "SON TUNG M-TP | SUPERCAR | OFFICIAL MUSIC VIDEO",
+      "channel": "Sơn Tùng M-TP Official",
+      "category": "Music",
+      "publishedAt": "2026-12-03T13:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/KIvToUOc2Tc/maxresdefault.jpg",
+      "views": 12478899,
+      "url": "https://www.youtube.com/watch?v=KIvToUOc2Tc"
+    },
+    {
+      "id": "b3LiEPcFq1k",
+      "title": "HÀNH TRÌNH TRADE LẠI TỪ SỐ 0 CHO ĐẾN KHI ĐƯỢC 10B /NGÀY 2-3/",
+      "channel": "Roblox Kandy 2",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-27T08:57:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/b3LiEPcFq1k/maxresdefault.jpg",
+      "views": 170602,
+      "url": "https://www.youtube.com/watch?v=b3LiEPcFq1k"
     },
     {
       "id": "Wyk4zBty6qk",
@@ -1079,7 +1079,7 @@
       "category": "Music",
       "publishedAt": "2026-12-16T12:08:48Z",
       "thumbnail": "https://i.ytimg.com/vi/Wyk4zBty6qk/maxresdefault.jpg",
-      "views": 182510,
+      "views": 187466,
       "url": "https://www.youtube.com/watch?v=Wyk4zBty6qk"
     },
     {
@@ -1089,38 +1089,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-25T21:52:59Z",
       "thumbnail": "https://i.ytimg.com/vi/SimKJLNsoH0/maxresdefault.jpg",
-      "views": 2948206,
+      "views": 3005159,
       "url": "https://www.youtube.com/watch?v=SimKJLNsoH0"
     },
     {
-      "id": "9qpT1AQol-I",
-      "title": "Nhạc Xuân Disco HAY NHẤT HIỆN NAY - LK Nhạc Tết 2027 Remix Mở To Đón Lộc Đầu Năm",
-      "channel": "Thành Đô Rumba",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T04:05:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/9qpT1AQol-I/maxresdefault.jpg",
-      "views": 146175,
-      "url": "https://www.youtube.com/watch?v=9qpT1AQol-I"
-    },
-    {
-      "id": "RDoOVFIGhJc",
-      "title": "1 Goal = Unlock 1 Nation",
-      "channel": "RazzHD",
-      "category": "Gaming",
-      "publishedAt": "2026-12-23T20:21:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/RDoOVFIGhJc/maxresdefault.jpg",
-      "views": 571889,
-      "url": "https://www.youtube.com/watch?v=RDoOVFIGhJc"
-    },
-    {
-      "id": "CtDuAGneU-0",
-      "title": "Nhạc Tết Chill 2027 🧧- Tuyển Tập Nhạc Xuân Chill Đinh Mùi Nghe Là Muốn Về Nhà",
-      "channel": "CaoTri Official ",
+      "id": "NnfzQTy6Sak",
+      "title": "BIẾT ƠN VẪN TIN VÀO MÌNH | HÀ AN HUY (Official MV)",
+      "channel": "Hà An Huy Official",
       "category": "Music",
-      "publishedAt": "2026-12-23T02:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/CtDuAGneU-0/maxresdefault.jpg",
-      "views": 294956,
-      "url": "https://www.youtube.com/watch?v=CtDuAGneU-0"
+      "publishedAt": "2026-12-27T13:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/NnfzQTy6Sak/maxresdefault.jpg",
+      "views": 166020,
+      "url": "https://www.youtube.com/watch?v=NnfzQTy6Sak"
     },
     {
       "id": "Kzb9VjKyTGs",
@@ -1129,7 +1109,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-24T04:08:21Z",
       "thumbnail": "https://i.ytimg.com/vi/Kzb9VjKyTGs/maxresdefault.jpg",
-      "views": 172507,
+      "views": 174190,
       "url": "https://www.youtube.com/watch?v=Kzb9VjKyTGs"
     },
     {
@@ -1139,8 +1119,48 @@
       "category": "Music",
       "publishedAt": "2026-12-18T12:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/GrZ35aq12k4/maxresdefault.jpg",
-      "views": 97909,
+      "views": 102114,
       "url": "https://www.youtube.com/watch?v=GrZ35aq12k4"
+    },
+    {
+      "id": "RDoOVFIGhJc",
+      "title": "1 Goal = Unlock 1 Nation",
+      "channel": "RazzHD",
+      "category": "Gaming",
+      "publishedAt": "2026-12-23T20:21:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/RDoOVFIGhJc/maxresdefault.jpg",
+      "views": 580249,
+      "url": "https://www.youtube.com/watch?v=RDoOVFIGhJc"
+    },
+    {
+      "id": "CtDuAGneU-0",
+      "title": "Nhạc Tết Chill 2027 🧧- Tuyển Tập Nhạc Xuân Chill Đinh Mùi Nghe Là Muốn Về Nhà",
+      "channel": "CaoTri Official ",
+      "category": "Music",
+      "publishedAt": "2026-12-23T02:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/CtDuAGneU-0/maxresdefault.jpg",
+      "views": 301112,
+      "url": "https://www.youtube.com/watch?v=CtDuAGneU-0"
+    },
+    {
+      "id": "jainIniU13Q",
+      "title": "CHUYẾN BAY HOẢNG LOẠN",
+      "channel": "nguyndi",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-27T11:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/jainIniU13Q/maxresdefault.jpg",
+      "views": 178539,
+      "url": "https://www.youtube.com/watch?v=jainIniU13Q"
+    },
+    {
+      "id": "9qpT1AQol-I",
+      "title": "Nhạc Xuân Disco HAY NHẤT HIỆN NAY - LK Nhạc Tết 2027 Remix Mở To Đón Lộc Đầu Năm",
+      "channel": "Thành Đô Rumba",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-27T04:05:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/9qpT1AQol-I/maxresdefault.jpg",
+      "views": 148575,
+      "url": "https://www.youtube.com/watch?v=9qpT1AQol-I"
     },
     {
       "id": "uVsGDkSiwX8",
@@ -1149,8 +1169,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T11:31:52Z",
       "thumbnail": "https://i.ytimg.com/vi/uVsGDkSiwX8/maxresdefault.jpg",
-      "views": 147670,
+      "views": 148719,
       "url": "https://www.youtube.com/watch?v=uVsGDkSiwX8"
+    },
+    {
+      "id": "g5VXURakRR4",
+      "title": "Khúc Giao Mùa (Nhạc Tết 2027 Hot TikTok) - PhongG | Bên Em, Bên Em Anh Say Trong Hạnh Phúc",
+      "channel": "Beta Music",
+      "category": "Music",
+      "publishedAt": "2026-12-22T10:23:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/g5VXURakRR4/maxresdefault.jpg",
+      "views": 127569,
+      "url": "https://www.youtube.com/watch?v=g5VXURakRR4"
+    },
+    {
+      "id": "nSTAoAcjCo4",
+      "title": "HÀNH TRÌNH MỞ KHÓA RỒNG PHƯƠNG BẮC TRONG BLOX FRUITS!",
+      "channel": "DiPiKing",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-27T10:07:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/nSTAoAcjCo4/maxresdefault.jpg",
+      "views": 282222,
+      "url": "https://www.youtube.com/watch?v=nSTAoAcjCo4"
     },
     {
       "id": "aHBTYYK0t-w",
@@ -1159,7 +1199,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-16T12:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/aHBTYYK0t-w/maxresdefault.jpg",
-      "views": 262357,
+      "views": 270626,
       "url": "https://www.youtube.com/watch?v=aHBTYYK0t-w"
     },
     {
@@ -1169,7 +1209,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T12:30:34Z",
       "thumbnail": "https://i.ytimg.com/vi/zDNQSkb9UAo/maxresdefault.jpg",
-      "views": 321593,
+      "views": 322848,
       "url": "https://www.youtube.com/watch?v=zDNQSkb9UAo"
     },
     {
@@ -1179,7 +1219,7 @@
       "category": "Music",
       "publishedAt": "2026-12-19T12:30:06Z",
       "thumbnail": "https://i.ytimg.com/vi/N7WtwjqOc5k/maxresdefault.jpg",
-      "views": 471301,
+      "views": 488579,
       "url": "https://www.youtube.com/watch?v=N7WtwjqOc5k"
     },
     {
@@ -1189,28 +1229,8 @@
       "category": "Music",
       "publishedAt": "2026-12-26T10:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/jSLRJ4IoIHc/maxresdefault.jpg",
-      "views": 2995766,
+      "views": 3065960,
       "url": "https://www.youtube.com/watch?v=jSLRJ4IoIHc"
-    },
-    {
-      "id": "NnfzQTy6Sak",
-      "title": "BIẾT ƠN VẪN TIN VÀO MÌNH | HÀ AN HUY (Official MV)",
-      "channel": "Hà An Huy Official",
-      "category": "Music",
-      "publishedAt": "2026-12-27T13:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/NnfzQTy6Sak/maxresdefault.jpg",
-      "views": 159956,
-      "url": "https://www.youtube.com/watch?v=NnfzQTy6Sak"
-    },
-    {
-      "id": "nSTAoAcjCo4",
-      "title": "HÀNH TRÌNH MỞ KHÓA RỒNG PHƯƠNG BẮC TRONG BLOX FRUITS!",
-      "channel": "DiPiKing",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T10:07:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/nSTAoAcjCo4/maxresdefault.jpg",
-      "views": 276168,
-      "url": "https://www.youtube.com/watch?v=nSTAoAcjCo4"
     },
     {
       "id": "8PEITGQf-5c",
@@ -1219,28 +1239,8 @@
       "category": "Music",
       "publishedAt": "2026-12-28T09:04:21Z",
       "thumbnail": "https://i.ytimg.com/vi/8PEITGQf-5c/maxresdefault.jpg",
-      "views": 52759,
+      "views": 53548,
       "url": "https://www.youtube.com/watch?v=8PEITGQf-5c"
-    },
-    {
-      "id": "jainIniU13Q",
-      "title": "CHUYẾN BAY HOẢNG LOẠN",
-      "channel": "nguyndi",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T11:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/jainIniU13Q/maxresdefault.jpg",
-      "views": 175850,
-      "url": "https://www.youtube.com/watch?v=jainIniU13Q"
-    },
-    {
-      "id": "IHB9wW-fxQA",
-      "title": "MÒ KIM ĐÁY BỂ - Noo Phước Thịnh | OFFICIAL MV",
-      "channel": "Noo Phước Thịnh",
-      "category": "Music",
-      "publishedAt": "2026-12-17T17:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/IHB9wW-fxQA/maxresdefault.jpg",
-      "views": 1456369,
-      "url": "https://www.youtube.com/watch?v=IHB9wW-fxQA"
     },
     {
       "id": "spekviaTzHk",
@@ -1249,28 +1249,8 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-25T12:00:13Z",
       "thumbnail": "https://i.ytimg.com/vi/spekviaTzHk/sddefault.jpg",
-      "views": 221111,
+      "views": 222524,
       "url": "https://www.youtube.com/watch?v=spekviaTzHk"
-    },
-    {
-      "id": "X--eU6QOguQ",
-      "title": "HẠNH PHÚC NÀO CŨNG ĐẸP - TRỊNH ĐÌNH QUANG | Lead By Le Cuong ACV , 89G Team | Official MV Lyrics",
-      "channel": "Trịnh Đình Quang Official",
-      "category": "Music",
-      "publishedAt": "2026-12-10T12:55:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/X--eU6QOguQ/maxresdefault.jpg",
-      "views": 2329335,
-      "url": "https://www.youtube.com/watch?v=X--eU6QOguQ"
-    },
-    {
-      "id": "-GnhMSy9n1g",
-      "title": "HUMANTRAIN Level Up | Train Animation",
-      "channel": "TrainToons",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-25T08:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/-GnhMSy9n1g/maxresdefault.jpg",
-      "views": 844261,
-      "url": "https://www.youtube.com/watch?v=-GnhMSy9n1g"
     },
     {
       "id": "DBSJl_5s0oY",
@@ -1279,8 +1259,48 @@
       "category": "Music",
       "publishedAt": "2026-12-14T08:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/DBSJl_5s0oY/maxresdefault.jpg",
-      "views": 356763,
+      "views": 363637,
       "url": "https://www.youtube.com/watch?v=DBSJl_5s0oY"
+    },
+    {
+      "id": "-GnhMSy9n1g",
+      "title": "HUMANTRAIN Level Up | Train Animation",
+      "channel": "TrainToons",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-25T08:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/-GnhMSy9n1g/maxresdefault.jpg",
+      "views": 870606,
+      "url": "https://www.youtube.com/watch?v=-GnhMSy9n1g"
+    },
+    {
+      "id": "IHB9wW-fxQA",
+      "title": "MÒ KIM ĐÁY BỂ - Noo Phước Thịnh | OFFICIAL MV",
+      "channel": "Noo Phước Thịnh",
+      "category": "Music",
+      "publishedAt": "2026-12-17T17:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/IHB9wW-fxQA/maxresdefault.jpg",
+      "views": 1459672,
+      "url": "https://www.youtube.com/watch?v=IHB9wW-fxQA"
+    },
+    {
+      "id": "tk8TEFoLPvE",
+      "title": "APHELIOS TRONG TAY 003AD GÂY 145K SÁT THƯƠNG GỒNG GÁNH ĐỒNG ĐỘI LẬT KÈO GAME ĐẤU CỰC KHÓ",
+      "channel": "Văn Tùng",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T04:37:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/tk8TEFoLPvE/maxresdefault.jpg",
+      "views": 67274,
+      "url": "https://www.youtube.com/watch?v=tk8TEFoLPvE"
+    },
+    {
+      "id": "X--eU6QOguQ",
+      "title": "HẠNH PHÚC NÀO CŨNG ĐẸP - TRỊNH ĐÌNH QUANG | Lead By Le Cuong ACV , 89G Team | Official MV Lyrics",
+      "channel": "Trịnh Đình Quang Official",
+      "category": "Music",
+      "publishedAt": "2026-12-10T12:55:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/X--eU6QOguQ/maxresdefault.jpg",
+      "views": 2341789,
+      "url": "https://www.youtube.com/watch?v=X--eU6QOguQ"
     },
     {
       "id": "iAp7yO2lQ0c",
@@ -1289,28 +1309,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T11:41:35Z",
       "thumbnail": "https://i.ytimg.com/vi/iAp7yO2lQ0c/maxresdefault.jpg",
-      "views": 168613,
+      "views": 169397,
       "url": "https://www.youtube.com/watch?v=iAp7yO2lQ0c"
     },
     {
-      "id": "g5VXURakRR4",
-      "title": "Khúc Giao Mùa (Nhạc Tết 2027 Hot TikTok) - PhongG | Bên Em, Bên Em Anh Say Trong Hạnh Phúc",
-      "channel": "Beta Music",
+      "id": "7MrxoDU5PrE",
+      "title": "track 9: Phật (the Buddha of my life)/mer ft @khoailangthangmusic (@hoanle_prod )/Album Nhân Ngã",
+      "channel": "mer",
       "category": "Music",
-      "publishedAt": "2026-12-22T10:23:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/g5VXURakRR4/maxresdefault.jpg",
-      "views": 114576,
-      "url": "https://www.youtube.com/watch?v=g5VXURakRR4"
+      "publishedAt": "2026-12-26T13:28:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/7MrxoDU5PrE/maxresdefault.jpg",
+      "views": 76231,
+      "url": "https://www.youtube.com/watch?v=7MrxoDU5PrE"
     },
     {
-      "id": "hFjYLoaJ4K0",
-      "title": "TOP 1 THÁCH ĐẤU HÀN FORESTGUMP ĐÃ LEO ACC PHỤ TỚI VỊ TRÍ TOP 5 VÀ GAME ĐẤU RENGAR SIÊU CĂNG",
-      "channel": "Văn Tùng",
+      "id": "0_FlgU5GWb0",
+      "title": "KiraMC Tóm Tắt 100 Ngày Minecraft 26.4 Sinh Tồn Cùng Bạn Thân - Bộ Tứ Báo Thủ Đã Trở Lại !!",
+      "channel": "KiraMC",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T04:57:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/hFjYLoaJ4K0/maxresdefault.jpg",
-      "views": 93407,
-      "url": "https://www.youtube.com/watch?v=hFjYLoaJ4K0"
+      "publishedAt": "2026-12-28T12:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/0_FlgU5GWb0/maxresdefault.jpg",
+      "views": 97924,
+      "url": "https://www.youtube.com/watch?v=0_FlgU5GWb0"
     },
     {
       "id": "z7IipeMkTxU",
@@ -1319,7 +1339,7 @@
       "category": "Music",
       "publishedAt": "2026-12-08T08:15:26Z",
       "thumbnail": "https://i.ytimg.com/vi/z7IipeMkTxU/maxresdefault.jpg",
-      "views": 1252880,
+      "views": 1276610,
       "url": "https://www.youtube.com/watch?v=z7IipeMkTxU"
     },
     {
@@ -1329,18 +1349,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-20T09:45:03Z",
       "thumbnail": "https://i.ytimg.com/vi/1vB7bpZePs4/maxresdefault.jpg",
-      "views": 393391,
+      "views": 394117,
       "url": "https://www.youtube.com/watch?v=1vB7bpZePs4"
     },
     {
-      "id": "GByA28a04Yg",
-      "title": "Lk Dân Ca Miền Tây 2026, Nhạc Trữ Tình Dân Ca Quê Hương Miền Tây Hay Nhất 28/12, Chim Trắng Mồ Côi",
-      "channel": "Bến Dân Ca",
+      "id": "_5zN75VuhTo",
+      "title": "Mùa Xuân Đó Có Em ➤ Nhạc Xuân Đinh Mùi Hay Nhất 2027 | Chào Xuân Đinh Mùi - Xuân Đến Mọi Nhà",
+      "channel": "Chợ Nhạc Xuân",
       "category": "Music",
-      "publishedAt": "2026-12-28T11:05:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/GByA28a04Yg/maxresdefault.jpg",
-      "views": 80894,
-      "url": "https://www.youtube.com/watch?v=GByA28a04Yg"
+      "publishedAt": "2026-12-23T10:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/_5zN75VuhTo/maxresdefault.jpg",
+      "views": 128127,
+      "url": "https://www.youtube.com/watch?v=_5zN75VuhTo"
     },
     {
       "id": "ZgS2EmyJQNk",
@@ -1349,8 +1369,48 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-26T01:30:20Z",
       "thumbnail": "https://i.ytimg.com/vi/ZgS2EmyJQNk/maxresdefault.jpg",
-      "views": 287128,
+      "views": 287557,
       "url": "https://www.youtube.com/watch?v=ZgS2EmyJQNk"
+    },
+    {
+      "id": "tbu0Y2PMqFc",
+      "title": "Không Phải Nhạc Tết Speed Up (Hà Linh Remix) - Đặng Tuấn Vũ | Nhạc Tết 2027 Remix Hay Nhất",
+      "channel": "Hà Linh Remix",
+      "category": "Music",
+      "publishedAt": "2026-12-03T08:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/tbu0Y2PMqFc/maxresdefault.jpg",
+      "views": 689020,
+      "url": "https://www.youtube.com/watch?v=tbu0Y2PMqFc"
+    },
+    {
+      "id": "HXz1NiXE1iU",
+      "title": "Sally Vác Dị Giáo Yuumi Đi Rừng Duo Cùng Biểu Đệ Hit And Run Cực Hài Và Cái Kết",
+      "channel": "Văn Tùng Siêu Cấp Trung",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T03:58:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/HXz1NiXE1iU/maxresdefault.jpg",
+      "views": 82308,
+      "url": "https://www.youtube.com/watch?v=HXz1NiXE1iU"
+    },
+    {
+      "id": "GByA28a04Yg",
+      "title": "Lk Dân Ca Miền Tây 2026, Nhạc Trữ Tình Dân Ca Quê Hương Miền Tây Hay Nhất 28/12, Chim Trắng Mồ Côi",
+      "channel": "Bến Dân Ca",
+      "category": "Music",
+      "publishedAt": "2026-12-28T11:05:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/GByA28a04Yg/maxresdefault.jpg",
+      "views": 81477,
+      "url": "https://www.youtube.com/watch?v=GByA28a04Yg"
+    },
+    {
+      "id": "jTd4awnGQT4",
+      "title": "ОН ВЕРНУЛСЯ НА ЗЕМЛЮ! КВ-44 готов к битве с Владыкой! - Мультики про танки",
+      "channel": "HomeAnimations - Мультики про танки",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T09:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/jTd4awnGQT4/maxresdefault.jpg",
+      "views": 624665,
+      "url": "https://www.youtube.com/watch?v=jTd4awnGQT4"
     },
     {
       "id": "-ryWU-N6aYs",
@@ -1359,7 +1419,7 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-28T09:03:12Z",
       "thumbnail": "https://i.ytimg.com/vi/-ryWU-N6aYs/maxresdefault.jpg",
-      "views": 110098,
+      "views": 110892,
       "url": "https://www.youtube.com/watch?v=-ryWU-N6aYs"
     },
     {
@@ -1369,28 +1429,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T05:00:05Z",
       "thumbnail": "https://i.ytimg.com/vi/GAGF4unfq7w/maxresdefault.jpg",
-      "views": 135569,
+      "views": 138286,
       "url": "https://www.youtube.com/watch?v=GAGF4unfq7w"
-    },
-    {
-      "id": "tbu0Y2PMqFc",
-      "title": "Không Phải Nhạc Tết Speed Up (Hà Linh Remix) - Đặng Tuấn Vũ | Nhạc Tết 2027 Remix Hay Nhất",
-      "channel": "Hà Linh Remix",
-      "category": "Music",
-      "publishedAt": "2026-12-03T08:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/tbu0Y2PMqFc/maxresdefault.jpg",
-      "views": 682122,
-      "url": "https://www.youtube.com/watch?v=tbu0Y2PMqFc"
-    },
-    {
-      "id": "2XDdNDfLrX0",
-      "title": "Tôi Hủy Diệt Rank Chiến Tướng Với Bộ 3 Skin Kỷ Nguyên Hổ Phách",
-      "channel": "Ha Le Quyen",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T11:17:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/2XDdNDfLrX0/maxresdefault.jpg",
-      "views": 204288,
-      "url": "https://www.youtube.com/watch?v=2XDdNDfLrX0"
     },
     {
       "id": "YUUP8tnmbjo",
@@ -1399,8 +1439,28 @@
       "category": "Music",
       "publishedAt": "2026-12-11T12:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/YUUP8tnmbjo/maxresdefault.jpg",
-      "views": 277696,
+      "views": 283471,
       "url": "https://www.youtube.com/watch?v=YUUP8tnmbjo"
+    },
+    {
+      "id": "2XDdNDfLrX0",
+      "title": "Tôi Hủy Diệt Rank Chiến Tướng Với Bộ 3 Skin Kỷ Nguyên Hổ Phách",
+      "channel": "Ha Le Quyen",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T11:17:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/2XDdNDfLrX0/maxresdefault.jpg",
+      "views": 205102,
+      "url": "https://www.youtube.com/watch?v=2XDdNDfLrX0"
+    },
+    {
+      "id": "cQqnyQTZc_A",
+      "title": "TỘI NHẤT LÀ ANH - KHÁNH CƯỜNG I OFFICIAL MUSIC VIDEO",
+      "channel": "KHÁNH CƯỜNG",
+      "category": "Music",
+      "publishedAt": "2026-12-26T13:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/cQqnyQTZc_A/maxresdefault.jpg",
+      "views": 141655,
+      "url": "https://www.youtube.com/watch?v=cQqnyQTZc_A"
     },
     {
       "id": "s6LQ9p945fA",
@@ -1409,28 +1469,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-23T04:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/s6LQ9p945fA/maxresdefault.jpg",
-      "views": 292558,
+      "views": 292982,
       "url": "https://www.youtube.com/watch?v=s6LQ9p945fA"
-    },
-    {
-      "id": "7MrxoDU5PrE",
-      "title": "track 9: Phật (the Buddha of my life)/mer ft @khoailangthangmusic (@hoanle_prod )/Album Nhân Ngã",
-      "channel": "mer",
-      "category": "Music",
-      "publishedAt": "2026-12-26T13:28:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/7MrxoDU5PrE/maxresdefault.jpg",
-      "views": 67317,
-      "url": "https://www.youtube.com/watch?v=7MrxoDU5PrE"
-    },
-    {
-      "id": "HXz1NiXE1iU",
-      "title": "Sally Vác Dị Giáo Yuumi Đi Rừng Duo Cùng Biểu Đệ Hit And Run Cực Hài Và Cái Kết",
-      "channel": "Văn Tùng Siêu Cấp Trung",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T03:58:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/HXz1NiXE1iU/maxresdefault.jpg",
-      "views": 77567,
-      "url": "https://www.youtube.com/watch?v=HXz1NiXE1iU"
     },
     {
       "id": "w41jjyiAgOw",
@@ -1439,48 +1479,8 @@
       "category": "Music",
       "publishedAt": "2026-12-19T09:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/w41jjyiAgOw/maxresdefault.jpg",
-      "views": 137728,
+      "views": 139330,
       "url": "https://www.youtube.com/watch?v=w41jjyiAgOw"
-    },
-    {
-      "id": "jTd4awnGQT4",
-      "title": "ОН ВЕРНУЛСЯ НА ЗЕМЛЮ! КВ-44 готов к битве с Владыкой! - Мультики про танки",
-      "channel": "HomeAnimations - Мультики про танки",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T09:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/jTd4awnGQT4/maxresdefault.jpg",
-      "views": 566494,
-      "url": "https://www.youtube.com/watch?v=jTd4awnGQT4"
-    },
-    {
-      "id": "FudTXvNHwZ0",
-      "title": "TOP 10 Nhạc Noel Remix 2027 Mới Nhất 🎅 LK Nhạc Giáng Sinh Hay Remix SÔI ĐỘNG Merry Christmas 2027",
-      "channel": "BD Music",
-      "category": "Music",
-      "publishedAt": "2026-12-22T23:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/FudTXvNHwZ0/maxresdefault.jpg",
-      "views": 311423,
-      "url": "https://www.youtube.com/watch?v=FudTXvNHwZ0"
-    },
-    {
-      "id": "0_FlgU5GWb0",
-      "title": "KiraMC Tóm Tắt 100 Ngày Minecraft 26.4 Sinh Tồn Cùng Bạn Thân - Bộ Tứ Báo Thủ Đã Trở Lại !!",
-      "channel": "KiraMC",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/0_FlgU5GWb0/maxresdefault.jpg",
-      "views": 77827,
-      "url": "https://www.youtube.com/watch?v=0_FlgU5GWb0"
-    },
-    {
-      "id": "t5T2zlfP1u4",
-      "title": "Karaoke Bài Ca Kỷ Niệm Tone Nam Nhạc Sống Trữ Tình Dễ Hát Chuẩn Nhất | Thanh Hải",
-      "channel": "Karaoke Thanh Hải",
-      "category": "Music",
-      "publishedAt": "2026-12-24T06:17:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/t5T2zlfP1u4/maxresdefault.jpg",
-      "views": 248625,
-      "url": "https://www.youtube.com/watch?v=t5T2zlfP1u4"
     },
     {
       "id": "mLQRgs8vl1g",
@@ -1489,7 +1489,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T10:00:21Z",
       "thumbnail": "https://i.ytimg.com/vi/mLQRgs8vl1g/maxresdefault.jpg",
-      "views": 212925,
+      "views": 228140,
       "url": "https://www.youtube.com/watch?v=mLQRgs8vl1g"
     },
     {
@@ -1499,7 +1499,7 @@
       "category": "Music",
       "publishedAt": "2026-12-16T10:00:22Z",
       "thumbnail": "https://i.ytimg.com/vi/RPwcA2hGDW8/maxresdefault.jpg",
-      "views": 212378,
+      "views": 217199,
       "url": "https://www.youtube.com/watch?v=RPwcA2hGDW8"
     },
     {
@@ -1509,108 +1509,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T04:00:31Z",
       "thumbnail": "https://i.ytimg.com/vi/cpvuFeSf_dM/maxresdefault.jpg",
-      "views": 133166,
+      "views": 134722,
       "url": "https://www.youtube.com/watch?v=cpvuFeSf_dM"
     },
     {
-      "id": "rGsMQ4TU1QY",
-      "title": "Mashup Nhạc Lộn Xộn 3in1 SIÊU TREND TIKTOK: Thương Nhau Đến Thế x Mưa Đợi Chờ x Chấp Niệm Trong Em",
-      "channel": "Hà Chi Remix",
+      "id": "FudTXvNHwZ0",
+      "title": "TOP 10 Nhạc Noel Remix 2027 Mới Nhất 🎅 LK Nhạc Giáng Sinh Hay Remix SÔI ĐỘNG Merry Christmas 2027",
+      "channel": "BD Music",
       "category": "Music",
-      "publishedAt": "2026-12-16T02:14:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/rGsMQ4TU1QY/maxresdefault.jpg",
-      "views": 172460,
-      "url": "https://www.youtube.com/watch?v=rGsMQ4TU1QY"
-    },
-    {
-      "id": "GaCa9fwEbes",
-      "title": "Vũ Liz Giúp Ông Chú 40 Tuổi Nâng Cấp Đội Hình Siêu Khủng Trong FC Mobile VN",
-      "channel": "Vũ Liz",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T03:30:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/GaCa9fwEbes/maxresdefault.jpg",
-      "views": 140771,
-      "url": "https://www.youtube.com/watch?v=GaCa9fwEbes"
-    },
-    {
-      "id": "xW-NvMrBFoA",
-      "title": "Nhạc Chillout | NGƯỜI TÌNH MÙA ĐÔNG | Nhạc Hoa Lời Việt 8x9x Hoài Niệm Cho Những Đêm Không Ngủ",
-      "channel": "MABU CHILLIN'",
-      "category": "Music",
-      "publishedAt": "2026-11-23T10:03:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/xW-NvMrBFoA/maxresdefault.jpg",
-      "views": 2010733,
-      "url": "https://www.youtube.com/watch?v=xW-NvMrBFoA"
-    },
-    {
-      "id": "2L3ZWy48GMc",
-      "title": "Trả Lại Bằng Lăng – Thảo Vy | Bản Bolero Lay Động Những Trái Tim Đa Cảm | Giọng Ca Tỏa Sáng",
-      "channel": "Giọng Ca Tỏa Sáng",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-18T22:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/2L3ZWy48GMc/maxresdefault.jpg",
-      "views": 152718,
-      "url": "https://www.youtube.com/watch?v=2L3ZWy48GMc"
-    },
-    {
-      "id": "VPlMOXbyJ5c",
-      "title": "skibidi toilet 83 (full episode)",
-      "channel": "skibidi",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-18T15:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/VPlMOXbyJ5c/maxresdefault.jpg",
-      "views": 8072144,
-      "url": "https://www.youtube.com/watch?v=VPlMOXbyJ5c"
-    },
-    {
-      "id": "cQqnyQTZc_A",
-      "title": "TỘI NHẤT LÀ ANH - KHÁNH CƯỜNG I OFFICIAL MUSIC VIDEO",
-      "channel": "KHÁNH CƯỜNG",
-      "category": "Music",
-      "publishedAt": "2026-12-26T13:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/cQqnyQTZc_A/maxresdefault.jpg",
-      "views": 126391,
-      "url": "https://www.youtube.com/watch?v=cQqnyQTZc_A"
-    },
-    {
-      "id": "lI6CkGzQA8A",
-      "title": "BẤT LỰC TRẦN BÌNH TẠO NGHỆ DANH MỚI CHO ONEKILL THÀNH ONE BẢY",
-      "channel": "Tran Binh Gaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T03:00:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/lI6CkGzQA8A/maxresdefault.jpg",
-      "views": 201751,
-      "url": "https://www.youtube.com/watch?v=lI6CkGzQA8A"
-    },
-    {
-      "id": "_5zN75VuhTo",
-      "title": "Mùa Xuân Đó Có Em ➤ Nhạc Xuân Đinh Mùi Hay Nhất 2027 | Chào Xuân Đinh Mùi - Xuân Đến Mọi Nhà",
-      "channel": "Chợ Nhạc Xuân",
-      "category": "Music",
-      "publishedAt": "2026-12-23T10:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/_5zN75VuhTo/maxresdefault.jpg",
-      "views": 110684,
-      "url": "https://www.youtube.com/watch?v=_5zN75VuhTo"
-    },
-    {
-      "id": "Ie_s1oyWcvw",
-      "title": "PHÁ ĐẢO ADMIN UPDATE ẨN PHÁT HIỆN CÁCH LẤY DIVINE BÍ MẬT VÀ MUTION ĐỘC QUỀN MỚI STEAL AN EGG",
-      "channel": "DudapoetGaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T03:31:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/Ie_s1oyWcvw/maxresdefault.jpg",
-      "views": 213045,
-      "url": "https://www.youtube.com/watch?v=Ie_s1oyWcvw"
-    },
-    {
-      "id": "i6M4T_HzDUQ",
-      "title": "Bến Quê - Nhạc Disco Hoài Niệm Thập Niên 80s Bass Cực Căng Nghe Là Nhớ | Sàn Nhạc Số",
-      "channel": "Sàn Nhạc Số",
-      "category": "Music",
-      "publishedAt": "2026-12-07T10:15:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/i6M4T_HzDUQ/maxresdefault.jpg",
-      "views": 1030753,
-      "url": "https://www.youtube.com/watch?v=i6M4T_HzDUQ"
+      "publishedAt": "2026-12-22T23:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/FudTXvNHwZ0/maxresdefault.jpg",
+      "views": 311802,
+      "url": "https://www.youtube.com/watch?v=FudTXvNHwZ0"
     },
     {
       "id": "EDDircWFG18",
@@ -1619,108 +1529,58 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T15:32:09Z",
       "thumbnail": "https://i.ytimg.com/vi/EDDircWFG18/maxresdefault.jpg",
-      "views": 90171,
+      "views": 93525,
       "url": "https://www.youtube.com/watch?v=EDDircWFG18"
     },
     {
-      "id": "rB8Szf-eDkw",
-      "title": "Hẹn Kiếp Phu Thê x Thấm Thoát (Hot Trend) | Những Bản Ballad Nhẹ Nhàng Thư Giãn 2026",
-      "channel": "Cáo Ballad",
-      "category": "Music",
-      "publishedAt": "2026-12-18T23:32:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/rB8Szf-eDkw/maxresdefault.jpg",
-      "views": 193543,
-      "url": "https://www.youtube.com/watch?v=rB8Szf-eDkw"
-    },
-    {
-      "id": "cq3MXQelgnw",
-      "title": "AH - FULL ĐỘI HÌNH PLAYSTYLE SIÊU BỨT TỐC",
-      "channel": "ANHHAO VN",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-26T10:39:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/cq3MXQelgnw/maxresdefault.jpg",
-      "views": 170104,
-      "url": "https://www.youtube.com/watch?v=cq3MXQelgnw"
-    },
-    {
-      "id": "Q_Xm8Pvf0-U",
-      "title": "CỨ ĐI RỒI SẼ ĐẾN - PHƯƠNG PHƯƠNG THẢO | ST: Long Họ Huỳnh | Official MV",
-      "channel": "Phương Phương Thảo Official",
-      "category": "Music",
-      "publishedAt": "2026-12-10T03:04:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q_Xm8Pvf0-U/maxresdefault.jpg",
-      "views": 1200157,
-      "url": "https://www.youtube.com/watch?v=Q_Xm8Pvf0-U"
-    },
-    {
-      "id": "P94u1y_U2H4",
-      "title": "Roblox Film - Ba Tầng Của Thế Giới Remake - Kẻ Bị Thần Bỏ Rơi | Full Phần 1-5 | 4K",
-      "channel": "Khánh Đây Nè",
-      "category": "Movies",
-      "publishedAt": "2026-12-26T15:28:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/P94u1y_U2H4/maxresdefault.jpg",
-      "views": 106316,
-      "url": "https://www.youtube.com/watch?v=P94u1y_U2H4"
-    },
-    {
-      "id": "eItvfs3JwaE",
-      "title": "Buồn Lắm Rau Răm (Thiện Ngôn) - Quách Hoàng Khang | Nhạc Trữ Tình Miền Tây Nghe Mà Xót Xa",
-      "channel": "Quách Hoàng Khang Official",
-      "category": "Music",
-      "publishedAt": "2026-12-12T12:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/eItvfs3JwaE/maxresdefault.jpg",
-      "views": 274453,
-      "url": "https://www.youtube.com/watch?v=eItvfs3JwaE"
-    },
-    {
-      "id": "Sbp48zVyvu4",
-      "title": "Chơi tùm lum........................",
-      "channel": "Nhạc Nguyễn",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T20:43:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/Sbp48zVyvu4/maxresdefault.jpg",
-      "views": 140240,
-      "url": "https://www.youtube.com/watch?v=Sbp48zVyvu4"
-    },
-    {
-      "id": "lAiEOzgfc1I",
-      "title": "Sầu Tím Thiệp Hồng Karaoke Tone Nữ ( Am ) Âm Thanh Nhạc Sống 2027 | Trọng Hiếu",
-      "channel": "Hiếu Organ",
-      "category": "Music",
-      "publishedAt": "2026-12-26T07:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/lAiEOzgfc1I/maxresdefault.jpg",
-      "views": 151274,
-      "url": "https://www.youtube.com/watch?v=lAiEOzgfc1I"
-    },
-    {
-      "id": "u82oFQg_nbI",
-      "title": "Năng Lực Hạng F Của Tôi... Hoá Ra Là VÔ HẠN | Phim Ngắn Roblox",
-      "channel": "KeiDepZaii",
+      "id": "2L3ZWy48GMc",
+      "title": "Trả Lại Bằng Lăng – Thảo Vy | Bản Bolero Lay Động Những Trái Tim Đa Cảm | Giọng Ca Tỏa Sáng",
+      "channel": "Giọng Ca Tỏa Sáng",
       "category": "People & Blogs",
-      "publishedAt": "2026-12-25T03:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/u82oFQg_nbI/maxresdefault.jpg",
-      "views": 94583,
-      "url": "https://www.youtube.com/watch?v=u82oFQg_nbI"
+      "publishedAt": "2026-12-18T22:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/2L3ZWy48GMc/maxresdefault.jpg",
+      "views": 157031,
+      "url": "https://www.youtube.com/watch?v=2L3ZWy48GMc"
     },
     {
-      "id": "AOblpTYxd1M",
-      "title": "Yanbi, Khắc Việt - LẠI MỘT LẦN NỮA (Cover) (Official Music Video)",
-      "channel": "Yanbi ",
-      "category": "Music",
-      "publishedAt": "2026-12-12T12:55:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/AOblpTYxd1M/maxresdefault.jpg",
-      "views": 659873,
-      "url": "https://www.youtube.com/watch?v=AOblpTYxd1M"
-    },
-    {
-      "id": "u57EPMw9B0k",
-      "title": "thằng đao on live dou rank cùng NBX",
-      "channel": "Celebrity",
+      "id": "GaCa9fwEbes",
+      "title": "Vũ Liz Giúp Ông Chú 40 Tuổi Nâng Cấp Đội Hình Siêu Khủng Trong FC Mobile VN",
+      "channel": "Vũ Liz",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T18:08:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/u57EPMw9B0k/maxresdefault.jpg",
-      "views": 88021,
-      "url": "https://www.youtube.com/watch?v=u57EPMw9B0k"
+      "publishedAt": "2026-12-27T03:30:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/GaCa9fwEbes/maxresdefault.jpg",
+      "views": 141733,
+      "url": "https://www.youtube.com/watch?v=GaCa9fwEbes"
+    },
+    {
+      "id": "t5T2zlfP1u4",
+      "title": "Karaoke Bài Ca Kỷ Niệm Tone Nam Nhạc Sống Trữ Tình Dễ Hát Chuẩn Nhất | Thanh Hải",
+      "channel": "Karaoke Thanh Hải",
+      "category": "Music",
+      "publishedAt": "2026-12-24T06:17:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/t5T2zlfP1u4/maxresdefault.jpg",
+      "views": 250088,
+      "url": "https://www.youtube.com/watch?v=t5T2zlfP1u4"
+    },
+    {
+      "id": "rGsMQ4TU1QY",
+      "title": "Mashup Nhạc Lộn Xộn 3in1 SIÊU TREND TIKTOK: Thương Nhau Đến Thế x Mưa Đợi Chờ x Chấp Niệm Trong Em",
+      "channel": "Hà Chi Remix",
+      "category": "Music",
+      "publishedAt": "2026-12-16T02:14:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/rGsMQ4TU1QY/maxresdefault.jpg",
+      "views": 174371,
+      "url": "https://www.youtube.com/watch?v=rGsMQ4TU1QY"
+    },
+    {
+      "id": "VPlMOXbyJ5c",
+      "title": "skibidi toilet 83 (full episode)",
+      "channel": "skibidi",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-18T15:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/VPlMOXbyJ5c/maxresdefault.jpg",
+      "views": 8112681,
+      "url": "https://www.youtube.com/watch?v=VPlMOXbyJ5c"
     },
     {
       "id": "YIMolN9_5b4",
@@ -1729,98 +1589,18 @@
       "category": "Music",
       "publishedAt": "2026-12-18T12:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/YIMolN9_5b4/maxresdefault.jpg",
-      "views": 135185,
+      "views": 138938,
       "url": "https://www.youtube.com/watch?v=YIMolN9_5b4"
     },
     {
-      "id": "oZIezle8yrs",
-      "title": "Hcua - Thử Thách Thủ Trong Pháo Đài Ở Những Khu Vực Khác Nhau",
-      "channel": "Hcua",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T08:30:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/oZIezle8yrs/maxresdefault.jpg",
-      "views": 364323,
-      "url": "https://www.youtube.com/watch?v=oZIezle8yrs"
-    },
-    {
-      "id": "z_E6_YzivHc",
-      "title": "Chữ Tình Chữ Yêu Remix (Bản TikTok) - Hương Ly x Phương Anh Remix | Nghĩ Thôi Cũng Thấy Nhức Đầu...",
-      "channel": "Phương Anh Remix",
-      "category": "Music",
-      "publishedAt": "2026-12-04T00:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/z_E6_YzivHc/maxresdefault.jpg",
-      "views": 1611891,
-      "url": "https://www.youtube.com/watch?v=z_E6_YzivHc"
-    },
-    {
-      "id": "G7ZV5QyR6fs",
-      "title": "TOP1 DUELIST THÁI LAN \"PRIMMIE\" QUẨY HUSH GẶP MÂM 1 VCT CHINA \"LAYLA\" | POV PRO VCT",
-      "channel": "BOMMAN ESPORTS",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T03:30:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/G7ZV5QyR6fs/maxresdefault.jpg",
-      "views": 91541,
-      "url": "https://www.youtube.com/watch?v=G7ZV5QyR6fs"
-    },
-    {
-      "id": "bQJDlEWMv-o",
-      "title": "DÂN CHƠI - THANHDRAW ft. ANH PHAN (MUSIC VIDEO)",
-      "channel": "THANHDRAW",
-      "category": "Music",
-      "publishedAt": "2026-12-26T13:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/bQJDlEWMv-o/maxresdefault.jpg",
-      "views": 202253,
-      "url": "https://www.youtube.com/watch?v=bQJDlEWMv-o"
-    },
-    {
-      "id": "WJDYoAuLsOE",
-      "title": "Nối Từ trong ROBLOX",
-      "channel": "Đỗ Đỗ Phước",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T11:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/WJDYoAuLsOE/maxresdefault.jpg",
-      "views": 92481,
-      "url": "https://www.youtube.com/watch?v=WJDYoAuLsOE"
-    },
-    {
-      "id": "E22qLley0AA",
-      "title": "Đám Cưới Cho Em - Minh Huy ft Huỳnh Công Hiếu ( Official Music Video )",
-      "channel": "Minh Huy Official",
-      "category": "Music",
-      "publishedAt": "2026-12-16T12:58:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/E22qLley0AA/maxresdefault.jpg",
-      "views": 423021,
-      "url": "https://www.youtube.com/watch?v=E22qLley0AA"
-    },
-    {
-      "id": "9r_wtitk2ms",
-      "title": "VUX MỘT NGÀY LEO RANK ĐẠI CAO THỦ CHỈ CHƠI SKIN GIÁNG SINH LIÊN QUÂN MOBILE",
-      "channel": "VuxGaming",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T09:46:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/9r_wtitk2ms/maxresdefault.jpg",
-      "views": 147886,
-      "url": "https://www.youtube.com/watch?v=9r_wtitk2ms"
-    },
-    {
-      "id": "ijADYS_IwMQ",
-      "title": "HOA TÍM NGƯỜI XƯA - DIỄN QUÂN & THANH NHÀN SONG CA ➤ LK Nhạc Vàng Xưa NGHE LÀ MÊ CÀNG NGHE CÀNG THẤM",
-      "channel": "Trạm Nhạc Xưa",
-      "category": "Music",
-      "publishedAt": "2026-12-21T01:25:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/ijADYS_IwMQ/maxresdefault.jpg",
-      "views": 80051,
-      "url": "https://www.youtube.com/watch?v=ijADYS_IwMQ"
-    },
-    {
-      "id": "tXC1CJoVynA",
-      "title": "100 NGÀY SĂN BOUNTY Ở CHẾ ĐỘ SIÊU KHÓ TRONG BLOX FRUIT - PHẦN 18",
-      "channel": "ThienBatLuc",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T10:30:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/tXC1CJoVynA/maxresdefault.jpg",
-      "views": 156145,
-      "url": "https://www.youtube.com/watch?v=tXC1CJoVynA"
+      "id": "P94u1y_U2H4",
+      "title": "Roblox Film - Ba Tầng Của Thế Giới Remake - Kẻ Bị Thần Bỏ Rơi | Full Phần 1-5 | 4K",
+      "channel": "Khánh Đây Nè",
+      "category": "Movies",
+      "publishedAt": "2026-12-26T15:28:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/P94u1y_U2H4/maxresdefault.jpg",
+      "views": 112031,
+      "url": "https://www.youtube.com/watch?v=P94u1y_U2H4"
     },
     {
       "id": "nINxzjgW4v8",
@@ -1829,58 +1609,38 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-24T00:12:05Z",
       "thumbnail": "https://i.ytimg.com/vi/nINxzjgW4v8/maxresdefault.jpg",
-      "views": 40676,
+      "views": 43916,
       "url": "https://www.youtube.com/watch?v=nINxzjgW4v8"
     },
     {
-      "id": "b2gPbaTSF_0",
-      "title": "[BloxFruit] Nâng Cấp Mở Khoá Rồng Bắc Siu Bá Vô Hạn Kẹo Sự Kiện Siu Ngon",
-      "channel": "DanMomo Roblox",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-25T03:58:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/b2gPbaTSF_0/maxresdefault.jpg",
-      "views": 223016,
-      "url": "https://www.youtube.com/watch?v=b2gPbaTSF_0"
-    },
-    {
-      "id": "6Z2HS1DGtCc",
-      "title": "Thành Đô Remix (Hot TikTok) | GUrbane - Ngày Nào Mà Còn Thiếu Vắng Bóng Em Thì Ngày Còn Dài Như Đêm",
-      "channel": "ACV Entertainment",
-      "category": "Music",
-      "publishedAt": "2026-12-25T10:56:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/6Z2HS1DGtCc/maxresdefault.jpg",
-      "views": 80961,
-      "url": "https://www.youtube.com/watch?v=6Z2HS1DGtCc"
-    },
-    {
-      "id": "a7tn4mPzxe4",
-      "title": "sakadung apple 29",
-      "channel": "Veynor",
+      "id": "lI6CkGzQA8A",
+      "title": "BẤT LỰC TRẦN BÌNH TẠO NGHỆ DANH MỚI CHO ONEKILL THÀNH ONE BẢY",
+      "channel": "Tran Binh Gaming",
       "category": "Gaming",
-      "publishedAt": "2026-12-15T13:51:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/a7tn4mPzxe4/maxresdefault.jpg",
-      "views": 6374644,
-      "url": "https://www.youtube.com/watch?v=a7tn4mPzxe4"
+      "publishedAt": "2026-12-26T03:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/lI6CkGzQA8A/maxresdefault.jpg",
+      "views": 203833,
+      "url": "https://www.youtube.com/watch?v=lI6CkGzQA8A"
     },
     {
-      "id": "srNZRLVykZY",
-      "title": "Quang Lê Ngẩn Ngơ Trước Giọng Hát Ngọt Như Mía Lùi Của Lệ Phương - Tình Đẹp Mùa Chôm Chôm",
-      "channel": "Quang Lê Official",
+      "id": "xW-NvMrBFoA",
+      "title": "Nhạc Chillout | NGƯỜI TÌNH MÙA ĐÔNG | Nhạc Hoa Lời Việt 8x9x Hoài Niệm Cho Những Đêm Không Ngủ",
+      "channel": "MABU CHILLIN'",
       "category": "Music",
-      "publishedAt": "2026-12-15T12:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/srNZRLVykZY/maxresdefault.jpg",
-      "views": 521834,
-      "url": "https://www.youtube.com/watch?v=srNZRLVykZY"
+      "publishedAt": "2026-11-23T10:03:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/xW-NvMrBFoA/maxresdefault.jpg",
+      "views": 2026359,
+      "url": "https://www.youtube.com/watch?v=xW-NvMrBFoA"
     },
     {
-      "id": "iu0D7XzgVkE",
-      "title": "【LIVESTREAM】 KHÉP LẠI 2026!! CÙNG HAI ĐÓN ĐẠI TIỆC CÔ DÉ #shorts",
-      "channel": "Play Together VNG",
+      "id": "Ie_s1oyWcvw",
+      "title": "PHÁ ĐẢO ADMIN UPDATE ẨN PHÁT HIỆN CÁCH LẤY DIVINE BÍ MẬT VÀ MUTION ĐỘC QUỀN MỚI STEAL AN EGG",
+      "channel": "DudapoetGaming",
       "category": "Gaming",
-      "publishedAt": "2026-12-26T13:04:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/iu0D7XzgVkE/maxresdefault.jpg",
-      "views": 132691,
-      "url": "https://www.youtube.com/watch?v=iu0D7XzgVkE"
+      "publishedAt": "2026-12-25T03:31:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/Ie_s1oyWcvw/maxresdefault.jpg",
+      "views": 215058,
+      "url": "https://www.youtube.com/watch?v=Ie_s1oyWcvw"
     },
     {
       "id": "godyUyI1yHE",
@@ -1889,8 +1649,248 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-26T07:31:05Z",
       "thumbnail": "https://i.ytimg.com/vi/godyUyI1yHE/maxresdefault.jpg",
-      "views": 64037,
+      "views": 68569,
       "url": "https://www.youtube.com/watch?v=godyUyI1yHE"
+    },
+    {
+      "id": "Sbp48zVyvu4",
+      "title": "Chơi tùm lum........................",
+      "channel": "Nhạc Nguyễn",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T20:43:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/Sbp48zVyvu4/maxresdefault.jpg",
+      "views": 154939,
+      "url": "https://www.youtube.com/watch?v=Sbp48zVyvu4"
+    },
+    {
+      "id": "rB8Szf-eDkw",
+      "title": "Hẹn Kiếp Phu Thê x Thấm Thoát (Hot Trend) | Những Bản Ballad Nhẹ Nhàng Thư Giãn 2026",
+      "channel": "Cáo Ballad",
+      "category": "Music",
+      "publishedAt": "2026-12-18T23:32:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/rB8Szf-eDkw/maxresdefault.jpg",
+      "views": 195883,
+      "url": "https://www.youtube.com/watch?v=rB8Szf-eDkw"
+    },
+    {
+      "id": "u57EPMw9B0k",
+      "title": "thằng đao on live dou rank cùng NBX",
+      "channel": "Celebrity",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T18:08:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/u57EPMw9B0k/maxresdefault.jpg",
+      "views": 90348,
+      "url": "https://www.youtube.com/watch?v=u57EPMw9B0k"
+    },
+    {
+      "id": "Q_Xm8Pvf0-U",
+      "title": "CỨ ĐI RỒI SẼ ĐẾN - PHƯƠNG PHƯƠNG THẢO | ST: Long Họ Huỳnh | Official MV",
+      "channel": "Phương Phương Thảo Official",
+      "category": "Music",
+      "publishedAt": "2026-12-10T03:04:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/Q_Xm8Pvf0-U/maxresdefault.jpg",
+      "views": 1217808,
+      "url": "https://www.youtube.com/watch?v=Q_Xm8Pvf0-U"
+    },
+    {
+      "id": "cq3MXQelgnw",
+      "title": "AH - FULL ĐỘI HÌNH PLAYSTYLE SIÊU BỨT TỐC",
+      "channel": "ANHHAO VN",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-26T10:39:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/cq3MXQelgnw/maxresdefault.jpg",
+      "views": 170892,
+      "url": "https://www.youtube.com/watch?v=cq3MXQelgnw"
+    },
+    {
+      "id": "i6M4T_HzDUQ",
+      "title": "Bến Quê - Nhạc Disco Hoài Niệm Thập Niên 80s Bass Cực Căng Nghe Là Nhớ | Sàn Nhạc Số",
+      "channel": "Sàn Nhạc Số",
+      "category": "Music",
+      "publishedAt": "2026-12-07T10:15:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/i6M4T_HzDUQ/maxresdefault.jpg",
+      "views": 1036845,
+      "url": "https://www.youtube.com/watch?v=i6M4T_HzDUQ"
+    },
+    {
+      "id": "u82oFQg_nbI",
+      "title": "Năng Lực Hạng F Của Tôi... Hoá Ra Là VÔ HẠN | Phim Ngắn Roblox",
+      "channel": "KeiDepZaii",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-25T03:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/u82oFQg_nbI/maxresdefault.jpg",
+      "views": 97545,
+      "url": "https://www.youtube.com/watch?v=u82oFQg_nbI"
+    },
+    {
+      "id": "bQJDlEWMv-o",
+      "title": "DÂN CHƠI - THANHDRAW ft. ANH PHAN (MUSIC VIDEO)",
+      "channel": "THANHDRAW",
+      "category": "Music",
+      "publishedAt": "2026-12-26T13:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/bQJDlEWMv-o/maxresdefault.jpg",
+      "views": 205465,
+      "url": "https://www.youtube.com/watch?v=bQJDlEWMv-o"
+    },
+    {
+      "id": "oZIezle8yrs",
+      "title": "Hcua - Thử Thách Thủ Trong Pháo Đài Ở Những Khu Vực Khác Nhau",
+      "channel": "Hcua",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T08:30:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/oZIezle8yrs/maxresdefault.jpg",
+      "views": 367140,
+      "url": "https://www.youtube.com/watch?v=oZIezle8yrs"
+    },
+    {
+      "id": "eItvfs3JwaE",
+      "title": "Buồn Lắm Rau Răm (Thiện Ngôn) - Quách Hoàng Khang | Nhạc Trữ Tình Miền Tây Nghe Mà Xót Xa",
+      "channel": "Quách Hoàng Khang Official",
+      "category": "Music",
+      "publishedAt": "2026-12-12T12:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/eItvfs3JwaE/maxresdefault.jpg",
+      "views": 276063,
+      "url": "https://www.youtube.com/watch?v=eItvfs3JwaE"
+    },
+    {
+      "id": "G7ZV5QyR6fs",
+      "title": "TOP1 DUELIST THÁI LAN \"PRIMMIE\" QUẨY HUSH GẶP MÂM 1 VCT CHINA \"LAYLA\" | POV PRO VCT",
+      "channel": "BOMMAN ESPORTS",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T03:30:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/G7ZV5QyR6fs/maxresdefault.jpg",
+      "views": 93018,
+      "url": "https://www.youtube.com/watch?v=G7ZV5QyR6fs"
+    },
+    {
+      "id": "AOblpTYxd1M",
+      "title": "Yanbi, Khắc Việt - LẠI MỘT LẦN NỮA (Cover) (Official Music Video)",
+      "channel": "Yanbi ",
+      "category": "Music",
+      "publishedAt": "2026-12-12T12:55:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/AOblpTYxd1M/maxresdefault.jpg",
+      "views": 665549,
+      "url": "https://www.youtube.com/watch?v=AOblpTYxd1M"
+    },
+    {
+      "id": "WJDYoAuLsOE",
+      "title": "Nối Từ trong ROBLOX",
+      "channel": "Đỗ Đỗ Phước",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T11:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/WJDYoAuLsOE/maxresdefault.jpg",
+      "views": 93219,
+      "url": "https://www.youtube.com/watch?v=WJDYoAuLsOE"
+    },
+    {
+      "id": "ijADYS_IwMQ",
+      "title": "HOA TÍM NGƯỜI XƯA - DIỄN QUÂN & THANH NHÀN SONG CA ➤ LK Nhạc Vàng Xưa NGHE LÀ MÊ CÀNG NGHE CÀNG THẤM",
+      "channel": "Trạm Nhạc Xưa",
+      "category": "Music",
+      "publishedAt": "2026-12-21T01:25:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/ijADYS_IwMQ/maxresdefault.jpg",
+      "views": 82550,
+      "url": "https://www.youtube.com/watch?v=ijADYS_IwMQ"
+    },
+    {
+      "id": "9r_wtitk2ms",
+      "title": "VUX MỘT NGÀY LEO RANK ĐẠI CAO THỦ CHỈ CHƠI SKIN GIÁNG SINH LIÊN QUÂN MOBILE",
+      "channel": "VuxGaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T09:46:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/9r_wtitk2ms/maxresdefault.jpg",
+      "views": 148232,
+      "url": "https://www.youtube.com/watch?v=9r_wtitk2ms"
+    },
+    {
+      "id": "6Z2HS1DGtCc",
+      "title": "Thành Đô Remix (Hot TikTok) | GUrbane - Ngày Nào Mà Còn Thiếu Vắng Bóng Em Thì Ngày Còn Dài Như Đêm",
+      "channel": "ACV Entertainment",
+      "category": "Music",
+      "publishedAt": "2026-12-25T10:56:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/6Z2HS1DGtCc/maxresdefault.jpg",
+      "views": 83781,
+      "url": "https://www.youtube.com/watch?v=6Z2HS1DGtCc"
+    },
+    {
+      "id": "tXC1CJoVynA",
+      "title": "100 NGÀY SĂN BOUNTY Ở CHẾ ĐỘ SIÊU KHÓ TRONG BLOX FRUIT - PHẦN 18",
+      "channel": "ThienBatLuc",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T10:30:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/tXC1CJoVynA/maxresdefault.jpg",
+      "views": 156836,
+      "url": "https://www.youtube.com/watch?v=tXC1CJoVynA"
+    },
+    {
+      "id": "lAiEOzgfc1I",
+      "title": "Sầu Tím Thiệp Hồng Karaoke Tone Nữ ( Am ) Âm Thanh Nhạc Sống 2027 | Trọng Hiếu",
+      "channel": "Hiếu Organ",
+      "category": "Music",
+      "publishedAt": "2026-12-26T07:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/lAiEOzgfc1I/maxresdefault.jpg",
+      "views": 151756,
+      "url": "https://www.youtube.com/watch?v=lAiEOzgfc1I"
+    },
+    {
+      "id": "b2gPbaTSF_0",
+      "title": "[BloxFruit] Nâng Cấp Mở Khoá Rồng Bắc Siu Bá Vô Hạn Kẹo Sự Kiện Siu Ngon",
+      "channel": "DanMomo Roblox",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-25T03:58:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/b2gPbaTSF_0/maxresdefault.jpg",
+      "views": 223143,
+      "url": "https://www.youtube.com/watch?v=b2gPbaTSF_0"
+    },
+    {
+      "id": "PeOw7wAs9N4",
+      "title": "[Bản Nữ] Đoạt Hơi Thở Bằng Đôi Môi - Vân Hòa | Đừng có lo người nhà em không thích nhá",
+      "channel": "Nic",
+      "category": "Music",
+      "publishedAt": "2026-12-27T14:12:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/PeOw7wAs9N4/maxresdefault.jpg",
+      "views": 47521,
+      "url": "https://www.youtube.com/watch?v=PeOw7wAs9N4"
+    },
+    {
+      "id": "a7tn4mPzxe4",
+      "title": "sakadung apple 29",
+      "channel": "Veynor",
+      "category": "Gaming",
+      "publishedAt": "2026-12-15T13:51:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/a7tn4mPzxe4/maxresdefault.jpg",
+      "views": 6396730,
+      "url": "https://www.youtube.com/watch?v=a7tn4mPzxe4"
+    },
+    {
+      "id": "Lfw2hXvtn9g",
+      "title": "Nhạc Xuân 2027 Bolero Phối Mới | Xuân Đẹp Làm Sao, Mùa Xuân Đầu Tiên | Anna Muzic",
+      "channel": "Anna Muzic",
+      "category": "Music",
+      "publishedAt": "2026-12-24T10:57:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/Lfw2hXvtn9g/maxresdefault.jpg",
+      "views": 96701,
+      "url": "https://www.youtube.com/watch?v=Lfw2hXvtn9g"
+    },
+    {
+      "id": "iu0D7XzgVkE",
+      "title": "【LIVESTREAM】 KHÉP LẠI 2026!! CÙNG HAI ĐÓN ĐẠI TIỆC CÔ DÉ #shorts",
+      "channel": "Play Together VNG",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T13:04:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/iu0D7XzgVkE/maxresdefault.jpg",
+      "views": 132701,
+      "url": "https://www.youtube.com/watch?v=iu0D7XzgVkE"
+    },
+    {
+      "id": "z_E6_YzivHc",
+      "title": "Chữ Tình Chữ Yêu Remix (Bản TikTok) - Hương Ly x Phương Anh Remix | Nghĩ Thôi Cũng Thấy Nhức Đầu...",
+      "channel": "Phương Anh Remix",
+      "category": "Music",
+      "publishedAt": "2026-12-04T00:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/z_E6_YzivHc/maxresdefault.jpg",
+      "views": 1617354,
+      "url": "https://www.youtube.com/watch?v=z_E6_YzivHc"
     },
     {
       "id": "CeiO2Xrc5pY",
@@ -1899,18 +1899,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T09:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/CeiO2Xrc5pY/maxresdefault.jpg",
-      "views": 286487,
+      "views": 287223,
       "url": "https://www.youtube.com/watch?v=CeiO2Xrc5pY"
     },
     {
-      "id": "1PbLQesEqBY",
-      "title": "TÚC DUYÊN - VICKY NHUNG x CHU THÚY QUỲNH | Official Music Video | Sáng tác: Vicky Nhung",
-      "channel": "Vicky Nhung",
+      "id": "E22qLley0AA",
+      "title": "Đám Cưới Cho Em - Minh Huy ft Huỳnh Công Hiếu ( Official Music Video )",
+      "channel": "Minh Huy Official",
       "category": "Music",
-      "publishedAt": "2026-12-17T12:30:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/1PbLQesEqBY/maxresdefault.jpg",
-      "views": 466703,
-      "url": "https://www.youtube.com/watch?v=1PbLQesEqBY"
+      "publishedAt": "2026-12-16T12:58:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/E22qLley0AA/maxresdefault.jpg",
+      "views": 425825,
+      "url": "https://www.youtube.com/watch?v=E22qLley0AA"
     },
     {
       "id": "-PIgAGARE6E",
@@ -1919,18 +1919,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T10:43:55Z",
       "thumbnail": "https://i.ytimg.com/vi/-PIgAGARE6E/maxresdefault.jpg",
-      "views": 251119,
+      "views": 269153,
       "url": "https://www.youtube.com/watch?v=-PIgAGARE6E"
     },
     {
-      "id": "qE9NwyhkGfE",
-      "title": "Tân Cổ Giao Duyên Càng Nghe Càng Ghiền | Tân Cổ Nửa Đêm Ngoài Phố - Huỳnh Thoa ft Trí Khang",
-      "channel": "Huỳnh Thoa Official",
+      "id": "srNZRLVykZY",
+      "title": "Quang Lê Ngẩn Ngơ Trước Giọng Hát Ngọt Như Mía Lùi Của Lệ Phương - Tình Đẹp Mùa Chôm Chôm",
+      "channel": "Quang Lê Official",
       "category": "Music",
-      "publishedAt": "2026-12-19T11:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/qE9NwyhkGfE/maxresdefault.jpg",
-      "views": 172832,
-      "url": "https://www.youtube.com/watch?v=qE9NwyhkGfE"
+      "publishedAt": "2026-12-15T12:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/srNZRLVykZY/maxresdefault.jpg",
+      "views": 529115,
+      "url": "https://www.youtube.com/watch?v=srNZRLVykZY"
     },
     {
       "id": "zMDq4_iMYNQ",
@@ -1939,18 +1939,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-22T11:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/zMDq4_iMYNQ/maxresdefault.jpg",
-      "views": 1954302,
+      "views": 1969671,
       "url": "https://www.youtube.com/watch?v=zMDq4_iMYNQ"
     },
     {
-      "id": "pQevxOhxIWA",
-      "title": "Không Môn Đăng Hộ Đối Remix ChaChaCha (Hot TikTok)🎧Tại Hai Ta Không Môn Đăng Hộ Đối🎧Remix Nhạc Trẻ",
-      "channel": "Vàng Anh EDM",
+      "id": "qE9NwyhkGfE",
+      "title": "Tân Cổ Giao Duyên Càng Nghe Càng Ghiền | Tân Cổ Nửa Đêm Ngoài Phố - Huỳnh Thoa ft Trí Khang",
+      "channel": "Huỳnh Thoa Official",
       "category": "Music",
-      "publishedAt": "2026-12-14T23:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/pQevxOhxIWA/maxresdefault.jpg",
-      "views": 453505,
-      "url": "https://www.youtube.com/watch?v=pQevxOhxIWA"
+      "publishedAt": "2026-12-19T11:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/qE9NwyhkGfE/maxresdefault.jpg",
+      "views": 175523,
+      "url": "https://www.youtube.com/watch?v=qE9NwyhkGfE"
     },
     {
       "id": "Q8SGcbRC-zw",
@@ -1959,18 +1959,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-16T11:38:20Z",
       "thumbnail": "https://i.ytimg.com/vi/Q8SGcbRC-zw/maxresdefault.jpg",
-      "views": 694624,
+      "views": 694997,
       "url": "https://www.youtube.com/watch?v=Q8SGcbRC-zw"
     },
     {
-      "id": "cCpBqHKPh-E",
-      "title": "[MV] ABM - '귀귀・강강술래' (feat. 오토마치 우나, 카사네 테토, 구미)",
-      "channel": "AnythingBecomeMoe",
+      "id": "1PbLQesEqBY",
+      "title": "TÚC DUYÊN - VICKY NHUNG x CHU THÚY QUỲNH | Official Music Video | Sáng tác: Vicky Nhung",
+      "channel": "Vicky Nhung",
       "category": "Music",
-      "publishedAt": "2026-12-18T09:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/cCpBqHKPh-E/maxresdefault.jpg",
-      "views": 11316837,
-      "url": "https://www.youtube.com/watch?v=cCpBqHKPh-E"
+      "publishedAt": "2026-12-17T12:30:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/1PbLQesEqBY/maxresdefault.jpg",
+      "views": 470152,
+      "url": "https://www.youtube.com/watch?v=1PbLQesEqBY"
     },
     {
       "id": "L5Pm2G6USp4",
@@ -1979,18 +1979,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T11:01:34Z",
       "thumbnail": "https://i.ytimg.com/vi/L5Pm2G6USp4/maxresdefault.jpg",
-      "views": 96940,
+      "views": 97629,
       "url": "https://www.youtube.com/watch?v=L5Pm2G6USp4"
     },
     {
-      "id": "ZBWCk7g583Q",
-      "title": "𝐏𝐥𝐚𝐲𝐥𝐢𝐬𝐭 Nhạc Chill TikTok Triệu View - Nhạc Buồn Chill 2026 \"Cực Suy\", Nhạc Chill Buồn TikTok P1",
-      "channel": "𝗣𝗿𝗲𝘀𝗲𝗻𝘁?",
+      "id": "pQevxOhxIWA",
+      "title": "Không Môn Đăng Hộ Đối Remix ChaChaCha (Hot TikTok)🎧Tại Hai Ta Không Môn Đăng Hộ Đối🎧Remix Nhạc Trẻ",
+      "channel": "Vàng Anh EDM",
       "category": "Music",
-      "publishedAt": "2026-12-27T04:58:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZBWCk7g583Q/maxresdefault.jpg",
-      "views": 83100,
-      "url": "https://www.youtube.com/watch?v=ZBWCk7g583Q"
+      "publishedAt": "2026-12-14T23:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/pQevxOhxIWA/maxresdefault.jpg",
+      "views": 458321,
+      "url": "https://www.youtube.com/watch?v=pQevxOhxIWA"
     }
   ],
   "error": ""
