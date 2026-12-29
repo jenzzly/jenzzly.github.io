@@ -511,6 +511,261 @@
           "imageSource": "한국경제"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-29T19:21:40.192Z",
+      "items": [
+        {
+          "title": "설현",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T15:30:00.000Z",
+          "news": [
+            {
+              "title": "‘천천히 강렬하게’ 김설현, 화제성 1위…‘민희’로 음원 차트까지 점령",
+              "url": "https://www.donga.com/news/Entertainment/article/all/20261229/135287886/1",
+              "source": "동아일보"
+            },
+            {
+              "title": "'천천히 강렬하게' 설현, '별이 떨어지네' 라이브 공개…화제성 1위 등극",
+              "url": "https://www.jemin.com/news/articleView.html?idxno=856149",
+              "source": "제민일보"
+            },
+            {
+              "title": "'AOA 출신' 설현, '천천히 강렬하게' 가수로도 다시 터졌다…이름 바꾸고 음원 차트 42계단 급등 [핫피플]",
+              "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/HBSDKMBWGMZGCNDCMZSWGZDGMM/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT5Ykbwkf_VIfmjwiPiDIOuccNGp7Np4b1jrkfSRBR7sq6aIzU9YJtSp3OO_Qc",
+          "imageSource": "동아일보"
+        },
+        {
+          "title": "ai",
+          "traffic": "200+",
+          "category": "Technology",
+          "started": "2026-12-29T15:10:00.000Z",
+          "news": [
+            {
+              "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+              "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Google confirms a holiday break-in, hacker manages to steal code for two Gemini AI models",
+              "url": "https://www.digitaltrends.com/computing/google-confirms-a-holiday-break-in-hacker-manages-to-steal-code-for-two-gemini-ai-models/",
+              "source": "Digital Trends"
+            },
+            {
+              "title": "Google is the latest victim of a cyberattack",
+              "url": "https://www.washingtonpost.com/technology/2026/12/29/google-is-latest-victim-cyberattack/",
+              "source": "The Washington Post"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdejirTblVj8mv2V2py9WIT0tu0MZnLQ-Br79eHvPqB9aLMt83b0J1YcaOd-U",
+          "imageSource": "CNBC"
+        },
+        {
+          "title": "종합 부동산 세",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T14:50:00.000Z",
+          "news": [
+            {
+              "title": "2027년 넘기면 양도세 수억원 '껑충'…현직 세무사의 조언",
+              "url": "https://www.hankyung.com/article/202612086790i",
+              "source": "한국경제"
+            },
+            {
+              "title": "[춘추세평] 집, 이제는 '얼마나 오래 살았나'로 세금 매겨진다",
+              "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340423",
+              "source": "인천일보"
+            },
+            {
+              "title": "“갭투자 차단, 실거주 유리”…내년 바뀌는 부동산 룰 ‘내 집 마련’ 전략은",
+              "url": "https://www.mk.co.kr/news/realestate/12245167",
+              "source": "매일경제"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLFKeHt7yt-xEdTeUsoovn9U_bYp8kPA_f8xnHDQwrcgUG_oG0p_WA7iD1ifw",
+          "imageSource": "한국경제"
+        },
+        {
+          "title": "김진수",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T14:20:00.000Z",
+          "news": [
+            {
+              "title": "동상이몽2_너는 내 운명 : 김진수, 해외 원정에도 6년간 이어 온 부성애 가득한 육아일기",
+              "url": "https://programs.sbs.co.kr/enter/dongsang2/clip/52007/OC485438012",
+              "source": "programs.sbs.co.kr"
+            },
+            {
+              "title": "K리그 우승 이끌고도 아내 앞에 무릎 꿇을 뻔…김진수·김정아 3년 만에 ‘너는 내 운명’ 폭발",
+              "url": "https://www.jemin.com/news/articleView.html?idxno=856130",
+              "source": "제민일보"
+            },
+            {
+              "title": "김진수♥김정아, 집 안 ‘키즈카페’ 자랑..“감자탕집 정글짐 신경 많이 써” (‘동상이몽2’)",
+              "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GU4DINJSMI4DSZDBMM3TCZDBGQ/",
+              "source": "Chosunbiz"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQLZRJauXHx_b_E9werifDJNQbaxZHR8OQz_PebUERumyYL_Tz46-OQHMAzgA",
+          "imageSource": "programs.sbs.co.kr"
+        },
+        {
+          "title": "감염",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-29T13:50:00.000Z",
+          "news": [
+            {
+              "title": "[단독] 초등학교 집단 감염‥노로바이러스 급속 확산",
+              "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003723_37004.html",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "노로바이러스 감염 7주 연속 증가세…경남 양산에서 집단 감염",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8750043",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "노로바이러스 환자 7주째 증가세...봄까지 유행 전망",
+              "url": "https://m.science.ytn.co.kr/program/view.php?s_mcd=0082&key=202612281104126852",
+              "source": "YTN 사이언스"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6VWYP3ahpH35PguYEGC2rxqif__DF-3Hp_a5Wo4Tjq_Igrkx46g_r2lWaANQ",
+          "imageSource": "MBC 뉴스"
+        },
+        {
+          "title": "영덕군청",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T13:30:00.000Z",
+          "news": [
+            {
+              "title": "경찰, 영덕군청 압수수색…‘산불 위험목 제거 사업’ 비리 의혹 수사",
+              "url": "https://www.khan.co.kr/article/202612292037001",
+              "source": "경향신문"
+            },
+            {
+              "title": "경북경찰청 '산림사업 뇌물 혐의' 영덕군청 산림과 압수수색",
+              "url": "https://www.fnnews.com/news/202612292352195193",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "소나무 재선충병 사업 뇌물 수수 혐의… 경찰, 영덕군청 압수수색",
+              "url": "https://www.chosun.com/national/regional/2026/12/29/52LKZWTN6BC2VAC4YWPCYFFVDY/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1ubWQH1kBZOeiywg7hVpl28_iyEfbIcTwqXJujweFveBGIxjiwaW73YojB5s",
+          "imageSource": "경향신문"
+        },
+        {
+          "title": "장동민",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T13:30:00.000Z",
+          "news": [
+            {
+              "title": "장동민, 멀티플레이어상 수상에 \"도전하는 MBC의 정신 감사\"",
+              "url": "https://enews.imbc.com/News/RetrieveNewsInfo/529838",
+              "source": "iMBC 연예"
+            },
+            {
+              "title": "\"여보 사랑해\" 장동민, 멀티플레이어상 수상 [MBC방송연예대상]",
+              "url": "https://www.news1.kr/entertain/broadcast-tv/6402254",
+              "source": "뉴스1"
+            },
+            {
+              "title": "장동민, '2026 MBC 방송연예대상' 멀티플레이어상 수상",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796081",
+              "source": "국제뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzFS1muCJXXyCZEwBrYu80wfDz2SpPVefa8Kia65s6uZUSlGv0qE1638tjDbo",
+          "imageSource": "iMBC 연예"
+        },
+        {
+          "title": "우물",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T13:30:00.000Z",
+          "news": [
+            {
+              "title": "김포서 주택 내 우물에 빠진 70대 남성 숨져",
+              "url": "https://www.yna.co.kr/view/AKR20261228016600065",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "김포서 70대 남성, 우물에 빠져 숨져…국과수 부검 의뢰",
+              "url": "https://www.kyeonggi.com/article/20261228580015",
+              "source": "경기일보"
+            },
+            {
+              "title": "김포 주택내 우물 안에서 70대男 숨진 채 발견",
+              "url": "https://www.donga.com/news/NewsStand/article/all/20261228/135274074/1",
+              "source": "동아일보"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-ACTZwybH39nzMPtHECoeuUAQ9RXMW-pI4y5LPLAyODU5QIHKo7VaoSfSOnE",
+          "imageSource": "연합뉴스"
+        },
+        {
+          "title": "피싱",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T13:20:00.000Z",
+          "news": [
+            {
+              "title": "\"의심 전화는 일단 끊으세요\"…익산경찰서, 전통시장서 피싱 예방 교육",
+              "url": "https://www.news1.kr/local/jeonbuk/6402001",
+              "source": "뉴스1"
+            },
+            {
+              "title": "“사장님, 군청인데요” 그 전화에 속지 마세요",
+              "url": "http://www.dmilbo.com/news/articleView.html?idxno=577841",
+              "source": "전국도민일보"
+            },
+            {
+              "title": "방준호 성연파출소장 \"저금리 대환대출의 달콤한 유혹, 보이스피싱 의심해야\"",
+              "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2323745",
+              "source": "대전일보"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_ysH8XP-aNaXV_inkbfsFPNgxBNndV8X_Z0bI5U_HD3mjQw88DZ76ucFkaCc",
+          "imageSource": "뉴스1"
+        },
+        {
+          "title": "저축은행",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-29T13:20:00.000Z",
+          "news": [
+            {
+              "title": "\"해체 협박\" vs \"사실 왜곡\"‥배구연맹·OK저축은행 '정면 충돌'",
+              "url": "https://imnews.imbc.com/news/2026/sports/article/10003944_36946.html",
+              "source": "MBC 뉴스"
+            },
+            {
+              "title": "KOVO·OK저축은행의 감정싸움…리그 흥행은 어디로[IN & OUT]",
+              "url": "https://www.donga.com/news/Sports/article/all/20261229/135283873/1",
+              "source": "동아일보"
+            },
+            {
+              "title": "\"총재 부적절 언행 사과 요구, 공문 공식 회신\"...OK배구단 정면 반박, \"'구단 해체' 발언 왜곡과 회원사 길들이기 즉각 중단하라\" [공식발표]",
+              "url": "https://www.chosun.com/sports/volleyball/2026/12/29/MIYTSN3FMIZDKNJYG42DSYRRMM/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0xyk8YHTZ6tgVBfUJp7AwHUxjwi1v6FUdKadQjJ53EhcTraHLlF-UjGjxplI",
+          "imageSource": "MBC 뉴스"
+        }
+      ]
     }
   ]
 }
