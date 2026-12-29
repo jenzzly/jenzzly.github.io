@@ -256,6 +256,256 @@
           "imageSource": "WSJ"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-29T11:50:02.312Z",
+      "items": [
+        {
+          "title": "samsung galaxy",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-29T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Galaxy S27 Release Date: Samsung Upstages Its Own Ultra Camera",
+              "url": "https://www.forbes.com/sites/paulmonckton/2026/12/28/samsung-galaxy-s27-ultra-release-date-camera/",
+              "source": "Forbes"
+            },
+            {
+              "title": "Samsung’s latest 200MP camera sensor is 40% larger than the one in the Galaxy S26 Ultra",
+              "url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
+              "source": "9to5Google"
+            },
+            {
+              "title": "Samsung Unveils the ISOCELL HPU, Its Largest Smartphone Camera Sensor",
+              "url": "https://mezha.ua/en/news/samsung-isocell-hpu-sensor-318647/",
+              "source": "Mezha"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdFSX9RkyFvDTOJ0uakcI_t3iIxYGqJMOkaJHG29PKwplZzQHcGHUxUZ4SU5I",
+          "imageSource": "Forbes"
+        },
+        {
+          "title": "fadlu davids",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-29T09:40:00.000Z",
+          "news": [
+            {
+              "title": "Lorch brings South Africa's Premier Soccer League pedigree, creativity to Yanga's attack",
+              "url": "https://www.thecitizen.co.tz/tanzania/sports/football/lorch-brings-south-africa-s-premier-soccer-league-pedigree-creativity-to-yanga-s-attack-11261720",
+              "source": "The Citizen"
+            },
+            {
+              "title": "‘We’ve been discussing it for a long time’: Fadlu Davids reacts to Lorch joining Yanga",
+              "url": "https://farpost.co.za/2026/12/28/fadlu-davids-reacts-to-thembinkosi-lorch-joining-yanga-sc/",
+              "source": "FARPost ZA"
+            },
+            {
+              "title": "Bafana Bafana forward signs for Young Africans in Tanzania",
+              "url": "https://www.flashscore.com/news/soccer-betway-premiership-bafana-bafana-forward-signs-for-young-africans-in-tanzania/jidnByYp/",
+              "source": "Flashscore.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6Owk_r-m52NGI_r8ojWCc7JT9sotzaw2Umn-vVPMKU7DZ8TFpdED7n4KXwJA",
+          "imageSource": "The Citizen"
+        },
+        {
+          "title": "donald trump",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T09:40:00.000Z",
+          "news": [
+            {
+              "title": "Visual analysis appears to contradict Trump’s claim of Cuban drone threat",
+              "url": "https://www.cnn.com/2026/12/28/world/video/visual-analysis-appears-to-contradict-trump-claim-of-cuban-drone-threat-invs-latam",
+              "source": "CNN"
+            },
+            {
+              "title": "Live Updates: World Leaders Denounce Attack on Cuba as Trump Warns He’s ‘Not Finished’",
+              "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Rubio Contacted Some in Congress, State Department Says",
+              "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/rubio-contacted-more-than-a-dozen-members-of-congress-state-department-says-IgVlwZ4MPqOJiOUBR8lH",
+              "source": "WSJ"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRw7wpu2SDLtt7Ogcg91K0LpEQkRLH4qy3RMuZJELZKVjQwt7MkT0C9ytVfnoU",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "benjamin netanyahu",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T09:10:00.000Z",
+          "news": [
+            {
+              "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+              "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682",
+              "source": "DW.com"
+            },
+            {
+              "title": "Clashes erupt at anti-government protests in Israel",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Netanyahu is ‘frustrated’, seeks to ‘set Tel Aviv ablaze’, Israeli minister says",
+              "url": "https://www.aa.com.tr/en/middle-east/netanyahu-is-frustrated-seeks-to-set-tel-aviv-ablaze-israeli-minister-says/4172437",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEP5iyEm_-6yvpo1vZu7TUgBbnjurlsd7pyyuLm1MYHGYSFyzaCP946pJQW0Y",
+          "imageSource": "DW.com"
+        },
+        {
+          "title": "globe soccer awards",
+          "traffic": "500+",
+          "category": "Sports",
+          "started": "2026-12-29T07:10:00.000Z",
+          "news": [
+            {
+              "title": "Globe Soccer Awards 2026: How to Vote for Hakimi, Bono, and Rahimi",
+              "url": "https://www.moroccoworldnews.com/2026/12/353040/globe-soccer-awards-2026-how-to-vote-for-hakimi-bono-rahimi/",
+              "source": "Morocco World News"
+            },
+            {
+              "title": "Three Moroccan footballers make Guardian’s 2026 top 100",
+              "url": "https://hnews.ma/en/119962/",
+              "source": "H-NEWS"
+            },
+            {
+              "title": "Morocco’s Achraf Hakimi named best defender at Globe Soccer Awards",
+              "url": "https://africa.dailynewsegypt.com/achraf-hakimi-best-defender/",
+              "source": "DNE Africa"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0GPBHf0KrrD9_3G26eTVWB02yMH0FJ4YPsbpVYEJi34FK_a0saiBjJoI89bI",
+          "imageSource": "Morocco World News"
+        },
+        {
+          "title": "zitto kabwe",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T22:10:00.000Z",
+          "news": [
+            {
+              "title": "Zitto eyes business ventures after closing political chapter",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/zitto-eyes-business-ventures-after-closing-political-chapter-11262542",
+              "source": "The Citizen"
+            },
+            {
+              "title": "Zitto Kabwe Quits Active Politics to Pursue Business",
+              "url": "https://thechanzo.com/2026/12/28/zitto-kabwe-quits-active-politics-to-pursue-business/",
+              "source": "The Chanzo"
+            },
+            {
+              "title": "Zitto closes political chapter, sets sights on business",
+              "url": "https://dailynews.co.tz/zitto-closes-political-chapter-sets-sights-on-business-2/",
+              "source": "Daily News"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMM1P6TC0zS_ke0wCCu4aXP0mOxOCAIpIkUL91evy6k0gAs6VpAIZ6N5kLOY0",
+          "imageSource": "The Citizen"
+        },
+        {
+          "title": "porto vs nacional",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T21:00:00.000Z",
+          "news": [
+            {
+              "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Licensable picture: Egypt's real estate market faces growing bubble fears as buyers struggle with installment payments",
+              "url": "https://www.reutersconnect.com/item/egypts-real-estate-market-faces-growing-bubble-fears-as-buyers-struggle-with-installment-payments/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkZVTkFPM0FTQg",
+              "source": "Reuters Connect"
+            },
+            {
+              "title": "Licensable picture: Congo fashion under the theme \"The Garden\" in Goma",
+              "url": "https://www.reutersconnect.com/item/congo-fashion-under-the-theme-the-garden-in-goma/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkpHUEFVTEsxTw",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTygSEMLwqqoKHVRTeDtDZd804cxA8SNHtAwDhXNyREEr5jt0_ZdgOICPY5GDE",
+          "imageSource": "Reuters Connect"
+        },
+        {
+          "title": "cristiano ronaldo",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-28T19:20:00.000Z",
+          "news": [
+            {
+              "title": "Globe Soccer Awards round-up: Mbappe and Lamine Yamal scoop top prizes as Cristiano Ronaldo crowned 'The Greatest'",
+              "url": "https://www.besoccer.com/new/globe-soccer-awards-round-up-mbappe-and-lamine-yamal-scoop-top-prizes-as-cristiano-ronaldo-crowned-the-greatest-1450160",
+              "source": "BeSoccer Livescore"
+            },
+            {
+              "title": "Soccer Awards: Cristiano Ronaldo, Paul Pogba and Kylian Mbappe arrive at Dubai ceremony",
+              "url": "https://www.bbc.com/sport/football/videos/cq1mm5d3j0z4o",
+              "source": "BBC"
+            },
+            {
+              "title": "Hakimi, Yamal and Mbappe among the standout winners at the Globe Soccer Awards 2026",
+              "url": "https://www.livescore.com/en/news/football/laliga/hakimi-yamal-and-mbappe-among-the-standout-winners-at-the-globe-soccer-awards-2026-goal/",
+              "source": "LiveScore"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSl3jU5P7stJyajlJ9IcpwzY3_EfHXvPVta5n4CiD-uNP1qqPi3g-RxUuoaG0w",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "al ahly vs al ittihad",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-28T18:00:00.000Z",
+          "news": [
+            {
+              "title": "Al Ahly keep up Pyramids chase with three-goal win over Ittihad",
+              "url": "https://www.newsbreak.com/news/5096239129214-al-ahly-keep-up-pyramids-chase-with-three-goal-win-over-ittihad",
+              "source": "NewsBreak: Local News & Alerts"
+            },
+            {
+              "title": "Egyptian Premier League fixtures: midweek schedule and kick-off times (29 December 2026)",
+              "url": "https://sportnewsafrica.com/en/news/egyptian-premier-league-fixtures-midweek-schedule-and-kick-off-times-29-december-2026/",
+              "source": "Sport News Africa"
+            },
+            {
+              "title": "Zizo reveals nature of injury in Al Ahly vs Ittiha… | Yalla Shoot",
+              "url": "https://www.ysscores.com/en/news/14136930/zizo-reveals-nature-of-injury-in-al-ahly-vs-ittihad-alexandria-sc-match",
+              "source": "YSscores"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7RXTPCJrl68ijQK4KQLzUCeuEPnQ2BxOqgaacIEFAyXpYC2QJpBIlvGKtaNM",
+          "imageSource": "Telecom Asia Sport"
+        },
+        {
+          "title": "film industry",
+          "traffic": "500+",
+          "category": "Movies",
+          "started": "2026-12-28T15:20:00.000Z",
+          "news": [
+            {
+              "title": "Weak distribution undermines Tanzania’s film industry growth",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/weak-distribution-undermines-tanzania-s-film-industry-growth-11263446",
+              "source": "The Citizen"
+            },
+            {
+              "title": "Tanzania steps up effort to attract India filmmakers",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-steps-up-effort-to-attract-india-filmmakers-11262550",
+              "source": "The Citizen"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSssQNjuLyINKo1dRm40nfBBN0aKi8MpcSovMUD3pUNvk7iu2uZANlQr7ym11o",
+          "imageSource": "The Citizen"
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "country": "DE",
-  "updatedAt": "2026-12-29T03:49:10.606Z",
+  "updatedAt": "2026-12-29T11:50:02.312Z",
   "items": [
     {
       "id": "JSIhkSnGFb0",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2026-12-28T20:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/JSIhkSnGFb0/maxresdefault.jpg",
-      "views": 116503,
+      "views": 145273,
       "url": "https://www.youtube.com/watch?v=JSIhkSnGFb0"
     },
     {
@@ -19,18 +19,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-28T09:11:19Z",
       "thumbnail": "https://i.ytimg.com/vi/iWU6l5RF5bo/maxresdefault.jpg",
-      "views": 153644,
+      "views": 175604,
       "url": "https://www.youtube.com/watch?v=iWU6l5RF5bo"
     },
     {
-      "id": "Wix0y4pn5iE",
-      "title": "8 LEUTE = XXL BATTLE (NEUES 2v2v2v2 FORMAT)",
-      "channel": "BastiGHG",
+      "id": "GXfw7Eq25EU",
+      "title": "Get Ready for a Frosty January in Hay Day!",
+      "channel": "Hay Day",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T19:42:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/Wix0y4pn5iE/maxresdefault.jpg",
-      "views": 219910,
-      "url": "https://www.youtube.com/watch?v=Wix0y4pn5iE"
+      "publishedAt": "2026-12-29T07:45:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/GXfw7Eq25EU/maxresdefault.jpg",
+      "views": 359830,
+      "url": "https://www.youtube.com/watch?v=GXfw7Eq25EU"
     },
     {
       "id": "_EzqFb5VopM",
@@ -39,7 +39,7 @@
       "category": "Music",
       "publishedAt": "2026-12-24T12:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/_EzqFb5VopM/maxresdefault.jpg",
-      "views": 324015,
+      "views": 384220,
       "url": "https://www.youtube.com/watch?v=_EzqFb5VopM"
     },
     {
@@ -49,18 +49,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-28T14:05:06Z",
       "thumbnail": "https://i.ytimg.com/vi/R3yFOZg-29c/maxresdefault.jpg",
-      "views": 9939,
+      "views": 12977,
       "url": "https://www.youtube.com/watch?v=R3yFOZg-29c"
     },
     {
-      "id": "Cmx5iUIDrz8",
-      "title": "ICH erreiche das ENDE von SNIPE FOR ANIMALS! 😳 | Mohi Plays",
-      "channel": "Mohi Plays",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-28T15:15:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/Cmx5iUIDrz8/maxresdefault.jpg",
-      "views": 187637,
-      "url": "https://www.youtube.com/watch?v=Cmx5iUIDrz8"
+      "id": "Wix0y4pn5iE",
+      "title": "8 LEUTE = XXL BATTLE (NEUES 2v2v2v2 FORMAT)",
+      "channel": "BastiGHG",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T19:42:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/Wix0y4pn5iE/maxresdefault.jpg",
+      "views": 298232,
+      "url": "https://www.youtube.com/watch?v=Wix0y4pn5iE"
     },
     {
       "id": "vRjwtMmZlIQ",
@@ -69,7 +69,7 @@
       "category": "Music",
       "publishedAt": "2026-12-28T15:45:06Z",
       "thumbnail": "https://i.ytimg.com/vi/vRjwtMmZlIQ/maxresdefault.jpg",
-      "views": 69100,
+      "views": 132805,
       "url": "https://www.youtube.com/watch?v=vRjwtMmZlIQ"
     },
     {
@@ -79,8 +79,38 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-27T08:05:01Z",
       "thumbnail": "https://i.ytimg.com/vi/GYgYqnsIUnU/maxresdefault.jpg",
-      "views": 32735655,
+      "views": 33066941,
       "url": "https://www.youtube.com/watch?v=GYgYqnsIUnU"
+    },
+    {
+      "id": "Cmx5iUIDrz8",
+      "title": "ICH erreiche das ENDE von SNIPE FOR ANIMALS! 😳 | Mohi Plays",
+      "channel": "Mohi Plays",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-28T15:15:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/Cmx5iUIDrz8/maxresdefault.jpg",
+      "views": 221206,
+      "url": "https://www.youtube.com/watch?v=Cmx5iUIDrz8"
+    },
+    {
+      "id": "J3aKDDk-TVw",
+      "title": "❤️ **Mick Jaeger – Mein Herz schlägt nur für dich | Discofox**",
+      "channel": "Mick Jaeger",
+      "category": "Music",
+      "publishedAt": "2026-12-24T07:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/J3aKDDk-TVw/maxresdefault.jpg",
+      "views": 30718,
+      "url": "https://www.youtube.com/watch?v=J3aKDDk-TVw"
+    },
+    {
+      "id": "ZcnzP7AUke4",
+      "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
+      "channel": "Zenless Zone Zero",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T03:59:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZcnzP7AUke4/maxresdefault.jpg",
+      "views": 688401,
+      "url": "https://www.youtube.com/watch?v=ZcnzP7AUke4"
     },
     {
       "id": "yKZyzKjMI1g",
@@ -89,7 +119,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-28T15:00:20Z",
       "thumbnail": "https://i.ytimg.com/vi/yKZyzKjMI1g/maxresdefault.jpg",
-      "views": 150588,
+      "views": 168174,
       "url": "https://www.youtube.com/watch?v=yKZyzKjMI1g"
     },
     {
@@ -99,18 +129,8 @@
       "category": "Music",
       "publishedAt": "2026-12-11T12:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/ZZIpsQW1N84/maxresdefault.jpg",
-      "views": 790131,
+      "views": 867893,
       "url": "https://www.youtube.com/watch?v=ZZIpsQW1N84"
-    },
-    {
-      "id": "ZcnzP7AUke4",
-      "title": "Kafka Character Demo - \"Spy the Spider\" | Zenless Zone Zero",
-      "channel": "Zenless Zone Zero",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T03:59:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZcnzP7AUke4/maxresdefault.jpg",
-      "views": 608856,
-      "url": "https://www.youtube.com/watch?v=ZcnzP7AUke4"
     },
     {
       "id": "-7TbbMtHQTw",
@@ -119,7 +139,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T08:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/-7TbbMtHQTw/maxresdefault.jpg",
-      "views": 108182,
+      "views": 119468,
       "url": "https://www.youtube.com/watch?v=-7TbbMtHQTw"
     },
     {
@@ -129,7 +149,7 @@
       "category": "Music",
       "publishedAt": "2026-12-23T21:01:06Z",
       "thumbnail": "https://i.ytimg.com/vi/SJ_yqXW1stY/sddefault.jpg",
-      "views": 294971,
+      "views": 306284,
       "url": "https://www.youtube.com/watch?v=SJ_yqXW1stY"
     },
     {
@@ -139,48 +159,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T10:42:12Z",
       "thumbnail": "https://i.ytimg.com/vi/6Vuyo9dOsb0/maxresdefault.jpg",
-      "views": 193295,
+      "views": 208287,
       "url": "https://www.youtube.com/watch?v=6Vuyo9dOsb0"
-    },
-    {
-      "id": "bc5fp14Ga1Q",
-      "title": "CRUSH & EDIS - illüzyon | Gözleri Kapalı Dans Challenge",
-      "channel": "CRUSH",
-      "category": "Music",
-      "publishedAt": "2026-12-28T14:00:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/bc5fp14Ga1Q/maxresdefault.jpg",
-      "views": 422212,
-      "url": "https://www.youtube.com/watch?v=bc5fp14Ga1Q"
-    },
-    {
-      "id": "s2Tcje3mGEE",
-      "title": "Trackmania, aber es ist Mario Kart und Pokémon!",
-      "channel": "PietSmiet",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T15:05:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/s2Tcje3mGEE/maxresdefault.jpg",
-      "views": 97657,
-      "url": "https://www.youtube.com/watch?v=s2Tcje3mGEE"
-    },
-    {
-      "id": "l-Lrt--9928",
-      "title": "Aida Doci & Ermal Fejzullahu - Nata ma e Mire (Official Music Video)",
-      "channel": "AINA Entertainment",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-27T18:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/l-Lrt--9928/maxresdefault.jpg",
-      "views": 283540,
-      "url": "https://www.youtube.com/watch?v=l-Lrt--9928"
-    },
-    {
-      "id": "7PLhzEo9Znw",
-      "title": "FETT vs STARK wer kann die Welt zuerst ZERSTÖREN?!",
-      "channel": "Ukri",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T11:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/7PLhzEo9Znw/maxresdefault.jpg",
-      "views": 80044,
-      "url": "https://www.youtube.com/watch?v=7PLhzEo9Znw"
     },
     {
       "id": "G5IICJQ5dBE",
@@ -189,8 +169,28 @@
       "category": "Music",
       "publishedAt": "2026-12-28T11:05:21Z",
       "thumbnail": "https://i.ytimg.com/vi/G5IICJQ5dBE/maxresdefault.jpg",
-      "views": 99425,
+      "views": 135297,
       "url": "https://www.youtube.com/watch?v=G5IICJQ5dBE"
+    },
+    {
+      "id": "s2Tcje3mGEE",
+      "title": "Trackmania, aber es ist Mario Kart und Pokémon!",
+      "channel": "PietSmiet",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T15:05:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/s2Tcje3mGEE/maxresdefault.jpg",
+      "views": 112500,
+      "url": "https://www.youtube.com/watch?v=s2Tcje3mGEE"
+    },
+    {
+      "id": "P95k8tIKz4M",
+      "title": "2 ПЕСНИ ОТ ЭДУАРДА ❤️ Ах, душа / Если трудно, не молчи | Душевные песни о жизни | Эдуард Мика",
+      "channel": "Mika Hit Music",
+      "category": "Music",
+      "publishedAt": "2026-12-24T10:50:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/P95k8tIKz4M/maxresdefault.jpg",
+      "views": 206626,
+      "url": "https://www.youtube.com/watch?v=P95k8tIKz4M"
     },
     {
       "id": "FbcEvt6sAuI",
@@ -199,28 +199,68 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T18:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/FbcEvt6sAuI/maxresdefault.jpg",
-      "views": 60422,
+      "views": 74230,
       "url": "https://www.youtube.com/watch?v=FbcEvt6sAuI"
     },
     {
-      "id": "5Oq5c2BOZfo",
-      "title": "War dein Fan",
-      "channel": "Leni singt - Topic",
+      "id": "bc5fp14Ga1Q",
+      "title": "CRUSH & EDIS - illüzyon | Gözleri Kapalı Dans Challenge",
+      "channel": "CRUSH",
       "category": "Music",
-      "publishedAt": "2026-12-27T15:02:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/5Oq5c2BOZfo/maxresdefault.jpg",
-      "views": 16120,
-      "url": "https://www.youtube.com/watch?v=5Oq5c2BOZfo"
+      "publishedAt": "2026-12-28T14:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/bc5fp14Ga1Q/maxresdefault.jpg",
+      "views": 474945,
+      "url": "https://www.youtube.com/watch?v=bc5fp14Ga1Q"
     },
     {
-      "id": "q82b-_Sf2jM",
-      "title": "WER kennt mehr HARRY POTTER?! 😳🪄mit Hamed, Solution, Lesley, Gambo, Anaaja & Veyla",
-      "channel": "Schmobin",
+      "id": "XOr2CHER1so",
+      "title": "1000 KILLER JAGEN MICH und ich weiß NICHT, WARUM in Minecraft! (Animations Film)",
+      "channel": "Ukri",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T13:02:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/q82b-_Sf2jM/maxresdefault.jpg",
-      "views": 95612,
-      "url": "https://www.youtube.com/watch?v=q82b-_Sf2jM"
+      "publishedAt": "2026-12-29T07:30:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/XOr2CHER1so/maxresdefault.jpg",
+      "views": 18612,
+      "url": "https://www.youtube.com/watch?v=XOr2CHER1so"
+    },
+    {
+      "id": "l-Lrt--9928",
+      "title": "Aida Doci & Ermal Fejzullahu - Nata ma e Mire (Official Music Video)",
+      "channel": "AINA Entertainment",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T18:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/l-Lrt--9928/maxresdefault.jpg",
+      "views": 292808,
+      "url": "https://www.youtube.com/watch?v=l-Lrt--9928"
+    },
+    {
+      "id": "GNLsEEqk0OU",
+      "title": "FEINSTES ADMIN-RP | GTA 5 RP Real Life Online",
+      "channel": "CSYON",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T21:50:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/GNLsEEqk0OU/maxresdefault.jpg",
+      "views": 50099,
+      "url": "https://www.youtube.com/watch?v=GNLsEEqk0OU"
+    },
+    {
+      "id": "GWMsnlFbEX8",
+      "title": "North Wind Calls - Music Video / Draugr Balled",
+      "channel": "Draugr Balled",
+      "category": "Music",
+      "publishedAt": "2026-12-23T02:56:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/GWMsnlFbEX8/maxresdefault.jpg",
+      "views": 180269,
+      "url": "https://www.youtube.com/watch?v=GWMsnlFbEX8"
+    },
+    {
+      "id": "Mj8vWCbpJLg",
+      "title": "ich VERTRAGE MICH mit MEINEM BESTEN FREUND🤩(YOUTUBER INSEL 4)",
+      "channel": "TriDan",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T08:30:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/Mj8vWCbpJLg/maxresdefault.jpg",
+      "views": 18775,
+      "url": "https://www.youtube.com/watch?v=Mj8vWCbpJLg"
     },
     {
       "id": "EIDWrve6OiM",
@@ -229,7 +269,7 @@
       "category": "Music",
       "publishedAt": "2026-12-25T22:25:16Z",
       "thumbnail": "https://i.ytimg.com/vi/EIDWrve6OiM/maxresdefault.jpg",
-      "views": 525395,
+      "views": 530692,
       "url": "https://www.youtube.com/watch?v=EIDWrve6OiM"
     },
     {
@@ -239,38 +279,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T12:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/EfZ-Uj52y5o/maxresdefault.jpg",
-      "views": 101663,
+      "views": 115632,
       "url": "https://www.youtube.com/watch?v=EfZ-Uj52y5o"
     },
     {
-      "id": "D7tNZ0pN6js",
-      "title": "Nika Nacht - Is It Love or Is It E (Official Video 4K) ❤️💙 \"Met You at Five, Lost You at Noon\"",
-      "channel": "Nika Nacht",
+      "id": "5Oq5c2BOZfo",
+      "title": "War dein Fan",
+      "channel": "Leni singt - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-25T14:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/D7tNZ0pN6js/maxresdefault.jpg",
-      "views": 163649,
-      "url": "https://www.youtube.com/watch?v=D7tNZ0pN6js"
+      "publishedAt": "2026-12-27T15:02:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/5Oq5c2BOZfo/maxresdefault.jpg",
+      "views": 17879,
+      "url": "https://www.youtube.com/watch?v=5Oq5c2BOZfo"
     },
     {
-      "id": "OIsf7WZULSw",
-      "title": "Ich spiele Cozy Games, bis mein Puls unter 60 ist",
-      "channel": "HandOfBlood",
+      "id": "q82b-_Sf2jM",
+      "title": "WER kennt mehr HARRY POTTER?! 😳🪄mit Hamed, Solution, Lesley, Gambo, Anaaja & Veyla",
+      "channel": "Schmobin",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T16:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/OIsf7WZULSw/maxresdefault.jpg",
-      "views": 941397,
-      "url": "https://www.youtube.com/watch?v=OIsf7WZULSw"
+      "publishedAt": "2026-12-28T13:02:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/q82b-_Sf2jM/maxresdefault.jpg",
+      "views": 107098,
+      "url": "https://www.youtube.com/watch?v=q82b-_Sf2jM"
     },
     {
-      "id": "KhDNDe35DZk",
-      "title": "Wincent Weiss & Helene Fischer – Wer wenn nicht wir (Helene Fischer Show 2026)",
-      "channel": "Wincent Weiss",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-25T22:25:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/KhDNDe35DZk/maxresdefault.jpg",
-      "views": 626679,
-      "url": "https://www.youtube.com/watch?v=KhDNDe35DZk"
+      "id": "oNVFakp4oyw",
+      "title": "Eyvallahım Olmaz Sana | Bu Şarkı Çok Şey Anlatıyor | Hamfrekans",
+      "channel": "Hamfrekans",
+      "category": "Music",
+      "publishedAt": "2026-12-19T12:46:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/oNVFakp4oyw/maxresdefault.jpg",
+      "views": 373619,
+      "url": "https://www.youtube.com/watch?v=oNVFakp4oyw"
     },
     {
       "id": "xWeDTEAse-g",
@@ -279,48 +319,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T18:00:23Z",
       "thumbnail": "https://i.ytimg.com/vi/xWeDTEAse-g/maxresdefault.jpg",
-      "views": 79967,
+      "views": 101833,
       "url": "https://www.youtube.com/watch?v=xWeDTEAse-g"
     },
     {
-      "id": "ZrkxaiB6ZHM",
-      "title": "LOVEIN - In My Soul (Original Mix)",
-      "channel": "HilalDeep",
+      "id": "D7tNZ0pN6js",
+      "title": "Nika Nacht - Is It Love or Is It E (Official Video 4K) ❤️💙 \"Met You at Five, Lost You at Noon\"",
+      "channel": "Nika Nacht",
       "category": "Music",
-      "publishedAt": "2026-12-22T10:15:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZrkxaiB6ZHM/maxresdefault.jpg",
-      "views": 444116,
-      "url": "https://www.youtube.com/watch?v=ZrkxaiB6ZHM"
+      "publishedAt": "2026-12-25T14:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/D7tNZ0pN6js/maxresdefault.jpg",
+      "views": 182113,
+      "url": "https://www.youtube.com/watch?v=D7tNZ0pN6js"
     },
     {
-      "id": "GNLsEEqk0OU",
-      "title": "FEINSTES ADMIN-RP | GTA 5 RP Real Life Online",
-      "channel": "CSYON",
+      "id": "MMfGrbKu8UA",
+      "title": "Hay Day bekommt ein NEUES GEBÄUDE! 😱 Dünger & Batterien verändern alles!",
+      "channel": "SyromerB",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T21:50:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/GNLsEEqk0OU/maxresdefault.jpg",
-      "views": 37547,
-      "url": "https://www.youtube.com/watch?v=GNLsEEqk0OU"
-    },
-    {
-      "id": "BBRA6vjsijI",
-      "title": "Hall Drums Calling - Raven Astrid [Official Music Video]",
-      "channel": "Raven Astrid",
-      "category": "Music",
-      "publishedAt": "2026-12-28T11:22:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/BBRA6vjsijI/maxresdefault.jpg",
-      "views": 83966,
-      "url": "https://www.youtube.com/watch?v=BBRA6vjsijI"
-    },
-    {
-      "id": "a8a6GS00srU",
-      "title": "TRIDAN vs ALETHEA⚔️WER WIRD GEWINNEN? (YOUTUBER INSEL 4)",
-      "channel": "TriDan",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T08:30:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/a8a6GS00srU/maxresdefault.jpg",
-      "views": 85920,
-      "url": "https://www.youtube.com/watch?v=a8a6GS00srU"
+      "publishedAt": "2026-12-29T07:45:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/MMfGrbKu8UA/maxresdefault.jpg",
+      "views": 5745,
+      "url": "https://www.youtube.com/watch?v=MMfGrbKu8UA"
     },
     {
       "id": "IroGwCtB5Tw",
@@ -329,7 +349,7 @@
       "category": "Music",
       "publishedAt": "2026-12-19T11:01:29Z",
       "thumbnail": "https://i.ytimg.com/vi/IroGwCtB5Tw/maxresdefault.jpg",
-      "views": 197377,
+      "views": 205791,
       "url": "https://www.youtube.com/watch?v=IroGwCtB5Tw"
     },
     {
@@ -339,18 +359,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T13:00:32Z",
       "thumbnail": "https://i.ytimg.com/vi/NSSlqUMxvRY/maxresdefault.jpg",
-      "views": 44996,
+      "views": 53770,
       "url": "https://www.youtube.com/watch?v=NSSlqUMxvRY"
     },
     {
-      "id": "Zc27bRzouMY",
-      "title": "AETHELNYX — DESTINY (Official Music Video)",
-      "channel": "AETHELNYX",
+      "id": "KhDNDe35DZk",
+      "title": "Wincent Weiss & Helene Fischer – Wer wenn nicht wir (Helene Fischer Show 2026)",
+      "channel": "Wincent Weiss",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-25T22:25:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/KhDNDe35DZk/maxresdefault.jpg",
+      "views": 628597,
+      "url": "https://www.youtube.com/watch?v=KhDNDe35DZk"
+    },
+    {
+      "id": "OIsf7WZULSw",
+      "title": "Ich spiele Cozy Games, bis mein Puls unter 60 ist",
+      "channel": "HandOfBlood",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T16:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/OIsf7WZULSw/maxresdefault.jpg",
+      "views": 977114,
+      "url": "https://www.youtube.com/watch?v=OIsf7WZULSw"
+    },
+    {
+      "id": "ZrkxaiB6ZHM",
+      "title": "LOVEIN - In My Soul (Original Mix)",
+      "channel": "HilalDeep",
       "category": "Music",
-      "publishedAt": "2026-12-17T21:49:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/Zc27bRzouMY/maxresdefault.jpg",
-      "views": 335748,
-      "url": "https://www.youtube.com/watch?v=Zc27bRzouMY"
+      "publishedAt": "2026-12-22T10:15:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZrkxaiB6ZHM/maxresdefault.jpg",
+      "views": 480540,
+      "url": "https://www.youtube.com/watch?v=ZrkxaiB6ZHM"
     },
     {
       "id": "vi3Kq_F83WQ",
@@ -359,7 +399,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-28T17:28:14Z",
       "thumbnail": "https://i.ytimg.com/vi/vi3Kq_F83WQ/maxresdefault.jpg",
-      "views": 1449381,
+      "views": 1970440,
       "url": "https://www.youtube.com/watch?v=vi3Kq_F83WQ"
     },
     {
@@ -369,7 +409,7 @@
       "category": "Music",
       "publishedAt": "2026-12-20T03:58:01Z",
       "thumbnail": "https://i.ytimg.com/vi/3JOQ_2gwaVo/maxresdefault.jpg",
-      "views": 126669,
+      "views": 133531,
       "url": "https://www.youtube.com/watch?v=3JOQ_2gwaVo"
     },
     {
@@ -379,18 +419,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T13:54:09Z",
       "thumbnail": "https://i.ytimg.com/vi/SpK3xUZWlCc/maxresdefault.jpg",
-      "views": 56736,
+      "views": 64671,
       "url": "https://www.youtube.com/watch?v=SpK3xUZWlCc"
     },
     {
-      "id": "7wUHqFcasnw",
-      "title": "Kerstin Ott - Hit Medley (Die Helene Fischer Show 2026)",
-      "channel": "ICH FIND SCHLAGER TOLL",
+      "id": "BBRA6vjsijI",
+      "title": "Hall Drums Calling - Raven Astrid [Official Music Video]",
+      "channel": "Raven Astrid",
       "category": "Music",
-      "publishedAt": "2026-12-26T11:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/7wUHqFcasnw/maxresdefault.jpg",
-      "views": 159131,
-      "url": "https://www.youtube.com/watch?v=7wUHqFcasnw"
+      "publishedAt": "2026-12-28T11:22:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/BBRA6vjsijI/maxresdefault.jpg",
+      "views": 109869,
+      "url": "https://www.youtube.com/watch?v=BBRA6vjsijI"
+    },
+    {
+      "id": "JE84_emQLHo",
+      "title": "Ich bin der STÄRKSTE Junge der Welt, aber KEINER darf es wissen! (Animations Film)",
+      "channel": "UkriBlox",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T08:00:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/JE84_emQLHo/maxresdefault.jpg",
+      "views": 9026,
+      "url": "https://www.youtube.com/watch?v=JE84_emQLHo"
+    },
+    {
+      "id": "nN3lRDpzeYo",
+      "title": "Cuba",
+      "channel": "Jesse Welles",
+      "category": "Music",
+      "publishedAt": "2026-12-28T23:14:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/nN3lRDpzeYo/maxresdefault.jpg",
+      "views": 299951,
+      "url": "https://www.youtube.com/watch?v=nN3lRDpzeYo"
     },
     {
       "id": "RbvRQpa1x4w",
@@ -399,58 +459,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T08:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/RbvRQpa1x4w/maxresdefault.jpg",
-      "views": 138649,
+      "views": 149040,
       "url": "https://www.youtube.com/watch?v=RbvRQpa1x4w"
     },
     {
-      "id": "7WmrPw00lM4",
-      "title": "Helene Fischer, Kerstin Ott - Regenbogenfarben (Die Helene Fischer Show 2026)",
-      "channel": "Helene Fischer (Official)",
+      "id": "Zc27bRzouMY",
+      "title": "AETHELNYX — DESTINY (Official Music Video)",
+      "channel": "AETHELNYX",
       "category": "Music",
-      "publishedAt": "2026-12-25T21:45:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/7WmrPw00lM4/maxresdefault.jpg",
-      "views": 332251,
-      "url": "https://www.youtube.com/watch?v=7WmrPw00lM4"
-    },
-    {
-      "id": "1xqEPpqBf_0",
-      "title": "10 CREATOR ⇨ RELOAD CUP ZONE WARS [DUOS]",
-      "channel": "Alvi",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/1xqEPpqBf_0/maxresdefault.jpg",
-      "views": 60526,
-      "url": "https://www.youtube.com/watch?v=1xqEPpqBf_0"
-    },
-    {
-      "id": "ehsXQDKrGVo",
-      "title": "Wann bist du endlich wieder hier? ❤️ Bernd Engel | Romantischer Schlager & Emotionale Ballade",
-      "channel": "Schlager Sehnsucht",
-      "category": "Music",
-      "publishedAt": "2026-12-18T15:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/ehsXQDKrGVo/maxresdefault.jpg",
-      "views": 59159,
-      "url": "https://www.youtube.com/watch?v=ehsXQDKrGVo"
-    },
-    {
-      "id": "Rp2PtjKUSz4",
-      "title": "9 CREATOR ⇨ ALLE IN EINEM FORTNITE TURNIER 🏆⚔️",
-      "channel": "RUBIX",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/Rp2PtjKUSz4/maxresdefault.jpg",
-      "views": 44559,
-      "url": "https://www.youtube.com/watch?v=Rp2PtjKUSz4"
-    },
-    {
-      "id": "M2E4uccQTxQ",
-      "title": "Meda - Hija e Zeze #Gezuar2027",
-      "channel": "EMRA COM",
-      "category": "Music",
-      "publishedAt": "2026-12-27T16:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/M2E4uccQTxQ/maxresdefault.jpg",
-      "views": 74109,
-      "url": "https://www.youtube.com/watch?v=M2E4uccQTxQ"
+      "publishedAt": "2026-12-17T21:49:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/Zc27bRzouMY/maxresdefault.jpg",
+      "views": 351623,
+      "url": "https://www.youtube.com/watch?v=Zc27bRzouMY"
     },
     {
       "id": "6cKnw5ct0do",
@@ -459,8 +479,48 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T18:02:31Z",
       "thumbnail": "https://i.ytimg.com/vi/6cKnw5ct0do/maxresdefault.jpg",
-      "views": 34909,
+      "views": 43550,
       "url": "https://www.youtube.com/watch?v=6cKnw5ct0do"
+    },
+    {
+      "id": "ehsXQDKrGVo",
+      "title": "Wann bist du endlich wieder hier? ❤️ Bernd Engel | Romantischer Schlager & Emotionale Ballade",
+      "channel": "Schlager Sehnsucht",
+      "category": "Music",
+      "publishedAt": "2026-12-18T15:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/ehsXQDKrGVo/maxresdefault.jpg",
+      "views": 61243,
+      "url": "https://www.youtube.com/watch?v=ehsXQDKrGVo"
+    },
+    {
+      "id": "1xqEPpqBf_0",
+      "title": "10 CREATOR ⇨ RELOAD CUP ZONE WARS [DUOS]",
+      "channel": "Alvi",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T12:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/1xqEPpqBf_0/maxresdefault.jpg",
+      "views": 71887,
+      "url": "https://www.youtube.com/watch?v=1xqEPpqBf_0"
+    },
+    {
+      "id": "7wUHqFcasnw",
+      "title": "Kerstin Ott - Hit Medley (Die Helene Fischer Show 2026)",
+      "channel": "ICH FIND SCHLAGER TOLL",
+      "category": "Music",
+      "publishedAt": "2026-12-26T11:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/7wUHqFcasnw/maxresdefault.jpg",
+      "views": 160456,
+      "url": "https://www.youtube.com/watch?v=7wUHqFcasnw"
+    },
+    {
+      "id": "Rp2PtjKUSz4",
+      "title": "9 CREATOR ⇨ ALLE IN EINEM FORTNITE TURNIER 🏆⚔️",
+      "channel": "RUBIX",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T12:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/Rp2PtjKUSz4/maxresdefault.jpg",
+      "views": 53270,
+      "url": "https://www.youtube.com/watch?v=Rp2PtjKUSz4"
     },
     {
       "id": "Vf-WdBjPmnw",
@@ -469,28 +529,8 @@
       "category": "Music",
       "publishedAt": "2026-12-06T15:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/Vf-WdBjPmnw/maxresdefault.jpg",
-      "views": 3022124,
+      "views": 3278243,
       "url": "https://www.youtube.com/watch?v=Vf-WdBjPmnw"
-    },
-    {
-      "id": "nuOmvwodMlA",
-      "title": "EVO-SPARKY ÜBERRASCHT ALLE! 😱",
-      "channel": "BigSpin",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/nuOmvwodMlA/maxresdefault.jpg",
-      "views": 50776,
-      "url": "https://www.youtube.com/watch?v=nuOmvwodMlA"
-    },
-    {
-      "id": "P95k8tIKz4M",
-      "title": "2 ПЕСНИ ОТ ЭДУАРДА ❤️ Ах, душа / Если трудно, не молчи | Душевные песни о жизни | Эдуард Мика",
-      "channel": "Mika Hit Music",
-      "category": "Music",
-      "publishedAt": "2026-12-24T10:50:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/P95k8tIKz4M/maxresdefault.jpg",
-      "views": 179238,
-      "url": "https://www.youtube.com/watch?v=P95k8tIKz4M"
     },
     {
       "id": "CjNY6lajlQ0",
@@ -499,8 +539,48 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T15:00:57Z",
       "thumbnail": "https://i.ytimg.com/vi/CjNY6lajlQ0/maxresdefault.jpg",
-      "views": 42594,
+      "views": 52804,
       "url": "https://www.youtube.com/watch?v=CjNY6lajlQ0"
+    },
+    {
+      "id": "7WmrPw00lM4",
+      "title": "Helene Fischer, Kerstin Ott - Regenbogenfarben (Die Helene Fischer Show 2026)",
+      "channel": "Helene Fischer (Official)",
+      "category": "Music",
+      "publishedAt": "2026-12-25T21:45:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/7WmrPw00lM4/maxresdefault.jpg",
+      "views": 334322,
+      "url": "https://www.youtube.com/watch?v=7WmrPw00lM4"
+    },
+    {
+      "id": "o303KKBQHQ8",
+      "title": "What If You Were Born as a Chess Piece?",
+      "channel": "Hypo Room",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T00:09:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/o303KKBQHQ8/maxresdefault.jpg",
+      "views": 1739194,
+      "url": "https://www.youtube.com/watch?v=o303KKBQHQ8"
+    },
+    {
+      "id": "M2E4uccQTxQ",
+      "title": "Meda - Hija e Zeze #Gezuar2027",
+      "channel": "EMRA COM",
+      "category": "Music",
+      "publishedAt": "2026-12-27T16:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/M2E4uccQTxQ/maxresdefault.jpg",
+      "views": 79267,
+      "url": "https://www.youtube.com/watch?v=M2E4uccQTxQ"
+    },
+    {
+      "id": "nuOmvwodMlA",
+      "title": "EVO-SPARKY ÜBERRASCHT ALLE! 😱",
+      "channel": "BigSpin",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T15:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/nuOmvwodMlA/maxresdefault.jpg",
+      "views": 57886,
+      "url": "https://www.youtube.com/watch?v=nuOmvwodMlA"
     },
     {
       "id": "sykOcvNS-Q8",
@@ -509,38 +589,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-25T20:00:39Z",
       "thumbnail": "https://i.ytimg.com/vi/sykOcvNS-Q8/maxresdefault.jpg",
-      "views": 548693,
+      "views": 551719,
       "url": "https://www.youtube.com/watch?v=sykOcvNS-Q8"
     },
     {
-      "id": "qRUDn3pPpyg",
-      "title": "🥕😍Hasen-Todesstern UNLOCKED + TI-FIGHTER?! - Bestes Incremental Game mit TIEFE! | Carrot Planet #2",
-      "channel": "Trymacs",
+      "id": "0CiKxn9uC0o",
+      "title": "Ich MUSS einen XXL RASEN MÄHEN in Roblox!",
+      "channel": "Paulberger",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T10:15:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/qRUDn3pPpyg/maxresdefault.jpg",
-      "views": 328327,
-      "url": "https://www.youtube.com/watch?v=qRUDn3pPpyg"
-    },
-    {
-      "id": "GWMsnlFbEX8",
-      "title": "North Wind Calls - Music Video / Draugr Balled",
-      "channel": "Draugr Balled",
-      "category": "Music",
-      "publishedAt": "2026-12-23T02:56:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/GWMsnlFbEX8/maxresdefault.jpg",
-      "views": 166787,
-      "url": "https://www.youtube.com/watch?v=GWMsnlFbEX8"
-    },
-    {
-      "id": "nsU4sO8d23M",
-      "title": "1.000.000.000 Burger essen?! | One Billion Burgers Please",
-      "channel": "Rumathandrial the 3rd",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T08:05:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/nsU4sO8d23M/maxresdefault.jpg",
-      "views": 70377,
-      "url": "https://www.youtube.com/watch?v=nsU4sO8d23M"
+      "publishedAt": "2026-12-28T17:15:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/0CiKxn9uC0o/maxresdefault.jpg",
+      "views": 46510,
+      "url": "https://www.youtube.com/watch?v=0CiKxn9uC0o"
     },
     {
       "id": "BACYGuQjvNQ",
@@ -549,28 +609,28 @@
       "category": "Music",
       "publishedAt": "2026-12-27T14:30:01Z",
       "thumbnail": "https://i.ytimg.com/vi/BACYGuQjvNQ/maxresdefault.jpg",
-      "views": 3903674,
+      "views": 4462042,
       "url": "https://www.youtube.com/watch?v=BACYGuQjvNQ"
     },
     {
       "id": "8lCmZc-nOnw",
-      "title": "ЭТО КОНЕЦ? Хейтерша скачала ЧИТЫ чтобы УБИТЬ МЕНЯ...",
+      "title": "ЭТО КОНЕЦ? Меня ПРЕДАЛ КЛАН из-за ХЕЙТЕРШИ…",
       "channel": "Domer Grief",
       "category": "Gaming",
       "publishedAt": "2026-12-28T13:22:05Z",
       "thumbnail": "https://i.ytimg.com/vi/8lCmZc-nOnw/maxresdefault.jpg",
-      "views": 558527,
+      "views": 693280,
       "url": "https://www.youtube.com/watch?v=8lCmZc-nOnw"
     },
     {
-      "id": "emv4a5G7jUg",
-      "title": "MODUS DEEP - What We Left Behind",
-      "channel": "MODUS DEEP",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-22T09:30:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/emv4a5G7jUg/maxresdefault.jpg",
-      "views": 430992,
-      "url": "https://www.youtube.com/watch?v=emv4a5G7jUg"
+      "id": "-jD1_LIG4x4",
+      "title": "Stillwater — Hypnotic Dream Trance (Enigma / Schiller Style) 🌌🦅",
+      "channel": "ARTechnoMusic",
+      "category": "Music",
+      "publishedAt": "2026-12-20T16:03:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/-jD1_LIG4x4/maxresdefault.jpg",
+      "views": 610110,
+      "url": "https://www.youtube.com/watch?v=-jD1_LIG4x4"
     },
     {
       "id": "5e7lN4av7rc",
@@ -579,8 +639,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T16:30:48Z",
       "thumbnail": "https://i.ytimg.com/vi/5e7lN4av7rc/maxresdefault.jpg",
-      "views": 27464,
+      "views": 36430,
       "url": "https://www.youtube.com/watch?v=5e7lN4av7rc"
+    },
+    {
+      "id": "emv4a5G7jUg",
+      "title": "MODUS DEEP - What We Left Behind",
+      "channel": "MODUS DEEP",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-22T09:30:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/emv4a5G7jUg/maxresdefault.jpg",
+      "views": 466623,
+      "url": "https://www.youtube.com/watch?v=emv4a5G7jUg"
+    },
+    {
+      "id": "nsU4sO8d23M",
+      "title": "1.000.000.000 Burger essen?! | One Billion Burgers Please",
+      "channel": "Rumathandrial the 3rd",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T08:05:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/nsU4sO8d23M/maxresdefault.jpg",
+      "views": 77782,
+      "url": "https://www.youtube.com/watch?v=nsU4sO8d23M"
     },
     {
       "id": "sOjhfrpivLY",
@@ -589,7 +669,7 @@
       "category": "Music",
       "publishedAt": "2026-12-21T15:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/sOjhfrpivLY/maxresdefault.jpg",
-      "views": 547864,
+      "views": 583947,
       "url": "https://www.youtube.com/watch?v=sOjhfrpivLY"
     },
     {
@@ -599,28 +679,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T11:56:18Z",
       "thumbnail": "https://i.ytimg.com/vi/AeCTS8Iu_14/maxresdefault.jpg",
-      "views": 918071,
+      "views": 1172101,
       "url": "https://www.youtube.com/watch?v=AeCTS8Iu_14"
     },
     {
-      "id": "-jD1_LIG4x4",
-      "title": "Stillwater — Hypnotic Dream Trance (Enigma / Schiller Style) 🌌🦅",
-      "channel": "ARTechnoMusic",
+      "id": "hahoRj70fAk",
+      "title": "Bye Bye 2026 🎻 No More War — Happy New Year 2027 | LustDeep (Emotional Violin)",
+      "channel": "LustDeep",
       "category": "Music",
-      "publishedAt": "2026-12-20T16:03:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/-jD1_LIG4x4/maxresdefault.jpg",
-      "views": 585016,
-      "url": "https://www.youtube.com/watch?v=-jD1_LIG4x4"
+      "publishedAt": "2026-12-22T11:15:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/hahoRj70fAk/maxresdefault.jpg",
+      "views": 563695,
+      "url": "https://www.youtube.com/watch?v=hahoRj70fAk"
     },
     {
-      "id": "0CiKxn9uC0o",
-      "title": "Ich MUSS einen XXL RASEN MÄHEN in Roblox!",
-      "channel": "Paulberger",
+      "id": "qRUDn3pPpyg",
+      "title": "🥕😍Hasen-Todesstern UNLOCKED + TI-FIGHTER?! - Bestes Incremental Game mit TIEFE! | Carrot Planet #2",
+      "channel": "Trymacs",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T17:15:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/0CiKxn9uC0o/maxresdefault.jpg",
-      "views": 35912,
-      "url": "https://www.youtube.com/watch?v=0CiKxn9uC0o"
+      "publishedAt": "2026-12-27T10:15:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/qRUDn3pPpyg/maxresdefault.jpg",
+      "views": 336198,
+      "url": "https://www.youtube.com/watch?v=qRUDn3pPpyg"
     },
     {
       "id": "zFQiYPQcD-0",
@@ -629,7 +709,7 @@
       "category": "Comedy",
       "publishedAt": "2026-12-28T14:30:46Z",
       "thumbnail": "https://i.ytimg.com/vi/zFQiYPQcD-0/maxresdefault.jpg",
-      "views": 128303,
+      "views": 162545,
       "url": "https://www.youtube.com/watch?v=zFQiYPQcD-0"
     },
     {
@@ -639,7 +719,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T12:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/WRYDLzCCkPo/maxresdefault.jpg",
-      "views": 24172,
+      "views": 29117,
       "url": "https://www.youtube.com/watch?v=WRYDLzCCkPo"
     },
     {
@@ -649,38 +729,18 @@
       "category": "Music",
       "publishedAt": "2026-12-26T09:00:03Z",
       "thumbnail": "https://i.ytimg.com/vi/xwmJMHVO4DE/maxresdefault.jpg",
-      "views": 252148,
+      "views": 264959,
       "url": "https://www.youtube.com/watch?v=xwmJMHVO4DE"
     },
     {
-      "id": "MklVAx7oQbg",
-      "title": "NICHT FURZEN... ES STINKT...",
-      "channel": "UkriBlox",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/MklVAx7oQbg/maxresdefault.jpg",
-      "views": 24497,
-      "url": "https://www.youtube.com/watch?v=MklVAx7oQbg"
-    },
-    {
-      "id": "hahoRj70fAk",
-      "title": "Bye Bye 2026 🎻 No More War — Happy New Year 2027 | LustDeep (Emotional Violin)",
-      "channel": "LustDeep",
-      "category": "Music",
-      "publishedAt": "2026-12-22T11:15:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/hahoRj70fAk/maxresdefault.jpg",
-      "views": 510021,
-      "url": "https://www.youtube.com/watch?v=hahoRj70fAk"
-    },
-    {
-      "id": "3lgdZArP6KY",
-      "title": "Mein NEUES Weekend League Team 😍 Pack Opening & Team Bau 🔥",
-      "channel": "GamerBrother",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/3lgdZArP6KY/maxresdefault.jpg",
-      "views": 37406,
-      "url": "https://www.youtube.com/watch?v=3lgdZArP6KY"
+      "id": "g6Fjt-12OxI",
+      "title": "Das Gratis-Modell schlägt Fable 5.2?!",
+      "channel": "The Morpheus Tutorials",
+      "category": "Education",
+      "publishedAt": "2026-12-29T07:35:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/g6Fjt-12OxI/maxresdefault.jpg",
+      "views": 13230,
+      "url": "https://www.youtube.com/watch?v=g6Fjt-12OxI"
     },
     {
       "id": "Z9h9QWsHHs0",
@@ -689,88 +749,8 @@
       "category": "Music",
       "publishedAt": "2026-12-25T17:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/Z9h9QWsHHs0/maxresdefault.jpg",
-      "views": 46236,
+      "views": 48944,
       "url": "https://www.youtube.com/watch?v=Z9h9QWsHHs0"
-    },
-    {
-      "id": "zKXPItzQVX0",
-      "title": "5H den Ozean austrinken (Weltrekord 0:17) ",
-      "channel": "Auch Sterzik",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T16:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/zKXPItzQVX0/maxresdefault.jpg",
-      "views": 133070,
-      "url": "https://www.youtube.com/watch?v=zKXPItzQVX0"
-    },
-    {
-      "id": "NNYhxCPh6Ss",
-      "title": "JISOO - 2026 GAYO DAEJEON 30th Performance Rehearsal (CLICK + FLOWER + ADDICTED)",
-      "channel": "JISOO",
-      "category": "Music",
-      "publishedAt": "2026-12-28T09:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/NNYhxCPh6Ss/maxresdefault.jpg",
-      "views": 908593,
-      "url": "https://www.youtube.com/watch?v=NNYhxCPh6Ss"
-    },
-    {
-      "id": "xzYqLRImXZM",
-      "title": "Meine ZWEI BESTEN FREUNDE NEHMEN MICH GEFANGEN! (Youtuber Insel)",
-      "channel": "Yami",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T14:23:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/xzYqLRImXZM/maxresdefault.jpg",
-      "views": 29231,
-      "url": "https://www.youtube.com/watch?v=xzYqLRImXZM"
-    },
-    {
-      "id": "q-qYGd7OnLs",
-      "title": "500 fürn Gürtel (Remix)",
-      "channel": "kkWorld - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-21T15:08:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/q-qYGd7OnLs/maxresdefault.jpg",
-      "views": 31568,
-      "url": "https://www.youtube.com/watch?v=q-qYGd7OnLs"
-    },
-    {
-      "id": "COzdpbpvzNA",
-      "title": "\"So viel Spaß hatte ich noch NIE mit einem Strategiespiel!\" - Knights of Honor 2 in 2026",
-      "channel": "GameStar",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T13:45:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/COzdpbpvzNA/maxresdefault.jpg",
-      "views": 149099,
-      "url": "https://www.youtube.com/watch?v=COzdpbpvzNA"
-    },
-    {
-      "id": "ZuSdruRB8pY",
-      "title": "Blerina Balili ft Vis Saliasi - Nazemadhja (Official Music Video 4K)",
-      "channel": "Blerina Balili",
-      "category": "Music",
-      "publishedAt": "2026-12-26T16:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZuSdruRB8pY/maxresdefault.jpg",
-      "views": 401535,
-      "url": "https://www.youtube.com/watch?v=ZuSdruRB8pY"
-    },
-    {
-      "id": "hn7OBMSlRYk",
-      "title": "EA GÖNNT nochmal HEFTIG in 2026 😱😍 Sammelkarten WL & Winter Wildcard PACKS 💥",
-      "channel": "Tisi Schubech",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/hn7OBMSlRYk/maxresdefault.jpg",
-      "views": 38175,
-      "url": "https://www.youtube.com/watch?v=hn7OBMSlRYk"
-    },
-    {
-      "id": "o47xoyGts3Q",
-      "title": "BARTEE - Live The Dream (EXTENDED Mix) New Eurodance 2027",
-      "channel": "BARTEE",
-      "category": "Music",
-      "publishedAt": "2026-12-19T15:06:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/o47xoyGts3Q/maxresdefault.jpg",
-      "views": 740514,
-      "url": "https://www.youtube.com/watch?v=o47xoyGts3Q"
     },
     {
       "id": "8ZXWJBDCydU",
@@ -779,38 +759,58 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T15:47:28Z",
       "thumbnail": "https://i.ytimg.com/vi/8ZXWJBDCydU/maxresdefault.jpg",
-      "views": 16732,
+      "views": 21762,
       "url": "https://www.youtube.com/watch?v=8ZXWJBDCydU"
     },
     {
-      "id": "jHsdKqXnb4Y",
-      "title": "Bogdan Effe x Cristi de la Buzau - Nu ma razbun (Official Video)",
-      "channel": "Bogdan Effe ",
+      "id": "ZuSdruRB8pY",
+      "title": "Blerina Balili ft Vis Saliasi - Nazemadhja (Official Music Video 4K)",
+      "channel": "Blerina Balili",
       "category": "Music",
-      "publishedAt": "2026-12-27T12:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/jHsdKqXnb4Y/maxresdefault.jpg",
-      "views": 124096,
-      "url": "https://www.youtube.com/watch?v=jHsdKqXnb4Y"
+      "publishedAt": "2026-12-26T16:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZuSdruRB8pY/maxresdefault.jpg",
+      "views": 432898,
+      "url": "https://www.youtube.com/watch?v=ZuSdruRB8pY"
     },
     {
-      "id": "mSBpRU4P26Y",
-      "title": "Ich vibecode die DÜMMSTEN Minecraft Mods",
-      "channel": "Kxch",
+      "id": "v4F3TQ2xemg",
+      "title": "Die DUNKLE Wahrheit über Ragdoll Spiele..",
+      "channel": "Matwi",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T17:29:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/mSBpRU4P26Y/maxresdefault.jpg",
-      "views": 14359,
-      "url": "https://www.youtube.com/watch?v=mSBpRU4P26Y"
+      "publishedAt": "2026-12-29T08:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/v4F3TQ2xemg/maxresdefault.jpg",
+      "views": 14024,
+      "url": "https://www.youtube.com/watch?v=v4F3TQ2xemg"
     },
     {
-      "id": "rYREB4oGjMc",
-      "title": "Die Prinzen, Helene Fischer - Hit Medley (Helene Fischer Show 2026)",
-      "channel": "Die Prinzen",
+      "id": "o47xoyGts3Q",
+      "title": "BARTEE - Live The Dream (EXTENDED Mix) New Eurodance 2027",
+      "channel": "BARTEE",
       "category": "Music",
-      "publishedAt": "2026-12-25T19:45:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/rYREB4oGjMc/maxresdefault.jpg",
-      "views": 97081,
-      "url": "https://www.youtube.com/watch?v=rYREB4oGjMc"
+      "publishedAt": "2026-12-19T15:06:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/o47xoyGts3Q/maxresdefault.jpg",
+      "views": 774967,
+      "url": "https://www.youtube.com/watch?v=o47xoyGts3Q"
+    },
+    {
+      "id": "COzdpbpvzNA",
+      "title": "\"So viel Spaß hatte ich noch NIE mit einem Strategiespiel!\" - Knights of Honor 2 in 2026",
+      "channel": "GameStar",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T13:45:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/COzdpbpvzNA/maxresdefault.jpg",
+      "views": 175371,
+      "url": "https://www.youtube.com/watch?v=COzdpbpvzNA"
+    },
+    {
+      "id": "ja5haw70_AM",
+      "title": "Ведьмы не стареют",
+      "channel": "Семёновна - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-17T10:04:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/ja5haw70_AM/maxresdefault.jpg",
+      "views": 134195,
+      "url": "https://www.youtube.com/watch?v=ja5haw70_AM"
     },
     {
       "id": "-ubi1hpQB-o",
@@ -819,68 +819,118 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-28T17:00:20Z",
       "thumbnail": "https://i.ytimg.com/vi/-ubi1hpQB-o/maxresdefault.jpg",
-      "views": 31050,
+      "views": 44664,
       "url": "https://www.youtube.com/watch?v=-ubi1hpQB-o"
     },
     {
-      "id": "nN3lRDpzeYo",
-      "title": "Cuba",
-      "channel": "Jesse Welles",
+      "id": "NNYhxCPh6Ss",
+      "title": "JISOO - 2026 GAYO DAEJEON 30th Performance Rehearsal (CLICK + FLOWER + ADDICTED)",
+      "channel": "JISOO",
       "category": "Music",
-      "publishedAt": "2026-12-28T23:14:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/nN3lRDpzeYo/maxresdefault.jpg",
-      "views": 151322,
-      "url": "https://www.youtube.com/watch?v=nN3lRDpzeYo"
+      "publishedAt": "2026-12-28T09:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/NNYhxCPh6Ss/maxresdefault.jpg",
+      "views": 1120427,
+      "url": "https://www.youtube.com/watch?v=NNYhxCPh6Ss"
     },
     {
-      "id": "VzlJmzMiIkI",
-      "title": "Ich Spiele zum ERSTEN Mal THE HOB… 😱",
-      "channel": "SemiAbi7",
+      "id": "7gMOBvpx8wA",
+      "title": "😂🤣 WEIHNACHTSZEIT ist RANDOM SQUADS ZEIT! 🥰 ✨ Liebe geht raus! | Fortnite",
+      "channel": "SecondTry",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T14:15:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/VzlJmzMiIkI/maxresdefault.jpg",
-      "views": 101590,
-      "url": "https://www.youtube.com/watch?v=VzlJmzMiIkI"
+      "publishedAt": "2026-12-29T09:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/7gMOBvpx8wA/maxresdefault.jpg",
+      "views": 16463,
+      "url": "https://www.youtube.com/watch?v=7gMOBvpx8wA"
     },
     {
-      "id": "ahxJwtg4DlE",
-      "title": "FOREVER IN MY HEART | 90s Romantic Euro Disco x Italo Disco | Wonderful Music01",
-      "channel": "Wonderful Music01",
+      "id": "q-qYGd7OnLs",
+      "title": "500 fürn Gürtel (Remix)",
+      "channel": "kkWorld - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-17T16:20:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/ahxJwtg4DlE/maxresdefault.jpg",
-      "views": 610338,
-      "url": "https://www.youtube.com/watch?v=ahxJwtg4DlE"
+      "publishedAt": "2026-12-21T15:08:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/q-qYGd7OnLs/maxresdefault.jpg",
+      "views": 32943,
+      "url": "https://www.youtube.com/watch?v=q-qYGd7OnLs"
     },
     {
-      "id": "TpiDay2pMzI",
-      "title": "ICH VERBÜNDE MICH MIT LIVELUC GEGEN YAMI (Youtuber Insel 4)",
-      "channel": "ZItachi",
-      "category": "Autos & Vehicles",
-      "publishedAt": "2026-12-28T09:40:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/TpiDay2pMzI/maxresdefault.jpg",
-      "views": 29545,
-      "url": "https://www.youtube.com/watch?v=TpiDay2pMzI"
-    },
-    {
-      "id": "jqxHYzPUYt4",
-      "title": "Soft Winter Breeze Jazz | Tranquil Jazz Melody with Warm Fireplace for Relaxing Time & Focus on Work",
-      "channel": "Tranquill Jazz Melody",
-      "category": "Music",
-      "publishedAt": "2026-12-03T10:02:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/jqxHYzPUYt4/maxresdefault.jpg",
-      "views": 835923,
-      "url": "https://www.youtube.com/watch?v=jqxHYzPUYt4"
-    },
-    {
-      "id": "m8hc1ruWvuE",
-      "title": "Trying to Commute Using GTA6's Bus System",
-      "channel": "Any Austin",
+      "id": "vBON_WusvUw",
+      "title": "Scawy Game - Christmas ",
+      "channel": "CaseOh",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T22:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/m8hc1ruWvuE/maxresdefault.jpg",
-      "views": 1898776,
-      "url": "https://www.youtube.com/watch?v=m8hc1ruWvuE"
+      "publishedAt": "2026-12-28T23:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/vBON_WusvUw/maxresdefault.jpg",
+      "views": 754522,
+      "url": "https://www.youtube.com/watch?v=vBON_WusvUw"
+    },
+    {
+      "id": "fkYVKTVv0Rs",
+      "title": "ES TUT MIR LEID TRIDAN... 💔 (YOUTUBER INSEL 4)",
+      "channel": "Alethea",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T09:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/fkYVKTVv0Rs/maxresdefault.jpg",
+      "views": 6920,
+      "url": "https://www.youtube.com/watch?v=fkYVKTVv0Rs"
+    },
+    {
+      "id": "3lgdZArP6KY",
+      "title": "Mein NEUES Weekend League Team 😍 Pack Opening & Team Bau 🔥",
+      "channel": "GamerBrother",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T12:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/3lgdZArP6KY/maxresdefault.jpg",
+      "views": 42350,
+      "url": "https://www.youtube.com/watch?v=3lgdZArP6KY"
+    },
+    {
+      "id": "mSBpRU4P26Y",
+      "title": "Ich vibecode die DÜMMSTEN Minecraft Mods",
+      "channel": "Kxch",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T17:29:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/mSBpRU4P26Y/maxresdefault.jpg",
+      "views": 17137,
+      "url": "https://www.youtube.com/watch?v=mSBpRU4P26Y"
+    },
+    {
+      "id": "zfU8zVKO7Ko",
+      "title": "WILL I REACH 700 ELO IN CHESS?",
+      "channel": "Jynxzi",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-29T01:23:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/zfU8zVKO7Ko/maxresdefault.jpg",
+      "views": 1374649,
+      "url": "https://www.youtube.com/watch?v=zfU8zVKO7Ko"
+    },
+    {
+      "id": "zKXPItzQVX0",
+      "title": "5H den Ozean austrinken (Weltrekord 0:17) ",
+      "channel": "Auch Sterzik",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T16:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/zKXPItzQVX0/maxresdefault.jpg",
+      "views": 143413,
+      "url": "https://www.youtube.com/watch?v=zKXPItzQVX0"
+    },
+    {
+      "id": "hn7OBMSlRYk",
+      "title": "EA GÖNNT nochmal HEFTIG in 2026 😱😍 Sammelkarten WL & Winter Wildcard PACKS 💥",
+      "channel": "Tisi Schubech",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T12:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/hn7OBMSlRYk/maxresdefault.jpg",
+      "views": 41579,
+      "url": "https://www.youtube.com/watch?v=hn7OBMSlRYk"
+    },
+    {
+      "id": "xzYqLRImXZM",
+      "title": "Meine ZWEI BESTEN FREUNDE NEHMEN MICH GEFANGEN! (Youtuber Insel)",
+      "channel": "Yami",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T14:23:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/xzYqLRImXZM/maxresdefault.jpg",
+      "views": 32229,
+      "url": "https://www.youtube.com/watch?v=xzYqLRImXZM"
     },
     {
       "id": "CPaN-jrl01o",
@@ -889,18 +939,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T15:00:13Z",
       "thumbnail": "https://i.ytimg.com/vi/CPaN-jrl01o/maxresdefault.jpg",
-      "views": 97328,
+      "views": 104590,
       "url": "https://www.youtube.com/watch?v=CPaN-jrl01o"
-    },
-    {
-      "id": "7xflJplL4No",
-      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
-      "channel": "Brawl Stars",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T07:59:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/maxresdefault.jpg",
-      "views": 11715296,
-      "url": "https://www.youtube.com/watch?v=7xflJplL4No"
     },
     {
       "id": "BiN4KtQaK7o",
@@ -909,8 +949,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T09:00:34Z",
       "thumbnail": "https://i.ytimg.com/vi/BiN4KtQaK7o/maxresdefault.jpg",
-      "views": 71193,
+      "views": 79497,
       "url": "https://www.youtube.com/watch?v=BiN4KtQaK7o"
+    },
+    {
+      "id": "-3W8I9st_qA",
+      "title": "Ubisoft's Best Game You Can't Play",
+      "channel": "Pyrocynical",
+      "category": "Comedy",
+      "publishedAt": "2026-12-28T16:30:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/-3W8I9st_qA/maxresdefault.jpg",
+      "views": 942098,
+      "url": "https://www.youtube.com/watch?v=-3W8I9st_qA"
+    },
+    {
+      "id": "VzlJmzMiIkI",
+      "title": "Ich Spiele zum ERSTEN Mal THE HOB… 😱",
+      "channel": "SemiAbi7",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T14:15:15Z",
+      "thumbnail": "https://i.ytimg.com/vi/VzlJmzMiIkI/maxresdefault.jpg",
+      "views": 106520,
+      "url": "https://www.youtube.com/watch?v=VzlJmzMiIkI"
+    },
+    {
+      "id": "UrzDSExcRIU",
+      "title": "24 STUNDEN alle RUTSCHEN TESTEN in GTA 5!",
+      "channel": "iCrimax Filme",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T19:15:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/UrzDSExcRIU/maxresdefault.jpg",
+      "views": 11365,
+      "url": "https://www.youtube.com/watch?v=UrzDSExcRIU"
     },
     {
       "id": "adm2GHd753g",
@@ -919,7 +989,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T17:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/adm2GHd753g/maxresdefault.jpg",
-      "views": 10609,
+      "views": 13147,
       "url": "https://www.youtube.com/watch?v=adm2GHd753g"
     },
     {
@@ -929,18 +999,28 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-28T08:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/ib0raNna7X0/maxresdefault.jpg",
-      "views": 63163,
+      "views": 73633,
       "url": "https://www.youtube.com/watch?v=ib0raNna7X0"
     },
     {
-      "id": "gYEJKKI-VbY",
-      "title": "YOUTUBER SCHENKEN MIR TIERE FÜR MEINEN ZOO auf Youtuber Insel 4 (WINTER EDITION)",
-      "channel": "Monkey SYou",
+      "id": "hADNcgZSRLQ",
+      "title": "Battlefield 6 und so kann es nicht weitergehen",
+      "channel": "TheEkwah",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T07:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/gYEJKKI-VbY/maxresdefault.jpg",
-      "views": 53076,
-      "url": "https://www.youtube.com/watch?v=gYEJKKI-VbY"
+      "publishedAt": "2026-12-28T18:05:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/hADNcgZSRLQ/maxresdefault.jpg",
+      "views": 44750,
+      "url": "https://www.youtube.com/watch?v=hADNcgZSRLQ"
+    },
+    {
+      "id": "ywZ5ZCdKjSM",
+      "title": "Я НЕ ДОЛЖЕН БЫЛ ЭТО ВИДЕТЬ • Извне #22",
+      "channel": "EdisonPts",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T04:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/ywZ5ZCdKjSM/maxresdefault.jpg",
+      "views": 236880,
+      "url": "https://www.youtube.com/watch?v=ywZ5ZCdKjSM"
     },
     {
       "id": "7dO2rx1A07g",
@@ -949,7 +1029,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T12:00:03Z",
       "thumbnail": "https://i.ytimg.com/vi/7dO2rx1A07g/maxresdefault.jpg",
-      "views": 70667,
+      "views": 78833,
       "url": "https://www.youtube.com/watch?v=7dO2rx1A07g"
     },
     {
@@ -959,18 +1039,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T12:14:40Z",
       "thumbnail": "https://i.ytimg.com/vi/TRcDfTv9fZo/maxresdefault.jpg",
-      "views": 23197,
+      "views": 26078,
       "url": "https://www.youtube.com/watch?v=TRcDfTv9fZo"
     },
     {
-      "id": "mYYVZxQuj9M",
-      "title": "Ich lasse KI FC 27 KOMPLETT KOPIEREN 🤑😱",
-      "channel": "Alexdinho",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-28T15:24:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/mYYVZxQuj9M/maxresdefault.jpg",
-      "views": 37662,
-      "url": "https://www.youtube.com/watch?v=mYYVZxQuj9M"
+      "id": "m8hc1ruWvuE",
+      "title": "Trying to Commute Using GTA6's Bus System",
+      "channel": "Any Austin",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T22:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/m8hc1ruWvuE/maxresdefault.jpg",
+      "views": 2074769,
+      "url": "https://www.youtube.com/watch?v=m8hc1ruWvuE"
     },
     {
       "id": "FITf3cvTGds",
@@ -979,58 +1059,58 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T11:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/FITf3cvTGds/maxresdefault.jpg",
-      "views": 47751,
+      "views": 51944,
       "url": "https://www.youtube.com/watch?v=FITf3cvTGds"
     },
     {
-      "id": "5vdD3x5tSWk",
-      "title": "𝑻𝒉𝒆𝒔𝒆 𝐑𝒆𝒍𝒂𝒙𝒊𝒏𝒈 𝐌𝒐𝒎𝒆𝒏𝒕𝒔 𝐀𝒓𝒆 𝐖𝒐𝒏𝒅𝒆𝒓𝒇𝒖𝒍 #2227",
-      "channel": "Lona Spa",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-29T03:29:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/5vdD3x5tSWk/maxresdefault.jpg",
-      "views": 122575,
-      "url": "https://www.youtube.com/watch?v=5vdD3x5tSWk"
+      "id": "gYEJKKI-VbY",
+      "title": "YOUTUBER SCHENKEN MIR TIERE FÜR MEINEN ZOO auf Youtuber Insel 4 (WINTER EDITION)",
+      "channel": "Monkey SYou",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T07:00:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/gYEJKKI-VbY/maxresdefault.jpg",
+      "views": 57877,
+      "url": "https://www.youtube.com/watch?v=gYEJKKI-VbY"
     },
     {
-      "id": "mX6k4xLvdKo",
-      "title": "Jetzt wollen sie mir den Führerschein wegnehmen! 🚨 | True Farming 3 | Farming Simulator 25",
+      "id": "TpiDay2pMzI",
+      "title": "ICH VERBÜNDE MICH MIT LIVELUC GEGEN YAMI (Youtuber Insel 4)",
+      "channel": "ZItachi",
+      "category": "Autos & Vehicles",
+      "publishedAt": "2026-12-28T09:40:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/TpiDay2pMzI/maxresdefault.jpg",
+      "views": 31728,
+      "url": "https://www.youtube.com/watch?v=TpiDay2pMzI"
+    },
+    {
+      "id": "1x5uTzeKOYU",
+      "title": "Wir gründen unsere eigene Blockhausfirma in Kanada! 🇨🇦 | We Build Cabins",
       "channel": "M4cM4nus",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T15:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/mX6k4xLvdKo/maxresdefault.jpg",
-      "views": 15100,
-      "url": "https://www.youtube.com/watch?v=mX6k4xLvdKo"
+      "publishedAt": "2026-12-28T16:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/1x5uTzeKOYU/maxresdefault.jpg",
+      "views": 18768,
+      "url": "https://www.youtube.com/watch?v=1x5uTzeKOYU"
     },
     {
-      "id": "8nWv99w2O6s",
-      "title": "НОВОГОДНИЙ РОЗЫГРЫШ БИЛЕТОВ С РАЗРАБОТЧИКАМИ BLACK RUSSIA",
-      "channel": "Black Russia",
+      "id": "mYYVZxQuj9M",
+      "title": "Ich lasse KI FC 27 KOMPLETT KOPIEREN 🤑😱",
+      "channel": "Alexdinho",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-28T15:24:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/mYYVZxQuj9M/maxresdefault.jpg",
+      "views": 42559,
+      "url": "https://www.youtube.com/watch?v=mYYVZxQuj9M"
+    },
+    {
+      "id": "7xflJplL4No",
+      "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+      "channel": "Brawl Stars",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T17:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/8nWv99w2O6s/maxresdefault.jpg",
-      "views": 201516,
-      "url": "https://www.youtube.com/watch?v=8nWv99w2O6s"
-    },
-    {
-      "id": "-3W8I9st_qA",
-      "title": "Ubisoft's Best Game You Can't Play",
-      "channel": "Pyrocynical",
-      "category": "Comedy",
-      "publishedAt": "2026-12-28T16:30:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/-3W8I9st_qA/maxresdefault.jpg",
-      "views": 660901,
-      "url": "https://www.youtube.com/watch?v=-3W8I9st_qA"
-    },
-    {
-      "id": "OV2I5UHQYaI",
-      "title": "ICH MACHE MEIN EIGENES GAME MIT 100 AGENTS..",
-      "channel": "LetsHugo Live",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:18:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/OV2I5UHQYaI/maxresdefault.jpg",
-      "views": 36072,
-      "url": "https://www.youtube.com/watch?v=OV2I5UHQYaI"
+      "publishedAt": "2026-12-26T07:59:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/7xflJplL4No/maxresdefault.jpg",
+      "views": 11923275,
+      "url": "https://www.youtube.com/watch?v=7xflJplL4No"
     },
     {
       "id": "T_13bmj9rBQ",
@@ -1039,48 +1119,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T15:00:06Z",
       "thumbnail": "https://i.ytimg.com/vi/T_13bmj9rBQ/maxresdefault.jpg",
-      "views": 69533,
+      "views": 86443,
       "url": "https://www.youtube.com/watch?v=T_13bmj9rBQ"
     },
     {
-      "id": "kBkpxN1AKIs",
-      "title": "Ich spiele HEIMLICH bei einem Zuschauer zuhause! 🤫 (schenke ihm PC)",
-      "channel": "DerJonzy",
+      "id": "OV2I5UHQYaI",
+      "title": "ICH MACHE MEIN EIGENES GAME MIT 100 AGENTS..",
+      "channel": "LetsHugo Live",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T18:19:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/kBkpxN1AKIs/maxresdefault.jpg",
-      "views": 134860,
-      "url": "https://www.youtube.com/watch?v=kBkpxN1AKIs"
+      "publishedAt": "2026-12-28T15:18:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/OV2I5UHQYaI/maxresdefault.jpg",
+      "views": 43285,
+      "url": "https://www.youtube.com/watch?v=OV2I5UHQYaI"
     },
     {
-      "id": "ty1g10UOg98",
-      "title": "Chess, But It's Trickyfish vs Premovefish",
-      "channel": "iwantcheckmate",
+      "id": "l6N6eoXAn9s",
+      "title": "Reacting To IN THIS WORLD Stories..",
+      "channel": "Foltyn",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/ty1g10UOg98/maxresdefault.jpg",
-      "views": 982080,
-      "url": "https://www.youtube.com/watch?v=ty1g10UOg98"
-    },
-    {
-      "id": "Eltsjg7oFek",
-      "title": "Ich ERÖFFNE den XXL PAULBERGER HAFEN! (Youtuber Insel 4)",
-      "channel": "LiveLuc",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T09:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/Eltsjg7oFek/maxresdefault.jpg",
-      "views": 21296,
-      "url": "https://www.youtube.com/watch?v=Eltsjg7oFek"
-    },
-    {
-      "id": "0FPTMG1oCKM",
-      "title": "ICH VERZEIHE TRIDAN...? 💔 (YOUTUBER INSEL 4)",
-      "channel": "Alethea",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T09:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/0FPTMG1oCKM/maxresdefault.jpg",
-      "views": 25032,
-      "url": "https://www.youtube.com/watch?v=0FPTMG1oCKM"
+      "publishedAt": "2026-12-29T07:54:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/l6N6eoXAn9s/maxresdefault.jpg",
+      "views": 220465,
+      "url": "https://www.youtube.com/watch?v=l6N6eoXAn9s"
     },
     {
       "id": "3xPHu-S1avs",
@@ -1089,78 +1149,18 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-28T15:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/3xPHu-S1avs/maxresdefault.jpg",
-      "views": 474925,
+      "views": 606182,
       "url": "https://www.youtube.com/watch?v=3xPHu-S1avs"
     },
     {
-      "id": "mdqFhpUVR08",
-      "title": "ЖИТЕЛЬ РЕШИЛ ВЕРНУТЬСЯ НА САМУЮ ПЕРВУЮ ВЕРСИЮ МАЙНКРАФТА | Компот Minecraft",
-      "channel": "Компот",
+      "id": "nr9UM80AgcI",
+      "title": "ENTRENE Por 10,000 AÑOS En Una PRISION Para DIOSES",
+      "channel": "FrabyESP",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/mdqFhpUVR08/maxresdefault.jpg",
-      "views": 565569,
-      "url": "https://www.youtube.com/watch?v=mdqFhpUVR08"
-    },
-    {
-      "id": "hqFaXb4y6TA",
-      "title": "Ich TERRORISIERE das FIB in GTA RP",
-      "channel": "eyesoreguy",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/hqFaXb4y6TA/maxresdefault.jpg",
-      "views": 28530,
-      "url": "https://www.youtube.com/watch?v=hqFaXb4y6TA"
-    },
-    {
-      "id": "hADNcgZSRLQ",
-      "title": "Battlefield 6 und so kann es nicht weitergehen",
-      "channel": "TheEkwah",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T18:05:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/hADNcgZSRLQ/maxresdefault.jpg",
-      "views": 36151,
-      "url": "https://www.youtube.com/watch?v=hADNcgZSRLQ"
-    },
-    {
-      "id": "lQARKBgoRPQ",
-      "title": "😱​🥇PLATZ 1 DER WELT PUSH! | !free #shorts #clashroyale",
-      "channel": "mortenroyaleLIVE",
-      "category": "Gaming",
-      "publishedAt": "2026-12-29T01:43:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/lQARKBgoRPQ/maxresdefault.jpg",
-      "views": 74414,
-      "url": "https://www.youtube.com/watch?v=lQARKBgoRPQ"
-    },
-    {
-      "id": "xkC6QmTr7qM",
-      "title": "ER HAT MICH GETRACKT...",
-      "channel": "Julien",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-28T13:35:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/xkC6QmTr7qM/maxresdefault.jpg",
-      "views": 18849,
-      "url": "https://www.youtube.com/watch?v=xkC6QmTr7qM"
-    },
-    {
-      "id": "xE0kYny0QdU",
-      "title": "9 Stunden mit Dantes haben mich gebrochen",
-      "channel": "Kroko",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-27T10:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/xE0kYny0QdU/maxresdefault.jpg",
-      "views": 233149,
-      "url": "https://www.youtube.com/watch?v=xE0kYny0QdU"
-    },
-    {
-      "id": "j1O9eg74xi8",
-      "title": "Ich baute die GEHEIMSTE BASE auf dem SchulSMP",
-      "channel": "klerax",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T12:00:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/j1O9eg74xi8/maxresdefault.jpg",
-      "views": 88976,
-      "url": "https://www.youtube.com/watch?v=j1O9eg74xi8"
+      "publishedAt": "2026-12-28T21:25:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/nr9UM80AgcI/maxresdefault.jpg",
+      "views": 1050001,
+      "url": "https://www.youtube.com/watch?v=nr9UM80AgcI"
     },
     {
       "id": "AnFXbIiQqyc",
@@ -1169,18 +1169,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T14:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/AnFXbIiQqyc/maxresdefault.jpg",
-      "views": 37342,
+      "views": 51671,
       "url": "https://www.youtube.com/watch?v=AnFXbIiQqyc"
     },
     {
-      "id": "5q8BN5chpAU",
-      "title": "Ich kann das alles nicht mehr...| Ark GG Dragontopia",
-      "channel": "Lusor Koeffizient",
+      "id": "ty1g10UOg98",
+      "title": "Chess, But It's Trickyfish vs Premovefish",
+      "channel": "iwantcheckmate",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T16:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/5q8BN5chpAU/maxresdefault.jpg",
-      "views": 11019,
-      "url": "https://www.youtube.com/watch?v=5q8BN5chpAU"
+      "publishedAt": "2026-12-28T12:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/ty1g10UOg98/maxresdefault.jpg",
+      "views": 1220151,
+      "url": "https://www.youtube.com/watch?v=ty1g10UOg98"
     },
     {
       "id": "ICMfpne2ngo",
@@ -1189,178 +1189,38 @@
       "category": "Gaming",
       "publishedAt": "2026-12-26T15:00:01Z",
       "thumbnail": "https://i.ytimg.com/vi/ICMfpne2ngo/maxresdefault.jpg",
-      "views": 1401129,
+      "views": 1812392,
       "url": "https://www.youtube.com/watch?v=ICMfpne2ngo"
     },
     {
-      "id": "ZVRj1Uyt3j4",
-      "title": "Dieser GTA 6 Spieler hat 4 Gangster auf einer Insel ausgesetzt!",
-      "channel": "Nik LIVE",
+      "id": "YVd2NNCrPD0",
+      "title": "TRAPPED IN LAST ELEVATOR 1.7",
+      "channel": "Kapten Clix",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T16:05:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/ZVRj1Uyt3j4/maxresdefault.jpg",
-      "views": 32127,
-      "url": "https://www.youtube.com/watch?v=ZVRj1Uyt3j4"
+      "publishedAt": "2026-12-29T04:46:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/YVd2NNCrPD0/sddefault.jpg",
+      "views": 4560049,
+      "url": "https://www.youtube.com/watch?v=YVd2NNCrPD0"
     },
     {
-      "id": "AahwmQsfXPk",
-      "title": "Diverting this river might be a mistake!",
-      "channel": "Real Civil Engineer",
+      "id": "hqFaXb4y6TA",
+      "title": "Ich TERRORISIERE das FIB in GTA RP",
+      "channel": "eyesoreguy",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T17:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/AahwmQsfXPk/maxresdefault.jpg",
-      "views": 264438,
-      "url": "https://www.youtube.com/watch?v=AahwmQsfXPk"
+      "publishedAt": "2026-12-28T15:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/hqFaXb4y6TA/maxresdefault.jpg",
+      "views": 33114,
+      "url": "https://www.youtube.com/watch?v=hqFaXb4y6TA"
     },
     {
-      "id": "KNOYwWHe-6c",
-      "title": "YA HEP YA HİÇ! | ROB RUN | BÖLÜM 2",
-      "channel": "Elraenn",
+      "id": "8nWv99w2O6s",
+      "title": "НОВОГОДНИЙ РОЗЫГРЫШ БИЛЕТОВ С РАЗРАБОТЧИКАМИ BLACK RUSSIA",
+      "channel": "Black Russia",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T15:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/KNOYwWHe-6c/maxresdefault.jpg",
-      "views": 587323,
-      "url": "https://www.youtube.com/watch?v=KNOYwWHe-6c"
-    },
-    {
-      "id": "nvV2eM4214k",
-      "title": "Putting Viewers in Insanely Hard Maps and Rating Their Builds in Path of Exile 2 Full Release",
-      "channel": "DarthMicrotransaction TV",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:15:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/nvV2eM4214k/maxresdefault.jpg",
-      "views": 444462,
-      "url": "https://www.youtube.com/watch?v=nvV2eM4214k"
-    },
-    {
-      "id": "lMhD26UClRA",
-      "title": "Poppy Playtime Kapitel 1+3 DEUTSCH",
-      "channel": "Dennome",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T16:05:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/lMhD26UClRA/maxresdefault.jpg",
-      "views": 11980,
-      "url": "https://www.youtube.com/watch?v=lMhD26UClRA"
-    },
-    {
-      "id": "tyFk9c6DuGE",
-      "title": "Triple Flatbed Trailer McQueen Transportation with Truck - Speedbumps vs Cars vs Train - BeamNG #442",
-      "channel": "Marksbek BNG Games",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T13:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/tyFk9c6DuGE/maxresdefault.jpg",
-      "views": 663100,
-      "url": "https://www.youtube.com/watch?v=tyFk9c6DuGE"
-    },
-    {
-      "id": "67i-lD8248U",
-      "title": "🔨 Cars vs  Truck with Giant Hammer & Speeding Train! - BeamNG.Drive #74",
-      "channel": "Portal Hype",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T10:39:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/67i-lD8248U/maxresdefault.jpg",
-      "views": 586326,
-      "url": "https://www.youtube.com/watch?v=67i-lD8248U"
-    },
-    {
-      "id": "iY1P-A7Cv_c",
-      "title": "Auftragsarbeit in Illschwang! | LANDWIRTSCHAFTS SIMULATOR 25",
-      "channel": "NPLAY",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T23:27:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/iY1P-A7Cv_c/maxresdefault.jpg",
-      "views": 28248,
-      "url": "https://www.youtube.com/watch?v=iY1P-A7Cv_c"
-    },
-    {
-      "id": "FuzVufh0THo",
-      "title": "PARENT vs KIDS Camouflage Hide and Seek in Minecraft",
-      "channel": "Milo and Chip",
-      "category": "Gaming",
-      "publishedAt": "2026-12-25T22:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/FuzVufh0THo/maxresdefault.jpg",
-      "views": 676791,
-      "url": "https://www.youtube.com/watch?v=FuzVufh0THo"
-    },
-    {
-      "id": "BBgc32PAde0",
-      "title": "Ich MUSS alle ZITRONEN verkaufen... 🍋💀",
-      "channel": "Mexify XXL",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T16:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/BBgc32PAde0/maxresdefault.jpg",
-      "views": 12050,
-      "url": "https://www.youtube.com/watch?v=BBgc32PAde0"
-    },
-    {
-      "id": "iZBr9PguxDE",
-      "title": "Einer VERFLUCHT diese Regel im Battleship Buy First Guy 💀🚨 Proownez vs Wakez FC 27",
-      "channel": "Wakez",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T11:33:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/iZBr9PguxDE/maxresdefault.jpg",
-      "views": 18802,
-      "url": "https://www.youtube.com/watch?v=iZBr9PguxDE"
-    },
-    {
-      "id": "zqfCW5XGUfk",
-      "title": "ALLES KAUFEN im Mm2 WEIHNACHTSUPDATE 2026!!",
-      "channel": "Allegra Lina",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-27T16:15:49Z",
-      "thumbnail": "https://i.ytimg.com/vi/zqfCW5XGUfk/maxresdefault.jpg",
-      "views": 54026,
-      "url": "https://www.youtube.com/watch?v=zqfCW5XGUfk"
-    },
-    {
-      "id": "vBON_WusvUw",
-      "title": "Scawy Game - Christmas ",
-      "channel": "CaseOh",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T23:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/vBON_WusvUw/maxresdefault.jpg",
-      "views": 246179,
-      "url": "https://www.youtube.com/watch?v=vBON_WusvUw"
-    },
-    {
-      "id": "0fKP_2-UL0s",
-      "title": "Ist das ENDLICH der ERSTE TITEL?! 🏆😱 | EA SPORTS Fussball Manager #14",
-      "channel": "Steini",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/0fKP_2-UL0s/maxresdefault.jpg",
-      "views": 13272,
-      "url": "https://www.youtube.com/watch?v=0fKP_2-UL0s"
-    },
-    {
-      "id": "nbt1MVxcQA0",
-      "title": "OHA! Minecraft bekommt einen NEUEN Boss!",
-      "channel": "gamingguidesde",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T17:17:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/nbt1MVxcQA0/maxresdefault.jpg",
-      "views": 20932,
-      "url": "https://www.youtube.com/watch?v=nbt1MVxcQA0"
-    },
-    {
-      "id": "8Y6hNBp8mG8",
-      "title": "I Played 100% of Eat the Earth",
-      "channel": "Unemployed George",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T21:30:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/8Y6hNBp8mG8/maxresdefault.jpg",
-      "views": 37735,
-      "url": "https://www.youtube.com/watch?v=8Y6hNBp8mG8"
-    },
-    {
-      "id": "bK5z_OgUZ8Y",
-      "title": "In dieser Stadt verschwinden Menschen.. | The Derailed",
-      "channel": "Jodarum Uncut",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T16:00:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/bK5z_OgUZ8Y/maxresdefault.jpg",
-      "views": 68745,
-      "url": "https://www.youtube.com/watch?v=bK5z_OgUZ8Y"
+      "publishedAt": "2026-12-28T17:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/8nWv99w2O6s/maxresdefault.jpg",
+      "views": 206982,
+      "url": "https://www.youtube.com/watch?v=8nWv99w2O6s"
     },
     {
       "id": "CJMt8ISaABI",
@@ -1369,7 +1229,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T21:46:04Z",
       "thumbnail": "https://i.ytimg.com/vi/CJMt8ISaABI/maxresdefault.jpg",
-      "views": 313748,
+      "views": 752027,
       "url": "https://www.youtube.com/watch?v=CJMt8ISaABI"
     },
     {
@@ -1379,18 +1239,228 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T18:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/g4TXK0Eq5aU/maxresdefault.jpg",
-      "views": 22882,
+      "views": 28856,
       "url": "https://www.youtube.com/watch?v=g4TXK0Eq5aU"
     },
     {
-      "id": "9iqfM2Rhck4",
-      "title": "Ich gehe UNDERCOVER in AMAR'S CUSTOMS 🤫",
-      "channel": "rezon ay",
+      "id": "lMhD26UClRA",
+      "title": "Poppy Playtime Kapitel 1+3 DEUTSCH",
+      "channel": "Dennome",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T09:00:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/9iqfM2Rhck4/maxresdefault.jpg",
-      "views": 100258,
-      "url": "https://www.youtube.com/watch?v=9iqfM2Rhck4"
+      "publishedAt": "2026-12-28T16:05:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/lMhD26UClRA/maxresdefault.jpg",
+      "views": 16145,
+      "url": "https://www.youtube.com/watch?v=lMhD26UClRA"
+    },
+    {
+      "id": "kBkpxN1AKIs",
+      "title": "Ich spiele HEIMLICH bei einem Zuschauer zuhause! 🤫 (schenke ihm PC)",
+      "channel": "DerJonzy",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T18:19:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/kBkpxN1AKIs/maxresdefault.jpg",
+      "views": 139927,
+      "url": "https://www.youtube.com/watch?v=kBkpxN1AKIs"
+    },
+    {
+      "id": "Eltsjg7oFek",
+      "title": "Ich ERÖFFNE den XXL PAULBERGER HAFEN! (Youtuber Insel 4)",
+      "channel": "LiveLuc",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T09:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/Eltsjg7oFek/maxresdefault.jpg",
+      "views": 24099,
+      "url": "https://www.youtube.com/watch?v=Eltsjg7oFek"
+    },
+    {
+      "id": "mdqFhpUVR08",
+      "title": "ЖИТЕЛЬ РЕШИЛ ВЕРНУТЬСЯ НА САМУЮ ПЕРВУЮ ВЕРСИЮ МАЙНКРАФТА | Компот Minecraft",
+      "channel": "Компот",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T12:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/mdqFhpUVR08/maxresdefault.jpg",
+      "views": 681289,
+      "url": "https://www.youtube.com/watch?v=mdqFhpUVR08"
+    },
+    {
+      "id": "nvV2eM4214k",
+      "title": "Putting Viewers in Insanely Hard Maps and Rating Their Builds in Path of Exile 2 Full Release",
+      "channel": "DarthMicrotransaction TV",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T15:15:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/nvV2eM4214k/maxresdefault.jpg",
+      "views": 683934,
+      "url": "https://www.youtube.com/watch?v=nvV2eM4214k"
+    },
+    {
+      "id": "iY1P-A7Cv_c",
+      "title": "Auftragsarbeit in Illschwang! | LANDWIRTSCHAFTS SIMULATOR 25",
+      "channel": "NPLAY",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T23:27:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/iY1P-A7Cv_c/maxresdefault.jpg",
+      "views": 34835,
+      "url": "https://www.youtube.com/watch?v=iY1P-A7Cv_c"
+    },
+    {
+      "id": "BBgc32PAde0",
+      "title": "Ich MUSS alle ZITRONEN verkaufen... 🍋💀",
+      "channel": "Mexify XXL",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T16:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/BBgc32PAde0/maxresdefault.jpg",
+      "views": 16585,
+      "url": "https://www.youtube.com/watch?v=BBgc32PAde0"
+    },
+    {
+      "id": "rJaFZreZ0gE",
+      "title": "We Attempted a Multi-Game Randomizer",
+      "channel": "Jacob Alpharad",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T21:39:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/rJaFZreZ0gE/maxresdefault.jpg",
+      "views": 339782,
+      "url": "https://www.youtube.com/watch?v=rJaFZreZ0gE"
+    },
+    {
+      "id": "xkC6QmTr7qM",
+      "title": "ER HAT MICH GETRACKT...",
+      "channel": "Julien",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-28T13:35:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/xkC6QmTr7qM/maxresdefault.jpg",
+      "views": 22084,
+      "url": "https://www.youtube.com/watch?v=xkC6QmTr7qM"
+    },
+    {
+      "id": "ZVRj1Uyt3j4",
+      "title": "Dieser GTA 6 Spieler hat 4 Gangster auf einer Insel ausgesetzt!",
+      "channel": "Nik LIVE",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T16:05:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZVRj1Uyt3j4/maxresdefault.jpg",
+      "views": 36245,
+      "url": "https://www.youtube.com/watch?v=ZVRj1Uyt3j4"
+    },
+    {
+      "id": "xE0kYny0QdU",
+      "title": "9 Stunden mit Dantes haben mich gebrochen",
+      "channel": "Kroko",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-27T10:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/xE0kYny0QdU/maxresdefault.jpg",
+      "views": 246810,
+      "url": "https://www.youtube.com/watch?v=xE0kYny0QdU"
+    },
+    {
+      "id": "AahwmQsfXPk",
+      "title": "Diverting this river might be a mistake!",
+      "channel": "Real Civil Engineer",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T17:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/AahwmQsfXPk/maxresdefault.jpg",
+      "views": 364104,
+      "url": "https://www.youtube.com/watch?v=AahwmQsfXPk"
+    },
+    {
+      "id": "j1O9eg74xi8",
+      "title": "Ich baute die GEHEIMSTE BASE auf dem SchulSMP",
+      "channel": "klerax",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T12:00:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/j1O9eg74xi8/maxresdefault.jpg",
+      "views": 92999,
+      "url": "https://www.youtube.com/watch?v=j1O9eg74xi8"
+    },
+    {
+      "id": "lQARKBgoRPQ",
+      "title": "😱​🥇PLATZ 1 DER WELT PUSH! | !free #shorts #clashroyale",
+      "channel": "mortenroyaleLIVE",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T01:43:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/lQARKBgoRPQ/maxresdefault.jpg",
+      "views": 74634,
+      "url": "https://www.youtube.com/watch?v=lQARKBgoRPQ"
+    },
+    {
+      "id": "03OzebDgm9Q",
+      "title": "🔴🎥GTA 6 BUT IT'S *EXTREME* DIFFICULTY 😱🔥",
+      "channel": "ZIMI",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T01:09:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/03OzebDgm9Q/maxresdefault.jpg",
+      "views": 980371,
+      "url": "https://www.youtube.com/watch?v=03OzebDgm9Q"
+    },
+    {
+      "id": "Vtei-RkpqnU",
+      "title": "Me Convertí en el REY BEBÉ en Minecraft!!",
+      "channel": "Nacho",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T21:47:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/Vtei-RkpqnU/maxresdefault.jpg",
+      "views": 1052012,
+      "url": "https://www.youtube.com/watch?v=Vtei-RkpqnU"
+    },
+    {
+      "id": "sUQnovdQ7_g",
+      "title": "Du lässt die BESTEN GEHEIMEN Beute-Orte in GTA 6 UNBERÜHRT!",
+      "channel": "vPrimix",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T14:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/sUQnovdQ7_g/maxresdefault.jpg",
+      "views": 25200,
+      "url": "https://www.youtube.com/watch?v=sUQnovdQ7_g"
+    },
+    {
+      "id": "nbt1MVxcQA0",
+      "title": "OHA! Minecraft bekommt einen NEUEN Boss!",
+      "channel": "gamingguidesde",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T17:17:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/nbt1MVxcQA0/maxresdefault.jpg",
+      "views": 25750,
+      "url": "https://www.youtube.com/watch?v=nbt1MVxcQA0"
+    },
+    {
+      "id": "4yUJqwSPVDI",
+      "title": "WHO PRESSED THAT BUTTON?! | Elevator Horror #16",
+      "channel": "Mesofdark ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T10:08:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/4yUJqwSPVDI/maxresdefault.jpg",
+      "views": 2311331,
+      "url": "https://www.youtube.com/watch?v=4yUJqwSPVDI"
+    },
+    {
+      "id": "5q8BN5chpAU",
+      "title": "Ich kann das alles nicht mehr...| Ark GG Dragontopia",
+      "channel": "Lusor Koeffizient",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T16:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/5q8BN5chpAU/maxresdefault.jpg",
+      "views": 13258,
+      "url": "https://www.youtube.com/watch?v=5q8BN5chpAU"
+    },
+    {
+      "id": "c-lekyNk4XM",
+      "title": "Blizzard kündigt KURSWECHSEL für World of Warcraft: Forever an! +++ Nächster Solo-Farm GENERFT",
+      "channel": "Geezax",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T18:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/c-lekyNk4XM/maxresdefault.jpg",
+      "views": 26042,
+      "url": "https://www.youtube.com/watch?v=c-lekyNk4XM"
+    },
+    {
+      "id": "8Y6hNBp8mG8",
+      "title": "I Played 100% of Eat the Earth",
+      "channel": "Unemployed George",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T21:30:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/8Y6hNBp8mG8/maxresdefault.jpg",
+      "views": 106887,
+      "url": "https://www.youtube.com/watch?v=8Y6hNBp8mG8"
     },
     {
       "id": "jkkuX9f5omQ",
@@ -1399,8 +1469,138 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T13:00:12Z",
       "thumbnail": "https://i.ytimg.com/vi/jkkuX9f5omQ/maxresdefault.jpg",
-      "views": 9869,
+      "views": 12164,
       "url": "https://www.youtube.com/watch?v=jkkuX9f5omQ"
+    },
+    {
+      "id": "zqfCW5XGUfk",
+      "title": "ALLES KAUFEN im Mm2 WEIHNACHTSUPDATE 2026!!",
+      "channel": "Allegra Lina",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-27T16:15:49Z",
+      "thumbnail": "https://i.ytimg.com/vi/zqfCW5XGUfk/maxresdefault.jpg",
+      "views": 56932,
+      "url": "https://www.youtube.com/watch?v=zqfCW5XGUfk"
+    },
+    {
+      "id": "iZBr9PguxDE",
+      "title": "Einer VERFLUCHT diese Regel im Battleship Buy First Guy 💀🚨 Proownez vs Wakez FC 27",
+      "channel": "Wakez",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T11:33:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/iZBr9PguxDE/maxresdefault.jpg",
+      "views": 20937,
+      "url": "https://www.youtube.com/watch?v=iZBr9PguxDE"
+    },
+    {
+      "id": "KNOYwWHe-6c",
+      "title": "YA HEP YA HİÇ! | ROB RUN | BÖLÜM 2",
+      "channel": "Elraenn",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T15:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/KNOYwWHe-6c/maxresdefault.jpg",
+      "views": 692724,
+      "url": "https://www.youtube.com/watch?v=KNOYwWHe-6c"
+    },
+    {
+      "id": "tb3tgmUcITU",
+      "title": "[7/10] 🔴 HELIOPOLIS 80%x5, 79%x6 || 27-100% x2",
+      "channel": "Zoink",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T01:08:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/tb3tgmUcITU/maxresdefault.jpg",
+      "views": 369961,
+      "url": "https://www.youtube.com/watch?v=tb3tgmUcITU"
+    },
+    {
+      "id": "erNcUC2IoX0",
+      "title": "​",
+      "channel": "DrDonut",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T02:35:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/erNcUC2IoX0/maxresdefault.jpg",
+      "views": 373424,
+      "url": "https://www.youtube.com/watch?v=erNcUC2IoX0"
+    },
+    {
+      "id": "d3Pd2pheW3Y",
+      "title": "unglaublich... ich ziehe 96 PELE ICON 🇧🇷",
+      "channel": "Tim Latka",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T21:47:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/d3Pd2pheW3Y/maxresdefault.jpg",
+      "views": 11156,
+      "url": "https://www.youtube.com/watch?v=d3Pd2pheW3Y"
+    },
+    {
+      "id": "tyFk9c6DuGE",
+      "title": "Triple Flatbed Trailer McQueen Transportation with Truck - Speedbumps vs Cars vs Train - BeamNG #442",
+      "channel": "Marksbek BNG Games",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T13:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/tyFk9c6DuGE/maxresdefault.jpg",
+      "views": 698815,
+      "url": "https://www.youtube.com/watch?v=tyFk9c6DuGE"
+    },
+    {
+      "id": "67i-lD8248U",
+      "title": "🔨 Cars vs  Truck with Giant Hammer & Speeding Train! - BeamNG.Drive #74",
+      "channel": "Portal Hype",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T10:39:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/67i-lD8248U/maxresdefault.jpg",
+      "views": 623503,
+      "url": "https://www.youtube.com/watch?v=67i-lD8248U"
+    },
+    {
+      "id": "8lE79KS_dAI",
+      "title": "TRAPPED IN LAST ELEVATOR #shorts #horrorgame",
+      "channel": "Izaan Playz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T09:05:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/8lE79KS_dAI/maxresdefault.jpg",
+      "views": 2216928,
+      "url": "https://www.youtube.com/watch?v=8lE79KS_dAI"
+    },
+    {
+      "id": "FuzVufh0THo",
+      "title": "PARENT vs KIDS Camouflage Hide and Seek in Minecraft",
+      "channel": "Milo and Chip",
+      "category": "Gaming",
+      "publishedAt": "2026-12-25T22:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/FuzVufh0THo/maxresdefault.jpg",
+      "views": 752205,
+      "url": "https://www.youtube.com/watch?v=FuzVufh0THo"
+    },
+    {
+      "id": "3Q2Q-n4Yl7U",
+      "title": "الرجل العنكبوت انقاذ باتمان Spider-Man Rescue batman vs iron man vs venom funny Game GTA 5 superhero",
+      "channel": "GTA HYPE",
+      "category": "Music",
+      "publishedAt": "2026-12-28T10:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/3Q2Q-n4Yl7U/maxresdefault.jpg",
+      "views": 805687,
+      "url": "https://www.youtube.com/watch?v=3Q2Q-n4Yl7U"
+    },
+    {
+      "id": "0fKP_2-UL0s",
+      "title": "Ist das ENDLICH der ERSTE TITEL?! 🏆😱 | EA SPORTS Fussball Manager #14",
+      "channel": "Steini",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T12:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/0fKP_2-UL0s/maxresdefault.jpg",
+      "views": 14794,
+      "url": "https://www.youtube.com/watch?v=0fKP_2-UL0s"
+    },
+    {
+      "id": "YpMZuMG7y-c",
+      "title": "Minha Mãe Me Treinou em SEGREDO por 10 ANOS… e Eu Não Sabia | Animação Roblox",
+      "channel": "Breu Quadrado",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T20:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/YpMZuMG7y-c/maxresdefault.jpg",
+      "views": 211520,
+      "url": "https://www.youtube.com/watch?v=YpMZuMG7y-c"
     },
     {
       "id": "jDSQmPGysTw",
@@ -1409,38 +1609,68 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T15:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/jDSQmPGysTw/maxresdefault.jpg",
-      "views": 17287,
+      "views": 20272,
       "url": "https://www.youtube.com/watch?v=jDSQmPGysTw"
     },
     {
-      "id": "hvujzJrPxDU",
-      "title": "LUCIA hat mich GEBROCHEN... (wieder)",
-      "channel": "dydy",
+      "id": "sf1AS70qWNk",
+      "title": "🔴LIVE | NEW Tarkov Season | Questing For NEW Boss | Cloakzy X Hutch | #BUNGULATE",
+      "channel": "TheBurntPeanut",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T14:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/hvujzJrPxDU/maxresdefault.jpg",
-      "views": 15413,
-      "url": "https://www.youtube.com/watch?v=hvujzJrPxDU"
+      "publishedAt": "2026-12-29T06:22:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/sf1AS70qWNk/maxresdefault.jpg",
+      "views": 1176598,
+      "url": "https://www.youtube.com/watch?v=sf1AS70qWNk"
     },
     {
-      "id": "oE2LiEnLjKo",
-      "title": "ICH. SAMMLE. WIRKLICH. JEDES. SANDKORN.",
-      "channel": "AUCH ARIKATE",
+      "id": "bK5z_OgUZ8Y",
+      "title": "In dieser Stadt verschwinden Menschen.. | The Derailed",
+      "channel": "Jodarum Uncut",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T10:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/oE2LiEnLjKo/maxresdefault.jpg",
-      "views": 17507,
-      "url": "https://www.youtube.com/watch?v=oE2LiEnLjKo"
+      "publishedAt": "2026-12-27T16:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/bK5z_OgUZ8Y/maxresdefault.jpg",
+      "views": 71389,
+      "url": "https://www.youtube.com/watch?v=bK5z_OgUZ8Y"
     },
     {
-      "id": "Xzp_q9FD5S8",
-      "title": "it's only arson if i don't get paid",
-      "channel": "GrayStillPlays",
+      "id": "HuAaHm3H1-0",
+      "title": "This 97% Positive Incremental DESERVES Its Rating!",
+      "channel": "Dex",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T22:00:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/Xzp_q9FD5S8/maxresdefault.jpg",
-      "views": 104283,
-      "url": "https://www.youtube.com/watch?v=Xzp_q9FD5S8"
+      "publishedAt": "2026-12-28T20:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/HuAaHm3H1-0/maxresdefault.jpg",
+      "views": 65262,
+      "url": "https://www.youtube.com/watch?v=HuAaHm3H1-0"
+    },
+    {
+      "id": "RHDxKdYRM4g",
+      "title": "GTA 6's New Update is More Interesting Than We Thought",
+      "channel": "Hazard",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T17:42:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/RHDxKdYRM4g/maxresdefault.jpg",
+      "views": 371629,
+      "url": "https://www.youtube.com/watch?v=RHDxKdYRM4g"
+    },
+    {
+      "id": "NEPb5YgouTY",
+      "title": "Der erste RODER ist fertig | NF-Marsch #588 | Landwirtschafts-Simulator 25",
+      "channel": "Burning-Gamers.de",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T04:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/NEPb5YgouTY/maxresdefault.jpg",
+      "views": 2499,
+      "url": "https://www.youtube.com/watch?v=NEPb5YgouTY"
+    },
+    {
+      "id": "xaNf9WTfT4c",
+      "title": "САМЫЙ ЖЕСТОКИЙ ФНАФ 2 (посмотри на бонни)",
+      "channel": "windy31",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T09:00:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/xaNf9WTfT4c/maxresdefault.jpg",
+      "views": 54294,
+      "url": "https://www.youtube.com/watch?v=xaNf9WTfT4c"
     },
     {
       "id": "wEHHWu3M_1Q",
@@ -1449,28 +1679,158 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T14:52:29Z",
       "thumbnail": "https://i.ytimg.com/vi/wEHHWu3M_1Q/maxresdefault.jpg",
-      "views": 16181,
+      "views": 19509,
       "url": "https://www.youtube.com/watch?v=wEHHWu3M_1Q"
     },
     {
-      "id": "HuAaHm3H1-0",
-      "title": "The Best Incremental of 2026?!",
-      "channel": "Dex",
+      "id": "9iqfM2Rhck4",
+      "title": "Ich gehe UNDERCOVER in AMAR'S CUSTOMS 🤫",
+      "channel": "rezon ay",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T20:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/HuAaHm3H1-0/maxresdefault.jpg",
-      "views": 40291,
-      "url": "https://www.youtube.com/watch?v=HuAaHm3H1-0"
+      "publishedAt": "2026-12-27T09:00:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/9iqfM2Rhck4/maxresdefault.jpg",
+      "views": 103320,
+      "url": "https://www.youtube.com/watch?v=9iqfM2Rhck4"
     },
     {
-      "id": "LaTJ4XNgrak",
-      "title": "Soy Un DIOS Pero Fui CRIADO Por HUMANOS Sin SABERLO",
-      "channel": "FrabyESP",
+      "id": "hvujzJrPxDU",
+      "title": "LUCIA hat mich GEBROCHEN... (wieder)",
+      "channel": "dydy",
       "category": "Gaming",
-      "publishedAt": "2026-12-27T23:16:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/LaTJ4XNgrak/maxresdefault.jpg",
-      "views": 2603162,
-      "url": "https://www.youtube.com/watch?v=LaTJ4XNgrak"
+      "publishedAt": "2026-12-28T14:30:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/hvujzJrPxDU/maxresdefault.jpg",
+      "views": 18106,
+      "url": "https://www.youtube.com/watch?v=hvujzJrPxDU"
+    },
+    {
+      "id": "bCOoc3BC2ls",
+      "title": "Wer aus dem Motel lebt in deinem GTA 6 noch?",
+      "channel": "Werbefreundlich",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T12:28:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/bCOoc3BC2ls/maxresdefault.jpg",
+      "views": 29081,
+      "url": "https://www.youtube.com/watch?v=bCOoc3BC2ls"
+    },
+    {
+      "id": "ZgEgaWWmmx4",
+      "title": "THINKING SPACE II 95%, 89%x2 (29-100x5, 46-100x13) 🔴 20 END ATTEMPTS",
+      "channel": "Doggie",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T07:49:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZgEgaWWmmx4/maxresdefault.jpg",
+      "views": 485029,
+      "url": "https://www.youtube.com/watch?v=ZgEgaWWmmx4"
+    },
+    {
+      "id": "ZJE0zHUQ2AM",
+      "title": "WIR LÖSCHEN DIE SONNE MIT ELI, WILLY & JUSSEF ☀️ | CoachlimUncut",
+      "channel": "CoachlimUncut",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-28T18:20:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZJE0zHUQ2AM/maxresdefault.jpg",
+      "views": 4736,
+      "url": "https://www.youtube.com/watch?v=ZJE0zHUQ2AM"
+    },
+    {
+      "id": "8hjki99tkb0",
+      "title": "I AM THE LAST BOY ON EARTH❤️",
+      "channel": "Dino Rants",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T22:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/8hjki99tkb0/maxresdefault.jpg",
+      "views": 452744,
+      "url": "https://www.youtube.com/watch?v=8hjki99tkb0"
+    },
+    {
+      "id": "oE2LiEnLjKo",
+      "title": "ICH. SAMMLE. WIRKLICH. JEDES. SANDKORN.",
+      "channel": "AUCH ARIKATE",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T10:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/oE2LiEnLjKo/maxresdefault.jpg",
+      "views": 20317,
+      "url": "https://www.youtube.com/watch?v=oE2LiEnLjKo"
+    },
+    {
+      "id": "9hLLMvAAoB0",
+      "title": "CAN WE SAVE ALL ? | THE LAST ELEVATOR LIVE  #horror #live",
+      "channel": "Beamng Shorts 2.0",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T09:32:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/9hLLMvAAoB0/maxresdefault.jpg",
+      "views": 2343462,
+      "url": "https://www.youtube.com/watch?v=9hLLMvAAoB0"
+    },
+    {
+      "id": "v_qbRXxZrkU",
+      "title": "The Ultimate 2027 Operator Tier List (Rainbow Six Siege)",
+      "channel": "Jynxzi Live",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T21:14:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/v_qbRXxZrkU/maxresdefault.jpg",
+      "views": 408514,
+      "url": "https://www.youtube.com/watch?v=v_qbRXxZrkU"
+    },
+    {
+      "id": "Xzp_q9FD5S8",
+      "title": "it's only arson if i don't get paid",
+      "channel": "GrayStillPlays",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T22:00:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/Xzp_q9FD5S8/maxresdefault.jpg",
+      "views": 274951,
+      "url": "https://www.youtube.com/watch?v=Xzp_q9FD5S8"
+    },
+    {
+      "id": "oO3nw7bxMt0",
+      "title": "🔵 WORMATE.IO | หนอนไทย OP GAMEPLAY ปาดคมๆ 🔥 DAY 59 🐛",
+      "channel": "Epic LoL Battle",
+      "category": "Gaming",
+      "publishedAt": "2026-12-27T09:11:45Z",
+      "thumbnail": "https://i.ytimg.com/vi/oO3nw7bxMt0/maxresdefault.jpg?v=6b30d651",
+      "views": 1063317,
+      "url": "https://www.youtube.com/watch?v=oO3nw7bxMt0"
+    },
+    {
+      "id": "h5j9cqcG1p4",
+      "title": "The Last Elevator Horror Game Live @Kaxyz-Gaming",
+      "channel": "Kaxyz Gaming",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T11:27:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/h5j9cqcG1p4/maxresdefault.jpg",
+      "views": 268011,
+      "url": "https://www.youtube.com/watch?v=h5j9cqcG1p4"
+    },
+    {
+      "id": "ag15CImLgU4",
+      "title": "I Got INFINITE LASERS!!",
+      "channel": "Lazy Mattman",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T08:23:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/ag15CImLgU4/maxresdefault.jpg",
+      "views": 36743,
+      "url": "https://www.youtube.com/watch?v=ag15CImLgU4"
+    },
+    {
+      "id": "JSbP83A54jM",
+      "title": "This Plant Shop Is A Nightmare",
+      "channel": "Playze",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-28T20:55:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/JSbP83A54jM/maxresdefault.jpg",
+      "views": 212680,
+      "url": "https://www.youtube.com/watch?v=JSbP83A54jM"
+    },
+    {
+      "id": "5e5uVkxYFx8",
+      "title": "The Last Elevator Horror Game Live | Day 1 | Part 1 #shorts #shortslive",
+      "channel": "NLH CHARLIE",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T10:42:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/5e5uVkxYFx8/maxresdefault.jpg",
+      "views": 1993542,
+      "url": "https://www.youtube.com/watch?v=5e5uVkxYFx8"
     },
     {
       "id": "KPmAW8AGUqE",
@@ -1479,7 +1839,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-27T17:00:36Z",
       "thumbnail": "https://i.ytimg.com/vi/KPmAW8AGUqE/maxresdefault.jpg",
-      "views": 57644,
+      "views": 59979,
       "url": "https://www.youtube.com/watch?v=KPmAW8AGUqE"
     },
     {
@@ -1489,18 +1849,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T13:00:36Z",
       "thumbnail": "https://i.ytimg.com/vi/ebtiQa7TYwI/maxresdefault.jpg",
-      "views": 8971,
+      "views": 10171,
       "url": "https://www.youtube.com/watch?v=ebtiQa7TYwI"
     },
     {
-      "id": "rJaFZreZ0gE",
-      "title": "We Attempted a Multi-Game Randomizer",
-      "channel": "Jacob Alpharad",
+      "id": "Aq9J_aArnWc",
+      "title": "I thought making a game with AI would be easy..",
+      "channel": "Asmongold TV  ",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T21:39:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/rJaFZreZ0gE/maxresdefault.jpg",
-      "views": 190499,
-      "url": "https://www.youtube.com/watch?v=rJaFZreZ0gE"
+      "publishedAt": "2026-12-28T21:30:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/Aq9J_aArnWc/maxresdefault.jpg",
+      "views": 708628,
+      "url": "https://www.youtube.com/watch?v=Aq9J_aArnWc"
+    },
+    {
+      "id": "X_trFj1DSrI",
+      "title": "Ich Spiele wieder FIREWORKS MANIA und lasse BERLIN ESKLAIEREN",
+      "channel": "Stunrix Gaming",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-29T06:41:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/X_trFj1DSrI/maxresdefault.jpg",
+      "views": 2526,
+      "url": "https://www.youtube.com/watch?v=X_trFj1DSrI"
     },
     {
       "id": "IviSIwdVo8k",
@@ -1509,8 +1879,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T20:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/IviSIwdVo8k/maxresdefault.jpg",
-      "views": 73457,
+      "views": 118298,
       "url": "https://www.youtube.com/watch?v=IviSIwdVo8k"
+    },
+    {
+      "id": "pc3X6RJQXPQ",
+      "title": "I Played GILLA For The First Time!",
+      "channel": "ReallyCruz",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T15:33:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/pc3X6RJQXPQ/maxresdefault.jpg",
+      "views": 422504,
+      "url": "https://www.youtube.com/watch?v=pc3X6RJQXPQ"
+    },
+    {
+      "id": "M_EzSDXFvPM",
+      "title": "Scawy Games Weihnachts-DLC VER4RSCHT wieder Horror Games",
+      "channel": "Sev",
+      "category": "Gaming",
+      "publishedAt": "2026-12-26T18:01:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/M_EzSDXFvPM/maxresdefault.jpg",
+      "views": 132528,
+      "url": "https://www.youtube.com/watch?v=M_EzSDXFvPM"
     },
     {
       "id": "0qP80vGL5QY",
@@ -1519,7 +1909,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-27T16:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/0qP80vGL5QY/maxresdefault.jpg",
-      "views": 45279,
+      "views": 47077,
       "url": "https://www.youtube.com/watch?v=0qP80vGL5QY"
     },
     {
@@ -1529,18 +1919,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T12:30:12Z",
       "thumbnail": "https://i.ytimg.com/vi/966HDOTnO7E/maxresdefault.jpg",
-      "views": 7289,
+      "views": 8653,
       "url": "https://www.youtube.com/watch?v=966HDOTnO7E"
-    },
-    {
-      "id": "c-lekyNk4XM",
-      "title": "Blizzard kündigt KURSWECHSEL für World of Warcraft: Forever an! +++ Nächster Solo-Farm GENERFT",
-      "channel": "Geezax",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T18:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/c-lekyNk4XM/maxresdefault.jpg",
-      "views": 20275,
-      "url": "https://www.youtube.com/watch?v=c-lekyNk4XM"
     },
     {
       "id": "R1-Z0yIi2gk",
@@ -1549,18 +1929,18 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T12:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/R1-Z0yIi2gk/maxresdefault.jpg",
-      "views": 13008,
+      "views": 14151,
       "url": "https://www.youtube.com/watch?v=R1-Z0yIi2gk"
     },
     {
-      "id": "sUQnovdQ7_g",
-      "title": "Du lässt die BESTEN GEHEIMEN Beute-Orte in GTA 6 UNBERÜHRT!",
-      "channel": "vPrimix",
+      "id": "ZWql1wGA0gA",
+      "title": "🔴DR DISRESPECT - THE GAME I WANT TO PLAY DOESN'T EXIST",
+      "channel": "DrDisRespect",
       "category": "Gaming",
-      "publishedAt": "2026-12-28T14:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/sUQnovdQ7_g/maxresdefault.jpg",
-      "views": 21668,
-      "url": "https://www.youtube.com/watch?v=sUQnovdQ7_g"
+      "publishedAt": "2026-12-29T03:33:47Z",
+      "thumbnail": "https://i.ytimg.com/vi/ZWql1wGA0gA/maxresdefault.jpg",
+      "views": 580941,
+      "url": "https://www.youtube.com/watch?v=ZWql1wGA0gA"
     },
     {
       "id": "d5YRXbyYBhI",
@@ -1569,8 +1949,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T13:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/d5YRXbyYBhI/maxresdefault.jpg",
-      "views": 9150,
+      "views": 10662,
       "url": "https://www.youtube.com/watch?v=d5YRXbyYBhI"
+    },
+    {
+      "id": "n0VexKl0xm4",
+      "title": "2026 - GTA 6, KI-Wahnsinn und der große Konzern-Zirkus! | KNABLO MONDAY",
+      "channel": "El Knablo",
+      "category": "Gaming",
+      "publishedAt": "2026-12-28T23:11:46Z",
+      "thumbnail": "https://i.ytimg.com/vi/n0VexKl0xm4/maxresdefault.jpg",
+      "views": 7508,
+      "url": "https://www.youtube.com/watch?v=n0VexKl0xm4"
+    },
+    {
+      "id": "RlHnMCoD59c",
+      "title": "#AD INSANE LEVELS ALL DAYYyYyyy",
+      "channel": "Vampyro111",
+      "category": "Gaming",
+      "publishedAt": "2026-12-29T00:35:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/RlHnMCoD59c/maxresdefault.jpg",
+      "views": 1331873,
+      "url": "https://www.youtube.com/watch?v=RlHnMCoD59c"
     },
     {
       "id": "qy0JwqEP4g8",
@@ -1579,28 +1979,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T10:03:12Z",
       "thumbnail": "https://i.ytimg.com/vi/qy0JwqEP4g8/maxresdefault.jpg",
-      "views": 15636,
+      "views": 17517,
       "url": "https://www.youtube.com/watch?v=qy0JwqEP4g8"
-    },
-    {
-      "id": "M_EzSDXFvPM",
-      "title": "Scawy Games Weihnachts-DLC VER4RSCHT wieder Horror Games",
-      "channel": "Sev",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T18:01:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/M_EzSDXFvPM/maxresdefault.jpg",
-      "views": 129020,
-      "url": "https://www.youtube.com/watch?v=M_EzSDXFvPM"
-    },
-    {
-      "id": "coEfJdJkdNM",
-      "title": "Die Shit Hall of Fame 2026",
-      "channel": "El Knablo",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:21:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/coEfJdJkdNM/maxresdefault.jpg",
-      "views": 18554,
-      "url": "https://www.youtube.com/watch?v=coEfJdJkdNM"
     },
     {
       "id": "nC6Oeu9hQrs",
@@ -1609,7 +1989,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T18:43:45Z",
       "thumbnail": "https://i.ytimg.com/vi/nC6Oeu9hQrs/maxresdefault.jpg",
-      "views": 159493,
+      "views": 191722,
       "url": "https://www.youtube.com/watch?v=nC6Oeu9hQrs"
     },
     {
@@ -1619,388 +1999,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-28T17:00:32Z",
       "thumbnail": "https://i.ytimg.com/vi/MrBqBqrZH8w/maxresdefault.jpg",
-      "views": 69373,
+      "views": 98231,
       "url": "https://www.youtube.com/watch?v=MrBqBqrZH8w"
-    },
-    {
-      "id": "j0sUOuA9Ams",
-      "title": "GTA 6 PS5 Pro 4K Gameplay Deutsch - Lucia auf Saft wird Muscle Mommy",
-      "channel": "KeysJore",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:43:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/j0sUOuA9Ams/maxresdefault.jpg",
-      "views": 12245,
-      "url": "https://www.youtube.com/watch?v=j0sUOuA9Ams"
-    },
-    {
-      "id": "VPnVPGjESs4",
-      "title": "🔴ICH BRECHE DEN FORTNITE WIN-STREAK REKORD (LIVE)",
-      "channel": "DaveNite",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T20:51:35Z",
-      "thumbnail": "https://i.ytimg.com/vi/VPnVPGjESs4/maxresdefault.jpg",
-      "views": 50927,
-      "url": "https://www.youtube.com/watch?v=VPnVPGjESs4"
-    },
-    {
-      "id": "kt3UqLNnps0",
-      "title": "🔴 Der Stream endet, wenn ich lache..",
-      "channel": "HamedLoco",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T22:17:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/kt3UqLNnps0/maxresdefault.jpg",
-      "views": 19538,
-      "url": "https://www.youtube.com/watch?v=kt3UqLNnps0"
-    },
-    {
-      "id": "qyodHuXMLBg",
-      "title": "Ich muss Cutter Ali einholen...",
-      "channel": "Nuno - Brawl Stars",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T11:30:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/qyodHuXMLBg/maxresdefault.jpg",
-      "views": 19600,
-      "url": "https://www.youtube.com/watch?v=qyodHuXMLBg"
-    },
-    {
-      "id": "WL1nJk-lXWo",
-      "title": "Я ПЫТАЛСЯ СПАСТИ ПАЗЗЛЫ В МУСОРКЕ... НО ПОЛУЧИЛ ТРАВМУ.",
-      "channel": "ShadowPriestok - Евгений Чернявский",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:12:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/WL1nJk-lXWo/maxresdefault.jpg",
-      "views": 262708,
-      "url": "https://www.youtube.com/watch?v=WL1nJk-lXWo"
-    },
-    {
-      "id": "YpMZuMG7y-c",
-      "title": "Minha Mãe Me Treinou em SEGREDO por 10 ANOS… e Eu Não Sabia | Animação Roblox",
-      "channel": "Breu Quadrado",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T20:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/YpMZuMG7y-c/maxresdefault.jpg",
-      "views": 134490,
-      "url": "https://www.youtube.com/watch?v=YpMZuMG7y-c"
-    },
-    {
-      "id": "JSbP83A54jM",
-      "title": "This Plant Shop Is A Nightmare",
-      "channel": "Playze",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-28T20:55:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/JSbP83A54jM/maxresdefault.jpg",
-      "views": 100482,
-      "url": "https://www.youtube.com/watch?v=JSbP83A54jM"
-    },
-    {
-      "id": "bCOoc3BC2ls",
-      "title": "Wer aus dem Motel lebt in deinem GTA 6 noch?",
-      "channel": "Werbefreundlich",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:28:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/bCOoc3BC2ls/maxresdefault.jpg",
-      "views": 17016,
-      "url": "https://www.youtube.com/watch?v=bCOoc3BC2ls"
-    },
-    {
-      "id": "zTgI8pOGoT0",
-      "title": "Diese Pokémon Nuzlocke ist BÖSE!",
-      "channel": "Raizor & Present",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T16:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/zTgI8pOGoT0/maxresdefault.jpg",
-      "views": 8037,
-      "url": "https://www.youtube.com/watch?v=zTgI8pOGoT0"
-    },
-    {
-      "id": "Q2HhUbBRymc",
-      "title": "They’re trying to cancel xQc over THIS??",
-      "channel": "Asmongold TV  ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T02:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/Q2HhUbBRymc/maxresdefault.jpg",
-      "views": 1085594,
-      "url": "https://www.youtube.com/watch?v=Q2HhUbBRymc"
-    },
-    {
-      "id": "yT8xAegTpqk",
-      "title": "Ich darf nur ein Spiel aus jedem Jahr retten?!",
-      "channel": "Zweitwurst Janik",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T16:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/yT8xAegTpqk/maxresdefault.jpg",
-      "views": 54552,
-      "url": "https://www.youtube.com/watch?v=yT8xAegTpqk"
-    },
-    {
-      "id": "Apf5_inTg6o",
-      "title": "DAS PROBLEM mit dem KOSTENLOSEN Tier X [World of Tanks]",
-      "channel": "Fr3ddy",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:56:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/Apf5_inTg6o/maxresdefault.jpg",
-      "views": 15492,
-      "url": "https://www.youtube.com/watch?v=Apf5_inTg6o"
-    },
-    {
-      "id": "8YW3ReAIfyI",
-      "title": "DER 1. GHG CHESS CUP (XXXL SCHACH EVENT)",
-      "channel": "Bastian",
-      "category": "Gaming",
-      "publishedAt": "2026-12-26T17:02:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/8YW3ReAIfyI/maxresdefault.jpg",
-      "views": 295913,
-      "url": "https://www.youtube.com/watch?v=8YW3ReAIfyI"
-    },
-    {
-      "id": "t471Ua6Ov-s",
-      "title": "Es gibt nur ein BEEMO Connaisseur",
-      "channel": "Uncut4u",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T22:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/t471Ua6Ov-s/maxresdefault.jpg",
-      "views": 4043,
-      "url": "https://www.youtube.com/watch?v=t471Ua6Ov-s"
-    },
-    {
-      "id": "1tPAF_2wFbM",
-      "title": "NO SAFE FLOOR! | Elevator Horror #11",
-      "channel": "Mesofdark ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T10:07:46Z",
-      "thumbnail": "https://i.ytimg.com/vi/1tPAF_2wFbM/maxresdefault.jpg",
-      "views": 5738713,
-      "url": "https://www.youtube.com/watch?v=1tPAF_2wFbM"
-    },
-    {
-      "id": "JBb2C0ng2Os",
-      "title": "KAHOOT mit Papa Basti",
-      "channel": "Papa_Basti_und_Familie",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:33:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/JBb2C0ng2Os/maxresdefault.jpg",
-      "views": 100785,
-      "url": "https://www.youtube.com/watch?v=JBb2C0ng2Os"
-    },
-    {
-      "id": "d3Pd2pheW3Y",
-      "title": "unglaublich... ich ziehe 96 PELE ICON 🇧🇷",
-      "channel": "Tim Latka",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T21:47:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/d3Pd2pheW3Y/maxresdefault.jpg",
-      "views": 6802,
-      "url": "https://www.youtube.com/watch?v=d3Pd2pheW3Y"
-    },
-    {
-      "id": "kR6GCDbYWag",
-      "title": "The LUCKIEST Longest Rig",
-      "channel": "Lazy Mattman",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T06:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/kR6GCDbYWag/maxresdefault.jpg",
-      "views": 226067,
-      "url": "https://www.youtube.com/watch?v=kR6GCDbYWag"
-    },
-    {
-      "id": "lQpPDKz9FXk",
-      "title": "7 DAYS TO DIE: UNDEAD LEGACY 💀 Mit Vollgas durchs Ödland! | #64 | LET'S PLAY",
-      "channel": "TobinatorLetsPlay",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:30:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/lQpPDKz9FXk/maxresdefault.jpg",
-      "views": 9017,
-      "url": "https://www.youtube.com/watch?v=lQpPDKz9FXk"
-    },
-    {
-      "id": "I73QQMlfmDs",
-      "title": "THANKS FOR 50K!",
-      "channel": "Volleyball Legends",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-28T17:42:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/I73QQMlfmDs/maxresdefault.jpg",
-      "views": 33040,
-      "url": "https://www.youtube.com/watch?v=I73QQMlfmDs"
-    },
-    {
-      "id": "0QJxhxs3CrU",
-      "title": "VICO WURDE VON SEINEM TRIO GEDROPPT! 😥 (Trio Cash Cup Viewingparty)",
-      "channel": "katoo +",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/0QJxhxs3CrU/maxresdefault.jpg",
-      "views": 17185,
-      "url": "https://www.youtube.com/watch?v=0QJxhxs3CrU"
-    },
-    {
-      "id": "RHDxKdYRM4g",
-      "title": "GTA 6's New Update is More Interesting Than We Thought",
-      "channel": "Hazard",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T17:42:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/RHDxKdYRM4g/maxresdefault.jpg",
-      "views": 211610,
-      "url": "https://www.youtube.com/watch?v=RHDxKdYRM4g"
-    },
-    {
-      "id": "8s3LB0ZQYTU",
-      "title": "😰Майнкрафт, но Мы ПОТУШИЛИ СОЛНЦЕ на 100%! + Кабан",
-      "channel": "FixPlay - Майнкрафт",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T15:28:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/8s3LB0ZQYTU/maxresdefault.jpg",
-      "views": 156139,
-      "url": "https://www.youtube.com/watch?v=8s3LB0ZQYTU"
-    },
-    {
-      "id": "sPW8XubkHok",
-      "title": "PLAYING GAMES ON ROBLOX *LIVE*",
-      "channel": "Shrekyou21",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T21:36:15Z",
-      "thumbnail": "https://i.ytimg.com/vi/sPW8XubkHok/maxresdefault.jpg",
-      "views": 1809973,
-      "url": "https://www.youtube.com/watch?v=sPW8XubkHok"
-    },
-    {
-      "id": "6XHDzmJVVhI",
-      "title": "WIR SOLLEN DAMIT DIE SONNE LÖSCHEN?! 💀 Put Out the Sun mit Eli Willy & Jussef",
-      "channel": "Coachlim Highlights",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T18:15:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/6XHDzmJVVhI/maxresdefault.jpg",
-      "views": 8898,
-      "url": "https://www.youtube.com/watch?v=6XHDzmJVVhI"
-    },
-    {
-      "id": "p3asxZi8WWA",
-      "title": "TRAPPED IN LAST ELEVATOR 1.5",
-      "channel": "Kapten Clix",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T13:25:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/p3asxZi8WWA/sddefault.jpg",
-      "views": 5827907,
-      "url": "https://www.youtube.com/watch?v=p3asxZi8WWA"
-    },
-    {
-      "id": "y07Yd8EjwOs",
-      "title": "Geoguessr PRO vs 20 NOOBS (mit Lesley)",
-      "channel": "Lennli",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T14:00:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/y07Yd8EjwOs/maxresdefault.jpg",
-      "views": 47903,
-      "url": "https://www.youtube.com/watch?v=y07Yd8EjwOs"
-    },
-    {
-      "id": "u0VG9uX3ESs",
-      "title": "Ich habe WEIHNACHTEN KOMPLETT AUTOMATISIERT! (1.000.000 Geschenke)",
-      "channel": "V2nKub",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T16:26:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/u0VG9uX3ESs/maxresdefault.jpg",
-      "views": 9626,
-      "url": "https://www.youtube.com/watch?v=u0VG9uX3ESs"
-    },
-    {
-      "id": "b3uFcTNz_44",
-      "title": "GTA 6 FAILS - #25 (GTA 6 Funny Moments)",
-      "channel": "Red Arcade",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T19:40:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/b3uFcTNz_44/maxresdefault.jpg",
-      "views": 93042,
-      "url": "https://www.youtube.com/watch?v=b3uFcTNz_44"
-    },
-    {
-      "id": "nP_ttU89H1Q",
-      "title": "ROBLOXXXXX",
-      "channel": "💞𝐒𝐥𝐚𝐲𝐯𝐢𝐜💞",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T11:21:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/nP_ttU89H1Q/maxresdefault.jpg",
-      "views": 51503,
-      "url": "https://www.youtube.com/watch?v=nP_ttU89H1Q"
-    },
-    {
-      "id": "Mccj2sklfUg",
-      "title": "ChatGPT 6.3 Astra baut FORTNITE auf jeder INTELLIGENZ-STUFE",
-      "channel": "Fantum",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T08:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/Mccj2sklfUg/maxresdefault.jpg",
-      "views": 30416,
-      "url": "https://www.youtube.com/watch?v=Mccj2sklfUg"
-    },
-    {
-      "id": "B6B0v4Snv2Q",
-      "title": "I Took a Night Shift at a Pawn Shop... | Pawn Shift",
-      "channel": "KingWoolz Games",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-28T20:00:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/B6B0v4Snv2Q/maxresdefault.jpg",
-      "views": 49284,
-      "url": "https://www.youtube.com/watch?v=B6B0v4Snv2Q"
-    },
-    {
-      "id": "ExKhXGWFUpY",
-      "title": "React: Mehr GLÜCK als VERSTAND in Videospielen!",
-      "channel": "PietSmietTV",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-27T14:30:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/ExKhXGWFUpY/maxresdefault.jpg",
-      "views": 85314,
-      "url": "https://www.youtube.com/watch?v=ExKhXGWFUpY"
-    },
-    {
-      "id": "gGepcmDUuxs",
-      "title": "The EX GOOBER Came Back..",
-      "channel": "GOOBERS",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T12:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/gGepcmDUuxs/maxresdefault.jpg",
-      "views": 508481,
-      "url": "https://www.youtube.com/watch?v=gGepcmDUuxs"
-    },
-    {
-      "id": "XZTesFXQSLE",
-      "title": "👿 Майнкрафт, но Мы Создали АРМИЮ ТЕНЕЙ #21 • [Глобальное Обновление] + Фиксплей",
-      "channel": "MrLololoshka (Роман Фильченков)",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T08:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/XZTesFXQSLE/maxresdefault.jpg",
-      "views": 439536,
-      "url": "https://www.youtube.com/watch?v=XZTesFXQSLE"
-    },
-    {
-      "id": "v_qbRXxZrkU",
-      "title": "The Ultimate 2027 Operator Tier List (Rainbow Six Siege)",
-      "channel": "Jynxzi Live",
-      "category": "Gaming",
-      "publishedAt": "2026-12-28T21:14:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/v_qbRXxZrkU/maxresdefault.jpg",
-      "views": 193307,
-      "url": "https://www.youtube.com/watch?v=v_qbRXxZrkU"
-    },
-    {
-      "id": "APe_P531gro",
-      "title": "PUNISHING VAYNE TOP PLAYERS!",
-      "channel": "Thebausffs",
-      "category": "Gaming",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/APe_P531gro/maxresdefault.jpg",
-      "views": 736070,
-      "url": "https://www.youtube.com/watch?v=APe_P531gro"
-    },
-    {
-      "id": "I4nm7pQb0oA",
-      "title": "The DARK Truth About Ragdoll Games..",
-      "channel": "fiveuy",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-28T03:41:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/I4nm7pQb0oA/maxresdefault.jpg",
-      "views": 2437369,
-      "url": "https://www.youtube.com/watch?v=I4nm7pQb0oA"
     }
   ],
   "error": ""

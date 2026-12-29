@@ -256,6 +256,261 @@
           "imageSource": "Sportsnet.ca"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-29T11:50:02.312Z",
+      "items": [
+        {
+          "title": "météo",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T11:40:00.000Z",
+          "news": [
+            {
+              "title": "\"De la neige s'apparentant à des giboulées\" : quelles régions pourront être concernées par des chutes de neige autour du Nouvel An",
+              "url": "https://www.franceinfo.fr/environnement/meteo/de-la-neige-s-apparentant-a-des-giboulees-quelles-regions-pourront-etre-concernees-par-des-chutes-de-neige-autour-du-nouvel-an_8345984.html",
+              "source": "franceinfo"
+            },
+            {
+              "title": "Averses de grésil, rafales à 130 km/h… « Une bonne tempête » menace la Bretagne pour le Nouvel An",
+              "url": "https://www.letelegramme.fr/bretagne/toutes-les-infos/une-bonne-tempete-menace-la-bretagne-pour-les-festivites-du-nouvel-an-7186896.php",
+              "source": "Le Télégramme"
+            },
+            {
+              "title": "COUP DE VENT : VERS UN NOUVEL AN 2027 AGITÉ ?",
+              "url": "https://www.meteo-centre.fr/coup-de-vent-vers-un-nouvel-an-2027-agite/",
+              "source": "Météo Centre"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmg0tXGsWWMU1WVntt6bbeXEXfSy4iOGi81kG8xuAzt0PwC5ASv708QnuppmA",
+          "imageSource": "franceinfo"
+        },
+        {
+          "title": "weather ottawa",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T11:40:00.000Z",
+          "news": [
+            {
+              "title": "Ottawa's 1st major snowfall of the winter expected overnight",
+              "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-s-1st-major-snowfall-of-the-winter-expected-overnight-9.7475632",
+              "source": "CBC"
+            },
+            {
+              "title": "Ottawa to see another 2-4 cm of snow today",
+              "url": "https://www.ctvnews.ca/ottawa/article/ottawa-to-see-another-2-4-cm-of-snow-today-2/",
+              "source": "CTV News"
+            },
+            {
+              "title": "Update: Environment Canada now calling for only five to 10 cm of snow in Ottawa area",
+              "url": "https://ottawacitizen.com/news/weather-statement-snow-ottawa/",
+              "source": "Ottawa Citizen"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoYj_DjO4H9gdPLdkYICWYLP9T5amCPwhZ-8S8Jkn0Rk2zaJ8VVX0OfKHLmxw",
+          "imageSource": "CBC"
+        },
+        {
+          "title": "weather montreal",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T11:40:00.000Z",
+          "news": [
+            {
+              "title": "Montreal braces for snowstorm and hazardous Tuesday commute",
+              "url": "https://montreal.citynews.ca/2026/12/28/montreal-snowstorm-hazardous-tuesday-commute/",
+              "source": "CityNews Montreal"
+            },
+            {
+              "title": "More than 70,000 Quebec households without power, REM shut down during winter storm",
+              "url": "https://www.ctvnews.ca/montreal/article/more-than-70000-quebec-households-without-power-rem-shut-down-during-winter-storm/",
+              "source": "CTV News"
+            },
+            {
+              "title": "Nearly 10,000 without power in Quebec",
+              "url": "https://www.theglobeandmail.com/canada/article-quebec-weather-snow-ice-pellets/",
+              "source": "The Globe and Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPA7i0KsZkUWI4_QV0GntcMYUf3oWHVymAl3xPYP8FiWPMYqq2Evw6uBNXOnY",
+          "imageSource": "CityNews Montreal"
+        },
+        {
+          "title": "snow storm weather forecast",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T11:30:00.000Z",
+          "news": [
+            {
+              "title": "Vancouver Island, parts of southern B.C. under wind and coastal flooding warnings",
+              "url": "https://globalnews.ca/news/12208310/vancouver-island-parts-of-southern-b-c-under-wind-and-coastal-flooding-warnings/",
+              "source": "Global News"
+            },
+            {
+              "title": "Flood warnings remain in effect for B.C.'s south coast after a powerful Boxing Day storm",
+              "url": "https://vancouver.citynews.ca/video/2026/12/27/flood-warnings-remain-in-effect-for-b-c-s-south-coast-after-a-powerful-boxing-day-storm/",
+              "source": "CityNews Vancouver"
+            },
+            {
+              "title": "Pacific storms take unusual path along B.C. coast",
+              "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/more-storms-to-hit-b-c-coast-up-to-40-cm-of-snow-possible-in-whistler-british-columbia-canada-winter-cold-snowfall",
+              "source": "The Weather Network"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHiO6iLUdnw_yL6iDq9pfDJKDQPvcqNTg5XIzy9x77iULaF2XpHalDQShIDbE",
+          "imageSource": "Global News"
+        },
+        {
+          "title": "retraite",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Augmentation retraite 2027 : les dates de versement des pensions",
+              "url": "https://www.lerevenu.com/diversifier-placements/epargne-retraite/augmentation-retraite-2027-quand-toucherez-vous-votre-premiere-pension-revalorisee/",
+              "source": "Le Revenu"
+            },
+            {
+              "title": "Bientôt retraité? La récente hausse du Smic pourrait avoir un impact (positif) sur votre pension en janvier",
+              "url": "https://rmc.bfmtv.com/conso/aides-sociales/bientot-retraite-la-recente-hausse-du-smic-pourrait-avoir-un-impact-positif-sur-votre-pension-en-janvier_AN-202612240206.html",
+              "source": "RMC"
+            },
+            {
+              "title": "Les retraités ne toucheront pas 2 000 couronnes supplémentaires en janvier. Les pensions augmenteront de 304 couronnes en moyenne, tandis que les prix devraient progresser plus vite",
+              "url": "https://www.aktu.news/fr/duchodci-v-lednu-dva-tisice-navic-nedostanou-penze-vzrostou-v-prumeru-o-304-korun-ceny-maji-rust-rychleji",
+              "source": "www.aktu.news"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLvXvXxW4V6RoejeLY4To3uDrfX5C7obNDpyweds00k-iCcwxNfM8SfmEQ0MA",
+          "imageSource": "Le Revenu"
+        },
+        {
+          "title": "tva nouvelles",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Tempête hivernale: plusieurs routes fermées au Québec",
+              "url": "https://www.tvanouvelles.ca/2026/12/29/tempete-hivernale-plusieurs-routes-fermees-au-quebec",
+              "source": "TVA Nouvelles"
+            },
+            {
+              "title": "Une tempête balaie le Québec et cause de nombreuses pannes de courant",
+              "url": "https://www.lapresse.ca/actualites/2026-12-29/une-tempete-balaie-le-quebec-et-cause-de-nombreuses-pannes-de-courant.php",
+              "source": "La Presse"
+            },
+            {
+              "title": "Tempête majeure au Québec : 40 cm de neige et vents de 100 km/h",
+              "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/jusqua-40-cm-de-neige-la-tempete-pourrait-etre-lourde-de-consequences",
+              "source": "MétéoMédia"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWpsNDz_84CJLDK-jQwIwKsJMWRm22KJEzQ04D_CFBi9o17Of0osXKNLB2RVg",
+          "imageSource": "TVA Nouvelles"
+        },
+        {
+          "title": "boycott",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Is the U.S. travel boycott ‘softening’? Here’s what data shows",
+              "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/is-the-us-travel-boycott-softening-heres-what-data-shows/",
+              "source": "CTV News"
+            },
+            {
+              "title": "British Columbians likely to continue avoiding U.S. travel in 2027, experts say",
+              "url": "https://www.cbc.ca/news/canada/british-columbia/british-columbians-usa-border-crossings-travel-down-9.7456903",
+              "source": "CBC"
+            },
+            {
+              "title": "Canadian trips to the United States rise for the eighth month.. but still remain 22% below 2024 levels",
+              "url": "https://arabcanadanews.ca/en/article/canadian-trips-to-the-united-states-rise-for-the-eighth-month-but-still-remain-22-below-2024-levels",
+              "source": "arabcanadanews.ca"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8tnup_FYREn5PhAVHrqV8hKr65LSggggzf8hfFQL99tw6Qlt8gZ82oGEAZnk",
+          "imageSource": "CTV News"
+        },
+        {
+          "title": "nb power outages",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-29T10:20:00.000Z",
+          "news": [
+            {
+              "title": "Christmas storm in N.B. caused heavy grocery-store losses in rural community",
+              "url": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-christmas-storm-yellow-warning-9.7475904",
+              "source": "CBC"
+            },
+            {
+              "title": "More than 30K without power in the Maritimes, wind and rain warnings still in effect",
+              "url": "https://www.ctvnews.ca/atlantic/article/more-than-30k-without-power-in-the-maritimes-wind-and-rain-warnings-still-in-effect/",
+              "source": "CTV News"
+            },
+            {
+              "title": "Another round of rain, wind warnings for N.S.",
+              "url": "https://halifax.citynews.ca/2026/12/28/another-round-of-rain-wind-warnings-for-n-s/",
+              "source": "CityNews Halifax"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ9rR3pgNZuV6rg2-qCa3qq_37WbUIGQBJ9KJbL4b83dTgKRo41M1nJm-BwgC8",
+          "imageSource": "CBC"
+        },
+        {
+          "title": "julián quiñones",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T07:20:00.000Z",
+          "news": [
+            {
+              "title": "Al Qadsiah envía condolencias a Julián Quiñones por fallecimiento de su esposa",
+              "url": "https://espndeportes.espn.com/futbol/nota/_/id/17683669/julian-quinones-fallece-esposa-mensaje-al-qadsiah",
+              "source": "ESPN Deportes"
+            },
+            {
+              "title": "Muere la mujer de Julián Quiñones",
+              "url": "https://www.marca.com/futbol/liga-arabia-saudi/2026/12/29/muere-mujer-julian-quinones.html",
+              "source": "MARCA"
+            },
+            {
+              "title": "Ella era Ana Gabriela, la fallecida esposa de Julián Quiñones, futbolista colombiano nacionalizado en México: esto se sabe sobre su muerte",
+              "url": "https://www.eltiempo.com/deportes/futbol-internacional/ella-es-ana-gabriela-amato-la-esposa-fallecida-de-julian-quinones-futbolista-colombiano-nacionalizado-en-mexico-esto-se-sabe-3612397",
+              "source": "El Tiempo"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfnlcTJSkCU5y5T7tktZFQmjOOY0ye0h9cXRPPgqFGwz-ko4rfDRLuZMq4hWA",
+          "imageSource": "ESPN Deportes"
+        },
+        {
+          "title": "star trek actress dies",
+          "traffic": "2000+",
+          "category": "Movies",
+          "started": "2026-12-29T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Eve Brenner, Actress in ‘The Great Mouse Detective’ and ‘Baskets,’ Dies at 101",
+              "url": "https://www.hollywoodreporter.com/tv/tv-news/eve-brenner-dead-great-mouse-detective-baskets-star-trek-1236786408/",
+              "source": "The Hollywood Reporter"
+            },
+            {
+              "title": "Hollywood legend dies at 101",
+              "url": "https://www.cleveland.com/entertainment/2026/12/hollywood-legend-dies-at-101.html",
+              "source": "Cleveland.com"
+            },
+            {
+              "title": "Eve Brenner Dies: ‘Great Mouse Detective’s Mouse Queen, Longtime TV & Film Character Actor Was 101",
+              "url": "https://deadline.com/2026/12/eve-brenner-dead-great-mouse-detective-1237259324/",
+              "source": "Deadline"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStGeHOY_eSEHtRlfSg5hoJTPCQnp2dSLqWJzV9p6JRGCfkUUQCOi7uov9tKaY",
+          "imageSource": "The Hollywood Reporter"
+        }
+      ]
     }
   ]
 }

@@ -256,6 +256,243 @@
           "imageSource": "Mundo Deportivo"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-29T11:50:02.312Z",
+      "items": [
+        {
+          "title": "vuelo",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-29T11:40:00.000Z",
+          "news": [
+            {
+              "title": "Las aerolíneas suspenden sus vuelos a Cuba y evitan su espacio aéreo tras los ataques de EE.UU.",
+              "url": "https://www.rtve.es/noticias/20261229/aerolineas-suspenden-vuelos-cuba-tras-ataques-eeuu/17377157.shtml",
+              "source": "RTVE.es"
+            },
+            {
+              "title": "Air Europa y Sabadell, a la expectativa del ataque de EEUU en Cuba",
+              "url": "https://www.expansion.com/empresas/2026/12/28/air-europa-sabadell-expectativa-ataque-eeuu-cuba.html",
+              "source": "Expansión"
+            },
+            {
+              "title": "Air Europa, American Airlines y Lufthansa cancelan los vuelos a Cuba por el ataque",
+              "url": "https://www.lavanguardia.com/economia/20261228/11718133/espana-limita-impacto-economico-conflicto-cuba-hoteleras-salieron-julio.html",
+              "source": "La Vanguardia"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSYhcr8rnthIvP32IKuod3gDPOuPmkeRCQn7NdtmdHO0k-e33tOxhDknjQ0BL4",
+          "imageSource": "RTVE.es"
+        },
+        {
+          "title": "aemet",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-29T11:30:00.000Z",
+          "news": [
+            {
+              "title": "Las dos Españas en Nochevieja: una despedirá el año inmersa en lluvias, nieblas y heladas... y la otra con una temperatura de 20 grados",
+              "url": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
+              "source": "20 Minutos"
+            },
+            {
+              "title": "Roberto Brasero, sobre el tiempo en Nochevieja: “Lo que tendremos será un aire frío que entra después del frente y hará bajar las temperaturas para despedir el año”",
+              "url": "https://www.diezminutos.es/famosos-corazon/famosos-espanoles/a74807913/roberto-brasero-el-tiempo-nochevieja-campanadas/",
+              "source": "Diez Minutos ES"
+            },
+            {
+              "title": "El Año Nuevo llega con lluvias y nieve",
+              "url": "https://www.eltiempo.es/noticias/el-ano-nuevo-llega-con-lluvias-y-nieve-estas-comunidades-en-el-punto-de-mira-de-los-frentes",
+              "source": "Eltiempo.es"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoSYk7grKMB1I3p4Hg6p2ad71Zhs5dTDjHhGTkiqK0Kp3gj-FrJ679_Xd8bMc",
+          "imageSource": "20 Minutos"
+        },
+        {
+          "title": "catarroja",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T11:30:00.000Z",
+          "news": [
+            {
+              "title": "Cae un clan familiar en Catarroja por narcotráfico y blanqueo: cuatro detenidos y casi 70.000 euros incautados",
+              "url": "https://www.levante-emv.com/sucesos/2026/12/29/cae-clan-familiar-catarroja-narcotrafico-blanqueo-137897262.html",
+              "source": "Levante-EMV"
+            },
+            {
+              "title": "Detienen en Catarroja a cuatro miembros de una familia por tráfico de droga",
+              "url": "https://www.lasprovincias.es/sucesos/catarroja-familia-trafico-droga-20261229093735-nt.html",
+              "source": "Las Provincias"
+            },
+            {
+              "title": "Cae un clan familiar por narcotráfico en Catarroja: más de 69.000 euros y un alijo de droga",
+              "url": "https://www.abc.es/espana/comunidad-valenciana/cae-clan-familiar-narcotrafico-catarroja-69000-euros-20261229105726-nt.html",
+              "source": "ABC"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQONG4jKnCIW2c7jC6mj2V0xnAHLk1o4l_HlbMcX5cH5Sfn3ZWNdcae-pPz9f4",
+          "imageSource": "Levante-EMV"
+        },
+        {
+          "title": "juan roig",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Juan Roig (77 años), dueño de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
+              "url": "https://www.elconfidencial.com/economia/2026-12-29/1qrt-juan-roig-dueno-mercadona-beneficios-indispensable-empresario_4494965/",
+              "source": "El Confidencial"
+            },
+            {
+              "title": "Juan Roig, presidente de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\"",
+              "url": "https://www.xataka.com/magnet/juan-roig-presidente-mercadona-tener-beneficios-indispensable-para-empresario-no-puede-ser-su-principal-proposito-no-sano",
+              "source": "Xataka"
+            },
+            {
+              "title": "Esto es lo que cobrarán los cajeros de Mercadona desde el 1 de enero de 2027 tras la subida de sueldos anunciada por Juan Roig",
+              "url": "https://www.huffingtonpost.es/sociedad/esto-cobraran-cajeros-mercadona-1-enero-2027-subida-sueldos-anunciada-juan-roig-f202612.html",
+              "source": "El HuffPost"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjWzJc6CoDfJoquNMHGhWmpYmE2JStkHXyxdAZiYm6c8wwu3cNfNrVrjJUF5M",
+          "imageSource": "El Confidencial"
+        },
+        {
+          "title": "santoral hoy",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T11:10:00.000Z",
+          "news": [
+            {
+              "title": "¿Qué santo se celebra hoy? Consulta el santoral del martes 29 de diciembre",
+              "url": "https://www.elmundo.es/como/2026/12/29/6b3292a5fc6c8384228b4596.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "¿Sabes qué santos se celebran hoy, martes 29 de diciembre? Consulta el santoral",
+              "url": "https://www.abc.es/sociedad/santo-hoy-martes-29-12-2026-santoral-nsv-20261229070008-nt.html",
+              "source": "ABC"
+            },
+            {
+              "title": "Santoral de hoy, 29 de diciembre: el Santo Rey David y San Tomás Becket en el calendario litúrgico",
+              "url": "https://www.lasprovincias.es/sociedad/santoral/santoral-29-diciembre-santo-rlt_sant-20261229051221-nt.html",
+              "source": "Las Provincias"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2JJld09QWCxfCPt_O9Ky7CVDQZ__paso32EJ1HIEzuGRDJbrCReVIi_GhIs4",
+          "imageSource": "El Mundo"
+        },
+        {
+          "title": "la hora de la 1",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T10:50:00.000Z",
+          "news": [
+            {
+              "title": "'La hora de La 1' (23.1%) copa la atención con el ataque de Trump a Cuba, y Marta Flich y Javier Ruiz firman su mejor dato de diciembre",
+              "url": "https://www.eldiario.es/vertele/audiencias-tv/lunes-28-diciembre-2026-la-hora-de-la-1-rtve-copa-atencion-ataque-trump-cuba-marta-flich-javier-ruiz-septima-firman-mejor-dato-diciembre_1_13763449.html",
+              "source": "elDiario.es"
+            },
+            {
+              "title": "RTVE apuesta de nuevo por Aida Bao como relevo de Silvia Intxaurrondo en Navidad: \"Arrancamos\"",
+              "url": "https://www.eldiario.es/vertele/noticias/rtve-apuesta-aida-bao-relevo-silvia-intxaurrondo-navidad-arrancamos_1_13762665.html",
+              "source": "elDiario.es"
+            },
+            {
+              "title": "RTVE elige a esta presentadora como relevo de Silvia Intxaurrondo en 'La hora de La 1' durante su receso por Navidad",
+              "url": "https://eltelevisero.huffingtonpost.es/2026/12/rtve-elige-a-esta-presentadora-como-relevo-de-silvia-intxaurrondo-en-la-hora-de-la-1-durante-su-receso-por-navidad/",
+              "source": "El Televisero"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhqmWpMtRmbjf9vSGLCJg4kfSMRvIibJz52r29PB0t95coffUKDBfaEeEJ6lA",
+          "imageSource": "elDiario.es"
+        },
+        {
+          "title": "bono",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-29T10:50:00.000Z",
+          "news": [
+            {
+              "title": "Ni es eficaz ni llega a todos: el Tribunal de Cuentas destapa el descontrol del bono cultural",
+              "url": "https://www.abc.es/cultura/bono-cultural-cuatro-anos-despues-eficacia-entredicho-20261229013347-nt.html",
+              "source": "ABC"
+            },
+            {
+              "title": "El Tribunal de Cuentas tumba el Bono Cultural de Sánchez: se pierde el rastro del dinero",
+              "url": "https://www.libertaddigital.com/libremercado/2026-12-28/el-tribunal-de-cuentas-tumba-el-bono-cultural-de-sanchez-se-pierde-el-rastro-del-dinero-7510249/",
+              "source": "Libertad Digital"
+            },
+            {
+              "title": "La factura oculta del Bono Cultural Joven: el Estado gasta 2,2 millones en Tragsatec para recuperar solo 487.000 euros",
+              "url": "https://www.eldebate.com/economia/20261229/factura-oculta-bono-cultural-joven-estado-gasta-22-millones-tragsatec-recuperar-solo-487000-euros_495918.html",
+              "source": "El Debate"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTs0b_-zCOYfnsF1sUgUkhbTGpgfeHsVDT3xlMNGMO_9yx4iHv10jMfbLRPY94",
+          "imageSource": "ABC"
+        },
+        {
+          "title": "julián herranz casado",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-29T10:40:00.000Z",
+          "news": []
+        },
+        {
+          "title": "la razón",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T10:40:00.000Z",
+          "news": [
+            {
+              "title": "Cierre inminente de una joya del Empordà: este monasterio entra en periodo de reformas",
+              "url": "https://www.elperiodico.com/es/ocio-y-cultura/20261228/monasterio-sant-pere-rodes-cerrara-137873399",
+              "source": "El Periódico"
+            },
+            {
+              "title": "El monasterio de Sant Pere de Rodes cerrará por obras del 11 de enero al 8 de marzo",
+              "url": "https://www.larazon.es/cataluna/monasterio-sant-pere-rodes-cerrara-obras-11-enero-8-marzo_202612296b3390d5182d56027dbc0fe8.html",
+              "source": "La Razón"
+            },
+            {
+              "title": "El monasterio de Sant Pere de Rodes estará cerrado durante tres meses para hacer obras",
+              "url": "https://www.elnacional.cat/es/cultura/monasterio-sant-pere-rodes-estara-cerrado-durante-tres-meses-hacer-obras_1746027_102.html",
+              "source": "El Nacional.cat"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQXu8pBJs359kunpsadDxKOv2ejfeMks80rjGJYJQKru4GLs_AORhVo9NFXmP4",
+          "imageSource": "El Periódico"
+        },
+        {
+          "title": "audiencias ayer",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T10:40:00.000Z",
+          "news": [
+            {
+              "title": "El show de Bertín. Especial Inocentes 2026 -...",
+              "url": "https://www.canalsurmas.es/videos/detail/441867-el-show-de-bertin-especial-inocentes-2026-canal-sur",
+              "source": "CanalSur Más"
+            },
+            {
+              "title": "La 'Gala Inocente 2026' firma mínimo histórico en RTVE y pierde ante el nuevo liderazgo de 'En tierra lejana' (11.3%)",
+              "url": "https://www.eldiario.es/vertele/audiencias-tv/lunes-28-diciembre-2026-gala-inocente-2026-rtve-firma-minimo-historico-pierde-nuevo-liderazgo-tierra-lejana_1_13763383.html",
+              "source": "elDiario.es"
+            },
+            {
+              "title": "Hora y dónde ver hoy en TV la Gala Inocente Inocente 2026",
+              "url": "https://www.rtve.es/play/noticias/20261227/gala-inocente-inocente-2026-hora-donde-ver-tv/17372481.shtml",
+              "source": "RTVE.es"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWQTXppmoOwgVbCTyKgJMCHpwzg1P77J5FL_uMI21zu5tIUlBfmzCsya65fEo",
+          "imageSource": "CanalSur Más"
+        }
+      ]
     }
   ]
 }
