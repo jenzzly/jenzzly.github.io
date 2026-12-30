@@ -220,6 +220,243 @@
           "news": []
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-30T07:28:45.571Z",
+      "items": [
+        {
+          "title": "escroquerie",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T07:10:00.000Z",
+          "news": [
+            {
+              "title": "Coup de tonnerre politique à Herstal : deux mandataires MR inculpés et privés de liberté pour une escroquerie à 800.000 euros !",
+              "url": "https://www.sudinfo.be/id1246271/article/2026-12-30/coup-de-tonnerre-politique-herstal-deux-mandataires-mr-inculpes-et-prives-de",
+              "source": "Sudinfo"
+            },
+            {
+              "title": "L'itinéraire d'Eddie Abittan, un fugitif pas très discret, en cavale après une escroquerie à la taxe carbone",
+              "url": "https://www.bfmtv.com/police-justice/l-itineraire-d-eddie-abittan-un-fugitif-pas-tres-discret-en-cavale-apres-une-escroquerie-a-la-taxe-carbone_AN-202612300014.html",
+              "source": "BFM"
+            },
+            {
+              "title": "L'itinéraire d'Eddie Abittan, un fugitif pas très discret, en cavale après une escroquerie à la taxe carbone",
+              "url": "https://fr.news.yahoo.com/litin%C3%A9raire-deddie-abittan-fugitif-tr%C3%A8s-050700266.html",
+              "source": "Yahoo Actualités"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT931Ef0ZcY6yqbEyvIuBeBHxFCaOuYsmM7yNUsGREvc2ttR5SJ4LJbWihXbkc",
+          "imageSource": "Sudinfo"
+        },
+        {
+          "title": "kernwapen",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T07:10:00.000Z",
+          "news": [
+            {
+              "title": "Liveblog Oekraïne | Russische aanvallen vlak voor nieuwjaarsbestand",
+              "url": "https://www.bnr.nl/nieuws/internationaal/10617864/liveblog-oekraine-russische-aanvallen-vlak-voor-nieuwjaarsbestand",
+              "source": "bnr.nl"
+            },
+            {
+              "title": "NAVO bereidt zich voor op mogelijke Russische kernwapens in de ruimte: “Het is van cruciaal belang om Rusland voor te blijven”",
+              "url": "https://www.hln.be/nieuws/navo-bereidt-zich-voor-op-mogelijke-russische-kernwapens-in-de-ruimte-het-is-van-cruciaal-belang-om-rusland-voor-te-blijven~a12379f3/",
+              "source": "HLN"
+            },
+            {
+              "title": "Navo bereidt zich voor op mogelijke dreiging van Russische kernwapens in de ruimte: ‘Het is van cruciaal belang om Rusland voor te blijven’",
+              "url": "https://www.ad.nl/buitenland/navo-bereidt-zich-voor-op-mogelijke-dreiging-van-russische-kernwapens-in-de-ruimte-het-is-van-cruciaal-belang-om-rusland-voor-te-blijven~a252c419/",
+              "source": "AD.nl"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSfnPiEyQH6XNs1tV-ezESHRunvOlS8sA6Pal5sldOn5yY6mZf4qXlMbmmIx2E",
+          "imageSource": "bnr.nl"
+        },
+        {
+          "title": "tesla",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Watch the Tesla Cybercab deliver itself to its first owner",
+              "url": "https://www.businessinsider.com/tesla-cybercab-first-consumer-delivery-2026-12",
+              "source": "Business Insider"
+            },
+            {
+              "title": "Tesla Built the Cybercab’s Manual Controls “in Collaboration With First Responders.” That Eases One Robotaxi Risk",
+              "url": "https://www.tikr.com/blog/tesla-built-the-cybercabs-manual-controls-in-collaboration-with-first-responders-that-eases-one-robotaxi-risk",
+              "source": "TIKR.com"
+            },
+            {
+              "title": "Uber founder sends Elon Musk a rare message",
+              "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab",
+              "source": "TheStreet"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX01guOaeU94I0VMB4pqs03lzW4Qj4M-00QXxgzGqfe4jI0LGEoGsST9kO-ck",
+          "imageSource": "Business Insider"
+        },
+        {
+          "title": "wetter",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Wetter: Zum Jahreswechsel wird es in Hessen nass und windig",
+              "url": "https://www.zeit.de/news/2026-12/30/zum-jahreswechsel-wird-es-in-hessen-nass-und-windig",
+              "source": "DIE ZEIT"
+            },
+            {
+              "title": "WetterTicker: An Neujahr kurz mal winterlicher",
+              "url": "https://www.wetteronline.de/wetterticker/wetterticker-an-neujahr-kurz-mal-winterlicher--e41123ca-be06-4289-aa14-f9d6c1ef8471",
+              "source": "WetterOnline"
+            },
+            {
+              "title": "Silvesterwetter in Bayern: Bis zu 25 cm Schnee in den Alpen",
+              "url": "https://www.netz-trends.de/silvesterwetter-bayern-alpen-schnee-2026/",
+              "source": "Netz Trends"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRTVCmHjaO5lj2dx9s2L96jZpiP0SaUTKxj0YoVWz2U5DMiq1DZNElX4yKJAso",
+          "imageSource": "DIE ZEIT"
+        },
+        {
+          "title": "погода",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Все еще плюс и это не норма. Синоптики рассказали о ретроспективном 29 декабря",
+              "url": "https://www.fontanka.ru/2026/12/29/76866147/",
+              "source": "ФОНТАНКА.ру"
+            },
+            {
+              "title": "Санкт‑Петербург 29 декабря: история рекордов и прогноз на сегодня",
+              "url": "https://pogoda.mail.ru/news/73651356/",
+              "source": "Погода Mail"
+            },
+            {
+              "title": "Небольшие дожди и весеннее тепло ждут жителей Ленобласти 30 декабря",
+              "url": "https://47channel.ru/event/nebolsie-dozdi-i-vesennee-teplo-zdut-zitelei-lenoblasti-30-dekabrya",
+              "source": "47Channel."
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8wXk5w86yEprqOBZML-wmR0jDDXxJANqDHOQ2RSOZqBDf6dGAyQFBAByDLh0",
+          "imageSource": "ФОНТАНКА.ру"
+        },
+        {
+          "title": "een miljoen",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Geld weggeven. Minder dan een miljoen, meer dan een dubbeltje",
+              "url": "https://www.volkskrant.nl/cultuur-algemeen/geld-weggeven-minder-dan-een-miljoen-meer-dan-een-dubbeltje~b7377f78/",
+              "source": "de Volkskrant"
+            },
+            {
+              "title": "Bitcoin breekt historisch record: meer dan 1 miljoen transacties op één dag",
+              "url": "https://newsbit.nl/bitcoin-breekt-historisch-record-meer-dan-1-miljoen-transacties-op-een-dag/",
+              "source": "Newsbit"
+            },
+            {
+              "title": "Bitcoin verwerkt voor het eerst meer dan 1 miljoen transacties per dag",
+              "url": "https://drimble.nl/dossiers/crypto/109037503/bitcoin-verwerkt-voor-het-eerst-meer-dan-1-miljoen-transacties-per-dag.html",
+              "source": "Drimble"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUhSwJxN_WlbH2onIz9MQX8JH9YMIVqUjfh2j5S5bL6QQ1ejgN2U_tSWac2pk",
+          "imageSource": "de Volkskrant"
+        },
+        {
+          "title": "ralf schumacher",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Michael Schumacher’s family in bitter new feud as Ralf’s ex-wife ‘disinherits their son’ over ‘gross ingratitude’",
+              "url": "https://www.thesun.co.uk/sport/41542118/ralf-schumachers-ex-wife-disinherits-son/",
+              "source": "The Sun"
+            },
+            {
+              "title": "Michael Schumacher family row as F1 legend’s nephew ‘disinherited’ by millionaire mum",
+              "url": "https://www.express.co.uk/sport/f1-autosport/2277792/michael-schumacher-ralf-cora-family-row",
+              "source": "Daily Express"
+            },
+            {
+              "title": "Cora Schumacher Excludes Son David From Her Inheritance",
+              "url": "https://cwibc.co.id/en/cora-schumacher-disinherits-son",
+              "source": "cwibc.co.id"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTUdQThUJkmdvz1RtpYkElUHuTBk2kfQrPutSEGdbzTUHaWPtg_2vs4BAmlImc",
+          "imageSource": "The Sun"
+        },
+        {
+          "title": "buienradar",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Sneeuw op nieuwjaar, of toch niet?",
+              "url": "https://www.noodweer.be/sneeuw-op-nieuwjaar-of-toch-niet-290126/",
+              "source": "NoodweerBenelux"
+            },
+            {
+              "title": "Wind komt stevig opzetten richting oudjaarsdag: vooral ‘s nachts kans op uitschieters",
+              "url": "https://www.dvhn.nl/weer/wind-komt-stevig-opzetten-richting-oudjaarsdag-vooral-s-nachts-kans-op-uitschieters/166828805.html",
+              "source": "DVHN"
+            },
+            {
+              "title": "2027 wordt ingezet met buien en wind, daarna mogelijks smeltende sneeuw",
+              "url": "https://www.rtv.be/actualiteit-en-nieuws/2027-wordt-ingezet-met-buien-en-wind-daarna-mogelijks-smeltende-sneeuw",
+              "source": "RTV"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTCQ75h48CRGnYTrBW_mzM1KvzF2tBtOPjczZutjPTtlU17qNK9IG8THSQlxr8",
+          "imageSource": "NoodweerBenelux"
+        },
+        {
+          "title": "vliegtuig",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Een half miljard euro: zo’n duur vliegtuig had onze luchtmacht nog nooit. En de thuisbasis wordt… Zweden",
+              "url": "https://www.wyniasweek.nl/een-half-miljard-euro-zon-duur-vliegtuig-had-onze-luchtmacht-nog-nooit-en-de-thuisbasis-wordt-zweden/",
+              "source": "Wynia's Week"
+            },
+            {
+              "title": "Stortvloed aan kritiek op optreden van zangeres KT Tunstall in vliegtuig: ’Ik zou uit dat toestel springen’",
+              "url": "https://www.telegraaf.nl/entertainment/media/stortvloed-aan-kritiek-op-optreden-van-zangeres-kt-tunstall-in-vliegtuig-ik-zou-uit-dat-toestel-springen/166865508.html",
+              "source": "De Telegraaf"
+            },
+            {
+              "title": "17 kilo cocaïne verstopt in hoofdkussens aan boord van vliegtuig uit Curaçao",
+              "url": "https://www.waterkant.net/suriname/2026/12/30/17-kilo-cocaine-verstopt-in-hoofdkussens-aan-boord-van-vliegtuig-uit-curacao/",
+              "source": "Waterkant"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY_ZlzgwNizRHeholxs4qDTLAA_ECo8n8yud-I3b9uNDlYT1VXTReaoDGgvEI",
+          "imageSource": "Wynia's Week"
+        },
+        {
+          "title": "david dehenauw",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": []
+        }
+      ]
     }
   ]
 }

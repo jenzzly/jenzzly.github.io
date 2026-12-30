@@ -256,6 +256,261 @@
           "imageSource": "CBS News"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-30T07:28:45.571Z",
+      "items": [
+        {
+          "title": "world news",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Iran dismisses leaked US talks proposal as spin before ‘another attack’",
+              "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+              "source": "The Guardian"
+            },
+            {
+              "title": "JD Vance gives Iranians his WhatsApp number for direct negotiations",
+              "url": "https://www.telegraph.co.uk/world-news/2026/12/28/vance-gives-iranians-whatsapp-number-direct-negotiations/",
+              "source": "The Telegraph"
+            },
+            {
+              "title": "J.D. Vance, Scott Bessent sent Iran fresh proposal for talks \"within days,\" reports say, but Tehran hasn't responded",
+              "url": "https://www.cbsnews.com/news/iran-war-us-jd-vance-scott-bessent-talks-proposal-within-days/",
+              "source": "CBS News"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQD6fxA06jleNjyPdR0KZCzEUah4d-fcJUKo8ETWyBLQf57CaS11jP4uWQ2SLQ",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "donnie walsh",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Music legend who inspired iconic movie dies at 79: ‘Lived life to the fullest’",
+              "url": "https://www.pennlive.com/entertainment/2026/12/music-legend-who-inspired-iconic-movie-dies-at-79-lived-life-to-the-fullest.html",
+              "source": "PennLive.com"
+            },
+            {
+              "title": "Canadian musician Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dead at 79",
+              "url": "https://www.cbc.ca/news/entertainment/donnie-walsh-dies-at-79-9.7475603",
+              "source": "CBC"
+            },
+            {
+              "title": "Another Canadian musical legend has passed away",
+              "url": "https://yourtricounties.ca/another-canadian-musical-legend-has-passed-away/",
+              "source": "Your Tri Counties"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHk-ZyVCDyBm6z1qb5YUXum3AamS0bId4ivBF3bVLYttXkLcr9mC7Y-hslpSc",
+          "imageSource": "PennLive.com"
+        },
+        {
+          "title": "daily star",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Actress' horror autopsy and claim that 21st film star 'Fatty' crushed her during rape",
+              "url": "https://www.dailystar.co.uk/news/latest-news/actress-horror-autopsy-claim-21st-38017596",
+              "source": "Daily Star"
+            },
+            {
+              "title": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
+              "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Watch: Fiery F-16 crash on Tucson runway forces both pilots to eject",
+              "url": "https://www.fox10phoenix.com/news/watch-fiery-f-16-crash-tucson-runway-forces-both-pilots-eject",
+              "source": "FOX 10 Phoenix"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwYLT9v1UOnNuB3zUyZ950L7RCy8vk6ImJIj7UmWTY4nOzBheuurbdvG5hLKc",
+          "imageSource": "Daily Star"
+        },
+        {
+          "title": "nba scores",
+          "traffic": "500+",
+          "category": "Sports",
+          "started": "2026-12-30T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Trail Blazers 132-118 Nets (30 Dec, 2026) Game Recap",
+              "url": "https://www.espn.co.uk/nba/recap/_/gameId/401910217",
+              "source": "ESPN"
+            },
+            {
+              "title": "Deni Avdija shines in Israeli NBA showdown as All-Star hopes grow",
+              "url": "https://www.ynetnews.com/sport/article/h1zvizmzxg",
+              "source": "Ynetnews"
+            },
+            {
+              "title": "Damian Lillard posts 24/2/3/1/1 line in return",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/damian-lillard-posts-24-2-3-1-1-line-in-return",
+              "source": "NBC Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQTAW2MNJAcVYwrVsKxMC3cReNVV4hKVDTpcmt709wAzsAFBCTXfcLw8Da2fJc",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "man utd news",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Man Utd and Everton interested in bringing John Stones back to England as doubts grow over Lisandro Martinez's United future - Paper Talk",
+              "url": "https://www.skysports.com/football/news/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "Man Utd 'want to sign Stones in shock transfer but face tough Everton battle'",
+              "url": "https://www.thesun.co.uk/sport/41531759/man-utd-john-stones-transfer-everton-inter-milan/",
+              "source": "The Sun"
+            },
+            {
+              "title": "Man Utd reach decision on signing John Stones from Inter Milan in January",
+              "url": "https://www.teamtalk.com/manchester-united/man-utd-reach-decision-signing-john-stones-inter-milan-january",
+              "source": "TEAMtalk"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEsC1S0OvViLKGNN39t8keTRvuPoo5HoqOE0ewe9o-X3Sn7a662ffU2Lj5Xec",
+          "imageSource": "Sky Sports"
+        },
+        {
+          "title": "high potential",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T06:00:00.000Z",
+          "news": [
+            {
+              "title": "‘High Potential’ Season 3: Episode List, Release Date",
+              "url": "https://www.newsweek.com/entertainment/high-potential-season-3-episode-list-release-date-12854380",
+              "source": "Newsweek"
+            },
+            {
+              "title": "‘High Potential’ Fans Are Freaking Out After the Season 3 Trailer Confirms Wagner’s Fate",
+              "url": "https://www.goodhousekeeping.com/entertainment/tv-shows/a74763111/high-potential-season-3-trailer-wagner-death-instagram/",
+              "source": "Good Housekeeping"
+            },
+            {
+              "title": "ABC Confirms ’High Potential’s 2027 Return",
+              "url": "https://www.imdb.com/news/ni66170941/?ref_=nmnw_art_perm",
+              "source": "IMDb"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXhKIkFxUR2lZvJ90mDZ5BqI4lyBpzDhn0sdgIL_hN2azlbc5fBnVg-87hXYc",
+          "imageSource": "Newsweek"
+        },
+        {
+          "title": "eastenders eastenders",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "EastEnders teases Max Branning flash-forward answers in dramatic New Year's Day 2027 trailer",
+              "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-new-years-day-2027-episode-trailer-newsupdate/",
+              "source": "Radio Times"
+            },
+            {
+              "title": "6 huge EastEnders spoilers for next week (4 to 7 January)",
+              "url": "https://www.digitalspy.com/soaps/eastenders/a74779466/eastenders-spoilers-lauren-denise-max/",
+              "source": "Digital Spy"
+            },
+            {
+              "title": "Horror final moment as major EastEnders character is left to die",
+              "url": "https://metro.co.uk/2026/12/28/horror-final-moment-major-eastenders-character-left-die-29862576/",
+              "source": "Metro.co.uk"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOyWkvqKK3wKeWHLPGgMMkhKJFR6gLr3MMvYJ5Nd-bD-U2J1FyRvf2MdPCTeU",
+          "imageSource": "Radio Times"
+        },
+        {
+          "title": "philomena lee",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Philomena Lee: Adoption rights campaigner dies aged 93",
+              "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+              "source": "BBC"
+            },
+            {
+              "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+              "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Mother and baby home survivor Philomena Lee dies aged 93",
+              "url": "https://www.irishtimes.com/ireland/social-affairs/2026/12/30/mother-and-baby-home-survivor-philomena-lee-dies-aged-93/",
+              "source": "The Irish Times"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0ljGHm6SNTnI_9aeTX10aKyfKBj5DYgqxI1BpqdTBgBPsEL8LtmTgsRrnPWo",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "darts results yesterday",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "PDC World Darts Championship results: Second seed Gian van Veen stunned by brilliant Daryl Gurney comeback",
+              "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
+              "source": "BBC"
+            },
+            {
+              "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
+              "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Daryl Gurney stuns second seed Gian van Veen with incredible comeback",
+              "url": "https://www.thetimes.com/sport/darts/article/darly-gurney-stuns-second-seed-gian-van-veen-with-incredible-comeback-after-archie-self-beaten-andrew-goldfinger-f85q5rvz2",
+              "source": "The Times"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU3x3YDZExD3UKfE0fJqm5bAZrq0hciHLG5qziVlGa2jZX43Y7iGp1RAYHcyE",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "playstation 5",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T05:40:00.000Z",
+          "news": [
+            {
+              "title": "2027 video games: Resident Evil and Fable among ones to watch",
+              "url": "https://www.bbc.co.uk/news/articles/c920x27re746o",
+              "source": "BBC"
+            },
+            {
+              "title": "The 10 most anticipated video games of 2027",
+              "url": "https://www.theguardian.com/games/2026/dec/28/the-10-most-anticipated-video-games-of-2027",
+              "source": "The Guardian"
+            },
+            {
+              "title": "What to Expect from PlayStation in 2027",
+              "url": "https://www.ign.com/articles/what-to-expect-from-playstation-in-2027",
+              "source": "IGN"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT4z5aH0Q4uEgS7Yy9q0PZF5SWOyRsKX_5osTyVrr_6_z1ZSf1y3O1pQ9LOIsA",
+          "imageSource": "BBC"
+        }
+      ]
     }
   ]
 }

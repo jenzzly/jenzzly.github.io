@@ -238,6 +238,261 @@
           "imageSource": "Рейтинг Букмекеров"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-30T07:28:45.571Z",
+      "items": [
+        {
+          "title": "дорожно-транспортное происшествие",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T07:10:00.000Z",
+          "news": [
+            {
+              "title": "Машина вспыхнула после лобового ДТП на Нарвской улице. Момент аварии попал на видео",
+              "url": "https://www.fontanka.ru/2026/12/29/76869717/",
+              "source": "ФОНТАНКА.ру"
+            },
+            {
+              "title": "Легковушку, полыхавшую на Нарвской улице в Петербурге, потушили за шесть минут",
+              "url": "https://spbdnevnik.ru/news/2026-12-29/legkovusku-polyxavsuiu-na-narvskoi-ulice-v-peterburge-potusili-za-sest-minut",
+              "source": "spbdnevnik.ru"
+            },
+            {
+              "title": "Лобовое ДТП в Красносельском районе закончилось огненным «шоу»",
+              "url": "https://78.ru/news/2026-12-29/lobovoe-dtp-v-krasnoselskom-raione-zakonchilos-ognennim-shou",
+              "source": "78.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQe-oAclDPJXvrcrdbgLb6px0qzOAlFlBFrLeCU5Ucv0-QLa35F0y7HcgOviYs",
+          "imageSource": "ФОНТАНКА.ру"
+        },
+        {
+          "title": "rostovgazeta",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T07:10:00.000Z",
+          "news": [
+            {
+              "title": "Температура рухнет до -10 градусов: когда в Ростовской области будет похолодание?",
+              "url": "https://rostovgazeta.ru/news/2026-12-30/temperatura-ruhnet-do-10-gradusov-kogda-v-rostovskoy-oblasti-budet-poholodanie-5771385",
+              "source": "rostovgazeta.ru"
+            },
+            {
+              "title": "В Ростове на новогодних каникулах ожидается теплая погода",
+              "url": "https://don24.ru/rubric/pogoda/v-rostove-na-novogodnih-kanikulah-ozhidaetsya-teplaya-pogoda.html",
+              "source": "Дон24"
+            },
+            {
+              "title": "«Возможен даже ледяной дождь». Какая погода будет на Дону в Новый год",
+              "url": "https://161.ru/text/winter/2026/12/28/76863117/",
+              "source": "161.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbEf-T-BuSJOSDX_NmGcgtnbLiwWBu8AKGVUDJ6AGnPHGEcgFNUawZaCLpEL8",
+          "imageSource": "rostovgazeta.ru"
+        },
+        {
+          "title": "конфликт",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Трамп: украинский конфликт прекратится",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/30/1425064-tramp-ukrainskii",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Трамп сделал громкое заявление о России и Украине",
+              "url": "https://ura.news/news/1053157574",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Трамп ожидает, что Россия и Украина будут соблюдать перемирие на Новый год",
+              "url": "https://www.interfax.ru/world/1139644",
+              "source": "Интерфакс"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThvnJfnEsdOMPWLht-hcv0OQIPeljqv4phOQUjmLmUFie47CLjr9ZIL2nDnq0",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "блюдо",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Черинянь и клопсы. Что на Новый год готовят в регионах России",
+              "url": "https://health.mail.ru/news/3958933-cherinyan-i-klopsyi-chto-na-novyij-god-gotovyat-v-regionah-rossii/",
+              "source": "Здоровье Mail"
+            },
+            {
+              "title": "Блюдо с тройной начинкой: Челябинская область попала на новогоднюю карту вкусов России",
+              "url": "https://ugra-news.ru/article/blyudo_s_troynoy_nachinkoy_chelyabinskaya_oblast_popala_na_novogodnyuyu_kartu_vkusov_rossii/",
+              "source": "UGRA-NEWS.RU"
+            },
+            {
+              "title": "Курганские шаньги попали на новогоднюю карту вкусов России. Инфографика",
+              "url": "https://ura.news/news/1053157382",
+              "source": "URA.RU"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQr7mZFpAL5GkFd4IUSJfR0tGgDlWwCCZR2KPhf29AlSVnxGDVImskuRVFZvhI",
+          "imageSource": "Здоровье Mail"
+        },
+        {
+          "title": "agibot",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T06:10:00.000Z",
+          "news": [
+            {
+              "title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences",
+              "url": "https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+              "source": "AgiBot"
+            },
+            {
+              "title": "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities",
+              "url": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+              "source": "TechNode"
+            },
+            {
+              "title": "My eerie afternoon meeting China’s AI sex robots",
+              "url": "https://www.afr.com/world/asia/my-eerie-afternoon-meeting-china-s-ai-sex-robots-20261228-p61eav",
+              "source": "AFR"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUHoSKKKS3EOIavTyXqN8NU6lHjNapoWLc_bE7njwFYPh8IkrEajjgXupMr7Q",
+          "imageSource": "AgiBot"
+        },
+        {
+          "title": "погода ульяновск",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Снегопад и гололедица: погода в Ульяновске на 30 декабря",
+              "url": "https://73online.ru/r/snegopad_i_gololedica_pogoda_v_ulyanovske_na_30_dekabrya-176881?ysclid=my9pcgczye955750993",
+              "source": "73online.ru"
+            },
+            {
+              "title": "От -2 до -7 и без осадков. Синоптики рассказали, что ждет ульяновцев во вторник",
+              "url": "https://ulpravda.ru/rubrics/soc/ot-2-do-7-i-bez-osadkov-sinoptiki-rasskazali-chto-zhdet-ulianovtsev-vo-vtornik",
+              "source": "Улправда"
+            },
+            {
+              "title": "Во вторник в Ульяновской области ожидается облачная погода с прояснениями и до -11 градусов ночью",
+              "url": "https://misanec.ru/2026/12/29/%D0%B2%D0%BE-%D0%B2%D1%82%D0%BE%D1%80%D0%BD%D0%B8%D0%BA-%D0%B2-%D1%83%D0%BB%D1%8C%D1%8F%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9-%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8-%D0%BE%D0%B6%D0%B8%D0%B4/",
+              "source": "Новости Ульяновска. Смотреть онлайн"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRzaT7EB0_K8pcZNE8H1d7TJszWxC3_UYmeWlGG1fSm8qZcdqAlaJaqAkmXgUs",
+          "imageSource": "73online.ru"
+        },
+        {
+          "title": "владимир",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Все жители почти 80 старых домов получили квартиры по программе реновации в четвертом квартале 2026 года",
+              "url": "https://www.mos.ru/news/item/180847073/",
+              "source": "Официальный сайт Мэра Москвы"
+            },
+            {
+              "title": "Владимир Ефимов: все жители почти 80 старых домов получили квартиры по программе реновации в четвертом квартале 2026 года",
+              "url": "https://stroi.mos.ru/news/vladimir-iefimov-vsie-zhitieli-pochti-80-starykh-domov-poluchili-kvartiry-po-proghrammie-rienovatsii-v-chietviertom-kvartalie-2026-ghoda",
+              "source": "stroi.mos.ru"
+            },
+            {
+              "title": "Жители 248 старых домов получили в декабре новые квартиры по реновации",
+              "url": "https://www.mskagency.ru/materials/3581090",
+              "source": "Агентство городских новостей «Москва»"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRUVPl4f01VSCrGbFBE6t1tmJECm6c9fvS0LL4hD4qWS_RNrEmjIXsaAEj9unw",
+          "imageSource": "Официальный сайт Мэра Москвы"
+        },
+        {
+          "title": "солнечная активность",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Магнитные бури сегодня, 30 декабря 2026 года",
+              "url": "https://muksun.fm/news/2026-12-30/magnitnye-buri-segodnya-30-dekabrya-2026-goda-5770791",
+              "source": "muksun.fm"
+            },
+            {
+              "title": "Магнитные бури 30 декабря: обстановка в Нижнем Новгороде, утром слабая буря",
+              "url": "https://www.opennov.ru/articles/obshchestvo/magnitnye-buri-30-dekabrya-obstanovka-v-nizhnem-novgorode-utrom-slabaya-burya.html",
+              "source": "Открытый Нижний"
+            },
+            {
+              "title": "Новогодняя ночь обойдется без магнитных бурь – ученые",
+              "url": "https://www.mskagency.ru/materials/3581213",
+              "source": "Агентство городских новостей «Москва»"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3WB90rUAKqjIYGFX68pjkAGFY4jIYFCEm3Sj7_YvEv79vmmeaJTLbcyAEXck",
+          "imageSource": "muksun.fm"
+        },
+        {
+          "title": "call of duty",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Call of Duty 2025 Skip Discussed, Reporter Claims; Activision Ends Back-to-Back Subseries Releases",
+              "url": "https://windowsforum.com/news/call-of-duty-2025-skip-discussed-reporter-claims-activision-ends-back-to-back-subseries-releases.459015/",
+              "source": "Windows Forum"
+            },
+            {
+              "title": "Modern Warfare 4 fans shocked as their K/D is now compared to everyone else",
+              "url": "https://www.dexerto.com/call-of-duty/modern-warfare-4-fans-shocked-as-their-k-d-is-now-compared-to-everyone-else-3439894/",
+              "source": "Dexerto"
+            },
+            {
+              "title": "China-exclusive Call of Duty is now free to play worldwide",
+              "url": "https://www.notebookcheck.net/China-exclusive-Call-of-Duty-is-now-free-to-play-worldwide.1490943.0.html",
+              "source": "Notebookcheck"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRJjd-lzpc8_uJ26RBcFPqrmD3xlKeMGv_-5Ium4QGYGBAzxuIiAV1w5Y1dU8",
+          "imageSource": "Windows Forum"
+        },
+        {
+          "title": "кирилл буданов",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Хорошая новость: в России оценили ответ Буданова* на снятие Путиным табу на ликвидацию",
+              "url": "https://eadaily.com/ru/news/2026/12/29/horoshaya-novost-v-rossii-ocenili-otvet-budanova-na-snyatie-putinym-tabu-na-likvidaciyu",
+              "source": "EADaily"
+            },
+            {
+              "title": "Буданов* допустил отмену Россией негласного запрета на ликвидацию Зеленского",
+              "url": "https://piter.tv/event/Budanov_dopustil_otmenu_Rossiej_neglasnogo_zapreta_na_likvidaciyu_Zelenskogo/",
+              "source": "Piter.tv"
+            },
+            {
+              "title": "\"Новый тренд\": Буданов ответил, снял ли Путин запрет на физическую ликвидацию высшего руководства Украины",
+              "url": "https://www.unian.net/politics/putin-mog-otmenit-zapret-na-likvidaciyu-vysshego-rukovodstva-ukrainy-budanov-prokommentiroval-13606881.html",
+              "source": "УНИАН"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSm8xMJI9Pxpr-X_qlYsc31kaNHn0HIO_JpIwtsAf7lqKaUln92d8wnXHYOAng",
+          "imageSource": "EADaily"
+        }
+      ]
     }
   ]
 }

@@ -256,6 +256,261 @@
           "imageSource": "Mansfield Radio"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-30T07:28:45.571Z",
+      "items": [
+        {
+          "title": "değerleme",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Gayrimenkul değerleri takibe alınacak: Bankalara 7 gün içinde bildirim zorunluluğu",
+              "url": "https://www.birgun.net/haber/gayrimenkul-degerleri-takibe-alinacak-bankalara-7-gun-icinde-bildirim-zorunlulugu-754788",
+              "source": "BirGün Gazetesi"
+            },
+            {
+              "title": "Konutta fahiş fiyat dönemine son verecek sistem 81 ile yayılıyor",
+              "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/konutta-fahis-fiyat-donemine-son-verecek-sistem-81-ile-yayiliyor-7833198",
+              "source": "Uzmanpara"
+            },
+            {
+              "title": "Ev ve arsa fiyatları mercek altında: Gayrimenkulde yeni sistem kuruluyor",
+              "url": "https://www.ekonomim.com/sektorler/emlak/gayrimenkulde-yeni-donem-turkiyenin-tasinmaz-deger-haritasi-cikarilacak-haberi-940589",
+              "source": "Ekonomim"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSBTd-lJAZcIsOperi7HIYio3Y5Xe_Nr_MI0pwqmSuCDHHa5RnFfF88vy251GA",
+          "imageSource": "BirGün Gazetesi"
+        },
+        {
+          "title": "burs",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Eksi net ‘Geleneği’ bu yıl da sürdü! 236 programa eksiyle girildi",
+              "url": "https://www.milliyet.com.tr/egitim/eksi-net-gelenegi-bu-yil-da-surdu-236-programa-eksiyle-girildi-7833648",
+              "source": "Milliyet"
+            },
+            {
+              "title": "Eksi netle üniversiteli oldular. Yüzde 50 burs kazanan bile var",
+              "url": "https://www.ntv.com.tr/turkiye/galeri-eksi-netle-universiteli-oldular-yuzde-50-burs-kazanan-bile-var-1757710",
+              "source": "NTV Haber"
+            },
+            {
+              "title": "YÖK verileri ortaya koydu, sıfır puan bile alamayanlar üniversiteye yerleşti: Bu yılın rekoru eksi 18,25 net",
+              "url": "https://haber.sol.org.tr/haber/yok-verileri-ortaya-koydu-sifir-puan-bile-alamayanlar-universiteye-yerlesti-bu-yilin-rekoru",
+              "source": "soL Haber"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQjGeM2xp-aTmADjS_zm-3HIc_Fbukb7E2z3QwVbtIbD8CwDcbMO3S3il-Y8J4",
+          "imageSource": "Milliyet"
+        },
+        {
+          "title": "recep tayyip erdoğan",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-30T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Cumhurbaşkanı Erdoğan, TÜBA ve TÜBİTAK Bilim Ödülleri Töreni’nde konuştu",
+              "url": "https://www.atv.com.tr/atv-ana-haber/cumhurbaskani-erdogan-tuba-ve-tubitak-bilim-odulleri-toreninde-konustu/ozelvideo/izle",
+              "source": "ATV"
+            },
+            {
+              "title": "'Yapay zeka kontrolsüz büyüyor!' Cumhurbaşkanı Erdoğan: Dünya bugün bir hakikat krizi ile karşı karşıya",
+              "url": "https://www.hurriyet.com.tr/gundem/yapay-zeka-kontrolsuz-buyuyor-cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-krizi-ile-karsi-karsiya-43430716",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Cumhurbaşkanı Erdoğan: \"Bu vatanın evlatlarını hor gören, bu ülkenin potansiyelini küçümseyen, kibir abidelerine en güzel cevabı KAAN’ımızla verdik\"",
+              "url": "https://www.iha.com.tr/ankara-haberleri/cumhurbaskani-erdogan-bu-vatanin-evlatlarini-hor-goren-bu-ulkenin-potansiyelini-kucumseyen-kibir-abidelerine-en-guzel-1000023147",
+              "source": "İhlas Haber Ajansı"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0_lehUe0WkJMngkgTuMVgMVNQSoJO1m718cxOjmlDPEBsH2lWkayUplvwklA",
+          "imageSource": "ATV"
+        },
+        {
+          "title": "kuveyt türk",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Kuveyt Türk Genel Müdürü Uyan, 2027'de finansman maliyetlerinin gerilemesini öngörüyor",
+              "url": "https://m.aa.com.tr/tr/ekonomi/kuveyt-turk-genel-muduru-uyan-2027de-finansman-maliyetlerinin-gerilemesini-ongoruyor/4173055",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "title": "Finansman ucuzlar ekonomi toparlanır",
+              "url": "https://www.yenisafak.com/ekonomi/finansman-ucuzlar-ekonomi-toparlanir-4886780",
+              "source": "Yeni Şafak"
+            },
+            {
+              "title": "İslami finans, küresel finansın en dinamik sektörü oldu",
+              "url": "https://www.dunya.com/sirketler/islami-finans-kuresel-finansin-en-dinamik-sektoru-oldu-haberi-852138",
+              "source": "Dünya Gazetesi"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcbaEkUYxMQIDtsKAcOlmPprgTKqYRyw9L2vBzDJNEcWeh2jyYiFxdw-vhftY",
+          "imageSource": "Anadolu Ajansı"
+        },
+        {
+          "title": "tuzlu kahve",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-30T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Bir isim daha Tuzlu Kahve'ye veda etti",
+              "url": "https://www.sozcu.com.tr/bir-isim-daha-tuzlu-kahve-ye-veda-etti-p394794",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Tuzlu Kahve'de yaprak dökümü sürüyor: Bir oyuncu daha ayrılıyor",
+              "url": "https://www.cumhuriyet.com.tr/magazin/tuzlu-kahve-de-yaprak-dokumu-suruyor-bir-oyuncu-daha-ayriliyor-2569197",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Tuzlu Kahve'de yaprak dökümü! Sevilen oyuncu veda etti: Dört karakter diziden ayrıldı",
+              "url": "https://www.gzt.com/hayat/tuzlu-kahvede-yaprak-dokumu-sevilen-oyuncu-veda-etti-dort-karakter-diziden-ayrildi-4294680",
+              "source": "GZT"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9ZAWThLOLVrHRXhxqvLyNFoaGExXkpzUSaPCqgx5PRgeGp_uvvZVS-q-lKNk",
+          "imageSource": "Sözcü Gazetesi"
+        },
+        {
+          "title": "şüpheli",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Diyarbakır'da uyuşturucu operasyonlarında 20 şüpheli hakkında işlem yapıldı",
+              "url": "https://www.hurriyet.com.tr/yerel-haberler/diyarbakir/diyarbakirda-uyusturucu-operasyonlarinda-20-su-43431452",
+              "source": "Hürriyet"
+            },
+            {
+              "title": "Diyarbakır'da uyuşturucu operasyonu: 20 şüpheli hakkında işlem yapıldı",
+              "url": "https://yerel-haberler.haberturk.com/diyarbakir-haberleri/diyarbakirda-uyusturucu-operasyonu-20-supheli-hakkinda-islem-yapildi-119566066",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Diyarbakır’da uyuşturucu operasyonlarında 20 şüpheliye işlem",
+              "url": "https://www.dha.com.tr/yerel-haberler/diyarbakir/diyarbakirda-uyusturucu-operasyonlarinda-20-su-3009307",
+              "source": "DHA | Demirören Haber Ajansı"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQi0l2HGBkA-aRRhtZYTUh9jZfgPSgo6_mKnguBxms_f7MNJ_RpLpJw8Hoi7hc",
+          "imageSource": "Hürriyet"
+        },
+        {
+          "title": "gazete",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T06:00:00.000Z",
+          "news": [
+            {
+              "title": "AKTUNÇ – MANİ – ‘ÇAYNA’ HİZMETLERİ UNUTULMAYACAK",
+              "url": "https://kibrisgazetesi.com/konu/akaycemal/aktunc-mani-cayna-hizmetleri-unutulmayacak/",
+              "source": "Kıbrıs Gazetesi"
+            },
+            {
+              "title": "Ecz. Orhan Aktunç hayatını kaybetti",
+              "url": "https://haberkibris.com/ecz.-orhan-aktunc-hayatini-kaybetti-1019-2026-12-23.html",
+              "source": "Haber Kıbrıs"
+            },
+            {
+              "title": "İncirli, saat 10.00’da kabineyi Erhürman’a sunacak",
+              "url": "https://www.bagimsiz.com/incirli-saat-1000da-kabineyi-erhurmana-sunacak",
+              "source": "Bağımsız Gazete"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3A3kzzD7jAYxHXeppp_kwAZoWQEpljS2w7BU4bbArV9PD8PICuz5jFs5U9bs",
+          "imageSource": "Kıbrıs Gazetesi"
+        },
+        {
+          "title": "anne yarısı son bölüm izle",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Anne Yarısı Dizisi 14 Bölüm",
+              "url": "https://www.nowtv.com.tr/Anne-Yarisi/bolum/14",
+              "source": "NOW"
+            },
+            {
+              "title": "Anne Yarısı'nda taşlar yerinden oynuyor: Bir oyuncu gidiyor iki oyuncu geliyor",
+              "url": "https://www.sozcu.com.tr/anne-yarisi-nda-taslar-yerinden-oynuyor-bir-oyuncu-gidiyor-iki-oyuncu-geliyor-p394813",
+              "source": "Sözcü Gazetesi"
+            },
+            {
+              "title": "Anne Yarısı'nda büyük gerilim! Ali, Zeynep'ten vazgeçecek mi?",
+              "url": "https://www.cumhuriyet.com.tr/tv-rehberi/anne-yarisi-dizisinin-yeni-bolumu-bu-aksam-mi-anne-yarisi-14-bolum-ne-zaman-yayimlanacak-2568952",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1Cu0wo7txtimAkRUL-CLmu_UNHZ_cxBrzooHCXzeoMt0AQI0IlPC9H4xxOoU",
+          "imageSource": "NOW"
+        },
+        {
+          "title": "sayaç",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "YENİ Partili Yücel'den 'doğalgazda kademeli tarife' tepkisi... Bakan Bayraktar'a zor sorular: 'İade edilecek mi?'",
+              "url": "https://www.cumhuriyet.com.tr/siyaset/yeni-partili-yucel-den-dogalgazda-kademeli-tarife-tepkisi-bakan-bayraktar-a-zor-sorular-iade-edilecek-mi-2569087",
+              "source": "Cumhuriyet"
+            },
+            {
+              "title": "Doğalgazda kademeli tarife: Faturalar neden yüksek?",
+              "url": "https://www.bbc.com/turkce/articles/c3wyydek0kwqo",
+              "source": "BBC"
+            },
+            {
+              "title": "Vatandaşı düşünen var mı?",
+              "url": "https://www.yeniasya.com.tr/faruk-cakir/vatandasi-dusunen-var-mi_629840",
+              "source": "Yeni Asya"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnLXqytEeQPLVFdorzX1R160ZHBrYsuQDpVqx9bYYWkhSxy6L8q5WHdDFdwHk",
+          "imageSource": "Cumhuriyet"
+        },
+        {
+          "title": "hayvan",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Araçtan tüketimine uygun olmayan 600 kilo sakatat çıktı! Sürücü gözaltında",
+              "url": "https://www.milliyet.com.tr/gundem/diyarbakirda-aractan-tuketimine-uygun-olmayan-600-kilo-sakatat-cikti-surucu-gozaltinda-7834524",
+              "source": "Milliyet"
+            },
+            {
+              "title": "Jandarma, Çınar'da menşei belli olmayan 600 kilo hayvan kellesini ele geçirdi",
+              "url": "https://www.sondakika.com/3-sayfa/haber-jandarma-cinar-da-mensei-belli-olmayan-600-kilo-20573983/",
+              "source": "Son Dakika"
+            },
+            {
+              "title": "Sofralara gidecekti: Denetimde korkunç tablo ortaya çıktı",
+              "url": "https://dogubayazitgazetesi.com/sofralara-gidecekti-denetimde-korkunc-tablo-ortaya-cikti",
+              "source": "Doğubayazıt Gazetesi"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSomkDftw9mkPFGopdXCvlwcpyVpRxovgMxZsV2gIOHOwKsC1Beb-GOLb8Hgco",
+          "imageSource": "Milliyet"
+        }
+      ]
     }
   ]
 }
