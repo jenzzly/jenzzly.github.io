@@ -1,5 +1,5 @@
 {
-  "source": "Google Trends RSS and YouTube Data API",
+  "source": "Google Trends RSS, YouTube Data API, and X trends via TwexAPI",
   "generatedAt": "2026-12-30T07:28:45.571Z",
   "countries": {
     "RW": {
@@ -70,9 +70,9 @@
       "youtubePath": "data/feeds/youtube/US.json",
       "youtubeUpdatedAt": "2026-12-30T07:28:45.571Z",
       "youtubeError": "",
-      "xPath": "data/feeds/x/US.json",
-      "xUpdatedAt": "2026-12-29T14:28:33.445Z",
-      "xError": ""
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
     },
     "GH": {
       "name": "Ghana",
@@ -110,9 +110,9 @@
       "youtubePath": "data/feeds/youtube/GB.json",
       "youtubeUpdatedAt": "2026-12-30T07:28:45.571Z",
       "youtubeError": "",
-      "xPath": "data/feeds/x/GB.json",
-      "xUpdatedAt": "2026-12-29T14:28:33.445Z",
-      "xError": ""
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
     },
     "ES": {
       "name": "Spain",
@@ -190,9 +190,9 @@
       "youtubePath": "data/feeds/youtube/KE.json",
       "youtubeUpdatedAt": "2026-12-30T07:28:45.571Z",
       "youtubeError": "",
-      "xPath": "data/feeds/x/KE.json",
-      "xUpdatedAt": "2026-12-29T14:28:33.445Z",
-      "xError": ""
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
     },
     "CA": {
       "name": "Canada",
@@ -250,9 +250,9 @@
       "youtubePath": "data/feeds/youtube/NG.json",
       "youtubeUpdatedAt": "2026-12-30T07:28:45.571Z",
       "youtubeError": "",
-      "xPath": "data/feeds/x/NG.json",
-      "xUpdatedAt": "2026-12-29T14:28:33.445Z",
-      "xError": ""
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
     },
     "KR": {
       "name": "South Korea",
@@ -390,9 +390,9 @@
       "youtubePath": "data/feeds/youtube/ZA.json",
       "youtubeUpdatedAt": "2026-12-30T07:28:45.571Z",
       "youtubeError": "",
-      "xPath": "data/feeds/x/ZA.json",
-      "xUpdatedAt": "2026-12-29T14:28:33.445Z",
-      "xError": ""
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
     },
     "IT": {
       "name": "Italy",
@@ -510,9 +510,9 @@
       "youtubePath": "data/feeds/youtube/IN.json",
       "youtubeUpdatedAt": "2026-12-30T07:28:45.571Z",
       "youtubeError": "",
-      "xPath": "data/feeds/x/IN.json",
-      "xUpdatedAt": "2026-12-29T14:28:33.445Z",
-      "xError": ""
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
     },
     "ID": {
       "name": "Indonesia",
@@ -634,5 +634,6 @@
       "xUpdatedAt": null,
       "xError": ""
     }
-  }
+  },
+  "xUpdatedAt": "2026-12-30T13:36:40.562Z"
 }
