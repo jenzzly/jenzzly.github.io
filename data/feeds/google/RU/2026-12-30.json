@@ -1,0 +1,243 @@
+{
+  "country": "RU",
+  "date": "2026-12-30",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-30T00:53:10.181Z",
+      "items": [
+        {
+          "title": "антон силуанов",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Силуанов заявил, что переводы между родственниками не будет проверять налоговая",
+              "url": "https://newizv.ru/news/2026-12-29/siluanov-zayavil-chto-perevody-mezhdu-rodstvennikami-ne-budet-proveryat-nalogovaya-451304",
+              "source": "newizv.ru"
+            },
+            {
+              "title": "В ФНС объяснили, какие переводы не попадут под усиленный налоговый контроль",
+              "url": "https://vfokuse.mail.ru/news/69658116-v-fns-obyasnili-kakie-perevodyi-ne-popadut-pod-usilennyij-nalogovyij-kontrol/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Силуанов: налоговую будут интересовать частые переводы",
+              "url": "https://www.vedomosti.ru/economics/news/2026/12/29/1424948-perevodi-mezhdu-rodstvennikami",
+              "source": "Ведомости"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqW5-CIx-jSPD_rMWnoPSNFPDp5AJjuRUPvIhwSjM9190evDHWreQDq12k068",
+          "imageSource": "newizv.ru"
+        },
+        {
+          "title": "новости сегодня",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T00:10:00.000Z",
+          "news": [
+            {
+              "title": "МВД назвало три признака поддельного штрафа за парковку",
+              "url": "https://auto.mail.ru/article/138479-mvd-nazvalo-tri-priznaka-poddelnogo-shtrafa-za-parkovku/",
+              "source": "Авто Mail"
+            },
+            {
+              "title": "О фальшивых штрафах за парковку предупредили воронежцев",
+              "url": "https://moe-online.ru/news/incidents/1276476",
+              "source": "МОЁ! Online. Все новости Воронежа"
+            },
+            {
+              "title": "В МВД рассказали о рассылке мошенниками поддельных штрафов за парковку",
+              "url": "https://xn--90aivcdt6dxbc.xn--p1ai/articles/news/v-mvd-rasskazali-o-rassylke-moshennikami-poddelnykh-shtrafov-za-parkovku/",
+              "source": "Объясняем.рф"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTOd3UD4tTfZ6ioOWl1Hd4u3EgO8Up56WLCbsY1YrJNLD-w_P7q03GdKCl7gNE",
+          "imageSource": "Авто Mail"
+        },
+        {
+          "title": "хоккей",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Сборная США обыграла команду Финляндии в матче МЧМ‑2027",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/world-championship-u20/spbnews_NI2400775_Sbornaja_SShA_obygrala_komandu_Finlandii_v_matche_MChM2027",
+              "source": "Sportbox"
+            },
+            {
+              "title": "Сборная США вырвала победу у Словакии в матче молодежного чемпионата мира",
+              "url": "https://bookmaker-ratings.ru/news/sbornaya-ssha-vyrvala-pobedu-u-slovakii-v-matche-molodezhnogo-chempionata-mira/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "Сборная США добыла победу над Финляндией в овертайме матча МЧМ-2027",
+              "url": "https://sport24.ru/hockey/news-909065-sbornaya-ssha-dobyla-pobedu-nad-finlyandiyey-v-overtayme-mchm-2027",
+              "source": "Sport24.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-rykEHcX5NZnzIj7hFQMseICZM-QOCivO4VM6NqvbtaOFlsIZ5jCjfIHLJxw",
+          "imageSource": "Sportbox"
+        },
+        {
+          "title": "лев",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-29T21:40:00.000Z",
+          "news": [
+            {
+              "title": "ДНК пролила свет на загадочного африканского кота",
+              "url": "https://science.mail.ru/news/63415-marozi-ipyatnistym-lvom/",
+              "source": "Наука Mail"
+            },
+            {
+              "title": "Не гибрид и не новый вид: генетики установили происхождение пятнистого хищника с львиной гривой",
+              "url": "https://www.ixbt.com/live/flora_and_fauna/ne-gibrid-i-ne-novyy-vid-genetiki-ustanovili-proishozhdenie-pyatnistogo-hischnika-s-lvinoy-grivoy.html",
+              "source": "iXBT.com"
+            },
+            {
+              "title": "В Африке раскрыли тайну загадочного зверя марози, сочетающего черты льва и леопарда",
+              "url": "https://www.unian.net/science/marozi-raskryta-tayna-zagadochnogo-zverya-iz-afriki-13605735.html",
+              "source": "УНИАН"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw5K_7fPj0421VAq-j5pQb7wCz8FFu9Xd0WV27j2El2lLHzPeW1qNOOgcoNZ0",
+          "imageSource": "Наука Mail"
+        },
+        {
+          "title": "евро-футбол",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T21:20:00.000Z",
+          "news": []
+        },
+        {
+          "title": "everton vs man city",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T21:10:00.000Z",
+          "news": [
+            {
+              "title": "Man City's Donnarumma dropped for Everton game",
+              "url": "https://www.bbc.com/sport/football/articles/cw2334r01velo",
+              "source": "BBC"
+            },
+            {
+              "title": "[Live/fREE]*** EBenfica vs Sporting CP Live Free Today Liga Portugal…",
+              "url": "https://steady.page/en/livescore/posts/c2085806-7ca3-4fc2-b25a-f0a517e13c5c",
+              "source": "Steady"
+            },
+            {
+              "title": "Who Won Everton vs Man City? Nobody: Everton Hold Manchester City to a 0-0 Premier League Draw",
+              "url": "https://aroundprague.cz/en/news/sport/who-won-everton-vs-man-city-nobody-everton-hold-manchester-city-to-a-0-0",
+              "source": "Around Prague"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxxVQj5IltrdqnnV4_Qy-yN8sk2_mdHcgwUDSMNCcPbduhH-RdOQwfjOG86xg",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "чемпионшип",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T20:30:00.000Z",
+          "news": [
+            {
+              "title": "Прогнозы на матч Бернли - Линкольн Сити 29 декабря 2026",
+              "url": "https://stavka.tv/matches/soccer/29-12-2026-burnley-lincoln-city",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "«Бернли» Сатпаева в меньшинстве победил впервые за шесть матчей",
+              "url": "https://www.sports.kz/news/bernli-satpaeva-v-menshinstve-pobedil-vpervyie-za-shest-matchey",
+              "source": "Sports.kz"
+            },
+            {
+              "title": "Пренебрежение и игнор? Почему Сатпаев так и не стал своим за полсезона в \"Бёрнли\"",
+              "url": "https://vesti.kz/england/prenebrejenie-ignor-pochemu-satpaev-i-stal-svoim-polsezona-393199/",
+              "source": "Vesti.kz"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQGRP2tz8X_k7dFQlY1a0gLaTGP5jj3QE83v_NbbMfDWF3_Tzk_nWJfjP2xZdY",
+          "imageSource": "Ставка ТВ"
+        },
+        {
+          "title": "бенфика – спортинг",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T20:20:00.000Z",
+          "news": [
+            {
+              "title": "«Бенфика» победила «Спортинг» в матче чемпионата Португалии",
+              "url": "https://matchtv.ru/football/matchtvnews_NI2400759_Benfika_pobedila_Sporting_v_matche_chempionata_Portugalii",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "Бенфика — Спортинг: прогноз и ставки. Предновогоднее дерби будет с огоньком 29.12.2026",
+              "url": "https://bookmaker-ratings.ru/tips/benfika-sporting-prognoz-i-stavki-prednovogodnee-derbi-budet-s-ogonkom/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "Бенфика — Спортинг: прогноз (кэф 2.67) на 29 декабря 2026",
+              "url": "https://stavka.tv/matches/soccer/29-12-2026-benfica-lisbon-sporting-lisbon",
+              "source": "Ставка ТВ"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2uc31uKuutE_sbxYsvS78khq8qm3A3b_Vr_4ZbQPVFD_H3W9IIcc4n_jRnv4",
+          "imageSource": "Матч ТВ"
+        },
+        {
+          "title": "радар бпла",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T20:20:00.000Z",
+          "news": [
+            {
+              "title": "Видео. Финляндия купит радар против дронов после прилёта российской ракеты",
+              "url": "https://ru.euronews.com/video/2026/12/29/ru-finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border",
+              "source": "Euronews.com"
+            },
+            {
+              "title": "Финляндия потратит 80 млн евро на радары против дронов после инцидентов с российской авиацией",
+              "url": "https://www.dw.com/ru/finlandia-zakupit-radary-dla-borby-s-dronami-na-80-mln-evro/a-80312044",
+              "source": "DW.com"
+            },
+            {
+              "title": "Финляндия закупит систему для борьбы с дронами за €80 млн у нидерландской Robin Radar",
+              "url": "https://theins.ru/news/301184",
+              "source": "The Insider"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTZcPdHXXSTIqLUF4I-gzII0iAV97FLhnCRaXYPf749AsnyPjxofYvfF44GOBk",
+          "imageSource": "Euronews.com"
+        },
+        {
+          "title": "английская премьер-лига",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-29T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Канчельскис: Головин, Глушенков и Батраков спокойно могли бы играть в АПЛ. Хотелось бы видеть их в «МЮ»",
+              "url": "https://bookmaker-ratings.ru/news/kanchelskis-golovin-glushenkov-i-batrakov-spokoyno-mogli-by-igrat-v-apl-hotelos-by-videt-kogo-nibudt-iz-nih-v-myu/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "Гурцкая ответил, кто из российских игроков мог бы усилить «Манчестер Юнайтед»",
+              "url": "https://www.championat.ru/football/news-6758832-gurckaya-otvetil-kto-iz-rossijskih-igrokov-mog-by-usilit-manchester-yunajted.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Гурцкая: Батраков не испортил бы \"Манчестер Юнайтед\"",
+              "url": "https://www.rusfootball.info/rpl_liga/1146817265-gurckaya-batrakov-ne-isportil-by-manchester-yunayted.html",
+              "source": "Футбол России"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSN07KsQcXNOsGXiGKGhaKvTeZO3kDouS7gRq7YVsjf5X1b2jZJnEOPEZ1qRA",
+          "imageSource": "Рейтинг Букмекеров"
+        }
+      ]
+    }
+  ]
+}

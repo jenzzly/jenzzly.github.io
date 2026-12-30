@@ -1,0 +1,256 @@
+{
+  "country": "IT",
+  "date": "2026-12-30",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-30T00:53:10.181Z",
+      "items": [
+        {
+          "title": "hacker",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Google, hacker rubano il codice di due modelli AI Gemini",
+              "url": "https://finanza.repubblica.it/News/2026/12/29/google_hacker_rubano_il_codice_di_due_modelli_ai_gemini-115/",
+              "source": "la Repubblica"
+            },
+            {
+              "title": "Google mette un freno a Gemini per blindare la crittografia",
+              "url": "https://www.startmag.it/innovazione/google-mette-un-freno-a-gemini-per-blindare-la-crittografia/",
+              "source": "Startmag"
+            },
+            {
+              "title": "Attacco hacker a Google, rubato il codice di Gemini. Il titolo cede a Wall Street",
+              "url": "https://www.quotidiano.net/economia/attacco-hacker-a-google-rubato-il-codice-di-gemini-il-titolo-cede-a-wall-street-r5xo1bd9",
+              "source": "Quotidiano Nazionale"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjzCZ7-0rxiN5YM1MX-qaLKOG_WmgqxdqfuB1_DOZNfpIeqDojtKiN7eDY0Vk",
+          "imageSource": "la Repubblica"
+        },
+        {
+          "title": "eva grimaldi",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Eva Grimaldi, l’infanzia difficile tra dislessia e balbuzie: come la recitazione le ha cambiato la vita",
+              "url": "https://www.ilsussidiario.net/news/eva-grimaldi-linfanzia-difficile-tra-dislessia-e-balbuzie-come-la-recitazione-le-ha-cambiato-la-vita/3035578/",
+              "source": "IlSussidiario.net"
+            },
+            {
+              "title": "Imma Battaglia, chi erano i genitori: l’infanzia difficile e la riconciliazione con la madre grazie a Eva",
+              "url": "https://www.ilsussidiario.net/news/imma-battaglia-chi-erano-i-genitori-linfanzia-difficile-e-la-riconciliazione-con-la-madre-grazie-a-eva/3035555/",
+              "source": "IlSussidiario.net"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTQ28HE-rTcmdGN0CMrjhnalG2Rt3WuDjZs4rvxvVDz8vgFARDuxDs-4vdlhZk",
+          "imageSource": "IlSussidiario.net"
+        },
+        {
+          "title": "imma battaglia",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-29T22:50:00.000Z",
+          "news": [
+            {
+              "title": "Gli ospiti di \"Storie al bivio di Natale\"",
+              "url": "https://www.iodonna.it/spettacoli/tv/2026/12/29/storie-al-bivio-di-natale-in-tv-rai-2-ospiti-puntata-29-dicembre-monica-setta/",
+              "source": "iO Donna"
+            },
+            {
+              "title": "'Storie al bivio Natale', 29 dicembre: gli ospiti di oggi di Monica Setta",
+              "url": "https://www.adnkronos.com/spettacoli/storie-al-bivio-natale-oggi-ospiti_2MHJtUPmnvXr1furqq9KVa",
+              "source": "Adnkronos"
+            },
+            {
+              "title": "\"Storie al bivio di Natale\" con Monica Setta, stasera in tv: gli ospiti del 29 dicembre 2026",
+              "url": "https://www.today.it/tv/news/storie-al-bivio-di-natale-ospiti-29-dicembre-2026.html",
+              "source": "Today"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQUCUmbyZ97tTvUiLxHDZfQISTJiZR91UaBKyE-bnrj_h4QmOP-HCstgyRLdI",
+          "imageSource": "iO Donna"
+        },
+        {
+          "title": "previsioni neve",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-29T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Previsioni meteo: tre giorni di pioggia e neve, nel weekend scendono le temperature",
+              "url": "https://www.repubblica.it/cronaca/2026/12/30/news/previsioni_meteo_oggi_30_dicembre-425834440/",
+              "source": "la Repubblica"
+            },
+            {
+              "title": "A Capodanno calo termico e neve con l'arrivo del 'fronte islandese'",
+              "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/a-capodanno-calo-termico-e-neve-con-larrivo-del-fronte-islandese_1755016c-c86f-4b1d-8b11-d971d19098f5.html",
+              "source": "ANSA"
+            },
+            {
+              "title": "Torna la neve, non solo in montagna: fiocchi in arrivo anche a quote basse",
+              "url": "https://www.bresciatoday.it/meteo/previsioni-capodanno-2027.html",
+              "source": "BresciaToday"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQV0mGBaSx4jEeHhiNRWnWghpGvv8a6Vr1DlrlzsevbyOJHlw5nzooSpux4seM",
+          "imageSource": "la Repubblica"
+        },
+        {
+          "title": "erling haaland",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-29T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Erling Haaland’s rumored secret release clause puts Barcelona on alert",
+              "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/142056/erling-haalands-rumored-secret-release-clause-puts-barcelona-on-alert",
+              "source": "Barca Blaugranes"
+            },
+            {
+              "title": "'He wouldn't be happy': Robbie Keane believes Haaland is more likely to join Barcelona than Real Madrid",
+              "url": "https://tribuna.com/en/news/2026-12-29-he-wouldnt-be-happy-robbie-keane-believes-haaland-is-more-likely-to-join-barcelona-than-r/",
+              "source": "Tribuna.com"
+            },
+            {
+              "title": "Liverpool legend predicts Premier League champions and delivers Haaland blow to Real Madrid",
+              "url": "https://www.goal.com/en/news/liverpool-legend-predicts-premier-league-champions-and-delivers-haaland-blow-to-real-madrid/blt87a0919a158bfe4d",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKWGZvneDhx-_gWFRSExiYh5SwNcGuSkdk56m9kgdC2swKaifYAWmOAHd2krU",
+          "imageSource": "Barca Blaugranes"
+        },
+        {
+          "title": "padova",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Il Padova non c'è: il Mantova fa il compitino e manda i biancoscudati all'inferno",
+              "url": "https://www.padovaoggi.it/sport/calcio/padova-trasferta-mantova-campionato-27-dicembre-2026.html",
+              "source": "PadovaOggi"
+            },
+            {
+              "title": "Vince il Verona, pareggia il Vicenza e perde il Padova",
+              "url": "https://www.rainews.it/tgr/veneto/video/2026/12/calcio-serie-b-vince-il-verona-pareggia-il-vicenza-e-perde-il-padova--028528e5-0386-4649-a512-0bd6d5438464.html",
+              "source": "RaiNews"
+            },
+            {
+              "title": "MANTOVA-PADOVA | Faedo: \"Anche un punto sarebbe stato fondamentale. Il futuro? Vedremo...\"",
+              "url": "https://tgbiancoscudato.telenuovo.it/padova-calcio/2026/12/27/mantova-padova-faedo-anche-un-punto-sarebbe-stato-fondamentale-il-futuro-vedremo",
+              "source": "TgBiancoscudato"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ01XX3-4O_BOcumgNnem_34EZbGXlFcKY5kVUzDA_fEWVvwPl5FLH1YJ8U54o",
+          "imageSource": "PadovaOggi"
+        },
+        {
+          "title": "30 dicembre",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T22:10:00.000Z",
+          "news": [
+            {
+              "title": "Oroscopo di mercoledì 30 dicembre 2026: sono due i segni baciati dalla Fortuna",
+              "url": "https://www.gazzetta.it/oroscopo/storie/29-12-2026/oroscopo-mercoledi-30-dicembre-2026-le-previsioni-dei-12-segni/toro.shtml",
+              "source": "La Gazzetta dello Sport"
+            },
+            {
+              "title": "Oroscopo del giorno // Mercoledì 30 dicembre: prospettive differenti",
+              "url": "https://www.cosmopolitan.com/it/oroscopo/giornaliero/a74806636/oroscopo-30-dicembre-2026/",
+              "source": "Cosmopolitan"
+            },
+            {
+              "title": "L'oroscopo di mercoledì 30 dicembre 2026, tra chiusure e decisioni: Vergine risolutiva, Capricorno lucido. Pesci? Serve prudenza",
+              "url": "https://www.quotidianodipuglia.it/schede/oroscopo_mercoledi_30_dicembre_2026_ecco_previsioni_tutti_segni_oggi_cosa_dicono_le_stelle-l_aria_gemelli_bilancia_acquario-5-9977005.html",
+              "source": "Quotidiano Di Puglia"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAJFuqrj5rRa1Z5yJw-ExFYCFwoaMEkB0ueHxbx3D5nXDiZLNFssVtOL6A6_Y",
+          "imageSource": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "luke littler",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-29T22:00:00.000Z",
+          "news": [
+            {
+              "title": "PDC World Darts Championship results: Rob Cross ends Beau Greaves' run; Joyce stuns Van Gerwen",
+              "url": "https://www.bbc.com/sport/darts/articles/c9zrrnp8zl7yo",
+              "source": "BBC"
+            },
+            {
+              "title": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
+              "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Cross battles past Beau as Joyce sends MVG packing - 2027 World Darts Championship Day 16",
+              "url": "https://dartsplanet.tv/world-darts-championship-2027-day-16-cross-greaves-joyce-mvg/",
+              "source": "Darts Planet TV"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrP7rJlV5zqM7zjXgKYOHnNDTf9DO7xrssTjVxK8oc77yD9TxS5EyWRNAuH94",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "natasha stefanenko",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-29T22:00:00.000Z",
+          "news": [
+            {
+              "title": "Natasha Stefanenko, la dedica al marito Luca Sabbioni per il primo anniversario del matrimonio (religioso): \"Se tornassi indietro, sceglierei ancora te\"",
+              "url": "https://mediasetinfinity.mediaset.it/news/mediasetinfinity/verissimo/natasha-stefanenko-marito-luca-sabbioni-matrimonio-anniversario_SE000000000023_tYJlaFHBkX1itbBn0MNZtI",
+              "source": "Mediaset Infinity"
+            },
+            {
+              "title": "Bikini nero e vacanze da sogno: Natasha Stefanenko incanta a 57 anni",
+              "url": "https://italia-informa.com/stefanenko-vacanze.aspx",
+              "source": "Italia Informa"
+            },
+            {
+              "title": "Bikini nero e kimono di pizzo: Natasha Stefanenko ammalia in Brasile, guarda la foto",
+              "url": "https://serial.everyeye.it/notizie/bikini-nero-kimono-pizzo-natasha-stefanenko-ammalia-brasile-guarda-foto-918831.html",
+              "source": "Everyeye Serie TV"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqBRx8Aedwu1A6kBV-mk_hEkcP5n9N01xCITydbd5bqrQy4cULrIFF4etlUrQ",
+          "imageSource": "Mediaset Infinity"
+        },
+        {
+          "title": "micaela ramazzotti",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-29T22:00:00.000Z",
+          "news": [
+            {
+              "title": "Felicità",
+              "url": "https://www.rai.it/ufficiostampa/articoli/2026/12/Felicita-28c7b486-0fb0-482b-9a75-550ab21f4a74.html",
+              "source": "Rai.it"
+            },
+            {
+              "title": "Micaela Ramazzotti cerca la Felicità, ma la famiglia è la sua prigione: la storia è un pugno allo stomaco",
+              "url": "https://www.libero.it/magazine/news/micaela-ramazzotti-felicita-trama-curiosita-cast-film-237899",
+              "source": "Libero"
+            },
+            {
+              "title": "Il ritratto spietato di una famiglia tossica: Micaela Ramazzotti dirige e interpreta Felicità",
+              "url": "https://www.comingsoon.it/cinema/news/il-ritratto-spietato-di-una-famiglia-tossica-micaela-ramazzotti-dirige-e/n238831/",
+              "source": "ComingSoon.it"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRnphAqQKj-7ZuhpYym4UFAV4CVStoCyLkpXJWAgjtT3sEJcZ2lWpWS5W2lL8Q",
+          "imageSource": "Rai.it"
+        }
+      ]
+    }
+  ]
+}
