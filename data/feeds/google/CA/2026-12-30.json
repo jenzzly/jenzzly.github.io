@@ -511,6 +511,261 @@
           "imageSource": "The New York Times"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-30T15:25:50.006Z",
+      "items": [
+        {
+          "title": "stat",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-30T15:10:00.000Z",
+          "news": [
+            {
+              "title": "NBA roundup: Canada's Alexander-Walker steps up in fourth, Hawks beat Bulls",
+              "url": "https://www.sportsnet.ca/nba/article/canadas-alexander-walker-steps-up-in-fourth-hawks-beat-bulls/",
+              "source": "Sportsnet.ca"
+            },
+            {
+              "title": "Chicago Bulls Come Up Just Short To Hawks, 112-111",
+              "url": "https://ca.sports.yahoo.com/news/chicago-bulls-come-just-short-030556287.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Hawks 112-111 Bulls (Dec 29, 2026) Game Recap",
+              "url": "https://www.espn.com/nba/recap?gameId=401910211",
+              "source": "ESPN"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5_-opPesFi4_cD4163p0CKxdvdBjKGFImAAaG60PC2gNg8h3lPGSVn8xWM00",
+          "imageSource": "Sportsnet.ca"
+        },
+        {
+          "title": "hawaii fire",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T15:10:00.000Z",
+          "news": [
+            {
+              "title": "North Kona Fire Update #4",
+              "url": "https://www.hawaiicounty.gov/Home/Components/News/News/4809/720",
+              "source": "Hawaii County (.gov)"
+            },
+            {
+              "title": "North Kona evacuation orders lifted as crews contain over 50% of brush fire",
+              "url": "https://www.hawaiinewsnow.com/2026/12/30/north-kona-evacuation-orders-lifted-crews-contain-over-50-brush-fire/",
+              "source": "Hawaii News Now"
+            },
+            {
+              "title": "North Kona fire 50% contained after burning 1,200 acres; Hawaiʻi County lifts mandatory evacuations",
+              "url": "https://bigislandnow.com/2026/12/29/breaking-brush-fire-burning-in-kona-authorities-evacuating-residents-in-complex-on-hina-lani-street/",
+              "source": "Big Island Now"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEaAZHOvYYG_mkwFFrIoLLLpkasjf-GS8bMLfOodi4erKdCawt5O2TpIvVfMg",
+          "imageSource": "Hawaii County (.gov)"
+        },
+        {
+          "title": "pltr stock",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T15:10:00.000Z",
+          "news": [
+            {
+              "title": "ETFs Are Net Sellers of Palantir (PLTR) on Thursday",
+              "url": "https://www.gurufocus.com/news/9272978/etfs-are-net-sellers-of-palantir-pltr-on-thursday",
+              "source": "GuruFocus"
+            },
+            {
+              "title": "ETFs Are Net Sellers of Palantir (PLTR) on Monday",
+              "url": "https://www.gurufocus.com/news/9275408/etfs-are-net-sellers-of-palantir-pltr-on-monday",
+              "source": "GuruFocus"
+            },
+            {
+              "title": "Michael Burry’s New Broadcom (AVGO) Bet Could Be Timely",
+              "url": "https://www.theglobeandmail.com/investing/markets/stocks/ANT/pressreleases/9477084/michael-burrys-new-broadcom-avgo-bet-could-be-timely/",
+              "source": "The Globe and Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn-qjulYVde1mqhmURMG00hb8Q4dC7m_kyHd6tK3jEXoEAAAg1OrnsjKt6hxw",
+          "imageSource": "GuruFocus"
+        },
+        {
+          "title": "ice",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T14:50:00.000Z",
+          "news": [
+            {
+              "title": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+              "url": "https://www.cnn.com/2026/12/30/us/san-antonio-ice-shooting-stroke",
+              "source": "CNN"
+            },
+            {
+              "title": "Man shot by ICE agent in San Antonio suffers stroke in hospital, lawyer says",
+              "url": "https://www.cbsnews.com/news/man-shot-ice-agent-san-antonio-suffers-stroke-hospital-laywers/",
+              "source": "CBS News"
+            },
+            {
+              "title": "Man shot by ICE in San Antonio suffered stroke, attorney says",
+              "url": "https://abcnews.com/US/man-shot-ice-san-antonio-suffered-stroke-attorney/story?id=139243646",
+              "source": "ABC News - Breaking News, Latest News and Videos"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRazR8Le85YlIdIsKU8iXikGsPit9dKWSVhjE2YKaLausN_a6-FDC7U8RztaFA",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "seth rogen",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T14:40:00.000Z",
+          "news": [
+            {
+              "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+              "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Joyce Carol Oates Body Shames Seth Rogen, and Then Claps Back at His Mom",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/joyce-carol-body-shame-seth-rogen-the-invite-1236786768/",
+              "source": "The Hollywood Reporter"
+            },
+            {
+              "title": "Seth Rogen: Mom Slams Joyce Carol Oates for Calling Him 'Unattractive'",
+              "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/",
+              "source": "Variety"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFxM9449NvebxKA4oKTeqojRZBtGe_VMKOWsQxKtTWyfUBGzynNs_e6vsQgh8",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "lily rose depp",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T14:40:00.000Z",
+          "news": [
+            {
+              "title": "Satanism, Cannibalism And Brutal Violence: Why CBFC Refused Certification To Aaron Taylor-Johnson’s Werwulf",
+              "url": "https://www.news18.com/movies/hollywood/satanism-cannibalism-and-brutal-violence-why-cbfc-refused-certification-to-aaron-taylor-johnsons-werwulf-10489552.html",
+              "source": "News18"
+            },
+            {
+              "title": "Hollywood film 'Werwulf' denied release in India | 'Werwulf' opened in US cinemas on Christmas Day | Inshorts",
+              "url": "https://inshorts.com/en/news/hollywood-film--werwulf--denied-release-in-india-1798633042990",
+              "source": "Inshorts"
+            },
+            {
+              "title": "Artist Sujit Das honoured by Droupadi Murmu for preserving manuscript",
+              "url": "https://www.mid-day.com/text-shots/assam-artist-sujit-das-honoured-by-president-droupadi-murmu-at-rashtrapati-bhavan-for-preserving-traditional-manuscript-painting-23666130",
+              "source": "Mid-Day"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyoHGFPpc-aofay40pRo1U4ZkNUkWx43o2EQXI05c3e13XpE9LtXshgMPzAxU",
+          "imageSource": "News18"
+        },
+        {
+          "title": "lindsay clancy",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T14:30:00.000Z",
+          "news": [
+            {
+              "title": "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing",
+              "url": "https://abcnews.com/US/prosecutors-lindsay-clancy-trial-ban-livestreaming-limit-pink/story?id=139160817",
+              "source": "ABC News - Breaking News, Latest News and Videos"
+            },
+            {
+              "title": "‘Who decided what would not be done?’: Lindsay Clancy’s defense demands police records",
+              "url": "https://www.courttv.com/news/who-decided-what-would-not-be-done-lindsay-clancys-defense-demands-police-records/",
+              "source": "Court TV"
+            },
+            {
+              "title": "Lindsay Clancy returns to court as prosecutors seek to bar livestreaming March retrial",
+              "url": "https://www.ctvnews.ca/world/article/lindsay-clancy-returns-to-court-as-prosecutors-seek-to-bar-livestreaming-march-retrial/",
+              "source": "CTV News"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSkdujXSiWF-h5Az3Y9kt8Bs8hqmrBN6dBT10QP02jL9tRe0WlQqIG_cELPMdE",
+          "imageSource": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "gucci",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T14:30:00.000Z",
+          "news": [
+            {
+              "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+              "url": "https://www.bbc.com/news/articles/c68jj04n48meo",
+              "source": "BBC"
+            },
+            {
+              "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+              "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+              "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+              "source": "Financial Times"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2bJ4nM8F20dlJ73_XPnlOhrHQy4BnqPwAIeo4Y_5NAdx9b4tA-edZ4MhNs1c",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "squalid home",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T14:30:00.000Z",
+          "news": [
+            {
+              "title": "Doncaster family sentenced for keeping 84 dogs in squalor",
+              "url": "https://www.bbc.com/news/articles/c9vg2z41vn68o",
+              "source": "BBC"
+            },
+            {
+              "title": "Family sentenced for neglecting 84 dogs kept in 'filthy and squalid' South Yorkshire home",
+              "url": "https://news.sky.com/story/family-sentenced-for-neglecting-84-dogs-kept-in-filthy-and-squalid-south-yorkshire-home-13628599",
+              "source": "Sky News"
+            },
+            {
+              "title": "Family sentenced after 84 dogs and two cats found living in filth at squalid home",
+              "url": "https://www.independent.co.uk/news/uk/home-news/doncaster-tickhill-rspca-david-parkes-b3110122.html",
+              "source": "The Independent"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqs3OJtru_kDxeWRet32VYN5NftUxCgn02G_7SRnne7DMinWB56sDiD5-CXSM",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "dina eastwood",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-30T14:20:00.000Z",
+          "news": [
+            {
+              "title": "Dina Ruiz Reflects on Her ‘Magical’ Marriage to Clint Eastwood After His Passing",
+              "url": "https://people.com/dina-ruiz-reflects-on-magical-marriage-clint-eastwood-after-his-passing-12429774",
+              "source": "People.com"
+            },
+            {
+              "title": "Our top 10 things to watch in the stock market Wednesday",
+              "url": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Clint Eastwood’s Ex-Wife Dina Ruiz Remembers Marriage as ‘Incredibly Magical’",
+              "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dina-ruiz-tribute-marriage-ex-wife-1235685033/",
+              "source": "Rolling Stone"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzJuEmQ0cFiMffqyLv_7BA4VqYHF7vo53PpXC2djLVR8gL2D8uZDJln5VDbnM",
+          "imageSource": "People.com"
+        }
+      ]
     }
   ]
 }
