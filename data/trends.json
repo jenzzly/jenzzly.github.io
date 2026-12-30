@@ -1,6 +1,6 @@
 {
   "source": "Google Trends RSS and YouTube Data API",
-  "generatedAt": "2026-12-30T15:25:50.006Z",
+  "generatedAt": "2026-12-30T21:31:51.866Z",
   "countries": {
     "RW": {
       "name": "Rwanda",
@@ -25,7 +25,7 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/ET.json",
       "youtubeUpdatedAt": null,
@@ -45,234 +45,14 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/TZ.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
       "xError": ""
-    },
-    "DE": {
-      "name": "Germany",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/DE.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "BR": {
-      "name": "Brazil",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/BR.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "data/feeds/x/BR.json",
-      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
-      "xError": ""
-    },
-    "AR": {
-      "name": "Argentina",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/AR.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "MX": {
-      "name": "Mexico",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/MX.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "FR": {
-      "name": "France",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/FR.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "data/feeds/x/FR.json",
-      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
-      "xError": ""
-    },
-    "GH": {
-      "name": "Ghana",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/GH.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "SA": {
-      "name": "Saudi Arabia",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/SA.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "ES": {
-      "name": "Spain",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/ES.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "CA": {
-      "name": "Canada",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/CA.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "VN": {
-      "name": "Vietnam",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/VN.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "NG": {
-      "name": "Nigeria",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/NG.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": "No available credits!"
     },
     "CO": {
       "name": "Colombia",
@@ -285,10 +65,10 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/CO.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
@@ -305,10 +85,30 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/US.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/GB.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
@@ -325,10 +125,50 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/BE.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "ES": {
+      "name": "Spain",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/ES.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "CA": {
+      "name": "Canada",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/CA.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
@@ -345,17 +185,17 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/ID.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
       "xError": ""
     },
-    "AU": {
-      "name": "Australia",
+    "GH": {
+      "name": "Ghana",
       "googleDays": [
         "2026-12-30",
         "2026-12-29",
@@ -365,170 +205,10 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
-      "youtubePath": "data/feeds/youtube/AU.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "IN": {
-      "name": "India",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/IN.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": "No available credits!"
-    },
-    "TH": {
-      "name": "Thailand",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/TH.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "PK": {
-      "name": "Pakistan",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/PK.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "GB": {
-      "name": "United Kingdom",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/GB.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": "No available credits!"
-    },
-    "RU": {
-      "name": "Russia",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/RU.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "TR": {
-      "name": "Türkiye",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/TR.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "EG": {
-      "name": "Egypt",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/EG.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "youtubeError": "",
-      "xPath": "",
-      "xUpdatedAt": null,
-      "xError": ""
-    },
-    "IT": {
-      "name": "Italy",
-      "googleDays": [
-        "2026-12-30",
-        "2026-12-29",
-        "2026-12-28",
-        "2026-12-27",
-        "2026-12-26",
-        "2026-12-25",
-        "2026-12-24"
-      ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
-      "googleError": "",
-      "youtubePath": "data/feeds/youtube/IT.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubePath": "data/feeds/youtube/GH.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
@@ -545,10 +225,230 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/KR.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "AR": {
+      "name": "Argentina",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/AR.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "ZA": {
+      "name": "South Africa",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/ZA.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
+    },
+    "NG": {
+      "name": "Nigeria",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/NG.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": "No available credits!"
+    },
+    "FR": {
+      "name": "France",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/FR.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "data/feeds/x/FR.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
+      "xError": ""
+    },
+    "MX": {
+      "name": "Mexico",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/MX.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "DE": {
+      "name": "Germany",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/DE.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "AU": {
+      "name": "Australia",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/AU.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "IT": {
+      "name": "Italy",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/IT.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "HK": {
+      "name": "Hong Kong",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/HK.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "VN": {
+      "name": "Vietnam",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/VN.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "PK": {
+      "name": "Pakistan",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/PK.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
@@ -565,17 +465,17 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/KE.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
       "xError": "No available credits!"
     },
-    "ZA": {
-      "name": "South Africa",
+    "IN": {
+      "name": "India",
       "googleDays": [
         "2026-12-30",
         "2026-12-29",
@@ -585,14 +485,94 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
-      "youtubePath": "data/feeds/youtube/ZA.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubePath": "data/feeds/youtube/IN.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
       "xError": "No available credits!"
+    },
+    "BR": {
+      "name": "Brazil",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/BR.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "data/feeds/x/BR.json",
+      "xUpdatedAt": "2026-12-22T21:59:45.631Z",
+      "xError": ""
+    },
+    "EG": {
+      "name": "Egypt",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/EG.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "TH": {
+      "name": "Thailand",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/TH.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "SA": {
+      "name": "Saudi Arabia",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/SA.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
     },
     "JP": {
       "name": "Japan",
@@ -605,17 +585,17 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
       "youtubePath": "data/feeds/youtube/JP.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "data/feeds/x/JP.json",
       "xUpdatedAt": "2026-12-22T21:59:45.631Z",
       "xError": ""
     },
-    "HK": {
-      "name": "Hong Kong",
+    "TR": {
+      "name": "Türkiye",
       "googleDays": [
         "2026-12-30",
         "2026-12-29",
@@ -625,10 +605,30 @@
         "2026-12-25",
         "2026-12-24"
       ],
-      "googleUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
       "googleError": "",
-      "youtubePath": "data/feeds/youtube/HK.json",
-      "youtubeUpdatedAt": "2026-12-30T15:25:50.006Z",
+      "youtubePath": "data/feeds/youtube/TR.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "youtubeError": "",
+      "xPath": "",
+      "xUpdatedAt": null,
+      "xError": ""
+    },
+    "RU": {
+      "name": "Russia",
+      "googleDays": [
+        "2026-12-30",
+        "2026-12-29",
+        "2026-12-28",
+        "2026-12-27",
+        "2026-12-26",
+        "2026-12-25",
+        "2026-12-24"
+      ],
+      "googleUpdatedAt": "2026-12-30T21:31:51.866Z",
+      "googleError": "",
+      "youtubePath": "data/feeds/youtube/RU.json",
+      "youtubeUpdatedAt": "2026-12-30T21:31:51.866Z",
       "youtubeError": "",
       "xPath": "",
       "xUpdatedAt": null,
