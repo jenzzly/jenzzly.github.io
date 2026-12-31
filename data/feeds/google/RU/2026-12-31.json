@@ -238,6 +238,243 @@
           "imageSource": "NHL.RU"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-31T09:39:32.735Z",
+      "items": [
+        {
+          "title": "пещера",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Обвал заблокировал туристов в пещере в Красноярском крае",
+              "url": "https://vfokuse.mail.ru/news/69658465-obval-zablokiroval-turistov-v-peshere-v-krasnoyarskom-krae/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Застрявшие в пещере российские туристы рискуют встретить Новый год там",
+              "url": "https://ura.news/news/1053157939",
+              "source": "URA.RU"
+            },
+            {
+              "title": "В красноярской пещере обвалился грунт, внутри 11 человек",
+              "url": "https://www.interfax.ru/russia/1139939",
+              "source": "Интерфакс"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRCW429NpeRFXkIwUqnypO50E0VkZG0ZgGsbrnfviyvFv1laFSzt94pm6f51Yo",
+          "imageSource": "ВФокусе Mail"
+        },
+        {
+          "title": "хакер",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-31T09:20:00.000Z",
+          "news": [
+            {
+              "title": "У Google украли код передовых моделей искусственного интеллекта",
+              "url": "https://www.bbc.com/russian/articles/cwj00z4eml24o",
+              "source": "BBC"
+            },
+            {
+              "title": "Anthropic заявила о предотвращении кибератаки на фоне раскрытия Google кражи кода моделей ИИ",
+              "url": "https://ru.euronews.com/2026/12/31/anthropic-blocks-attempted-cyberattack-following-theft-of-google-ai-code",
+              "source": "Euronews.com"
+            },
+            {
+              "title": "Google что-то недоговаривает — хакер мог украсть не только код Gemini, но и «мозги» нейросетей",
+              "url": "https://3dnews.ru/1153298/google-chtoto-nedogovarivaet-haker-mog-ukrast-ne-tolko-kod-gemini-no-i-mozgi-neyrosetey",
+              "source": "3DNews"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHTZiA5QrMkkeAJZNlhFSszwbTdrYOGu-4FUvxHjw0h2NXcgwiVITCop_ebLU",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "гергиев",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T09:20:00.000Z",
+          "news": []
+        },
+        {
+          "title": "пловец",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T09:10:00.000Z",
+          "news": [
+            {
+              "title": "Пловец Корнев объяснил отказ от переезда в США к тренеру Фелпса и Маршана",
+              "url": "https://www.sport.ru/other/plovets-kornev-obyyasnil-otkaz-ot-pereezda-v-ssha-k-treneru-felpsa-i-marshana/article667450/",
+              "source": "Sport.ru"
+            },
+            {
+              "title": "Пятикратный чемпион мира по плаванию Корнев рассказал в шоу \"Дайте сказать!\" о пути к вершине",
+              "url": "https://ruposters.ru/news/29-12-2026/pyatikratnii-chempion-plavaniyu-kornev-rasskazal-daite-skazat-vershine",
+              "source": "Ruposters.ru"
+            },
+            {
+              "title": "Корнев раскрыл, в чём состоит преимущество зарубежных спортсменов",
+              "url": "https://www.championat.ru/other/news-6758454-kornev-raskryl-v-chyom-sostoit-preimuschestvo-zarubezhnyh-sportsmenov.html",
+              "source": "https://www.championat.ru/"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBpTQestOsMN4j-NXSa8CodWr-eMXh7uYAD_rtzrPzMEGbtGBiizMYWaX_V9k",
+          "imageSource": "Sport.ru"
+        },
+        {
+          "title": "metro 2039",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-31T09:00:00.000Z",
+          "news": [
+            {
+              "title": "Разработчика игр Metro в РФ признали нежелательной организацией",
+              "url": "https://www.svoboda.org/a/razrabotchika-igr-metro-v-rf-priznali-nezhelateljnoy-organizatsiey/33930002.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "Разработчика Metro 2039 признали нежелательной организацией — чем это грозит для российских игроков",
+              "url": "https://3dnews.ru/1153227/razrabotchika-metro-2039-priznali-negelatelnoy-organizatsiey-chem-eto-grozit-dlya-rossiyskih-igrokov",
+              "source": "3DNews"
+            },
+            {
+              "title": "Разработчика компьютерных игр о постапокалипсисе в Москве после ядерной войны признали нежелательной организацией",
+              "url": "https://ru.themoscowtimes.com/2026/12/29/razrabotchika-kompyuternyh-igr-o-postapokalipsise-v-moskve-posle-yadernoy-voyny-a815180",
+              "source": "Русская служба The Moscow Times"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTciyTnA2XnMB_RDS6h1DlYvpApyxrY4bUHATor8tTLaK7aReHpyC74RAufAyc",
+          "imageSource": "Радио Свобода"
+        },
+        {
+          "title": "маурисио почеттино",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T08:50:00.000Z",
+          "news": [
+            {
+              "title": "Почеттино: «Манчестер Юнайтед» нуждается в трансферах, несмотря на победы»",
+              "url": "https://matchtv.ru/football/transfery/matchtvnews_NI2400977_Pochettino_Manchester_Junajted_nuzhdajetsa_v_transferah_nesmotra_na_pobedy",
+              "source": "Матч ТВ"
+            },
+            {
+              "title": "Почеттино заявил, что хочет видеть новичков в «Манчестер Юнайтед» как можно скорее",
+              "url": "https://sport24.ru/football/news-909358-pochettino-zayavil-chto-khochet-videt-novichkov-v-manchester-yunayted-kak-mozhno-skoreye",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "Почеттино: \"Юнайтед\" по-прежнему нуждается в приобретениях\"",
+              "url": "https://fapl.ru/posts/126596/",
+              "source": "FAPL.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbFEBNraYFc9X1_tJ7CyHiS5lumDEJrWvGr-oIq7HjrB1NdERRPsR9wsHpEiI",
+          "imageSource": "Матч ТВ"
+        },
+        {
+          "title": "марго робби",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T08:40:00.000Z",
+          "news": [
+            {
+              "title": "Марго Робби возглавит новых \"Пиратов Карибского моря\" вместе с Джонни Деппом",
+              "url": "https://www.kinonews.ru/news_144956/",
+              "source": "KinoNews.ru"
+            },
+            {
+              "title": "Джонни Депп всё ближе к возвращению к «Пиратам Карибского моря»",
+              "url": "https://kanobu.ru/news/dzhonni-depp-vsyo-blizhe-k-vozvrascheniyu-k-piratam-karibskogo-morya-516792/",
+              "source": "Канобу"
+            },
+            {
+              "title": "В шестых «Пиратах Карибского моря» с Марго Робби Джонни Деппу отведут второстепенную роль",
+              "url": "https://www.ixbt.com/live/movie/v-shestyh-piratah-karibskogo-morya-s-margo-robbi-dzhonni-deppu-otvedut-vtorostepennuyu-rol.html",
+              "source": "iXBT.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlGnd4DPiC9UxzVhmNAZyf7xbokNGP4IsuauV-xU_sA5fv6b3HPHSIgZRPW80",
+          "imageSource": "KinoNews.ru"
+        },
+        {
+          "title": "геннадий онищенко",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T08:20:00.000Z",
+          "news": [
+            {
+              "title": "В Госдуме ответили на предложение заставить россиян работать со 2 января",
+              "url": "https://ura.news/news/1053157837",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Идею Геннадия Онищенко работать всегда со 2 января раскритиковали",
+              "url": "https://ura.news/news/1053157928",
+              "source": "URA.RU"
+            },
+            {
+              "title": "В Госдуме не оценили предложение Онищенко отдыхать один день на Новый год",
+              "url": "https://www.rtvi.com/news/v-gosdume-ne-oczenili-predlozhenie-onishhenko-otdyhat-odin-den-na-novyj-god/",
+              "source": "RTVI"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5fA25H_s9S6GchRJpM35aPRqDIKAzDgTx2BGAGpVvISqyHg_MuZk_JZqlxAE",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "мария захарова",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-31T08:10:00.000Z",
+          "news": [
+            {
+              "title": "Захарова сделала заявление насчет спутниковой программы России",
+              "url": "https://ura.news/news/1053157926",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Захарова отметила, что деятельность РФ в космосе не создает угроз другим ее участникам",
+              "url": "https://www.interfax.ru/russia/1139923",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "МИД предупредил об угрозах от новой космической стратегии США",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425400-kosmicheskuyu-ugrozoi",
+              "source": "Ведомости"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3CfCYk5Kp9LBB9pOEkQ0Xb1mlr4LaTbj-XTcyuOrlqVRHNOn_4Qyqfla1w7o",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "открытка с наступающим",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T07:50:00.000Z",
+          "news": [
+            {
+              "title": "50 ярких открыток «С Новым годом», чтобы отправить в WhatsApp*",
+              "url": "https://t-j.ru/new-year-today-cards/",
+              "source": "Т—Ж"
+            },
+            {
+              "title": "Мемы на 1 января: смешные открытки с Новым годом для чатов",
+              "url": "https://ura.news/articles/1053156721",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Мемы на 1 января: смешные открытки с Новым годом для чатов",
+              "url": "https://prospect.com.ru/news/7284131/memy-na-1-yanvarya-smeshnye-otkrytki-s-novym-godom-dlya-chatov.html",
+              "source": "prospect.com.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiGGWspQ9IHl-wsrI41cB_vNdy2RjYFkPB8y_9DkEGd1epWKIG51yTKNBFdg4",
+          "imageSource": "Т—Ж"
+        }
+      ]
     }
   ]
 }

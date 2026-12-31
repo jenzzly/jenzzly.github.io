@@ -220,6 +220,220 @@
           "imageSource": "The Guardian"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-31T09:39:32.735Z",
+      "items": [
+        {
+          "title": "real sporting",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T09:30:00.000Z",
+          "news": [
+            {
+              "title": "Jueves: venta prioritaria de entradas",
+              "url": "https://www.realsporting.com/noticias/sporting-fc-barcelona-venta-prioritaria-de-entradas",
+              "source": "Real Sporting"
+            },
+            {
+              "title": "Más de 22.500 sportinguistas se apuntan para retar al Barça y nuevos cambios en el calendario de venta de entradas",
+              "url": "https://www.lne.es/sporting/2026/12/29/22-500-sportinguistas-apuntan-retar-137921811.html",
+              "source": "La Nueva España"
+            },
+            {
+              "title": "El Sporting abre el periodo para adquirir las entradas de simpatizantes para el partido de Copa del Rey frente al Barcelona",
+              "url": "https://www.rtpa.es/noticias-deportes/2026-12-28/El-Sporting-abre-el-periodo-para-adquirir-las-entradas-de-simpatizantes-para-el-partido-de-Copa-del-Rey-frente-al-Barcelona_111798473646.html",
+              "source": "Radiotelevisión del Principado de Asturias"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHQh6fHmv48uVQuvnc58DNRjyYxC8J9ueL_Sq-yoBEJ8ECdFYe29b3Ccxg7A4",
+          "imageSource": "Real Sporting"
+        },
+        {
+          "title": "zubimendi",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T09:30:00.000Z",
+          "news": []
+        },
+        {
+          "title": "pensioen",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T09:30:00.000Z",
+          "news": [
+            {
+              "title": "Pensioenen van miljoenen Nederlanders flink omhoog door nieuw stelsel",
+              "url": "https://www.rtl.nl/nieuws/economie/artikel/5670918/flink-cashen-bij-het-nieuwe-pensioenstelsel",
+              "source": "RTL.nl"
+            },
+            {
+              "title": "Deze gepensioneerden krijgen in februari een brief met hun nieuwe maandbedrag",
+              "url": "https://www.homefinance.nl/nieuws-blog/2026/deze-gepensioneerden-krijgen-in-februari-een-brief-met-hun-nieuwe-maandbedrag-301972/",
+              "source": "HomeFinance.nl"
+            },
+            {
+              "title": "Pensioen stijgt in 2027 mogelijk flink, maar let op: dit kan gevolgen hebben voor bepaalde regelingen",
+              "url": "https://www.maxvandaag.nl/sessies/themas/geld-werk-recht/pensioen-stijgt-in-2027-mogelijk-flink-maar-let-op-dit-kan-gevolgen-hebben-voor-bepaalde-regelingen/",
+              "source": "MAX Vandaag"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdcvG4MPKZoLaoA0O08Cej8uD64sUHEpIh9Vt4el1Cv_UpnyDDSUvsDwZWucQ",
+          "imageSource": "RTL.nl"
+        },
+        {
+          "title": "notícia",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Relembre o que foi notícia no esporte local, nacional e internacional",
+              "url": "https://www.folhape.com.br/esportes/relembre-o-que-foi-noticia-no-esporte-local-nacional-e-internacional/532120/",
+              "source": "Folha de Pernambuco"
+            },
+            {
+              "title": "Queda de avião em prédio, mulher resgatada de penhasco, homem 'seduzido' por IA: 10 fatos de 2026 que marcaram a Grande BH",
+              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/30/queda-de-aviao-em-predio-mulher-resgatada-de-penhasco-homem-seduzido-por-ia-10-fatos-de-2026-que-marcaram-a-grande-bh.ghtml",
+              "source": "G1"
+            },
+            {
+              "title": "De enchentes a tragédias aéreas: relembre episódios que chocaram MG em 2026",
+              "url": "https://www.metropoles.com/minas-gerais/de-enchentes-a-tragedias-aereas-relembre-episodios-que-chocaram-mg-em-2026",
+              "source": "Metrópoles"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3eO07S56iPK5owJKs-6X2BAy-mS2JrdDqTGOGTIGCak0AgUoIQl0MQ4tZmDc",
+          "imageSource": "Folha de Pernambuco"
+        },
+        {
+          "title": "donald trump",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T09:00:00.000Z",
+          "news": [
+            {
+              "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
+              "url": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump",
+              "source": "CNN"
+            },
+            {
+              "title": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+              "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a",
+              "source": "AP News"
+            },
+            {
+              "title": "Likely Illegal, Hard to Stop",
+              "url": "https://www.theatlantic.com/national-security/2026/12/cuba-strikes-legality-trump-constraints/689992/",
+              "source": "The Atlantic"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2Sb72zqbpdy2OoTZXZSRNIgQvN2PMgdnB2FGLpbQLZdkFZYj6DP3_WHbxrZo",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "comité",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T08:50:00.000Z",
+          "news": [
+            {
+              "title": "Abascal prefiere negociar los presupuestos año a año y apoya que un comité de arbitraje vele por el pacto",
+              "url": "https://www.larazon.es/espana/abascal-prefiere-negociar-presupuestos-ano-ano-apoya-que-comite-arbitraje-vele-pacto_202612306b340a61e379b114e4e83000.html",
+              "source": "La Razón"
+            },
+            {
+              "title": "El Comité extraordinario del sector de seguridad privada y servicios auxiliares aprueba por unanimidad el nuevo Convenio Colectivo Estatal de Servicios Auxiliares",
+              "url": "https://www.fesmcugt.org/sectores/seguridad/noticias/actualidad/el-comite-extraordinario-del-sector-de-seguridad-privada-y-servicios-auxiliares-aprueba-por-unanimidad-el-nuevo-convenio-colectivo-estatal-de-servicios-auxiliares",
+              "source": "FeSMC - UGT"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnmYzmu7NoaVmdTA5vT5PyfywFJVV16W4zByp0eemL13CmDglcir7JJ4HufzA",
+          "imageSource": "La Razón"
+        },
+        {
+          "title": "la grossa de cap d any",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T08:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "fed",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T08:10:00.000Z",
+          "news": [
+            {
+              "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+              "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "Fed officials see 'gradual' rate hikes, but jumbo hikes are on the table for 2027",
+              "url": "https://finance.yahoo.com/economy/article/fed-officials-see-gradual-rate-hikes-but-jumbo-hikes-are-on-the-table-for-2027-195613350.html",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+              "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
+              "source": "CBS News"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRWN5GZaXJFj81ZqnpZ7XVlhP7KgF_TZfDwpHxMI9dWWroWI2FiTnJRH0LJXbs",
+          "imageSource": "CNBC"
+        },
+        {
+          "title": "silvester",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T08:10:00.000Z",
+          "news": [
+            {
+              "title": "Petition für Böllerverbot an Delmenhorster Oberbürgermeister Alexander Mittag adressiert",
+              "url": "https://delmenews.de/__trashed-7/",
+              "source": "DelmeNews"
+            },
+            {
+              "title": "Sprengung Neuhaus, Brauerei-Pleite – Top-Themen 2026 im Kreis Holzminden",
+              "url": "https://www.tah.de/lokales/holzminden-lk/sprengung-neuhaus-brauerei-pleite-top-themen-2026-im-kreis-holzminden-5O5JSSM4LZE4PFVSZ3AMMZPMOQ.html",
+              "source": "Täglicher Anzeiger Holzminden"
+            },
+            {
+              "title": "Musik im Hundehaus und Vorhänge bei den Katzen",
+              "url": "https://www.ovb-heimatzeitungen.de/stadt-rosenheim/2026/12/29/musik-im-hundehaus-und-vorhaenge-bei-den-katzen-2.ovb",
+              "source": "OVB Heimatzeitungen |"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1w-3U0oEl6NuaSmzhYlki2mRko6DIB6QyncXRlLpGqzCwUUsM29USYSFLwcQ",
+          "imageSource": "DelmeNews"
+        },
+        {
+          "title": "gabriel jesus",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T08:10:00.000Z",
+          "news": [
+            {
+              "title": "Haaland, the dream summer signing",
+              "url": "https://www.mundodeportivo.com/en/20261228/1004267418/haaland-the-dream-summer-signing.html",
+              "source": "Mundo Deportivo"
+            },
+            {
+              "title": "Erling Haaland to Barcelona: The transfer saga of 2027",
+              "url": "https://en.as.com/soccer/erling-haaland-to-barcelona-the-transfer-saga-of-2027-f202612-n/",
+              "source": "Diario AS"
+            },
+            {
+              "title": "¡Haaland to Barcelona! Robbie Keane sees Mbappé blocking Real Madrid move",
+              "url": "https://onefootball.com/en/news/haaland-to-barcelona-robbie-keane-sees-mbappe-blocking-real-madrid-move-44047524",
+              "source": "OneFootball"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQScXjIBfUZ99dXW6RSHM21PkRFEQMxT8JRLfcfAY2P26yI-4A2o3NJxDJpPj0",
+          "imageSource": "Mundo Deportivo"
+        }
+      ]
     }
   ]
 }
