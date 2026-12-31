@@ -491,6 +491,261 @@
           "imageSource": "BBC"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-31T17:36:41.451Z",
+      "items": [
+        {
+          "title": "happy new year",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Watch New Year's Eve celebrations live as world rings in 2027",
+              "url": "https://www.bbc.com/news/live/cw4gny1m62y3t",
+              "source": "BBC"
+            },
+            {
+              "title": "First nations welcome in 2027 as world celebrates a new year - WBBH",
+              "url": "https://www.gulfcoastnewsnow.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
+              "source": "Gulf Coast News and Weather"
+            },
+            {
+              "title": "In pictures: Ringing in 2027 around the world",
+              "url": "https://www.reutersconnect.com/collection/package/in-pictures-ringing-in-2027-around-the-world/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDM1BLRzAwMDEwNzc5MA",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbMY4ThKIaqQA_iSC4W41JDjqfs6gw_GRGymW44fBSayEP4VfInkMPjbSNUZ0",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "trade",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T16:50:00.000Z",
+          "news": [
+            {
+              "title": "African nation breaks trade records with world's top two economies as US surplus hits $562 million, China trade reaches $4 billion and yuan gains 4.9% against USD",
+              "url": "https://africa.businessinsider.com/local/markets/after-scoring-a-dollar562-million-trade-surplus-with-the-us-east-african-nation-sees/zywl3xp",
+              "source": "Business Insider Africa"
+            },
+            {
+              "title": "Ethiopia Turns USD 562 Million Trade Surplus with U.S. Despite AGOA Exclusion",
+              "url": "https://thereportermagazines.com/6620/ethiopia-turns-usd-562-million-trade-surplus-with-u-s-despite-agoa-exclusion/",
+              "source": "The Reporter Magazine"
+            },
+            {
+              "title": "Ethiopia Swings to 562.1 Mln US Dollars Trade Surplus With America as Exports Surge 68 Percent",
+              "url": "https://birrmetrics.com/ethiopia-swings-to-562-1-mln-us-dollars-trade-surplus-with-america-as-exports-surge-68-percent/",
+              "source": "Birr Metrics"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFneogUEhxIkcPqoLX4jLLV_TGLpeujqO3G2u-GpU0X5bM-2PBBKFTtx4Qq3Y",
+          "imageSource": "Business Insider Africa"
+        },
+        {
+          "title": "china",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T16:20:00.000Z",
+          "news": [
+            {
+              "title": "Trump signs legislation to ban Chinese cars from US market",
+              "url": "https://www.bbc.com/news/articles/cr622xg3x9z9o",
+              "source": "BBC"
+            },
+            {
+              "title": "Trump Signs Act Banning China-Linked Vehicles In US For At Least 15 Years, Beijing Reacts",
+              "url": "https://www.forbesmiddleeast.com/industry/automotive-and-ev/trump-signs-china-vehicle-ban-until-2042",
+              "source": "Forbes Middle East"
+            },
+            {
+              "title": "Chinese Car Ban Tops the 10 Stories That Changed EVs in 2026, Ranked",
+              "url": "https://evxl.co/2026/12/31/ev-industry-2026-year-in-review-10-stories/",
+              "source": "evxl.co"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGjFMTEbK7VP_QeoLKAPE6XsmICHgJRah-UCjX3CQR2sqnO2IB-wUaGClK27c",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "myles lewis-skelly",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T15:40:00.000Z",
+          "news": [
+            {
+              "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+              "url": "https://www.bbc.com/sport/football/articles/cx4gg2mj93lvo",
+              "source": "BBC"
+            },
+            {
+              "title": "Myles Lewis-Skelly: Arsenal boss Mikel Arteta will not let England midfielder go in January despite lack of action",
+              "url": "https://www.skysports.com/football/news/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "Arteta responds to Arsenal fans chanting for Myles Lewis-Skelly and explains squad omission",
+              "url": "https://m.dongqiudi.com/en/news/563988",
+              "source": "懂球帝"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxuQw1o832yA6zTwPq5t9jpzKM_1tDsQ2SqXqG9M3HCt1JC5FXMJ-7NL3iBpg",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "max dowman",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T15:20:00.000Z",
+          "news": [
+            {
+              "title": "Arsenal news: Max Dowman signs first professional contract with Gunners",
+              "url": "https://www.bbc.com/sport/football/articles/crq55z5j50vjo",
+              "source": "BBC"
+            },
+            {
+              "title": "Max Dowman signs long-term professional contract",
+              "url": "https://www.arsenal.com/news/max-dowman-signs-long-term-professional-contract-aL1Nb9Z1SiD3",
+              "source": "Arsenal.com"
+            },
+            {
+              "title": "Max Dowman: Arsenal midfielder signs first professional contract with Gunners after turning 17",
+              "url": "https://www.skysports.com/football/news/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+              "source": "Sky Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEOKbdXVM8JVsEqRdM3eVt8g1pj7HXT3v-D23PVhQNmsbWQ5nCvbjv5B7zWFY",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "al-ettifaq vs al-fayha",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T13:40:00.000Z",
+          "news": [
+            {
+              "title": "No winter signings: Papas puts Al-Ettifaq to a tough test",
+              "url": "https://www.goal.com/en/news/no-winter-signings-papas-puts-al-ettifaq-to-a-tough-test/bltc8c56c323afa364f",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Al-Fayha: matches, results and players",
+              "url": "https://www.tufutbolero.com/en/team/al-fayha",
+              "source": "Tu Futbolero"
+            },
+            {
+              "title": "Carille: Our goal is to return with three points f… | Yalla Shoot",
+              "url": "https://www.ysscores.com/en/news/14137633/carille-our-goal-is-to-return-with-three-points-from-al-ettifaqs-stadium",
+              "source": "YSscores"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTBBE31RPM7j0sCXd-8vkVMXZ3MN_3xhkZem50uaXF-nApUbo4FsJAXCx7Gq0M",
+          "imageSource": "Goal.com"
+        },
+        {
+          "title": "bank",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-31T11:40:00.000Z",
+          "news": [
+            {
+              "title": "Three Dutch banks limit service due to cybersecurity threats",
+              "url": "https://www.reuters.com/legal/litigation/three-dutch-banks-limit-service-due-cybersecurity-threats-2026-12-29/",
+              "source": "Reuters"
+            },
+            {
+              "title": "European banks shut off online services as cyberattacks surge",
+              "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+              "source": "The Record from Recorded Future News"
+            },
+            {
+              "title": "Dutch Banks Facing ‘Sharp Increase’ in Cyber Incidents, DNB Says",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-31/dutch-banks-facing-sharp-increase-in-cyber-incidents-dnb-says",
+              "source": "Bloomberg.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQsHXWna8MsNEO2hq7rmoEB3z9g2FKrVW5eXsMSOF2u0Yg5MUpyGRFnl66-i4M",
+          "imageSource": "Reuters"
+        },
+        {
+          "title": "sudan",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-31T07:50:00.000Z",
+          "news": [
+            {
+              "title": "Ethiopia says Sudan shelling killed scores of civilians in border town",
+              "url": "https://www.reuters.com/world/africa/ethiopia-says-sudan-shelling-killed-scores-civilians-border-town-2026-12-31/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Why does Gadarif matter in Sudan’s war?",
+              "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "Sudan’s Somoud alliance urges AU, IGAD action on war spillover",
+              "url": "https://sudantribune.com/article/322953",
+              "source": "Sudan Tribune"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQDXoiv6a7crCV_k9Qu-GRxrSYdEVtGVyxK_y0RPqqPgfbS48Wb2yXyQzsnzt8",
+          "imageSource": "Al Jazeera"
+        },
+        {
+          "title": "aston villa vs liverpool f.c. standings",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-30T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
+              "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa",
+              "source": "Liverpool FC"
+            },
+            {
+              "title": "Aston Villa vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+              "url": "https://www.skysports.com/football/live-blog/13610577/aston-villa-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "Confirmed Liverpool XI vs. Aston Villa: 4 changes, Wirtz starts, no Van Dijk",
+              "url": "https://www.thisisanfield.com/2026/12/confirmed-liverpool-xi-vs-aston-villa-premier-league/",
+              "source": "This Is Anfield"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtnOHKudBXODHWoFtbox7tHVv8KK93SOzZRYlO2Y1NJ-qpRKFBM5Xxswmy-IU",
+          "imageSource": "Liverpool FC"
+        },
+        {
+          "title": "brentford",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T21:50:00.000Z",
+          "news": [
+            {
+              "title": "Match recap & highlights - Crystal Palace 0-2 Bournemouth",
+              "url": "https://www.skysports.com/football/live-blog/13610545/crystal-palace-vs-bournemouth-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "Igor Thiago to score anytime vs Crystal Palace: Why 6/5 (2.20) carries value",
+              "url": "https://footballwhispers.com/blog/igor-thiago-to-score-anytime-vs-crystal-palace-why-carries-value/",
+              "source": "Football Whispers"
+            },
+            {
+              "title": "Thomas Frank press conference: Brentford vs Crystal Palace",
+              "url": "https://www.bbc.com/sport/football/articles/c8lyy5xw6vlvo",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSEfnMJ9KTL-ODGZ7msof1EgFKErMc0eK5xSklANZ8sI3i8TqCYUGYJQzyN8kQ",
+          "imageSource": "Sky Sports"
+        }
+      ]
     }
   ]
 }

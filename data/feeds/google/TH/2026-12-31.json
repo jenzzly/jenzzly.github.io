@@ -511,6 +511,261 @@
           "imageSource": "苗栗時報"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-31T17:36:41.451Z",
+      "items": [
+        {
+          "title": "gemini",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-31T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Google says the Gemini hack was material. It hasn’t said why",
+              "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "The AI Story Is Getting Weird",
+              "url": "https://www.bloomberg.com/news/newsletters/2026-12-31/the-ai-story-is-getting-weird",
+              "source": "Bloomberg.com"
+            },
+            {
+              "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+              "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+              "source": "Reuters"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTD7SNcpnt3qd_fGx_6PkSDw11Kw-zBt_NpzDNqLrwcUnwLp_EioYrMOaOrZW4",
+          "imageSource": "CNBC"
+        },
+        {
+          "title": "new year's day",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-31T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Retailers and Banks Adjust Hours for New Year's Eve 2026",
+              "url": "https://cwibc.co.id/en/new-years-eve-store-hours-2026",
+              "source": "cwibc.co.id"
+            },
+            {
+              "title": "Is Aldi open on New Year's Day 2027?",
+              "url": "https://www.aol.com/articles/aldi-open-years-day-2027-050000000.html",
+              "source": "AOL.com"
+            },
+            {
+              "title": "What’s open in Florida for last-minute shopping on New Year’s Eve?",
+              "url": "https://www.news-press.com/story/grocery/stores/2026/12/31/new-years-eve-grocery-stores-pharmacies-open-florida/93233434007/",
+              "source": "The News-Press"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS6W7TjwsA3HnaUghWr93Y84YzxYHoltBhQSLRLShVt6YHY-BNBxAC-JtAL5Z8",
+          "imageSource": "cwibc.co.id"
+        },
+        {
+          "title": "อัล อิติตฮัด (ซาอุฯ) พบ อัล ทาวอน",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Preview: Al Ittihad vs Al-Taawoun - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-taawoun-prediction-team-news-lineups_612050.html",
+              "source": "Sports Mole"
+            },
+            {
+              "title": "Doubts surround Mukhtar Ali's readiness ahead of A… | Yalla Shoot",
+              "url": "https://www.ysscores.com/en/news/14137738/doubts-surround-mukhtar-alis-readiness-ahead-of-al-ittihad-and-al-taawoun-clash",
+              "source": "YSscores"
+            },
+            {
+              "title": "Al Taawoun Lose El Bahraoui for Al Ittihad Clash",
+              "url": "https://cwibc.co.id/en/al-taawoun-el-bahraoui-absence",
+              "source": "cwibc.co.id"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ-OVyNRKeWQHAZB1tw9HKmZyEQ72znRckh8BraU2qytGIzQX2Q7YAME2o8TN8",
+          "imageSource": "Sports Mole"
+        },
+        {
+          "title": "วันปีใหม่",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-31T17:00:00.000Z",
+          "news": [
+            {
+              "title": "คำกล่าวอวยพรปีใหม่ 2570",
+              "url": "https://www.thaipbs.or.th/program/catchup/144402",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "อำลาปีเก่า “ม้าแกลบ” สู่ปีใหม่ “แพะทองคำ”",
+              "url": "https://www.thairath.co.th/news/local/2981173",
+              "source": "Thairath.co.th"
+            },
+            {
+              "title": "คิด เขียน คุย : ส่งท้ายปีเก่าต้อนรับปีใหม่ 2570",
+              "url": "https://www.naewna.com/n/politics/305476/",
+              "source": "แนวหน้า"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTc9x7c6ODA7rluQAEadM2Dcsh6uQ2K2usxt8Q_De7YIptqCTNGaPv6znw2OCs",
+          "imageSource": "Thai PBS"
+        },
+        {
+          "title": "tv online",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T17:00:00.000Z",
+          "news": [
+            {
+              "title": "I found a new way to watch free live TV channels, and it's not Roku, Plex, or Tubi",
+              "url": "https://www.pocket-lint.com/new-way-to-watch-free-live-tv-channels-and-its-not-roku-plex-or-tubi/",
+              "source": "Pocket-lint"
+            },
+            {
+              "title": "Skip Disney+ And Netflix, Try This Streaming Alternative To Save Money",
+              "url": "https://www.bgr.com/2355957/skip-netflix-disney-plus-try-alternative-app-pluto-tv/",
+              "source": "BGR"
+            },
+            {
+              "title": "I've used Plex for years, but I can't believe I slept on its live TV feature for so long",
+              "url": "https://www.xda-developers.com/i-used-plex-for-years-but-slept-on-live-tv-feature/",
+              "source": "XDA"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8XMA95HSuN0DMMXxoSJsKR46JKoVXM0qqcNbyu4_DXId0Ls11_lVJXEd7gnw",
+          "imageSource": "Pocket-lint"
+        },
+        {
+          "title": "ช่อง3",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T16:50:00.000Z",
+          "news": [
+            {
+              "title": "ข่าวเป็นข่าว | 31 ธันวาคม 2569 | FULL | TOP NEWS",
+              "url": "https://www.topnews.co.th/programs/1789297",
+              "source": "www.topnews.co.th"
+            },
+            {
+              "title": "คลิปเต็มรายการเรื่องเด่นเย็นนี้ 31 ธันวาคม 2569",
+              "url": "https://ch3plus.com/news/fullprogram/ruangden/477364",
+              "source": "ช่อง3"
+            },
+            {
+              "title": "สรุป 5 ข่าวเด่นในประเทศไทย ประจำวันพฤหัสบดีที่ 31 ธันวาคม 2569",
+              "url": "https://www.banmuang.co.th/news/politic/503127",
+              "source": "banmuang.co.th"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR70auhg-u0mB0OEF67LbXjCnPZ7cJCeMH_mST_BnYUBF25qaNJQ9_0DuoUAH4",
+          "imageSource": "www.topnews.co.th"
+        },
+        {
+          "title": "epic game",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T16:30:00.000Z",
+          "news": [
+            {
+              "title": "Tim Sweeney Says Game Developers Have \"A Few Months\" to Adapt to AI, Not Years",
+              "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years",
+              "source": "80 Level"
+            },
+            {
+              "title": "Epic Games Boss Says He Believes AI Won’t Lead To Quantity Over Quality In Gaming",
+              "url": "https://tech4gamers.com/epic-games-boss-on-ai-games/",
+              "source": "Tech4Gamers"
+            },
+            {
+              "title": "Tim Sweeney Says AI-Powered Studios Will Outpace Legacy Rivals and 'AI Slop' Alike",
+              "url": "https://finance.biggo.com/news/a727cae6-c8d1-4df4-9154-95dc7f4bdb48",
+              "source": "BigGo Finance"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8TY1lCNNNLa1tcyyclU3BAjceuRHaPE3MoQiy7XOunFakheXoL2TO_MB1ff0",
+          "imageSource": "80 Level"
+        },
+        {
+          "title": "ten",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T16:30:00.000Z",
+          "news": [
+            {
+              "title": "Former All-Big Ten Northwestern Star Making Case for More NBA Minutes",
+              "url": "https://roundtable.io/sports/ncaa/northwestern/mbb/former-all-big-ten-northwestern-star-making-case-for-more-nba-minutes",
+              "source": "roundtable.io"
+            },
+            {
+              "title": "Clippers Coach Gives Massive Praise to Former Northwestern Star Martinelli",
+              "url": "https://roundtable.io/sports/ncaa/northwestern/mbb/clippers-coach-gives-massive-praise-to-former-northwestern-star-martinelli",
+              "source": "roundtable.io"
+            },
+            {
+              "title": "The winner is Dan Shaughnessy, I guess.",
+              "url": "https://www.bostonglobe.com/2026/12/31/lifestyle/top-ten-love-letters/",
+              "source": "The Boston Globe"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBHQx8k5lsKxE4QRI6cfgcBkScgqWHwtctAdgbAjIQEUB6XjhJQhEjqaRRRmQ",
+          "imageSource": "roundtable.io"
+        },
+        {
+          "title": "bus",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T15:30:00.000Z",
+          "news": [
+            {
+              "title": "Tour Bus Crash in Turkey Kills at Least 23",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Turkish Tour Bus Crashes in Snow-Filled Ditch, Killing 23",
+              "url": "https://www.newser.com/story/402542/turkish-tour-bus-crashes-in-snow-filled-ditch-killing-23.html",
+              "source": "Newser"
+            },
+            {
+              "title": "At least 23 killed after tourist bus plunges off cliff in Turkey",
+              "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
+              "source": "NBC News"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcLOx-wLMoMteuNPFLF5hcbaVcMp7skIPZixnxL9SO_NXT_rPym-mi8YApAdE",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "time",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-31T14:50:00.000Z",
+          "news": [
+            {
+              "title": "Weather Updates",
+              "url": "https://tournamentofroses.com/weather-updates/",
+              "source": "Tournament of Roses"
+            },
+            {
+              "title": "Rain soaks Rose Parade route ahead of historic postponement",
+              "url": "https://abc7.com/videoClip/20213420/",
+              "source": "ABC7 Los Angeles"
+            },
+            {
+              "title": "California storm is a New Year's high risk flood danger for L.A.",
+              "url": "https://weather.com/2026/12/31/forecast/regional/california-storm-new-years-flood-danger",
+              "source": "The Weather Channel"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsQ43sp8BXPyuTiPkFg67y-IJTGAlnO4pJPrBAw6_JwjwiVZ3-CDrPWyEWL74",
+          "imageSource": "Tournament of Roses"
+        }
+      ]
     }
   ]
 }
