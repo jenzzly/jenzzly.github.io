@@ -658,6 +658,243 @@
           "imageSource": "NFL.com"
         }
       ]
+    },
+    {
+      "capturedAt": "2026-12-31T22:55:58.127Z",
+      "items": [
+        {
+          "title": "スター・ウォーズ",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T22:40:00.000Z",
+          "news": [
+            {
+              "title": "スター・ウォーズ50周年特別サイト",
+              "url": "https://starwars.disney.co.jp/sw50th",
+              "source": "Disney.jp"
+            },
+            {
+              "title": "「アメリカ横断ウルトラクイズ」と『スター・ウォーズ』“50周年”タッグが実現！国内1次予選にダース・ベイダーら電撃参戦＆50周年特別ポスタービジュアル解禁",
+              "url": "https://www.ntv.co.jp/ultraquiz/articles/5585m1yqus91l7y1fb13.html",
+              "source": "日本テレビ"
+            },
+            {
+              "title": "『スター・ウォーズ』オリジナル版／『スターファイター』B5チラシ、映画館／ディズニーストアで配布中！",
+              "url": "https://www.starwarsblog.jp/star-wars-starfighter-50th-anniversary-theatrical-release-flier/",
+              "source": "スター・ウォーズ ウェブログ"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ9m2SxV8FJhzCZl0ZXdYiS3DI53amhACabCuZUWt7VF51BNr4G992AH-MA-g",
+          "imageSource": "Disney.jp"
+        },
+        {
+          "title": "九州自動車道",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T22:40:00.000Z",
+          "news": [
+            {
+              "title": "【年末年始の渋滞予想】「帰りは早めに出たい…」1月2日・3日の上りに渋滞が集中、関越道で最大40kmの予測が出ています（Uターンの上りが混む日と時間帯）（LIMO）",
+              "url": "https://news.yahoo.co.jp/articles/a43d98149073f37e22b4d3fbbd8dbed5f68bc0e8",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "「年末年始最大の渋滞」ことしは「2日」 例年より早いピーク 通過に「最大3時間」も",
+              "url": "https://news.yahoo.co.jp/articles/078e1ad172daf89fd85b1240e8b541164061011a",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "年末の帰省ラッシュ続く 高速道路はきょう下りピーク",
+              "url": "https://news.tv-asahi.co.jp/news_society/articles/000558854.html",
+              "source": "テレ朝NEWS"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWRbpmrOO2vJQgb44RFXCzedfFX0gjkr3lGpLf_RNeBlbtwbkfNOKjYjguUIc",
+          "imageSource": "Yahoo!ニュース"
+        },
+        {
+          "title": "ナスダック100指数",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T22:30:00.000Z",
+          "news": [
+            {
+              "title": "米国株ETFの王者交代！009820が単月9.12%上昇で首位、リターンは同型ナスダックETFの約2倍",
+              "url": "https://finance.biggo.jp/news/96e2ecea-8c38-4d61-aee0-aeabf669d0d7",
+              "source": "BigGo ファイナンス"
+            },
+            {
+              "title": "NY株、一時700ドル超安（時事通信）",
+              "url": "https://news.yahoo.co.jp/articles/be99acedbd91527ec89cb496cb426fd386662569",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "ＮＹダウ４日続落、４４１ドル安の４万９５２０ドル…原油高によるインフレ懸念から幅広い銘柄に売り広がる",
+              "url": "https://www.yomiuri.co.jp/economy/20270101-GYT1T00053/",
+              "source": "読売新聞"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTUObVkny2T3HQA8Y5NW2OmfpVmQzXAL5yCVa2D-748PwVSW4kPgGtx6hPKs4",
+          "imageSource": "BigGo ファイナンス"
+        },
+        {
+          "title": "새해 첫날",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T22:30:00.000Z",
+          "news": [
+            {
+              "title": "추미애 지사, \"연휴부터 새해 첫 출근길까지 빈틈없이\"… 안전한 새해맞이 총력",
+              "url": "https://www.ggpyeonghwa.com/645416",
+              "source": "경기평화신문"
+            },
+            {
+              "title": "[오늘의 날씨] 전북 최대 25cm 폭설, 전국 영하 한파 계속",
+              "url": "https://www.topstarnews.net/news/articleView.html?idxno=16315635",
+              "source": "톱스타뉴스"
+            },
+            {
+              "title": "함박눈 펑펑…강풍 타고 \"영하 20도\" 최강한파 밀려온다",
+              "url": "https://news.jtbc.co.kr/article/NB12335754?influxDiv=NAVER",
+              "source": "JTBC"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZMh4KN_hJOJy4LTHsskb8n77wmfpZNaYftZ6YDyaHnKW60muOEJ8fDghojmw",
+          "imageSource": "경기평화신문"
+        },
+        {
+          "title": "マック",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-31T22:20:00.000Z",
+          "news": [
+            {
+              "title": "◆Myマクドナルド リワード限定コラボグッズ 概要",
+              "url": "https://www.mcdonalds.co.jp/company/news/2026/1225a/",
+              "source": "マクドナルド"
+            },
+            {
+              "title": "「超欲しい」『鬼滅』×マックの“激レア姿”グッズにファン歓喜 「当たる気がしない…」と悲鳴も（マグミクス）",
+              "url": "https://news.yahoo.co.jp/articles/9ee2ea46f445aa3195426372d30f9de22403228f",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "「マクドナルド」で、人気キャラから誕生したバーガー3種 コラボグッズの抽選受付は1月6日まで",
+              "url": "https://maidonanews.jp/article/17172791",
+              "source": "まいどなニュース"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD-DS6tBbA6Zr_V-6oLV8fieBvrmptphHvykVRpz7REJI6Q0lgFZWp099iMxY",
+          "imageSource": "マクドナルド"
+        },
+        {
+          "title": "望月理恵",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T22:20:00.000Z",
+          "news": [
+            {
+              "title": "“奇跡の54歳”望月理恵 ミニスカゴルフウエアの白コーデ姿でティーショット披露も「やってしもうた」（スポニチアネックス）",
+              "url": "https://news.yahoo.co.jp/articles/5f7cfec53a7b4d6914370ae81aeb8b0f7237f954",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "フリーアナ望月理恵 ゴルフコースでヒツジのコスプレ！？披露も「ひつじ…ではありません」",
+              "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/kiji/20261231s00041000192000c.html",
+              "source": "スポニチ Sponichi Annex"
+            },
+            {
+              "title": "【記事全文】フリーアナ望月理恵 ゴルフコースでヒツジのコスプレ！？披露も「ひつじ…ではありません」",
+              "url": "https://www.sponichi.co.jp/entertainment/news/2026/12/31/articles/20261231s00041000192000c.html",
+              "source": "スポニチ Sponichi Annex"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ZfXy8y5_YUf5Fcss4FwRnItH471qCKEVyyEnliPK0MdZXJf46s66XLQPBSw",
+          "imageSource": "Yahoo!ニュース"
+        },
+        {
+          "title": "ナスダック総合指数",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T22:20:00.000Z",
+          "news": [
+            {
+              "title": "NY株、4年連続の上昇 AI警戒、相場変動激しく（共同通信）",
+              "url": "https://news.yahoo.co.jp/articles/4eb6aa08c19592bc48e90f0d87986d723a114442",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "米S&P500、26年は6%高どまり NVIDIAは時価総額200兆円消失",
+              "url": "https://www.nikkei.com/article/DGXZQOGN311WL0R31C26A2000000/",
+              "source": "日本経済新聞"
+            },
+            {
+              "title": "ＮＹ株式 ３１日終値",
+              "url": "https://www.okinawatimes.co.jp/articles/-/2000443",
+              "source": "沖縄タイムス社"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvb43mcz9W3XaDGtXoTuFOMJWE-XPkNw7I3zMJ-YRKEkDnxcIoF_vscGRtQLk",
+          "imageSource": "Yahoo!ニュース"
+        },
+        {
+          "title": "パク・ボゴム",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T22:20:00.000Z",
+          "news": [
+            {
+              "title": "パク・ボゴム、子ども客へ個人情報に関して助言「むやみに教えてはいけない」（Kstyle）",
+              "url": "https://news.yahoo.co.jp/articles/e95eaf8d42d57302498cfa9a2dc239c4979fcc24",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "パク・ボゴム、子ども客へ個人情報に関して助言「むやみに教えてはいけない」 (2026年12月31日掲載)",
+              "url": "https://news.livedoor.com/topics/detail/33195326/",
+              "source": "ライブドアニュース"
+            },
+            {
+              "title": "パク・ボゴム、ホワイト＆ブラックの衣装で上品な魅力アピール 「OMEGA」グラビアのビハインドカット公開（Kstyle）",
+              "url": "https://news.yahoo.co.jp/articles/7f91c3f222cce5d0a2b479e39393d3148a6363ea",
+              "source": "Yahoo!ニュース"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ95rr7xm-sGy6F3A8fTYRA20wtghWb38pm1Q-e8BXxVYQ4DnDi77pOIl8b-fA",
+          "imageSource": "Yahoo!ニュース"
+        },
+        {
+          "title": "向井慧",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T22:00:00.000Z",
+          "news": []
+        },
+        {
+          "title": "捜査",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T22:00:00.000Z",
+          "news": [
+            {
+              "title": "大雪でスリップ事故相次ぐ ２６日６８件、２７日１８件 島根県内、県警まとめ",
+              "url": "https://www.sanin-chuo.co.jp/articles/-/1143214",
+              "source": "山陰中央新報デジタル"
+            },
+            {
+              "title": "正月の縁起物、手に取って確認 島根県津和野町の太皷谷稲成神社（山陰中央新報）",
+              "url": "https://news.yahoo.co.jp/articles/8599bc5002e4ce650cbc9fa6d297d238fb72f9c8",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "正月の縁起物、手に取って確認 島根県津和野町の太皷谷稲成神社",
+              "url": "https://article.auone.jp/94b6a79f-4c87-4c87-96f0-bffc88e7452e",
+              "source": "au Webポータル"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS64mQhUabAGBwcLqHS_zbLnWFqpWZQqsKgTeF314rmJCbBaPAYmjEiwu76b8A",
+          "imageSource": "山陰中央新報デジタル"
+        }
+      ]
     }
   ]
 }
