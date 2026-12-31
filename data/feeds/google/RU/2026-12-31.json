@@ -1,0 +1,243 @@
+{
+  "country": "RU",
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-31T02:00:51.829Z",
+      "items": [
+        {
+          "title": "генеральный секретарь оон",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T01:40:00.000Z",
+          "news": [
+            {
+              "title": "Гутерриш покинул пост генсека ООН и улетел на родину: что он сказал, как прошел его последний день",
+              "url": "https://ura.news/news/1053157879",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Совбез ООН вернется к выборам генсекретаря в 2027 году",
+              "url": "https://nsn.fm/in-the-world/sovet-bezopasnosti-oon-vernetsya-k-vyboram-gensekretarya-v-2027-godu",
+              "source": "Национальная Служба Новостей"
+            },
+            {
+              "title": "Антониу Гутерриш провел последний день в штаб-квартире ООН",
+              "url": "https://news.ru/world/antoniu-guterrish-provel-poslednij-den-v-shtab-kvartire-oon",
+              "source": "NEWS.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBHoge8GJsutFWWBzBBpnoXokRSbPPd7UkYs45kQGwJdjLx_cEZ30vRMbABu0",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "закон",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T01:30:00.000Z",
+          "news": [
+            {
+              "title": "Трамп подписал закон о запрете ставок на военные операции",
+              "url": "https://ura.news/news/1053157881",
+              "source": "URA.RU"
+            },
+            {
+              "title": "В США впервые законодательно ограничили рынки прогнозов",
+              "url": "https://news.ru/usa/v-ssha-vpervye-zakonodatelno-ogranichili-rynki-prognozov",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "Трамп запретил американцам делать ставки на смерти и войны",
+              "url": "https://lenta.news/news/2026/12/31/tramp-zapretil-amerikantsam-delat-stavki-na-smerti-i-voyny/",
+              "source": "Lenta News"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTOljHV5q22U07O_ofEy6dMxkp1ooWi-sM3-RxL3EyBizPRzyXyKlarXrCHgfo",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "министр",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T01:30:00.000Z",
+          "news": [
+            {
+              "title": "Мишустин освободил Елену Фастову от должности первого замглавы Минсельхоза",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/30/1425354-mishustin-osvobodil-fastovu",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Мишустин освободил от должности первого замминистра сельского хозяйства Фастову",
+              "url": "https://www.interfax.ru/russia/1139884",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Елена Фастова покинула пост первого замминистра сельского хозяйства",
+              "url": "https://ura.news/news/1053157866",
+              "source": "URA.RU"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJyz204h4YXI3nD4fiVrztuLWn_X-5q0u7_0NqOImvbwDJ5VB2ZU83UDLB_Ck",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "прекращение огня",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Минобороны РФ сообщило о введении на Новый год режима прекращения огня в зоне СВО",
+              "url": "https://www.interfax.ru/russia/1139892",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Началось новогоднее перемирие между Россией и Украиной",
+              "url": "https://meduza.io/news/2026/12/31/nachalos-novogodnee-peremirie-mezhdu-rossiey-i-ukrainoy",
+              "source": "Meduza"
+            },
+            {
+              "title": "Начинается новогоднее перемирие между Россией и Украиной",
+              "url": "https://www.svoboda.org/a/v-nochj-na-31-dekabrya-nachinaetsya-novogodnee-peremirie/33930975.html",
+              "source": "Радио Свобода"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzHbOLt4g0G-s57wpxa3KeWn3ptsP5iiT7NY5tMV9iNGMsoT0gotdg15d1KoE",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "циклон",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Снежный Новый год и морозные каникулы: прогноз погоды по Приморью",
+              "url": "https://vostokmedia.com/news/2026-12-30/snezhnyy-novyy-god-i-moroznye-kanikuly-prognoz-pogody-po-primoryu-5771606",
+              "source": "vostokmedia.com"
+            },
+            {
+              "title": "Сегодня во Владивостоке до -5 °C, к вечеру похолодает до -10 °C",
+              "url": "https://www.newsvl.ru/vlad/2026/12/31/242392/",
+              "source": "Новости Владивостока на VL.ru"
+            },
+            {
+              "title": "Циклон обрушится на Приморье в канун Нового года",
+              "url": "https://primamedia.ru/news/2728393/",
+              "source": "PrimaMedia"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScwblIjY_lSG9KWJSXM7wzTenoh5LA2BZpqJ4diCYUV9YNvIY8syL6L6y1opE",
+          "imageSource": "vostokmedia.com"
+        },
+        {
+          "title": "никита кучеров",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T00:10:00.000Z",
+          "news": [
+            {
+              "title": "«Тампа» отстранила Кучерова от работы с командой и намерена расстаться с хоккеистом",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/NHL/spbnews_NI2400956_Tampa_otstranila_Kucherova_ot_raboty_s_komandoj_i_namerena_rasstatsa_s_khokkeistom",
+              "source": "Sportbox"
+            },
+            {
+              "title": "Генменеджер «Тампы» об отстранении Кучерова: «Это в интересах команды. Дело не в одном событии или инциденте. Между Никитой и Купером нет неприязни»",
+              "url": "https://sportmail.ru/news/hockey/73001732/",
+              "source": "Спорт Mail"
+            },
+            {
+              "title": "«БрисБуа не побоится пойти на такой шаг». Фридман — о ситуации Кучерова в «Тампе»",
+              "url": "https://www.championat.ru/hockey/news-6758382-brisbua-ne-poboitsya-pojti-na-takoj-shag-fridman-o-situacii-kucherova-v-tampe.html",
+              "source": "https://www.championat.ru/"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTboT2fPszgDfYxlJKRSg425bOvO5c2Vy-kWKIJ-hcRf514921UJHQPz0UDvGg",
+          "imageSource": "Sportbox"
+        },
+        {
+          "title": "сахали́н",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T00:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "бостон эдмонтон прогноз",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T23:50:00.000Z",
+          "news": [
+            {
+              "title": "Бостон — Эдмонтон: прогноз (кэф 1.79) на 31 декабря 2026",
+              "url": "https://stavka.tv/matches/ice-hockey/31-12-2026-boston-bruins-edmonton-oilers-1",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "Бостон — Эдмонтон: прогноз и ставка. Ждём шайбы в первом периоде 31.12.2026",
+              "url": "https://bookmaker-ratings.ru/tips/boston-edmonton-prognoz-i-stavka-zhdem-shayby-v-pervom-periode/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "НХЛ. «Бостон Брюинз» — «Эдмонтон Ойлерз». Прямая трансляция: смотреть онлайн матч",
+              "url": "https://sport24.ru/hockey/news-909319-nkhl-boston-bryuinz-edmonton-oylerz-pryamaya-translyatsiya-smotret-onlayn-match",
+              "source": "Sport24.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqG475x-HK7aUQDgrwZVh4izGOgvbRIUOEGIX2ElkOi_-CJUNWi9wp-7T22cg",
+          "imageSource": "Ставка ТВ"
+        },
+        {
+          "title": "чемпионат",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-30T23:30:00.000Z",
+          "news": [
+            {
+              "title": "«Вашингтон» с Овечкиным обыграл «Айлендерс», братья Протасы набрали четыре очка на двоих",
+              "url": "https://www.championat.ru/hockey/news-6760900-nyu-jork-ajlenders-vashington-kepitalz-rezultat-matcha-31-dekabrya-2026-schet-2-4-regulyarnyj-chempionat-nhl-2026-2027.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "«Вашингтон» переиграл «Нью‑Йорк Айлендерс» в матче НХЛ, Овечкин не смог забить Сорокину",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/NHL/spbnews_NI2400971_Vashington_pereigral_NjuJork_Ajlenders_v_matche_NKhL_Ovechkin_ne_smog_zabit_Sorokinu",
+              "source": "Sportbox"
+            },
+            {
+              "title": "«Вашингтон» одержал победу над «Айлендерс» в матче НХЛ. Овечкин очков не набрал",
+              "url": "https://sport24.ru/hockey/news-909317-13-protasa-prinesli-vashingtonu-pobedu-nad-aylenders-ovechkin-ochkov-ne-nabral",
+              "source": "Sport24.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRhE0JKvDsXeYyHgax6OIABB9ZAd2_Nw9vMKavKlc1EMJwWtOcK_Aw-t0usLkQ",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "флорида баффало прогноз",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Баффало Сэйбрз — Флорида Пантерз 3:2, 30.12.2026 | Протокол матча НХЛ",
+              "url": "https://nhl.ru/protocol/show/40143.html",
+              "source": "NHL.RU"
+            },
+            {
+              "title": "Флорида — Баффало: прогноз (кэф 1.96) на 31 декабря 2026",
+              "url": "https://stavka.tv/matches/ice-hockey/31-12-2026-florida-panthers-buffalo-sabres-1",
+              "source": "Ставка ТВ"
+            },
+            {
+              "title": "«Флорида Пантерз» — «Баффало Сейбрз»: прогноз на матч НХЛ 31 декабря 2026, коэффициенты букмекеров",
+              "url": "https://www.sovsport.ru/predictions/hockey/nhl/florida-panterz-baffalo-sejbrz-31-dekabrya-2026-beryom-total-bolshe-6",
+              "source": "Советский спорт"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiYwjCd62eu5wDV6JMXHO_yZeuy9RLlq_dx2CrueKv_EIH9ugphbzuRksl55Y",
+          "imageSource": "NHL.RU"
+        }
+      ]
+    }
+  ]
+}

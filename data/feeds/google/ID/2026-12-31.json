@@ -1,0 +1,243 @@
+{
+  "country": "ID",
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-31T02:00:51.829Z",
+      "items": [
+        {
+          "title": "portal",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T01:40:00.000Z",
+          "news": [
+            {
+              "title": "Oregon State receiver Jesse Legree plans to enter transfer portal, agency says",
+              "url": "https://www.espn.com/college-football/story/_/id/50921723/oregon-state-wr-jesse-legree-plans-enter-transfer-portal",
+              "source": "ESPN"
+            },
+            {
+              "title": "Freshman of the Year Jesse Legree expected to leave Oregon State, enter transfer portal",
+              "url": "https://247sports.com/article/jesse-legree-oregon-state-enters-transfer-portal-295016085/",
+              "source": "247Sports"
+            },
+            {
+              "title": "Jesse Legree gives college football an NBA free agency feel",
+              "url": "https://www.on3.com/news/jesse-legree-gives-college-football-an-nba-free-agency-feel/",
+              "source": "On3"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQoDEqqen2dUY8-R7tKZgZpQLDQgcJQoH4sN0hPTxpH1g9efXaM8uYzVlwsNo0",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "lhkpn",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T01:30:00.000Z",
+          "news": [
+            {
+              "title": "KPK Tepis Kabar LHKPN Milik 2 Menko Terindikasi Korupsi",
+              "url": "https://news.detik.com/berita/d-8818651/kpk-tepis-kabar-lhkpn-milik-2-menko-terindikasi-korupsi",
+              "source": "detikNews"
+            },
+            {
+              "title": "KPK umumkan tak ada Menko dalam daftar 27 pejabat terindikasi korupsi",
+              "url": "https://www.antaranews.com/berita/5940197/kpk-umumkan-tak-ada-menko-dalam-daftar-27-pejabat-terindikasi-korupsi",
+              "source": "ANTARA News"
+            },
+            {
+              "title": "ICW Sebut Harta 147 Anggota DPR RI Melonjak Tajam Tak Wajar",
+              "url": "https://depok.tribunnews.com/news/54330/icw-sebut-harta-147-anggota-dpr-ri-melonjak-tajam-tak-wajar",
+              "source": "Tribunnewsdepok.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT6g_w4BmGE8-yCqANCeTqcxtF70cSFlXLPYAm4T71kCbhZGGVgpu1a9J-HI-Q",
+          "imageSource": "detikNews"
+        },
+        {
+          "title": "bulls vs celtics",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T01:10:00.000Z",
+          "news": [
+            {
+              "title": "Preview: Boston Celtics (24-8) at Chicago Bulls (13-19) Game #33 12/30/26",
+              "url": "https://www.celticsblog.com/boston-celtics-game-previews/153431/preview-boston-celtics-24-8-at-chicago-bulls-13-19-game-33-12-30-26",
+              "source": "CelticsBlog"
+            },
+            {
+              "title": "BULLS PREGAME: Can Tiago Splitter & Bulls Snap Celtics BIG Win Streak? | CHGO Bulls Podcast",
+              "url": "https://bvmsports.com/2026/12/30/bulls-pregame-can-tiago-splitter-bulls-snap-celtics-big-win-streak-chgo-bulls-podcast/",
+              "source": "BVM Sports"
+            },
+            {
+              "title": "【NBA LIVE】++ Celtics vs Bulls: Live Basketball Coverage and Latest Scores",
+              "url": "https://steady.page/en/live-sports-tv/posts/12b056b2-6213-40e4-ac05-a7f666107049",
+              "source": "Steady"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTabnz5gSJOTSR9iiiYMrjl-bcOctcw1sadFFscWYh004A0MLIXYQ5H3oJpWnA",
+          "imageSource": "CelticsBlog"
+        },
+        {
+          "title": "pangkat polisi",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T01:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "raptors vs wizards",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T01:00:00.000Z",
+          "news": [
+            {
+              "title": "NBA: Washington Wizards at Toronto Raptors",
+              "url": "https://www.reutersconnect.com/item/nba-washington-wizards-at-toronto-raptors/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODg1ODI",
+              "source": "Reuters Connect"
+            },
+            {
+              "title": "Setting the Pick: Raps look for second straight win",
+              "url": "https://www.tsn.ca/nba/video/2026/12/31/setting-the-pick-raps-look-for-second-straight-win/",
+              "source": "TSN"
+            },
+            {
+              "title": "In wake of reported Anthony Davis deal, Wizards visit Raptors",
+              "url": "https://www.westhawaiitoday.com/2026/12/30/sports/in-wake-of-reported-anthony-davis-deal-wizards-visit-raptors/",
+              "source": "West Hawaii Today"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1xLYzl_vCxPDqOnBApzZDXaT3MJesr7BfLApEPd1mLF2-Mj44o-br5Jt9h2w",
+          "imageSource": "Reuters Connect"
+        },
+        {
+          "title": "megawati hangestri pertiwi",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T01:00:00.000Z",
+          "news": [
+            {
+              "title": "Megawati Buka Peluang Kembali ke Korea usai Tinggalkan Hillstate",
+              "url": "https://www.cnnindonesia.com/olahraga/20261231072257-178-1444684/megawati-buka-peluang-kembali-ke-korea-usai-tinggalkan-hillstate",
+              "source": "CNN Indonesia"
+            },
+            {
+              "title": "Alasan Megawati 'Megatron' Diputus Kontrak Hillstate",
+              "url": "https://www.cnnindonesia.com/olahraga/20261231071316-178-1444681/alasan-megawati-megatron-diputus-kontrak-hillstate",
+              "source": "CNN Indonesia"
+            },
+            {
+              "title": "Megawati Hangestri Tak Salahkan Pemain yang Bikin Jarinya Cedera",
+              "url": "https://www.viva.co.id/sport/1954057-megawati-hangestri-tak-salahkan-pemain-yang-bikin-jarinya-cedera",
+              "source": "VIVA.co.id"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBH8gyduZaIbxUAm4VK4hEHypxTrEa6E7lYVh4NT-DoTID6mzf2WIFVp0d6is",
+          "imageSource": "CNN Indonesia"
+        },
+        {
+          "title": "ucapan selamat tahun baru 2027",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T01:00:00.000Z",
+          "news": [
+            {
+              "title": "10 Twibbon Tahun Baru 2027, Yuk Pasang dan Bagikan di Medsos!",
+              "url": "https://news.detik.com/berita/d-8819883/10-twibbon-tahun-baru-2027-yuk-pasang-dan-bagikan-di-medsos",
+              "source": "detikNews"
+            },
+            {
+              "title": "​50 Ucapan Tahun Baru 2027 untuk Perusahaan, Karyawan, Klien, dan Mitra Bisnis",
+              "url": "https://nasional.kontan.co.id/news/50-ucapan-tahun-baru-2027-untuk-perusahaan-karyawan-klien-dan-mitra-bisnis",
+              "source": "kontan.co.id"
+            },
+            {
+              "title": "72 Caption Tahun Baru 2027 untuk Instagram, Penuh Makna Sambut Awal Tahun",
+              "url": "https://www.liputan6.com/hot/read/8362288/caption-tahun-baru-2027-untuk-instagram",
+              "source": "Liputan6.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3LoPKDqg_YnCCDLAZDXLGMUvWret6YNhS8j6GNsrXKB_9E4Qv9Dg_HTpjMkY",
+          "imageSource": "detikNews"
+        },
+        {
+          "title": "myasn",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "DORONG ASN PROFESIONAL, PEMKAB PESISIR BARAT LAKSANAKAN EKSPOSE MANAJEMEN TALENTA BERSAMA BKN",
+              "url": "https://pesisirbaratkab.go.id/berita/dorong-asn-profesional-pemkab-pesisir-barat-laksanakan-ekspose-manajemen-talenta-bersama-bkn",
+              "source": "Pesisir Barat"
+            },
+            {
+              "title": "Perkuat Sistem Merit, Pemkot Baubau Siap Terapkan Manajemen Talenta ASN",
+              "url": "https://kendaripos.fajar.co.id/2026/12/29/perkuat-sistem-merit-pemkot-baubau-siap-terapkan-manajemen-talenta-asn/",
+              "source": "kendaripos"
+            },
+            {
+              "title": "Kemnaker Petakan Talenta 604 ASN, Siapkan Pengisian Jabatan Berbasis Kinerja dan Kompetensi",
+              "url": "https://aktualita.co/nasional/kemnaker-manajemen-talenta-asn-pengisian-jabatan",
+              "source": "Aktualita.co"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUNd-ASiF59pfo3FHud3_-cJJfkpc8YEDPz7699ShyS88D7NB4g3MfsK707U8",
+          "imageSource": "Pesisir Barat"
+        },
+        {
+          "title": "happy new year",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Weekend Outlook: Happy New Year!",
+              "url": "https://www.iberkshires.com/story/84818/Weekend-Outlook-Happy-New-Year-.html",
+              "source": "iBerkshires.com"
+            },
+            {
+              "title": "North Adams: Fresh Start theme planned for First Friday",
+              "url": "https://www.berkshireeagle.com/community-news/north-adams-fresh-start-theme-planned-for-first-friday/5707991",
+              "source": "Berkshire Eagle"
+            },
+            {
+              "title": "Happy New Year? Why you feel sad on New Year's Eve",
+              "url": "https://www.usatoday.com/story/life/health-wellness/mental-health/why-do-i-feel-so-sad-on-new-years-eve/93024855007/",
+              "source": "USA Today"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUzH8aDNMqdw5MJI_ZWckqcruTRM2ebBI8zcMMPoz-t6wrjbQ8k3HibEjMje8",
+          "imageSource": "iBerkshires.com"
+        },
+        {
+          "title": "pistons vs pelicans",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:30:00.000Z",
+          "news": [
+            {
+              "title": "New Orleans Pelicans vs Detroit Pistons Prediction, Picks & Odds | NBA Wednesday",
+              "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-detroit-pistons-prediction-odds-6020045/",
+              "source": "Sportsgambler"
+            },
+            {
+              "title": "[#!LIVESTREAMs!]™Detroit Pistons vs New Orleans Pelicans Live FREE NBA Match In 31 December 2026",
+              "url": "https://steady.page/en/allsportsneworks/posts/1a89f69d-048b-4788-95eb-085ac4a47380",
+              "source": "Steady"
+            },
+            {
+              "title": "Pelicans Pistons Basketball",
+              "url": "https://www.idahostatejournal.com/sports/national/pelicans-pistons-basketball/image_2d784ca9-e085-51b5-a724-86099e98299a.html",
+              "source": "Idaho State Journal"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOHTBackoGGbKmkIUmg1Wv7ztFIAx2P2toHmNMYfxCLzwkkPUk_NAI8N2P2Jo",
+          "imageSource": "Sportsgambler"
+        }
+      ]
+    }
+  ]
+}

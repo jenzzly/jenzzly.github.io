@@ -1,0 +1,261 @@
+{
+  "country": "TH",
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-31T02:00:51.829Z",
+      "items": [
+        {
+          "title": "2027",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T01:00:00.000Z",
+          "news": [
+            {
+              "title": "Weather Updates",
+              "url": "https://tournamentofroses.com/weather-updates/",
+              "source": "Tournament of Roses"
+            },
+            {
+              "title": "Rose Parade postponed, but game remains on as scheduled",
+              "url": "https://www.espn.com/college-football/story/_/id/50924550/rose-parade-postponed-game-remains-scheduled",
+              "source": "ESPN"
+            },
+            {
+              "title": "Catastrophic rain feared with New Year’s storm; Rose Parade is postponed",
+              "url": "https://www.latimes.com/california/story/2026-12-30/catastrophic-new-years-rain-california",
+              "source": "Los Angeles Times"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsQ43sp8BXPyuTiPkFg67y-IJTGAlnO4pJPrBAw6_JwjwiVZ3-CDrPWyEWL74",
+          "imageSource": "Tournament of Roses"
+        },
+        {
+          "title": "อวยพรส่งท้ายปี",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:30:00.000Z",
+          "news": [
+            {
+              "title": "หมู่บ้านอื่นว่าไง ? เจอหมู่บ้านนี้สุดจัด มอบของขวัญ รปภ. ชุดใหญ่ มีทั้ง จยย.ไฟฟ้า เงินสด รูปที่ 1",
+              "url": "https://hilight.kapook.com/gallery/501703/5015019",
+              "source": "kapook.com"
+            },
+            {
+              "title": "ลูกบ้านหอบของขวัญกว่า 200 ชิ้นให้ รปภ. ตอบแทนเบื้องหลังความอุ่นใจนานกว่า 10 ปี",
+              "url": "https://www.dailynews.co.th/news/6474007/",
+              "source": "เดลินิวส์"
+            },
+            {
+              "title": "รปภ.ปลื้ม ของขวัญปีใหม่เพียบ กว่า 200 ชิ้น เงินสดอีกหลายหมื่น ลูกบ้านตอบแทนความเอาใจใส่",
+              "url": "https://www.khaosod.co.th/around-thailand/news_10516923",
+              "source": "ข่าวสด"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYF8mdg3HOzsUt4Y9NBsjVqC6YMDzm4bajefE_s_J-amzQ6_e1DPaz_PXLCZM",
+          "imageSource": "kapook.com"
+        },
+        {
+          "title": "31 ธันวาคม 2569",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T00:20:00.000Z",
+          "news": [
+            {
+              "title": "ราคาน้ำมันพรุ่งนี้ 31 ธ.ค. 2569 เบนซิน-ดีเซล-แก๊สโซฮอล์ ลิตรละกี่บาท",
+              "url": "https://www.sanook.com/money/963719/",
+              "source": "Sanook"
+            },
+            {
+              "title": "ราคาน้ำมันวันนี้ 31 ธันวาคม 2569 อัปเดตล่าสุด น้ำมัน \"เบนซิน-ดีเซล\" ลิตรละกี่บาท",
+              "url": "https://www.thairath.co.th/news/society/2981227",
+              "source": "Thairath.co.th"
+            },
+            {
+              "title": "ราคาน้ำมันพรุ่งนี้ (31 ธ.ค. 69) อัปเดตราคาน้ำมันล่าสุดปั๊มใหญ่",
+              "url": "https://www.nationtv.tv/business/economy/378988297",
+              "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfM29uJH2zdDdRDs_ugJz61r6ty2rj38_9rXTYsGD4r56foFHB2BFYsKehGqg",
+          "imageSource": "Sanook"
+        },
+        {
+          "title": "ทองคำ",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-31T00:10:00.000Z",
+          "news": [
+            {
+              "title": "สรุปราคาทองคำ 30 ธ.ค.2569 ปิดตลาด ผันผวน 23 ครั้ง ลบ 800 บาท",
+              "url": "https://www.thaipbs.or.th/news/content/574999",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "เช็กราคาทองวันนี้ 30 ธันวาคม 2569 ล่าสุด ราคาปรับลด 900 บาท ราคาทองรูปพรรณ บาทละ 57,950 บาท",
+              "url": "https://www.thairath.co.th/money/investment/gold/2981000",
+              "source": "Thairath.co.th"
+            },
+            {
+              "title": "ราคาทองครึ่งสลึงวันนี้ 30 ธ.ค. 69 กี่บาท? เช็กทองรูปพรรณล่าสุด หลังทองปรับ 18 ครั้ง",
+              "url": "https://www.sanook.com/money/963715/",
+              "source": "Sanook"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSv-_rX5-5PzR5JoyDautbpK0ooOESYSS-2KjrRoGGdn0tLt0vSiZS43N4nIV4",
+          "imageSource": "Thai PBS"
+        },
+        {
+          "title": "อวยพรปีใหม่ 2570",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T23:40:00.000Z",
+          "news": [
+            {
+              "title": "“ธรรมนัส” ส่งคำอวยพรปีใหม่ 2570 ถึงคนไทย ขอให้เป็นปีแห่งความสุข",
+              "url": "https://www.amarintv.com/news/politic/566690",
+              "source": "อมรินทร์ทีวี ช่อง 34"
+            },
+            {
+              "title": "พรรคเพื่อไทยร่วมอวยพรปีใหม่ให้ประชาชนมีความสุขสมหวัง เดินทางปลอดภัย กลับภูมิลำเนา ชาร์จแบตชีวิต เติมพลังใจกับคนที่รัก คิดสิ่งใดก็ขอให้ปัง สมใจปรารถนา และในปี 2570 พรรคเพื่อไทยพร้อมลุยต่อ เพื่อเดินหน้ายกระดับทุนมนุษย์ สร้างโอกาสให้กับประชาชนไปด้วยกัน\n\n#พรรคเพื่อไทย #เทศกาลปีใหม่",
+              "url": "https://www.facebook.com/pheuthaiparty/posts/%E0%B8%9E%E0%B8%A3%E0%B8%A3%E0%B8%84%E0%B9%80%E0%B8%9E%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%A3%E0%B9%88%E0%B8%A7%E0%B8%A1%E0%B8%AD%E0%B8%A7%E0%B8%A2%E0%B8%9E%E0%B8%A3%E0%B8%9B%E0%B8%B5%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%A1%E0%B8%B5%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%AA%E0%B8%B8%E0%B8%82%E0%B8%AA%E0%B8%A1%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%87-%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B8%9B%E0%B8%A5%E0%B8%AD%E0%B8%94%E0%B8%A0%E0%B8%B1%E0%B8%A2-%E0%B8%81%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B8%A0%E0%B8%B9%E0%B8%A1%E0%B8%B4%E0%B8%A5%E0%B9%8D%E0%B8%B2%E0%B9%80/1799927241502917/",
+              "source": "Facebook"
+            },
+            {
+              "title": "‘ธรรมนัส’อวยพรปีใหม่ขอให้คนไทยมีความสุข เดินทางกลับภูมิลำเนาปลอดภัย",
+              "url": "https://www.dailynews.co.th/news/6477551/",
+              "source": "เดลินิวส์"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXTzqSrMICSDtnrkm-O86hvwZLK6a0N5LwiSOv5k2z81tjx0N-6nYNX-f5d-M",
+          "imageSource": "อมรินทร์ทีวี ช่อง 34"
+        },
+        {
+          "title": "ปีใหม่",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T23:30:00.000Z",
+          "news": [
+            {
+              "title": "นายกฯ อนุทิน ส่งคำอวยพรปีใหม่ 2570 ขอไทยสงบสุข เข้มแข็ง",
+              "url": "https://www.thaipbs.or.th/news/content/574986",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "นายกฯ ไหว้ศาลเสด็จเตี่ย แวะทักม็อบกำนันมะโน เจอถามมามีเป้าหมายอะไร-จี้ลดราคาน้ำมันเป็นของขวัญปีใหม่",
+              "url": "https://mgronline.com/politics/detail/9690000122277",
+              "source": "ผู้จัดการออนไลน์"
+            },
+            {
+              "title": "นายกฯ ทักทายผู้ชุมนุม โชว์เป่าขลุ่ยเพลงพรปีใหม่",
+              "url": "https://www.amarintv.com/video/news/%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%87%E0%B8%AD%E0%B8%A1%E0%B8%A3%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C/561514",
+              "source": "อมรินทร์ทีวี ช่อง 34"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS5nRH3SFEvEEAvLDkmffKHCa5YTGrEK0koUWh_REuWR2VH3vRJ1Ez4Ng7_mHc",
+          "imageSource": "Thai PBS"
+        },
+        {
+          "title": "ผลบอลพรีเมียร์ลีกเมื่อคืน",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-30T21:50:00.000Z",
+          "news": [
+            {
+              "title": "เอฟเวอร์ตัน v แมนเชสเตอร์ ซิตี้ วิดีโอกีฬา",
+              "url": "https://www.monomax.me/sports/vod/12407",
+              "source": "Monomax"
+            },
+            {
+              "title": "แฟนแมนซิตี้ฮือฮา! รูลลี่ เซฟมหัศจรรย์ แซว ดอนนารุมม่า นั่งยาว",
+              "url": "https://www.siamsport.co.th/football-international/premierleague/113877/",
+              "source": "Siamsport"
+            },
+            {
+              "title": "ผลบอลพรีเมียร์ลีก แมนซิตี้ สะดุดได้แค่เจ๊า เอฟเวอร์ตัน",
+              "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2981094",
+              "source": "Thairath.co.th"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgpvngaaDhReBXguOtd388XYW209X51mrxRozqBAjk2x3mipKNRNRaibA9uT0",
+          "imageSource": "Monomax"
+        },
+        {
+          "title": "สโมสรฟุตบอลเชลซี",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T21:50:00.000Z",
+          "news": [
+            {
+              "title": "เชลซีสั่งนักเตะ-สตาฟ ปิดบัญชีเกมแฟนตาซี FPL หวั่นข้อมูลทีมรั่วก่อนแข่ง",
+              "url": "https://mainstand.co.th/index.php/th/news/1/article/28131",
+              "source": "Mainstand"
+            },
+            {
+              "title": "Xabi Alonso พา Chelsea บุก Ipswich ทีมบ๊วยที่ยังไม่ชนะตั้งแต่ตุลาคม ในเกมนัดสุดท้ายของปี 2026",
+              "url": "https://m.dongqiudi.com/th/news/552734",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Joao Pedro ยิงแฮตทริกก่อนเจ็บเข่า ยังเป็นนักเตะที่ถูกซื้อเข้า FPL GW18 มากที่สุด",
+              "url": "https://m.dongqiudi.com/th/news/546103",
+              "source": "懂球帝"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTh6Z6qNif4_IAtgtBBVkHNVB74q24p3LhRNF44t9pgiFGgjpLP5AYHC9xzVl8",
+          "imageSource": "Mainstand"
+        },
+        {
+          "title": "กีฬา",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T21:30:00.000Z",
+          "news": [
+            {
+              "title": "เปิด 12 ฉายาคนกีฬา 2569 'บิว' MVP ต่ำ 10 วิ 'มาดามแป้ง' มาดามล้างหนี้ 'จีโน่' ขวัญใจสรรพากร",
+              "url": "https://www.thaipost.net/sport-news/1138292/",
+              "source": "Thaipost.net"
+            },
+            {
+              "title": "รวม 10 ไฮไลต์เด็ด กีฬาไทย-เทศ ปี 2026",
+              "url": "https://www.thaipbs.or.th/now/content/575003",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "ดูสรุปผลงานของนักกีฬาไทยในปี 2569 : สนามข่าวกีฬาออนไลน์ ย้อนหลัง | CH7ON ช่อง 7HD",
+              "url": "https://www.ch7.com/en/variety/sanamkhaokeelaonline/1798597998080/",
+              "source": "www.ch7.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS0rXs9mCnBT1CS9QqZOXKhQirwEAwB1ykTRmlCnzVBihUYRlvSC7LxZ3YRK0Y",
+          "imageSource": "Thaipost.net"
+        },
+        {
+          "title": "ตารางคะแนนพรีเมียร์ลีก",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-30T21:20:00.000Z",
+          "news": [
+            {
+              "title": "สรุปตารางคะแนนพรีเมียร์ลีก 2026 ล่าสุด วันที่ 30 ธ.ค. 69 มีทีมผิดหวัง",
+              "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2981097",
+              "source": "Thairath.co.th"
+            },
+            {
+              "title": "2 แข้งแมนยูติดโผพาหนีโซนแดง! ทีมยอดเยี่ยม พรีเมียร์ลีก นัดที่ 17",
+              "url": "https://www.siamsport.co.th/football-international/premierleague/113804/",
+              "source": "Siamsport"
+            },
+            {
+              "title": "เก็บตกครบทุกเรื่อง เกมปืนโตหืดจับ อัดผีแดง 3-2 | Footballista X Ep.127",
+              "url": "https://mainstand.co.th/th/videos/4/article/1156",
+              "source": "Mainstand"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC3rRloneU2IrPa2yahoVzL8ddv99w9gEyDe7zvJGfclPj8V4O9eH70IPFvqE",
+          "imageSource": "Thairath.co.th"
+        }
+      ]
+    }
+  ]
+}

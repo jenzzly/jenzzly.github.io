@@ -1,0 +1,261 @@
+{
+  "country": "KR",
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-31T02:00:51.829Z",
+      "items": [
+        {
+          "title": "굿파트너",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "'굿파트너2' 시청률 17.5%·화제성 1위 석권…시즌1 최고 기록까지 0.2%p, 13회 새해 첫날 방송",
+              "url": "http://www.jemin.com/news/articleView.html?idxno=856283",
+              "source": "제민일보"
+            },
+            {
+              "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
+              "url": "https://www.mk.co.kr/news/culture/12246653",
+              "source": "매일경제"
+            },
+            {
+              "title": "장나라, 박해진에 “그러다 골로 간다” 경고 (굿파트너2)",
+              "url": "https://sports.donga.com/ent/article/all/20261230/135289368/1",
+              "source": "스포츠동아"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTEsTF2PDZxJeLibDrFe3jlWrdltMGsVbdaT_byu16u0K90D2b5hQatpHwMQw",
+          "imageSource": "제민일보"
+        },
+        {
+          "title": "한경",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+              "url": "https://www.hankyung.com/article/2026123018451",
+              "source": "한국경제"
+            },
+            {
+              "title": "538% 수익 vs 98.5% 손실…올해 가장 많이 오른 주식은 대한광통신·안랩",
+              "url": "https://www.newspim.com/news/view/20261230001166",
+              "source": "뉴스핌"
+            },
+            {
+              "title": "2026년 상승률 상위 10종목 : 광통신·전력·보안 강세",
+              "url": "https://contents.premium.naver.com/pokara/pokara61/contents/261231094810392cj",
+              "source": "네이버 프리미엄콘텐츠"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzb_56Hli1bJFklyYVd6Wq5Vq_u39XWeV67mQZ1iWacrNaJppT7zGd4sw3o6o",
+          "imageSource": "한국경제"
+        },
+        {
+          "title": "북구",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "대구북구, 교통사고 잦은 교차로 4곳 개선…3.7억 투입",
+              "url": "https://www.newsis.com/view/NISX20261230_0003929495",
+              "source": "뉴시스"
+            },
+            {
+              "title": "대구 북구, 교통사고 잦은 교차로 손보고 도로 안전도 높였다",
+              "url": "https://www.pressian.com/pages/articles/2026123012134536704",
+              "source": "프레시안"
+            },
+            {
+              "title": "대구광역시 북구, 북구청네거리 외 3개소 교통환경 대폭 개선… 구민 생활 속 안심 통행 기반 구축",
+              "url": "https://www.mhns.co.kr/news/articleView.html?idxno=774070",
+              "source": "더쎈뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOGoNDrofVf2W_fhtp1d3zaBMZRsESF4Wm873cunepK-UcaAZm813fDFQpYzg",
+          "imageSource": "뉴시스"
+        },
+        {
+          "title": "happy new year",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Weekend Outlook: Happy New Year!",
+              "url": "https://www.iberkshires.com/story/84818/Weekend-Outlook-Happy-New-Year-.html",
+              "source": "iBerkshires.com"
+            },
+            {
+              "title": "North Adams: Fresh Start theme planned for First Friday",
+              "url": "https://www.berkshireeagle.com/community-news/north-adams-fresh-start-theme-planned-for-first-friday/5707991",
+              "source": "Berkshire Eagle"
+            },
+            {
+              "title": "Happy New Year? Why you feel sad on New Year's Eve",
+              "url": "https://www.usatoday.com/story/life/health-wellness/mental-health/why-do-i-feel-so-sad-on-new-years-eve/93024855007/",
+              "source": "USA Today"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUzH8aDNMqdw5MJI_ZWckqcruTRM2ebBI8zcMMPoz-t6wrjbQ8k3HibEjMje8",
+          "imageSource": "iBerkshires.com"
+        },
+        {
+          "title": "리그 오브 레전드 챔피언스 코리아",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-31T00:30:00.000Z",
+          "news": [
+            {
+              "title": "[단독] 디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917140",
+              "source": "SBS 뉴스"
+            },
+            {
+              "title": "2026 이스포츠 선수 간담회",
+              "url": "https://www.yna.co.kr/view/PYH20261230083400013",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "강유정, e스포츠 체불 논란에 \"전수조사 추진\"",
+              "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230234202xHQ",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCKC75QViLbp3St8PZhuvQuOQeg_ltX21H7On9ASREUmI9jT7fieafl4Txw-Y",
+          "imageSource": "SBS 뉴스"
+        },
+        {
+          "title": "타일러 오스틴",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:30:00.000Z",
+          "news": [
+            {
+              "title": "'깜짝, 미국 복귀' 홈런타자 오스틴, 아시아 떠나 친정팀 양키스와 마이너 계약…우타자 1루 백업 기대",
+              "url": "https://www.chosun.com/sports/world-baseball/2026/12/31/G44DKOJSMEYDCOJUMY2WENDCGE/",
+              "source": "조선일보"
+            },
+            {
+              "title": "데뷔전에서 저지와 백투백 홈런 때렸던 유망주, 친정 양키스 컴백",
+              "url": "https://www.mk.co.kr/news/sports/12245929",
+              "source": "매일경제"
+            },
+            {
+              "title": "\"아시아 안 가요\" 깜짝뉴스, KBO행 그저 루머였다, 고환암 이겨낸 거포 친정 뉴욕 양키스 '전격 복귀'",
+              "url": "https://www.sportschosun.com/baseball/2026-12-30/202612300100173970012963",
+              "source": "스포츠조선"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRO91aRxcOtVBtmk7HMzwoToYC2pu91_E5wm6bp7A7SH3TV5tNgW-XWzdf3LRc",
+          "imageSource": "조선일보"
+        },
+        {
+          "title": "광주광역시",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T00:30:00.000Z",
+          "news": [
+            {
+              "title": "울산시, '고유가 피해지원금 집행' 우수기관에 선정",
+              "url": "https://www.yna.co.kr/view/AKR20261231026200057",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "장성군, 행안부 지역사랑상품권 운영 평가 ‘최우수’선정",
+              "url": "https://www.viva100.com/article/20261230500205",
+              "source": "브릿지경제"
+            },
+            {
+              "title": "진천군, 민생경제 3개 분야 우수 평가…특교세 5억 원 확보",
+              "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797325",
+              "source": "국제뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTp4ViCdisvHib3od6GwEu9rEODG59Nt_L0EX72y6Fm5NwvXSe82UQRo4mqV18",
+          "imageSource": "연합뉴스"
+        },
+        {
+          "title": "학생",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T00:10:00.000Z",
+          "news": [
+            {
+              "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
+              "url": "https://www.yna.co.kr/view/AKR20261231001051055",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "새벽에 5017명 모인 경상국립대, 예술대 포문 연 동아방송예대… 연말에도 학생총회 움직임",
+              "url": "https://www.sedaily.com/article/20133014",
+              "source": "서울경제"
+            },
+            {
+              "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
+              "url": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBA4rr4usBURR9Vs8DLgsAAFHDTW1go7h115bMV76TgPbzShe71ZmDCTFwb5Q",
+          "imageSource": "연합뉴스"
+        },
+        {
+          "title": "총학생회",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T23:50:00.000Z",
+          "news": [
+            {
+              "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
+              "url": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
+              "source": "조선일보"
+            },
+            {
+              "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
+              "url": "https://www.khan.co.kr/article/202612301000001",
+              "source": "경향신문"
+            },
+            {
+              "title": "[한라일보 저녁잇슈] 2026년 12월 30일 제주뉴스",
+              "url": "https://app.ihalla.com/article.php?aid=1798619368794554121",
+              "source": "한라일보"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQARsSJQZDkAOJl2itTQb6Oof2dxr51hikAqVvh6YguC6MCs-vS5uJkG9M_Iw",
+          "imageSource": "조선일보"
+        },
+        {
+          "title": "오정태",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T23:50:00.000Z",
+          "news": [
+            {
+              "title": "오정태, ’17세 딸 카이스트 합격' 비결 공개…“‘모범생 세뇌’로 도와”",
+              "url": "https://www.chosun.com/entertainments/celebrity/2026/12/30/3MLCY6TBQBHGTJFA2YCEYWCB2U/",
+              "source": "조선일보"
+            },
+            {
+              "title": "‘소파·TV 빼앗긴’ 오정태, 카이스트 조기입학 딸 비결에 “아빠가 없어야”",
+              "url": "https://www.sportsseoul.com/news/read/1659711",
+              "source": "스포츠서울"
+            },
+            {
+              "title": "아침마당 개그맨 특집…김인석 암 투병 경험·오정태 교육 이야기",
+              "url": "https://news.jkn.co.kr/post/1210882",
+              "source": "재경일보"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ62tgd9Uy-wYE1NJ9e3U7HiYhFDNSJNyZ7Q-WZg_4iMD3AU8WklN-UjdNkjI",
+          "imageSource": "조선일보"
+        }
+      ]
+    }
+  ]
+}

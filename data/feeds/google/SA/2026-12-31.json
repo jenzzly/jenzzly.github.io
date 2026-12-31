@@ -1,0 +1,238 @@
+{
+  "country": "SA",
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-31T02:00:51.829Z",
+      "items": [
+        {
+          "title": "نفاذ",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:00:00.000Z",
+          "news": [
+            {
+              "title": "بنوك مصرية تشترط شرائح هواتف محلية لتشغيل تطبيقاتها بالخارج.. والحكومة تتحرك",
+              "url": "https://arabic.cnn.com/middle-east/article/2026/12/30/egypt-official-action-suspension-of-banking-apps-for-users-abroad",
+              "source": "CNN Arabic"
+            },
+            {
+              "title": "هل تقلص القيود البنكية تحويلات المغتربين المصريين؟",
+              "url": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5358575-%D9%87%D9%84-%D8%AA%D9%82%D9%84%D8%B5-%D8%A7%D9%84%D9%82%D9%8A%D9%88%D8%AF-%D8%A7%D9%84%D8%A8%D9%86%D9%83%D9%8A%D8%A9-%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%BA%D8%AA%D8%B1%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86%D8%9F",
+              "source": "الشرق الأوسط"
+            },
+            {
+              "title": "خلال عطلات الأعياد.. شركات تتيح استخدام تطبيقات 3 بنوك مصرية مجانا بالخارج",
+              "url": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/30/%D8%AE%D9%84%D8%A7%D9%84-%D8%B9%D8%B7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B9%D9%8A%D8%A7%D8%AF-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%AA%D9%8A%D8%AD-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-3-%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D8%A7%D9%86%D8%A7-%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC",
+              "source": "العربية"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJIEY-nP3zKYjpyuGM7gJgs9DjRWmLdoiVk6BDJvkG3MNjZFse6XS2Eh7Zjrk",
+          "imageSource": "CNN Arabic"
+        },
+        {
+          "title": "ايجار",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-30T22:40:00.000Z",
+          "news": [
+            {
+              "title": "آخر موعد للتقديم على شقق السكن البديل للإيجار القديم والأوراق المطلوبة",
+              "url": "https://www.youm7.com/story/2026/12/29/%D8%A2%D8%AE%D8%B1-%D9%85%D9%88%D8%B9%D8%AF-%D9%84%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%B9%D9%84%D9%89-%D8%B4%D9%82%D9%82-%D8%A7%D9%84%D8%B3%D9%83%D9%86-%D8%A7%D9%84%D8%A8%D8%AF%D9%8A%D9%84-%D9%84%D9%84%D8%A5%D9%8A%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85-%D9%88%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D8%A7%D9%82/7672755",
+              "source": "اليوم السابع"
+            },
+            {
+              "title": "قانون الإيجار القديم يعود للبرلمان| تحرك جديد لمراجعة الإخلاء بعد 7 سنوات",
+              "url": "https://www.elbalad.news/7228115",
+              "source": "صدى البلد"
+            },
+            {
+              "title": "لمستأجري الإيجار القديم.. هل يمكن تقديم طلب تظلم في حالة رفض طلب السكن البديل؟",
+              "url": "https://www.elwatannews.com/news/details/8428091",
+              "source": "الوطن"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6Smblb07t_hDxeVdWf0uPVwaByIebe1VcLZaM5t8Tro_5JfMSNQYEcGM5aew",
+          "imageSource": "اليوم السابع"
+        },
+        {
+          "title": "ابناؤنا في الخارج",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T22:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "التأمينات الاجتماعية",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-30T22:00:00.000Z",
+          "news": [
+            {
+              "title": "تصل لـ100 ألف جنيه.. طريقة الحصول على منحة الزواج من التأمينات الاجتماعية (الخطوات والأوراق المطلوبة)",
+              "url": "https://www.almasryalyoum.com/news/details/4453317",
+              "source": "المصري اليوم"
+            },
+            {
+              "title": "التأمينات 2027.. من يتحمل زيادة نسبة الاشتراك الجديدة فى يناير 2027 وكم تبلغ؟",
+              "url": "https://www.youm7.com/story/2026/12/30/%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-2027-%D9%85%D9%86-%D9%8A%D8%AA%D8%AD%D9%85%D9%84-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%89-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1/7672574",
+              "source": "اليوم السابع"
+            },
+            {
+              "title": "اعتبارا من أول يناير.. التأمينات ترفع الحد الأدنى لأجر الاشتراك إلى 3200 جنيه والأقصى إلى 19300 جنيه",
+              "url": "https://www.soutalomma.com/Article/1266677/%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%85%D9%86-%D8%A3%D9%88%D9%84-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D8%A7%D8%AA-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89-%D9%84%D8%A3%D8%AC%D8%B1-%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83",
+              "source": "صوت الأمة"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcREFKfNtxhfNog-W6yzgHeyE3QyQNOIdRY9g2LwG8Qt2AAyL4bs8fhaXqzs_Uw",
+          "imageSource": "المصري اليوم"
+        },
+        {
+          "title": "حسان تمبكتي",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T21:50:00.000Z",
+          "news": [
+            {
+              "title": "الوسم: حفل زفاف تمبكتي",
+              "url": "https://cp.slaati.com/tag/%D8%AD%D9%81%D9%84-%D8%B2%D9%81%D8%A7%D9%81-%D8%AA%D9%85%D8%A8%D9%83%D8%AA%D9%8A/",
+              "source": "صحيفة صدى الالكترونية"
+            },
+            {
+              "title": "حسان تمبكتي نجم الهلال السعودي يحتفل بزفافه في باريس (صور)",
+              "url": "https://www.eremnews.com/sports/vxov7l3",
+              "source": "إرم نيوز"
+            },
+            {
+              "title": "دفعة قوية لدفاع الهلال قبل الديربي ضد النصر",
+              "url": "https://www.365scores.com/ar/news/magazine/%D8%AF%D9%81%D8%B9%D8%A9-%D9%82%D9%88%D9%8A%D8%A9-%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%B6%D8%AF-%D8%A7/",
+              "source": "365Scores"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUqs-wdT3_oGUlMeIx--MFjiP_wnzhB00GZYkDd9BebzyLZylzcdOLblXxF5A",
+          "imageSource": "صحيفة صدى الالكترونية"
+        },
+        {
+          "title": "ساند",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T21:50:00.000Z",
+          "news": [
+            {
+              "title": "20 سنة غناء.. ساندي تحتفل بتورتة تحمل صورتها فى الطفولة",
+              "url": "https://www.youm7.com/story/2026/12/30/20-%D8%B3%D9%86%D8%A9-%D8%BA%D9%86%D8%A7%D8%A1-%D8%B3%D8%A7%D9%86%D8%AF%D9%8A-%D8%AA%D8%AD%D8%AA%D9%81%D9%84-%D8%A8%D8%AA%D9%88%D8%B1%D8%AA%D8%A9-%D8%AA%D8%AD%D9%85%D9%84-%D8%B5%D9%88%D8%B1%D8%AA%D9%87%D8%A7-%D9%81%D9%89-%D8%A7%D9%84%D8%B7%D9%81%D9%88%D9%84%D8%A9/7674617",
+              "source": "اليوم السابع"
+            },
+            {
+              "title": "\"20 سنة غنا\".. ساندي تحتفل بتورتة تحمل صورتها في الطفولة",
+              "url": "https://gate.ahram.org.eg/News/6042795.aspx",
+              "source": "بوابة الأهرام"
+            },
+            {
+              "title": "ساندي تستعيد صورتها في الطفولة احتفالا بمرور 20 عاما على مشوارها",
+              "url": "https://www.youlyou.com/134334",
+              "source": "https://www.youlyou.com/"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTGJqDn00z-aTcfFjfmekDYSClf6p0ueav4F_V10XXHmFNqJFK2WD3zrhNlxMo",
+          "imageSource": "اليوم السابع"
+        },
+        {
+          "title": "حسين المقهوي",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T21:40:00.000Z",
+          "news": [
+            {
+              "title": "حسين المقهوي يفجر جدلًا: نواف التمياط طلب مني عدم الانتقال للنصر (فيديو)",
+              "url": "https://www.eremnews.com/sports/yci1rcn",
+              "source": "إرم نيوز"
+            },
+            {
+              "title": "لاعب الأهلي السابق يكسر صمته حول بيع المباريات وضرب السومة",
+              "url": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82-%D9%8A%D9%83%D8%B3%D8%B1-%D8%B5%D9%85%D8%AA%D9%87-%D8%AD%D9%88%D9%84-%D8%A8%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D9%88%D8%B6%D8%B1%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D9%85%D8%A9",
+              "source": "winwin"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNtEPHq1E2sU8Qdj146LNKR1GyOABL7zYjh0q0WQEc0QI8PXsC6jxGTiYKJSk",
+          "imageSource": "إرم نيوز"
+        },
+        {
+          "title": "التقاعد",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T21:40:00.000Z",
+          "news": [
+            {
+              "title": "التقاعد والادخار طويل الأجل: كيف تبنين دخلا لسنوات ما بعد العمل",
+              "url": "https://www.hiamag.com/%D9%84%D8%A7%D9%8A%D9%81-%D8%B3%D8%AA%D8%A7%D9%8A%D9%84/%D9%85%D9%87%D9%86-%D9%88%D8%A3%D8%B9%D9%85%D8%A7%D9%84/1810072-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%A7%D8%AF%D8%AE%D8%A7%D8%B1-%D8%B7%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%A3%D8%AC%D9%84-%D9%83%D9%8A%D9%81-%D8%AA%D8%A8%D9%86%D9%8A%D9%86-%D8%AF%D8%AE%D9%84%D8%A7-%D9%84%D8%B3%D9%86%D9%88%D8%A7%D8%AA-%D9%85%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
+              "source": "www.hiamag.com"
+            },
+            {
+              "title": "ويليس تاورز واتسون: خطط ادخار الموظفين لا تضمن توفير دخل كافٍ بعد التقاعد",
+              "url": "https://almalnews.com/2155971/%D9%88%D9%8A%D9%84%D9%8A%D8%B3-%D8%AA%D8%A7%D9%88%D8%B1%D8%B2-%D9%88%D8%A7%D8%AA%D8%B3%D9%88%D9%86-%D8%AE%D8%B7%D8%B7-%D8%A7%D8%AF%D8%AE%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86-%D9%84%D8%A7/",
+              "source": "جريدة المال"
+            },
+            {
+              "title": "حفل التقاعد…!",
+              "url": "https://dora.sa/articles/522921/",
+              "source": "صحيفة درة الالكترونية"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTm0WLcTVc8bwMHJ4UUAZqJduoRRdKIuyPWu3Tw36Au0roDR0JHVzVIGFn6MRs",
+          "imageSource": "www.hiamag.com"
+        },
+        {
+          "title": "الملك سلمان",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-30T21:30:00.000Z",
+          "news": [
+            {
+              "title": "سياسي / خادم الحرمين الشريفين يبعث دعوة لأمير دولة الكويت للمشاركة في القمة الـ47 لقادة دول مجلس التعاون",
+              "url": "https://www.spa.gov.sa/fr/N2768733",
+              "source": "وكالة الأنباء السعودية"
+            },
+            {
+              "title": "الملك سلمان يدعو سلطان عُمان للمشاركة في قمة مجلس التعاون بالرياض",
+              "url": "https://www.alriyadh.com/2221652",
+              "source": "جريدة الرياض"
+            },
+            {
+              "title": "خادم الحرمين يدعو سلطان عُمان للمشاركة في القمة الخليجية بالرياض",
+              "url": "https://sabq.org/article/ini1q6c",
+              "source": "صحيفة سبق الإلكترونية"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaG2X811CcSj-18aYanaWA_Tj1-tojvvit3CMWL3bHSEWoD6uKEQDccFg3ejw",
+          "imageSource": "وكالة الأنباء السعودية"
+        },
+        {
+          "title": "محمد قادر ميتي",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T21:30:00.000Z",
+          "news": [
+            {
+              "title": "مهاجم الهلال يطلب الرحيل.. وسندرلاند يترقب",
+              "url": "https://www.alarabiya.net/sport/2026/12/30/%D9%85%D9%87%D8%A7%D8%AC%D9%85-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D9%8A%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%B1%D8%AD%D9%8A%D9%84-%D9%88%D8%B3%D9%86%D8%AF%D8%B1%D9%84%D8%A7%D9%86%D8%AF-%D9%8A%D8%AA%D8%B1%D9%82%D8%A8",
+              "source": "العربية"
+            },
+            {
+              "title": "قد يجاور نجم مانشستر يونايتد.. منبوذ الهلال على رادار نادٍ إنجليزي جديد",
+              "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%82%D8%AF-%D9%8A%D8%AC%D8%A7%D9%88%D8%B1-%D9%86%D8%AC%D9%85-%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF--%D9%85%D9%86%D8%A8%D9%88%D8%B0-%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84-%D8%B9%D9%84%D9%89-%D8%B1%D8%A7%D8%AF%D8%A7%D8%B1-%D9%86%D8%A7%D8%AF%D9%8D-%D8%A7%D9%95%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF/bltdb1ead5368c7003b",
+              "source": "Kooora"
+            },
+            {
+              "title": "قبل ميركاتو الشتاء.. محمد قادر ميتي يحسم مصيره مع الهلال السعودي",
+              "url": "https://www.eremnews.com/sports/i4ommzj",
+              "source": "إرم نيوز"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRB2mkKjYrpLhSYixs7uTSnafTtDPzxGgs5HD07KySNPBgXIYekNv35Pri1s44",
+          "imageSource": "العربية"
+        }
+      ]
+    }
+  ]
+}

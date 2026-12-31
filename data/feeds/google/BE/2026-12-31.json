@@ -1,0 +1,261 @@
+{
+  "country": "BE",
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-31T02:00:51.829Z",
+      "items": [
+        {
+          "title": "new year's eve",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-30T23:30:00.000Z",
+          "news": [
+            {
+              "title": "State by state: Australia’s national New Year’s Eve forecast brings heatwaves, storms and fire dangers",
+              "url": "https://7news.com.au/news/state-by-state-australias-national-new-years-eve-forecast-brings-heatwaves-storms-and-fire-dangers-c-23351883",
+              "source": "7NEWS"
+            },
+            {
+              "title": "‘It’s not looking too good’: Thunderstorms for Brisbane on sweltering New Year’s Eve",
+              "url": "https://www.brisbanetimes.com.au/national/queensland/it-s-not-looking-too-good-thunderstorms-for-brisbane-on-sweltering-new-year-s-eve-20261231-p61pgt.html",
+              "source": "Brisbane Times"
+            },
+            {
+              "title": "Australia New Year’s Eve Fireworks: Times for Every Capital and Sydney’s Rain Outlook",
+              "url": "https://aroundprague.cz/en/news/world/australia-new-years-eve-fireworks-times-for-every-capital-and-sydneys-rain",
+              "source": "Around Prague"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRiD3vydR4L2owFTfhCzL3ZLWW974TK-Nsejq6F2oKznhGd057GjM4LVWZP7RA",
+          "imageSource": "7NEWS"
+        },
+        {
+          "title": "oudejaarsavond",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2026-12-30T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Organisatoren, traiteurs en horeca-uitbaters zetten zich schrap voor oudejaar: “We proberen het feest elk jaar mooier te maken”",
+              "url": "https://www.gva.be/binnenland/organisatoren-traiteurs-en-horeca-uitbaters-zetten-zich-schrap-voor-oudejaar-we-proberen-het-feest-elk-jaar-mooier-te-maken/166891172.html",
+              "source": "GVA"
+            },
+            {
+              "title": "42 procent van horecazaken blijft open tijdens oudejaarsavond, Hof ter Velden in Dendermonde is één ervan",
+              "url": "https://www.tvoost.be/nieuws/42-procent-van-horecazaken-blijft-open-tijdens-oudejaarsavond-hof-ter-velden-in-dendermonde-is-een-ervan-217028",
+              "source": "TV OOST"
+            },
+            {
+              "title": "Feest op tafel: wat eten we op oudejaarsavond en nieuwjaar?",
+              "url": "https://www.gva.be/atv/feest-op-tafel-wat-eten-we-op-oudejaarsavond-en-nieuwjaar/166903472.html",
+              "source": "GVA"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRHMlPRNFbH7XwK_optCvAwtubdWuW9ZHSPvHtyEMOeJHHB4lXof6A-7SQUhvo",
+          "imageSource": "GVA"
+        },
+        {
+          "title": "samsung",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Samsung To Showcase New Odyssey Gaming Monitor Lineup at CES 2027",
+              "url": "https://news.samsung.com/global/samsung-to-showcase-new-odyssey-gaming-monitor-lineup-at-ces-2027",
+              "source": "samsung.com"
+            },
+            {
+              "title": "Samsung Is Bringing A TV-Sized OLED Gaming Monitor To CES",
+              "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+              "source": "Engadget"
+            },
+            {
+              "title": "Samsung Display to Unveil the First 1,100Hz QD-OLED for Monitors at CES 2027",
+              "url": "https://global.samsungdisplay.com/31509",
+              "source": "Samsung Display Newsroom"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQf6vKHMNXofq5FxTvEfCUnBH_wFnighLtatf4tvsIB2efLRW-4auzTP2qKhCo",
+          "imageSource": "samsung.com"
+        },
+        {
+          "title": "andrea bocelli",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Andrea Bocelli sued by rental guests over $500K burglary at Tuscan villa",
+              "url": "https://www.nbcnews.com/news/us-news/andrea-bocelli-sued-rental-guests-500k-burglary-tuscan-villa-rcna616952",
+              "source": "NBC News"
+            },
+            {
+              "title": "Andrea Bocelli's Italian Villa Guests Sue Over $500,000 Burglary",
+              "url": "https://www.tmz.com/2026/12/30/andrea-bocelli-sued-over-robbery-at-italian-villa/",
+              "source": "TMZ"
+            },
+            {
+              "title": "Theft of Over 500,000 Euros from a Villa in Forte dei Marmi; American Lawyer Sues the Owner: Andrea Bocelli",
+              "url": "https://jen.jiji.com/partners/adnkronos/20261231KRONOS-202612121916194035_eng/",
+              "source": "jiji press"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa5ZvVQR0keRVoDmBZhL3JMctHboP4_aveK7mKcfXCCVM3KZK3mkSZhQ13jRY",
+          "imageSource": "NBC News"
+        },
+        {
+          "title": "werwulf",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T22:40:00.000Z",
+          "news": [
+            {
+              "title": "‘Werwulf’ Review: Death and Destruction in Medieval England",
+              "url": "https://www.nytimes.com/2026/12/23/movies/werwulf-review.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Gnarly ‘Werwulf’ scenes cause some moviegoers to walk out",
+              "url": "https://www.latimes.com/entertainment-arts/story/2026-12-30/werwulf-gross-scenes-moviegoers-walk-out",
+              "source": "Los Angeles Times"
+            },
+            {
+              "title": "How ‘Werwulf’ Became Focus’ Latest Swing to Deliver Chills",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-robert-eggers-horror-focus-features-obsession-1236786568/",
+              "source": "The Hollywood Reporter"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR9-EyIz5V4sU0FLQzFB2640vBj-IuPt1kodL3D1c0CVNHx2aYUs6D8d7Yb8qc",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "elizabeth holmes",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T22:40:00.000Z",
+          "news": [
+            {
+              "title": "Elizabeth Holmes’ new court fight rests on ‘repackaged’ failed arguments, prosecutor says",
+              "url": "https://www.cnn.com/2026/12/29/us/elizabeth-holmes-theranos-hearing",
+              "source": "CNN"
+            },
+            {
+              "title": "Elizabeth Holmes lawyers ask judge to throw out fraud conviction",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/elizabeth-holmes-lawyers-bid-overturn-conviction",
+              "source": "The Guardian"
+            },
+            {
+              "title": "During a 42-minute hearing Tuesday, the U.S. Attorney's office was quick to dismiss  claims by Elizabeth Holmes & her lawyers that key evidence was hidden \n\nRead more below.",
+              "url": "https://www.facebook.com/deadline/posts/during-a-42-minute-hearing-tuesday-the-us-attorneys-office-was-quick-to-dismiss/1538856448114690/",
+              "source": "Facebook"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDuTo50gG-gr6wi6CIYqEX5vubuvLVhcaFlIXwheI-MYdvFcVcqPXzI_Uh_5k",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "meteo tempête eric",
+          "traffic": "20000+",
+          "category": "News",
+          "started": "2026-12-30T21:50:00.000Z",
+          "news": [
+            {
+              "title": "La tempête Eric va perturber le début de l’année 2027 en France : des rafales jusqu’à 130 km/h attendues",
+              "url": "https://www.rtl.be/actu/monde/france/la-tempete-eric-va-perturber-le-debut-de-lannee-2027-en-france-des-rafales/2026-12-30/article/811473",
+              "source": "RTL Info"
+            },
+            {
+              "title": "Tempête Éric pour le Nouvel An : vent violent, fortes pluies et neige, quelles sont les régions les plus touchées ?",
+              "url": "https://www.rtl.fr/actu/meteo/tempete-eric-pour-le-nouvel-an-vent-violent-fortes-pluies-et-neige-quelles-sont-les-regions-les-plus-touchees-7900711723",
+              "source": "RTL"
+            },
+            {
+              "title": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+              "url": "https://www.lemonde.fr/planete/article/2026/12/30/tempete-eric-une-fin-d-annee-et-un-nouvel-an-perturbes-en-france-des-trains-risquent-d-etre-supprimes-dans-plusieurs-regions_6826617_3244.html",
+              "source": "Le Monde.fr"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSmQ6sacmWC0s9-ATj5GBkYEw41fgGwEXsHWSsu0mxWzx6v0mId-W70jRURm0M",
+          "imageSource": "RTL Info"
+        },
+        {
+          "title": "beriev a-50",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T21:40:00.000Z",
+          "news": [
+            {
+              "title": "Russia has just six A-50U radar planes. They’re the key to stopping Ukrainian deep strikes",
+              "url": "https://euromaidanpress.com/2026/12/29/six-a-50us/",
+              "source": "Euromaidan Press"
+            },
+            {
+              "title": "Russia’s ‘Flying Radar’ Fleet in Crisis - Only Six A-50Us Available to Support Fighters and Air Defences",
+              "url": "https://militarywatchmagazine.com/article/russia-flying-radar-fleet-in-crisis-six-a50u",
+              "source": "Military Watch Magazine"
+            },
+            {
+              "title": "Russia Has Six A-50U Radar Planes Left. They’re The Key To Shooting Down Ukrainian Cruise Missiles.",
+              "url": "https://www.trenchart.us/p/russia-has-six-a-50u-radar-planes",
+              "source": "Trench Art | David Axe"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRzbKz-yTflhSfRB-EjM324xLXTNeJ5FqxthbhzmAwAHXBEoIkq1UJMrnQOUP0",
+          "imageSource": "Euromaidan Press"
+        },
+        {
+          "title": "luke humphries",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-30T21:20:00.000Z",
+          "news": [
+            {
+              "title": "World Darts Championship results: Luke Humphries beats Jermaine Wattimena & Gary Anderson reaches quarter-finals",
+              "url": "https://www.bbc.com/sport/darts/articles/cmkggdg16922o",
+              "source": "BBC"
+            },
+            {
+              "title": "Luke Humphries vs Andrew Gilding Preview & Prediction | 2026-27 PDC World Darts Championship | Quarter-Final",
+              "url": "https://www.thestatszone.com/luke-humphries-vs-andrew-gilding-preview-prediction-2026-27-pdc-world-darts-championship-quarter-final-258909",
+              "source": "The Stats Zone"
+            },
+            {
+              "title": "Luke Humphries sends a warning to Ally Pally rivals after reaching last eight",
+              "url": "https://www.cumnockchronicle.com/sport/national/26856200.luke-humphries-sends-warning-ally-pally-rivals-reaching-last-eight/",
+              "source": "Cumnock Chronicle"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPT1G7pbl4EGCaHJjlDfrtJSpjsVQ5PQ0ZeP3V4S18Vjcaccm3L8bUNQO7Vtw",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "ross smith",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-30T21:10:00.000Z",
+          "news": [
+            {
+              "title": "Ross Smith hit by hospital dash and family tragedy before beating Bunting with Big Fish at World Darts Championship",
+              "url": "https://www.thesun.co.uk/sport/41566882/ross-smith-world-darts-championship-hospital-emergency-bunting-win/",
+              "source": "The Sun"
+            },
+            {
+              "title": "Ross Smith vs Stephen Bunting: brilliant 4-2 comeback",
+              "url": "https://dave.sport/news/ross-smith-vs-stephen-bunting/",
+              "source": "Dave.Sport"
+            },
+            {
+              "title": "World Darts Championship preview: Ross Smith set for Bunting duel as Luke Humphries returns once more",
+              "url": "https://dartsnews.com/pdc/world-darts-championship-preview-ross-smith-set-for-bunting-duel-as-luke-humphries-returns-once-more",
+              "source": "Dartsnews.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXKv-jD04YBLpJJynpq3epuUYS0fIKSoJMaJJhjXdZQ_b_iemEu8xhnjC_0ok",
+          "imageSource": "The Sun"
+        }
+      ]
+    }
+  ]
+}

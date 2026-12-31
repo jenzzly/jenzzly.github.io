@@ -1,0 +1,261 @@
+{
+  "country": "VN",
+  "date": "2026-12-31",
+  "snapshots": [
+    {
+      "capturedAt": "2026-12-31T02:00:51.829Z",
+      "items": [
+        {
+          "title": "lái xe",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T01:30:00.000Z",
+          "news": [
+            {
+              "title": "Những quy định mới trong 2026 thay đổi cách lái xe trên cao tốc",
+              "url": "https://vnexpress.net/nhung-quy-dinh-moi-trong-2026-thay-doi-cach-lai-xe-tren-cao-toc-5161807.html",
+              "source": "VnExpress"
+            },
+            {
+              "title": "OpenAI mở quyền tiếp cận các mô hình AI tiên tiến",
+              "url": "https://forbes.vn/openai-mo-quyen-tiep-can/",
+              "source": "Forbes Việt Nam"
+            },
+            {
+              "title": "Mô phỏng GPT-Ada: Mountain Mesh thực sự cho thấy điều gì",
+              "url": "https://www.orcarouter.ai/vi/blog/gpt-ada-simulation-behind-the-scenes-leak",
+              "source": "OrcaRouter"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRjJA95JnoQC8xpUxnpHiFWoEJtVKwutMcN5GWY0xutly4x9slYkb-iktUC6VA",
+          "imageSource": "VnExpress"
+        },
+        {
+          "title": "nhà ở xã hội",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T01:30:00.000Z",
+          "news": [
+            {
+              "title": "Vì sao giá bán nhà ở xã hội mới ngày càng cao?",
+              "url": "https://vietbao.vn/vi-sao-gia-ban-nha-o-xa-hoi-moi-ngay-cang-cao-620433.html",
+              "source": "Việt Báo"
+            },
+            {
+              "title": "Chủ đầu tư giải thích lý do nhà ở xã hội tại Ciputra giá hơn 36,6 triệu đồng/m2",
+              "url": "https://vietnamnet.vn/nha-o-xa-hoi-tai-ciputra-hon-36-6-trieu-m2-chu-dau-tu-noi-gi-2588763.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Cùng là nhà ở xã hội, vì sao công an được mua nhà đất vàng, người dân phải đi xa 30 km",
+              "url": "https://thoibao.de/blog/2026/12/25/cung-la-nha-o-xa-hoi-vi-sao-cong-an-duoc-mua-nha-dat-vang-nguoi-dan-phai-di-xa-30-km",
+              "source": "Thời báo"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJ8a-FKYJL60Lhrgs3o0-55omqrMilIa36bM4rQWpqKPyJO6VoB203NuDxBIs",
+          "imageSource": "Việt Báo"
+        },
+        {
+          "title": "nato",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T01:20:00.000Z",
+          "news": [
+            {
+              "title": "NATO quyết giữ thế thượng phong trước Nga",
+              "url": "https://laodong.vn/the-gioi/nato-quyet-giu-the-thuong-phong-truoc-nga-1825272.ldo",
+              "source": "Laodong.vn"
+            },
+            {
+              "title": "Ba Lan sắm radar thụ động nhằm tăng cường phòng thủ biên giới",
+              "url": "http://vov.vn/the-gioi/ba-lan-sam-radar-thu-dong-nham-tang-cuong-phong-thu-bien-gioi-post1802106.vov",
+              "source": "VOV.VN"
+            },
+            {
+              "title": "Tình báo Nga : Ba Lan và Rumani có thể bị tấn công nếu xảy ra xung đột trực tiếp Nga - NATO",
+              "url": "https://www.rfi.fr/vi/qu%E1%BB%91c-t%E1%BA%BF/20261229-t%C3%ACnh-b%C3%A1o-nga-ba-lan-v%C3%A0-rumani-c%C3%B3-th%E1%BB%83-b%E1%BB%8B-t%E1%BA%A5n-c%C3%B4ng-n%E1%BA%BFu-x%E1%BA%A3y-ra-xung-%C4%91%E1%BB%99t-tr%E1%BB%B1c-ti%E1%BA%BFp-nga-nato",
+              "source": "RFI"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSsmLg7OEueuB0O7GrsNqR3WwdKkqTJ0fHdsQbt8D2fQfPSOuJdHMG3DyDrRy8",
+          "imageSource": "Laodong.vn"
+        },
+        {
+          "title": "tết dương lịch",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T01:20:00.000Z",
+          "news": [
+            {
+              "title": "Staycation ở khách sạn cao cấp Hà Nội và TP HCM đón năm mới",
+              "url": "https://vnexpress.net/staycation-o-khach-san-cao-cap-ha-noi-va-tp-hcm-don-nam-moi-5160933.html",
+              "source": "VnExpress"
+            },
+            {
+              "title": "Đà Lạt, Bangkok dẫn đầu loạt điểm đến hút khách Việt đầu năm 2027",
+              "url": "https://vietnamnet.vn/da-lat-bangkok-dan-dau-loat-diem-den-hut-khach-viet-dau-nam-2027-2589633.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Đà Nẵng lọt Top điểm đến được du khách quốc tế và trong nước tìm kiếm nhiều nhất",
+              "url": "https://baodautu.vn/da-nang-lot-top-diem-den-duoc-du-khach-quoc-te-va-trong-nuoc-tim-kiem-nhieu-nhat-d769625.html",
+              "source": "Baodautu.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSt2v51WEWsrqcb8cBbDzzxbRDpMV7mnbXMfn1EglO9EWNIEvEeZ4TgY5pLHOg",
+          "imageSource": "VnExpress"
+        },
+        {
+          "title": "luke shaw",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2026-12-31T00:50:00.000Z",
+          "news": [
+            {
+              "title": "Giải mã phong độ khủng của Rashford, Pochettino tìm ra công thức hồi sinh MU?",
+              "url": "https://www.24h.com.vn/bong-da/giai-ma-phong-do-khung-cua-rashford-pochettino-tim-ra-cong-thuc-hoi-sinh-mu-c48a1823611.html",
+              "source": "Tin tức 24h"
+            },
+            {
+              "title": "M.U trước thời khắc lịch sử",
+              "url": "https://thanhnien.vn/mu-truoc-thoi-khac-lich-su-185261229201041889.htm",
+              "source": "Thanh Niên"
+            },
+            {
+              "title": "Bóng hồng trong cuộc cách mạng thể lực của Man United",
+              "url": "https://bongda24h.vn/tieu-diem/bong-hong-trong-cuoc-cach-mang-the-luc-cua-man-united-212-468374.html",
+              "source": "Bongda24h"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPqd-nEx69aMz5h9YQwNHvwanlnim6Qc5WALqLftcB-nRfQxfOq5As1jAua9U",
+          "imageSource": "Tin tức 24h"
+        },
+        {
+          "title": "giám đốc",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Bắt tạm giam phó giám đốc Trung tâm đăng kiểm tại Thái Nguyên",
+              "url": "https://tuoitre.vn/bat-tam-giam-pho-giam-doc-trung-tam-dang-kiem-tai-thai-nguyen-100261230205709106.htm",
+              "source": "Báo Tuổi Trẻ"
+            },
+            {
+              "title": "Phó giám đốc trung tâm đăng kiểm bị cáo buộc nhận tiền để bỏ qua lỗi xe",
+              "url": "https://dantri.com.vn/phap-luat/pho-giam-doc-trung-tam-dang-kiem-bi-cao-buoc-nhan-tien-de-bo-qua-loi-xe-20261230175001112.htm",
+              "source": "Báo Dân trí"
+            },
+            {
+              "title": "Khởi tố phó giám đốc trung tâm đăng kiểm xe cơ giới ở Thái Nguyên",
+              "url": "https://znews.vn/khoi-to-pho-giam-doc-trung-tam-dang-kiem-xe-co-gioi-o-thai-nguyen-post1706349.html",
+              "source": "Znews"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNoCUJuqZUEATVNDaj6UvDHECBodiOG-_yxpprZ6GTQ_quWx34-7RDpKlH1Pw",
+          "imageSource": "Báo Tuổi Trẻ"
+        },
+        {
+          "title": "câu lạc bộ bóng đá al-hilal",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
+              "url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html",
+              "source": "VnExpress"
+            },
+            {
+              "title": "Al Hilal sẵn sàng chi 300 triệu euro mời Simeone rời Atletico",
+              "url": "https://bongda.com.vn/al-hilal-san-sang-chi-300-trieu-euro-moi-simeone-roi-atletico-d860793.html",
+              "source": "bongda.com.vn"
+            },
+            {
+              "title": "Diego Simeone và 15 năm thay đổi lịch sử Atletico Madrid",
+              "url": "https://laodong.vn/bong-da-quoc-te/diego-simeone-va-15-nam-thay-doi-lich-su-atletico-madrid-1821440.ldo",
+              "source": "Laodong.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkrt8FXTqzcIy1QJo38-hKA2VNEiB6APzWrZxBnMlMI_vlIi2LGbGG4arnBa8",
+          "imageSource": "VnExpress"
+        },
+        {
+          "title": "happy new year",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:30:00.000Z",
+          "news": [
+            {
+              "title": "Weekend Outlook: Happy New Year!",
+              "url": "https://www.iberkshires.com/story/84818/Weekend-Outlook-Happy-New-Year-.html",
+              "source": "iBerkshires.com"
+            },
+            {
+              "title": "North Adams: Fresh Start theme planned for First Friday",
+              "url": "https://www.berkshireeagle.com/community-news/north-adams-fresh-start-theme-planned-for-first-friday/5707991",
+              "source": "Berkshire Eagle"
+            },
+            {
+              "title": "Happy New Year? Why you feel sad on New Year's Eve",
+              "url": "https://www.usatoday.com/story/life/health-wellness/mental-health/why-do-i-feel-so-sad-on-new-years-eve/93024855007/",
+              "source": "USA Today"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUzH8aDNMqdw5MJI_ZWckqcruTRM2ebBI8zcMMPoz-t6wrjbQ8k3HibEjMje8",
+          "imageSource": "iBerkshires.com"
+        },
+        {
+          "title": "nguyễn tiến linh",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Tiến Linh nhận báo động đỏ ở V-League 2026/27",
+              "url": "https://thethao247.vn/461-tien-linh-nhan-bao-dong-do-o-v-league-2026-27-c15-d454153.html",
+              "source": "Thể Thao 247"
+            },
+            {
+              "title": "Tin sáng 27/12: Nguyễn Tiến Linh thành người thừa tại CLB Công an TP.HCM?",
+              "url": "https://danviet.vn/tin-sang-27-12-nguyen-tien-linh-thanh-nguoi-thua-tai-clb-cong-an-tphcm-d1485812.html",
+              "source": "Báo Dân Việt"
+            },
+            {
+              "title": "Giai đoạn lượt về V-League 2026/27: Cơ hội của các chân sút nội",
+              "url": "https://www.24h.com.vn/bong-da/giai-doan-luot-ve-v-league-2026-27-co-hoi-cua-cac-chan-sut-noi-c48a1823290.html",
+              "source": "Tin tức 24h"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXzG-0ItYoK0b8JpR7sL8co8XulXtdSkbGMsLvtxN51JySKIMZyWATapINXC4",
+          "imageSource": "Thể Thao 247"
+        },
+        {
+          "title": "xăng",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-31T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Dự báo giá xăng dầu trong kỳ điều hành giá ngày mai",
+              "url": "https://laodong.vn/kinh-doanh/du-bao-gia-xang-dau-trong-ky-dieu-hanh-gia-ngay-mai-1823917.ldo",
+              "source": "Laodong.vn"
+            },
+            {
+              "title": "Giá xăng dầu hôm nay 31/12: Thế giới hạ nhiệt, trong nước hôm nay điều chỉnh",
+              "url": "https://vietnamnet.vn/gia-xang-dau-hom-nay-31-12-the-gioi-ha-trong-nuoc-dieu-chinh-2590145.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Giá dầu thế giới bất ngờ lao dốc, kho dầu Mỹ tăng thêm 8,5 triệu thùng",
+              "url": "https://dantri.com.vn/kinh-doanh/gia-dau-the-gioi-bat-ngo-lao-doc-kho-dau-my-tang-them-85-trieu-thung-20261230122340129.htm",
+              "source": "Báo Dân trí"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiIS1vq-i-QFPaq7vwztDIWsX3I8-ZnJKr28kOJV4b4C_91iZs8VolwJ8eb7o",
+          "imageSource": "Laodong.vn"
+        }
+      ]
+    }
+  ]
+}
