@@ -256,6 +256,261 @@
           "imageSource": "Интерфакс"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T11:36:37.044Z",
+      "items": [
+        {
+          "title": "патент",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Патент для трудовых мигрантов в Москве с 1 января 2027 года составит 11 тыс. руб. в месяц",
+              "url": "https://www.interfax.ru/moscow/1140018",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Налог выше, доходы под контролем: что ждет мигрантов в России с января",
+              "url": "https://www.dw.com/ru/nalog-vyse-dohody-pod-kontrolem-migrantov-vynuzdaut-uehat-iz-rf/a-80319643",
+              "source": "DW.com"
+            },
+            {
+              "title": "В России с 1 января мигрантов смогут лишать трудовых патентов из-за низких доходов",
+              "url": "https://www.business-gazeta.ru/news/719511",
+              "source": "БИЗНЕС Online — Новости Казани"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwUhpCC_wujl6Za-hMKEloakibyiWzhUCATHrKtLBMWq0EjyOwDv-G9iRpSm4",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "кэтрин поллард",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Осуждавшего Украину генсека ООН сменили на посту",
+              "url": "https://ura.news/news/1053158036",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Гутерриш заявил об усугублении геополитических проблем",
+              "url": "https://www.interfax.ru/world/1139990",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Антониу Гутерриш покинул штаб-квартиру ООН",
+              "url": "https://www.bfm.ru/news/628617",
+              "source": "BFM.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSrJ7T-tvRpWLFsr9Bh4RUf7-Jsds60LZGSmvsRmW45oROVYsjsFUsqY0n_xXo",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "новый год в германии",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Новый год в Германии прошел с беспорядками и атаками на полицию",
+              "url": "https://newizv.ru/news/2027-01-01/novyy-god-v-germanii-proshel-s-besporyadkami-i-atakami-na-politsiyu-451459",
+              "source": "newizv.ru"
+            },
+            {
+              "title": "Новогодняя ночь в Германии обернулась беспорядками с сотнями задержанными",
+              "url": "https://ura.news/news/1053158090",
+              "source": "URA.RU"
+            },
+            {
+              "title": "В Берлине задержали более 200 человек: Новый год в Германии сопровождался пожарами и нападениями",
+              "url": "https://www.dw.com/ru/germania-vstretila-2027-god-fejerverki-napadenia-i-sotni-zaderzanij/a-80329826",
+              "source": "DW.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQuYZbkeXWpsYqYenfSuITIcmdEd5KYMwq3IU8GrCNg55sSzQs2Worch8o7xE",
+          "imageSource": "newizv.ru"
+        },
+        {
+          "title": "кэролайн томпсон",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "Умерла сценаристка «Кошмара перед Рождеством» Кэролайн Томпсон",
+              "url": "https://www.vedomosti.ru/media/news/2027/01/01/1425478-umerla-stsenaristka",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Умерла сценаристка культовых фильмов",
+              "url": "https://ura.news/news/1053158030",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Умерла Кэролин Томпсон, сценаристка фильмов «Эдвард руки-ножницы» и «Семейка Аддамс»",
+              "url": "https://kino.mail.ru/news/149780-umerla-scenaristka-filmov-edvard-ruki-nozhnicy-i-koshmar-pered-rozhdestvom/",
+              "source": "Кино Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFZnIpy5rrP2pSbB247pwfqIoimDOK-igtZYcejMrYQqf6vKp9COlt5t6XVXw",
+          "imageSource": "Ведомости"
+        },
+        {
+          "title": "tverigrad",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "В Тверской области объявлено экстренное предупреждение",
+              "url": "https://tverigrad.ru/publication/v-tverskoj-oblasti-objavleno-jekstrennoe-preduprezhdenie-50/",
+              "source": "Твериград"
+            },
+            {
+              "title": "МЧС предупредил о резком ухудшении погоды в ТО",
+              "url": "https://toptver.ru/lenta/mchs-predupredil-o-rezkom-uhudshenii-pogody-v-tverskoj-oblasti/",
+              "source": "ТОП Тверь"
+            },
+            {
+              "title": "Экстренное предупреждение объявили в Тверской области",
+              "url": "https://vedtver.ru/news/society/jekstrennoe-preduprezhdenie-objavili-v-tverskoj-oblasti/",
+              "source": "Тверские Ведомости"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS5HvBaRlA6wmH42YMCJJsZr4HptmPZVrccI3r-mJfrjx7kc86KqryPCmxssDc",
+          "imageSource": "Твериград"
+        },
+        {
+          "title": "мстители судный день",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "Фильм «Мстители: Доктор Дум» утёк в Сеть в высоком качестве",
+              "url": "https://www.championat.ru/cybersport/news-6762094-film-mstiteli-doktor-dum-utyok-v-set-v-vysokom-kachestve.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "«Мстителей: Доктор Дум» озвучат на русском с дубляжом Железного человека",
+              "url": "https://vkplay.ru/media/news/mstitelei-doktor-dum-ozvuchat-na-russkom-s-dublyazhom-zheleznogo-cheloveka/",
+              "source": "VK Play"
+            },
+            {
+              "title": "«Мстители: Доктор Дум» утекли в сеть в хорошем качестве",
+              "url": "https://pluggedin.ru/open/mstiteli-doktor-dum-utekli-v-sety-v-horoshem-kachestve-63257",
+              "source": "Plugged In Ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLA_8tqBjycQTiNI7RVtzqKgOMSaPQ_nUw2KtX9O4emX62q97GpFm4W4VbtVA",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "лыжные гонки",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": [
+            {
+              "title": "Терентьева и Непряева преодолели квалификацию спринта классикой на 1-м этапе «Тур де Ски",
+              "url": "https://www.championat.ru/skiing/news-6762036-terenteva-i-nepryaeva-preodoleli-kvalifikaciyu-sprinta-klassikoj-na-1-m-etape-tur-de-ski.html",
+              "source": "https://www.championat.ru/"
+            },
+            {
+              "title": "Йоханнес Клебо и Майя Дальквист победили в спринте на первом этапе «Тур де Ски»",
+              "url": "https://news.sportbox.ru/Vidy_sporta/cross_country/spbnews_NI2401139_Johannes_Klebo_i_Majja_Dalkvist_pobedili_v_sprinte_na_pervom_etape_Tur_de_Ski",
+              "source": "Sportbox"
+            },
+            {
+              "title": "Непряева после прохода в четвертьфинал спринта на «Тур де Ски»: «У меня такой привкус крови во рту»",
+              "url": "https://sport24.ru/lyzhi/news-909509-nepryayeva-posle-prokhoda-v-chetvertfinal-sprinta-na-tur-de-ski-u-menya-takoy-privkus-krovi-vo-rtu",
+              "source": "Sport24.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTNtiot2AakEHrPWT_Uf-Ye7WZOcQmJi6Ve515xeaYKIzlym8KfJbd-jNY0-qY",
+          "imageSource": "https://www.championat.ru/"
+        },
+        {
+          "title": "ребёнок",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T10:40:00.000Z",
+          "news": [
+            {
+              "title": "Какие общественные пространства обновили в Краснодаре в 2026 году",
+              "url": "https://kuban.bfm.ru/news/68020",
+              "source": "BFM Кубань"
+            },
+            {
+              "title": "В Краснодарском крае в новогоднюю ночь родились 23 малыша",
+              "url": "https://kuban24.tv/item/v-krasnodarskom-krae-v-novogodnyuyu-noch-rodilis-23-malysha",
+              "source": "Кубань 24"
+            },
+            {
+              "title": "В новогоднюю ночь на Кубани родились 23 малыша",
+              "url": "https://kubnews.ru/vlast/2027/01/01/v-novogodnyuyu-noch-na-kubani-rodilis-23-malysha/",
+              "source": "Кубанские новости"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTa5Bp3t1ZViGRm19ENYr5KozI9L7YO9v4wB27aYTQz9yXGFoEESURYJGCeLy0",
+          "imageSource": "BFM Кубань"
+        },
+        {
+          "title": "валентина алексеева",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T10:40:00.000Z",
+          "news": [
+            {
+              "title": "Валентина Алексеева подвела итоги года: «Было сделано много добрых дел»",
+              "url": "https://muz-tv.ru/news/valentina-alekseeva-podvela-itogi-goda-bylo-sdelano-mnogo-dobryh-del/",
+              "source": "muz-tv.ru"
+            },
+            {
+              "title": "«Если бы не мед, уже была мамой»: невеста челябинского миллионера рассказала о семье и свадьбе",
+              "url": "https://74.ru/text/relations/2026/12/31/76873123/",
+              "source": "74.ру"
+            },
+            {
+              "title": "«Мисс Россия-2024» Валентина Алексеева рассказала об отношении к дружбе между мужчиной и женщиной",
+              "url": "https://tv.mail.ru/news/149278-miss-rossiya-2024-alekseeva-priznalas-chto-u-nee-net-druzej-muzhchin/",
+              "source": "ТВ Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR8cla3W5eCYaX-zgrqQJTRYvIyefeZXRlM07Nz0EdLle_FdtGVBKI3pTQtcUE",
+          "imageSource": "muz-tv.ru"
+        },
+        {
+          "title": "бруклин нетс",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:40:00.000Z",
+          "news": [
+            {
+              "title": "Алмаз - Динамо СПб (МХЛ) 7 января 2027: статистика, где смотреть, история встреч, счет, составы, таблица",
+              "url": "https://bookmaker-ratings.ru/match/hockey/33-mhl/almaz-din-st-petersburg-07-01-2027/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "Монреаль - Бостон 7 января 2027: статистика, где смотреть, история встреч, счет, составы, таблица",
+              "url": "https://bookmaker-ratings.ru/match/hockey/nhl/montreal-canadiens-boston-bruins-07-01-2027/",
+              "source": "Рейтинг Букмекеров"
+            },
+            {
+              "title": "Матч Анадолу Эфес - Фенербахче 7 января 2027",
+              "url": "https://bookmaker-ratings.ru/match/basketball/233-euroleague/anadolu-efes-fenerbahce-07-01-2027/",
+              "source": "Рейтинг Букмекеров"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRdT0weQFESG0A-0odNFaBjCc2WtHvxDoE_mC5JLd-sDIT7kPIqjyi4_-Zckh4",
+          "imageSource": "Рейтинг Букмекеров"
+        }
+      ]
     }
   ]
 }

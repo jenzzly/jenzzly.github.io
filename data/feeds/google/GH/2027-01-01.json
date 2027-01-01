@@ -256,6 +256,261 @@
           "imageSource": "WTAP"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T11:36:37.044Z",
+      "items": [
+        {
+          "title": "nigeria",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": [
+            {
+              "title": "Nigeria: Can Tinubu's reforms survive the ballot box? [Business Africa]",
+              "url": "https://www.africanews.com/2026/12/31/nigeria-can-tinubus-reforms-survive-the-ballot-box-business-africa//",
+              "source": "Africanews"
+            },
+            {
+              "title": "2027: Changing leadership now could derail economic recovery, group warns",
+              "url": "https://thenationonlineng.net/2027-changing-leadership-now-could-derail-economic-recovery-group-warns/",
+              "source": "The Nation Newspaper"
+            },
+            {
+              "title": "New Year: Tinubu promises N50bn investment, refinery revival, tax relief in 2027",
+              "url": "https://www.icirnigeria.org/new-year-tinubu-promises-n50bn-investment-refinery-revival-tax-relief-in-2027/",
+              "source": "The ICIR"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQwdkbc2sqvsKi7A5hzh5bdijkHpzPSzHtA3yAek4FyJ_8vtMgLDVeekLNsyz4",
+          "imageSource": "Africanews"
+        },
+        {
+          "title": "vinícius júnior",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:30:00.000Z",
+          "news": [
+            {
+              "title": "«Vê-se na cara dele que está a sofrer»: o apelo por Vini Jr.",
+              "url": "https://www.abola.pt/noticias/ve-se-na-cara-dele-que-esta-a-sofrer-o-apelo-por-vini-jr-2026123009181806248",
+              "source": "A Bola"
+            },
+            {
+              "title": "Ex-Arsenal diz que Vini Jr. usou clube para melhorar contrato no Real",
+              "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2026/12/28/ex-arsenal-diz-que-vini-jr-usou-clube-para-melhorar-contrato-no-real.ghtm",
+              "source": "UOL"
+            },
+            {
+              "title": "Vinicius Jr fica atento a propostas em janeiro apesar de renovação",
+              "url": "https://jadwallive.com/pt/news/23841",
+              "source": "jadwallive.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuJy7lTHmmopdC9OLS32_sTkp8pdSJh8I9St2ve4tfzL_ssvDQ6I6xtnP8Hc4",
+          "imageSource": "A Bola"
+        },
+        {
+          "title": "fuel",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T09:00:00.000Z",
+          "news": [
+            {
+              "title": "Turkey Plans to Curb Fuel Tax Hikes",
+              "url": "https://www.rigzone.com/news/wire/turkey_plans_to_curb_fuel_tax_hikes-01-jan-2027-185454-article/",
+              "source": "Rigzone"
+            },
+            {
+              "title": "Türkiye puts automatic excise duty hikes on fuel, tobacco on hold",
+              "url": "https://www.turkiyetoday.com/business/turkiye-puts-automatic-excise-duty-hikes-on-fuel-tobacco-on-hold-3235591",
+              "source": "Türkiye Today"
+            },
+            {
+              "title": "Türkiye may skip January fuel tax increase to limit price pressures | Daily Sabah",
+              "url": "https://www.dailysabah.com/business/economy/turkiye-may-skip-january-fuel-tax-increase-to-limit-price-pressures",
+              "source": "Daily Sabah"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTnLPQSIpz4-jgcJKkuqRiGUSf1ASALGyPHZzW1nSKtbIiEyXwipMRvNkmqO18",
+          "imageSource": "Rigzone"
+        },
+        {
+          "title": "lamine yamal",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T08:40:00.000Z",
+          "news": [
+            {
+              "title": "Bruno Fernandes closes in on the impossible as Manchester United legends pay the price!",
+              "url": "https://www.livescore.com/en/news/football/premier-league/bruno-fernandes-closes-in-on-the-impossible-as-manchester-united-legends-pay-the-price-goal/",
+              "source": "LiveScore"
+            },
+            {
+              "title": "Europe's Top 10 Assist Providers in 2026",
+              "url": "https://www.beinsports.com/en-us/soccer/articles/the-10-players-with-the-most-assists-in-europe-s-top-five-leagues-in-2026-2026-12-31",
+              "source": "beIN SPORTS"
+            },
+            {
+              "title": "Top three goal combinations in Manchester United's Premier League history",
+              "url": "https://khelnow.com/football/top-goal-combinations-manchester-united-premier-league-history",
+              "source": "Khel Now"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI-_tyGsBCtwWdjn5SEEZhIu_UGuc92_XbYuzkhSx17ukzO8dNpN5CpWRK6KA",
+          "imageSource": "LiveScore"
+        },
+        {
+          "title": "femi otedola",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T07:40:00.000Z",
+          "news": [
+            {
+              "title": "Nigerian billionaire recounts losing 184 houses, bank shares after oil price crash",
+              "url": "https://www.ghanaweb.com/GhanaHomePage/business/Nigerian-billionaire-recounts-losing-184-houses-bank-shares-after-oil-price-crash-2068245",
+              "source": "GhanaWeb"
+            },
+            {
+              "title": "Otedola Pumps Fresh N12.63bn into First Holdco, Raises Stake to 26.95%",
+              "url": "https://businesspost.ng/economy/otedola-pumps-fresh-n12-63bn-into-first-holdco-raises-stake-to-26-95/",
+              "source": "Business Post Nigeria"
+            },
+            {
+              "title": "Billionaire Femi Otedola’s Linked Company Buys More Shares in FirstBank’s Parent",
+              "url": "https://ceoworld.biz/2026/12/31/billionaire-femi-otedolas-linked-company-buys-more-shares-in-firstbanks-parent/",
+              "source": "CEOWORLD magazine"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT2BnspkcTGteaMAWompkwOq79ARlt8saBY5Mjt311wc3GoYFOZW7wE_Qx1scg",
+          "imageSource": "GhanaWeb"
+        },
+        {
+          "title": "alex ferguson",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T07:30:00.000Z",
+          "news": [
+            {
+              "title": "Sir David Beckham's heartfelt tribute to Sir Alex Ferguson",
+              "url": "https://www.manutd.com/en/news/sir-david-beckham-heartfelt-tribute-to-sir-alex-ferguson",
+              "source": "Manchester United"
+            },
+            {
+              "title": "David Beckham on Sir Alex Ferguson at 85: 'For me he is the greatest'",
+              "url": "https://m.dongqiudi.com/en/news/563856",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Watch: Extended cut of Sir Alex's anniversary speech",
+              "url": "https://www.manutd.com/en/news/watch-extended-cut-sir-alex-ferguson-40th-anniversary-speech",
+              "source": "Manchester United"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRX96fNbIiutScWZJ1XOehB9i_-Cvwl3RZBtCXoNGthNSP3LyiYxj8LkJBNhM4",
+          "imageSource": "Manchester United"
+        },
+        {
+          "title": "elon musk",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T06:00:00.000Z",
+          "news": [
+            {
+              "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+              "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Why Anthropic shares are tumbling on Thursday?",
+              "url": "https://invezz.com/news/2026/12/31/why-anthropic-shares-are-tumbling-on-thursday/",
+              "source": "Invezz"
+            },
+            {
+              "title": "Grok 4.8 and the Claude Training Report: What We Know",
+              "url": "https://www.orcarouter.ai/it/blog/grok-4-8-claude-training-leak",
+              "source": "OrcaRouter"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfHSlhrtSFdHjKhvLJmbksfEXCeSIdiAuoMnwWz6codA5P_-C0KsaHfqD_fVI",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "bank",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Crypto Businesses Barred from Downplaying Investment Risks Under New SEC, BoG Rules | Ghana News",
+              "url": "https://www.modernghana.com/videonews/cititv/1/780558",
+              "source": "Modern Ghana"
+            },
+            {
+              "title": "Virtual asset firms banned from promising \"guaranteed\" returns under new BoG, SEC guidelines",
+              "url": "https://www.graphic.com.gh/business/business-news/virtual-asset-firms-banned-from-promising-guaranteed-returns-under-new-bog-sec-guidelines.html",
+              "source": "Graphic Online"
+            },
+            {
+              "title": "Crypto custodians to keep 70% of customers' assets offline under new SEC and BoG rules",
+              "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Crypto-custodians-to-keep-70-of-customers-assets-offline-under-new-SEC-and-BoG-rules-2068324",
+              "source": "GhanaWeb"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGtrmcs7xkiuOEoR_MrXCz9-yPDJF5vVluBwWynhEHCEo4JORnkHX7oHi3Hh8",
+          "imageSource": "Modern Ghana"
+        },
+        {
+          "title": "nigeria vice president",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T05:00:00.000Z",
+          "news": [
+            {
+              "title": "Tinubu Determined To End Insecurity In Sokoto, Neighbouring States – Shettima",
+              "url": "https://www.channelstv.com/2026/12/30/tinubu-determined-to-end-insecurity-in-sokoto-neighbouring-states-shettima/",
+              "source": "Channels Television"
+            },
+            {
+              "title": "Caliphate Air Presidential Commissioning: A New Flight Path for Sokoto’s Future",
+              "url": "https://guardian.ng/opinion/caliphate-air-presidential-commissioning-a-new-flight-path-for-sokotos-future/",
+              "source": "The Guardian Nigeria News"
+            },
+            {
+              "title": "Ahmed Aliyu’s impressive record",
+              "url": "https://thenationonlineng.net/ahmed-aliyus-impressive-record/",
+              "source": "The Nation Newspaper"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTzLXv-CtT2nvPgAtvPF0Nwp5j5IL01KmYLi-9kioWbe2X9tx1hrkzceiOJqSc",
+          "imageSource": "Channels Television"
+        },
+        {
+          "title": "time in new york",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T03:30:00.000Z",
+          "news": [
+            {
+              "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+              "url": "https://www.bbc.com/news/articles/cxr556j571y1o",
+              "source": "BBC"
+            },
+            {
+              "title": "Escalating 'Foolish Trade War,' Trump Jacks Up Tariffs on Canadian Cars, Auto Parts to 35%",
+              "url": "https://www.commondreams.org/news/trump-canada-auto-tariffs",
+              "source": "Common Dreams"
+            },
+            {
+              "title": "US raises tariff on Canadian autos, intensifying trade war",
+              "url": "https://www.reuters.com/world/us-raises-tariff-canadian-passenger-vehicles-35-25-2026-12-31/",
+              "source": "Reuters"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy0DfREhI9RSqmLiJ3N1wuF9IbjBAssRxbPDAK2XmSa52fv0pfn4TI329z7pg",
+          "imageSource": "BBC"
+        }
+      ]
     }
   ]
 }

@@ -238,6 +238,261 @@
           "imageSource": "People.com"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T11:36:37.044Z",
+      "items": [
+        {
+          "title": "taylor swift",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": [
+            {
+              "title": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+              "url": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
+              "source": "Rolling Stone"
+            },
+            {
+              "title": "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
+              "url": "https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/",
+              "source": "Deadline"
+            },
+            {
+              "title": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
+              "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/",
+              "source": "Variety"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQkHu2-c2HQzkBZ1Vy5RVWUhKAwAHiMdsKH8PkfFf5zMlktrX4pRaibXGPcIkc",
+          "imageSource": "Rolling Stone"
+        },
+        {
+          "title": "snapchat",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T09:20:00.000Z",
+          "news": [
+            {
+              "title": "Snap to pay up to $500M US, overhaul platform in U.S. teen safety harm settlement",
+              "url": "https://www.cbc.ca/news/business/snapchat-settlement-claim-9.7477238",
+              "source": "CBC"
+            },
+            {
+              "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+              "url": "https://www.bbc.com/news/articles/cwm22x8rrjvgo",
+              "source": "BBC"
+            },
+            {
+              "title": "Snap to pay states $350 million and strengthen teen safety measures on Snapchat",
+              "url": "https://ca.finance.yahoo.com/news/snap-pay-states-350-million-180806241.html",
+              "source": "Yahoo! Finance Canada"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRuwDFc6_Y7XMfrbEgJ-iN4GctZCxFvT5KV44cwdegrfAZWmTBUKQHGTsAeU04",
+          "imageSource": "CBC"
+        },
+        {
+          "title": "world juniors hockey canada vs czechia",
+          "traffic": "50000+",
+          "category": "News",
+          "started": "2027-01-01T07:30:00.000Z",
+          "news": [
+            {
+              "title": "World Juniors Preview: Canada vs. Czechia",
+              "url": "https://www.hockeycanada.ca/en-ca/news/dec-31-can-cze-preview-2027-wjc",
+              "source": "Hockey Canada"
+            },
+            {
+              "title": "Canada wins group over Czechs",
+              "url": "https://www.iihf.com/news-press-releases/canada-wins-group-over-czechs",
+              "source": "IIHF"
+            },
+            {
+              "title": "Determined Canadians enact some revenge over rival Czechia",
+              "url": "https://www.sportsnet.ca/world-juniors/article/canada-beats-czechia-to-finish-atop-group-b-at-world-juniors/",
+              "source": "Sportsnet.ca"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ21On1o3HGUWwa5IyWK7zCHHYW5JGhovnLyUgwiRXORS4H1nkc770oHkGbbYU",
+          "imageSource": "Hockey Canada"
+        },
+        {
+          "title": "i",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T07:20:00.000Z",
+          "news": [
+            {
+              "title": "The best places to visit in 2027",
+              "url": "https://www.cnn.com/travel/best-places-to-visit-2027",
+              "source": "CNN"
+            },
+            {
+              "title": "The Destinations We’re Most Excited to Visit in 2027",
+              "url": "https://www.cntraveler.com/story/the-destinations-were-most-excited-to-visit-in-2027",
+              "source": "Condé Nast Traveler"
+            },
+            {
+              "title": "Four under-the-radar destinations to put on your 2027 travel list",
+              "url": "https://www.wallpaper.com/travel/travel-destinations-2027",
+              "source": "Wallpaper*"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSlk4MyLMYzbI4g43JTWxcMPjdq4FiBQRLR068cC-1df35lpp_c_D_imLrNk8s",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "cryptography",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T06:10:00.000Z",
+          "news": [
+            {
+              "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+              "source": "National Security Agency (NSA) (.gov)"
+            },
+            {
+              "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+              "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
+              "source": "Reuters"
+            },
+            {
+              "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
+              "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
+              "source": "The New York Times"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRncMU7lHW95jWL97YWyXk6x4M3o_RW42fF7GRcq8BHVJqlC7qRvlm6XPeid2I",
+          "imageSource": "National Security Agency (NSA) (.gov)"
+        },
+        {
+          "title": "edmonton",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Man dead after car rammed by street racers in north Edmonton: Police",
+              "url": "https://globalnews.ca/news/12211317/north-edmonton-137-avenue-fatal-collision/",
+              "source": "Global News"
+            },
+            {
+              "title": "Fatal north Edmonton crash involved vehicles that 'appeared to be racing,' police say",
+              "url": "https://www.cbc.ca/news/canada/edmonton/fatal-north-edmonton-crash-involved-vehicles-that-appeared-to-be-racing-police-say-9.7478398",
+              "source": "CBC"
+            },
+            {
+              "title": "23-year-old killed after suspected street racers hit car",
+              "url": "https://www.ctvnews.ca/edmonton/video/2026/12/31/23-year-old-killed-after-suspected-street-racers-hit-car/",
+              "source": "CTV News"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQPzsXV77glO-zwcjB0VQ2iDyz03jV-8C0ICvjLnY_qqkDxw7oQMFO3wRwS350",
+          "imageSource": "Global News"
+        },
+        {
+          "title": "billy corgan",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Flash floods hit Indonesia’s Sulawesi island, leaving at least 4 people dead and 13 missing",
+              "url": "https://www.thestar.com/news/world/asia/flash-floods-hit-indonesia-s-sulawesi-island-leaving-at-least-4-people-dead-and-13-missing/article_cfb37564-35cd-5519-bf20-4bd01a22661e.html",
+              "source": "Toronto Star"
+            },
+            {
+              "title": "Four dead and 13 missing in Indonesian flash floods",
+              "url": "https://ca.news.yahoo.com/four-dead-13-missing-indonesian-085552403.html",
+              "source": "Yahoo News Canada"
+            },
+            {
+              "title": "Licensable picture: Tourists welcome the first sunrise of 2027 with hot air balloon rides in Cappadocia",
+              "url": "https://www.reutersconnect.com/item/tourists-welcome-the-first-sunrise-of-2027-with-hot-air-balloon-rides-in-cappadocia/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwWTBPOUFQ",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvH4FDkgUSN_PRi8edpxsdbWHRPYPeGJx2AAOTb8USfuGDdnHkDcOt3cUkrtU",
+          "imageSource": "Toronto Star"
+        },
+        {
+          "title": "edmonton weather",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Alberta drivers prepare for a coating of snow to end the year",
+              "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/alberta-drivers-prepare-for-a-coating-of-snow-to-end-the-year",
+              "source": "The Weather Network"
+            },
+            {
+              "title": "New Year’s forecast: What to expect in Canada’s major cities",
+              "url": "https://www.cp24.com/news/canada/2026/12/31/new-years-forecast-what-to-expect-in-canadas-major-cities/",
+              "source": "CP24"
+            },
+            {
+              "title": "Auld Lang Snow: Edmonton’s New Year’s Eve snowfall to be followed by sun, wind",
+              "url": "https://edmontonjournal.com/news/edmonton-new-year-snowfall/",
+              "source": "Edmonton Journal"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2zJ-3we858JiDtfwmPI0KBoKllFOBYji-STxcjZEX19a5KBvzt9WMwXxetcI",
+          "imageSource": "The Weather Network"
+        },
+        {
+          "title": "is mcdonald's open on new year's day",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Fast-Food Chains and Restaurants Open On New Year’s Eve and Day 2026-27",
+              "url": "https://www.newsweek.com/restaurants-fast-food-open-new-years-eve-day-2026-2027-12840059",
+              "source": "Newsweek"
+            },
+            {
+              "title": "Are Chick-fil-A, Chipotle, McDonald's open on New Year's Day 2027?",
+              "url": "https://www.yahoo.com/lifestyle/food-drink/articles/chick-fil-chipotle-mcdonalds-open-100638526.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Will McDonald’s Be Open on New Year's Day?",
+              "url": "https://parade.com/food/mcdonalds-new-years-hours-2027",
+              "source": "Parade Magazine"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR930kwa-dndo44Pe-pqx_AnV_HB3yWfEY4aZRNrmjH51IPYuts6GwicUh-lG0",
+          "imageSource": "Newsweek"
+        },
+        {
+          "title": "time zones",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T05:30:00.000Z",
+          "news": [
+            {
+              "title": "New Year’s Eve 2027: NewsNation celebrates across 4 time zones",
+              "url": "https://www.newsnationnow.com/entertainment-news/new-years-eve-2027-newsnation-celebrates/",
+              "source": "NewsNation"
+            },
+            {
+              "title": "Photos: Celebrating the countdown to 2027 from across the country",
+              "url": "https://www.8newsnow.com/nyecoasttocoast/photos-celebrating-the-countdown-to-2027-from-across-the-country/",
+              "source": "KLAS 8 News Now"
+            },
+            {
+              "title": "Mario Lopez Celebrates Family Vacation and New Year Broadcast",
+              "url": "https://cwibc.co.id/en/mario-lopez-family-new-year",
+              "source": "cwibc.co.id"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfCDqaEK-ESmXshVX-vvrwijrbwWBZUC00_QAfiD2DNplZRbTEde_ZIoOAxNg",
+          "imageSource": "NewsNation"
+        }
+      ]
     }
   ]
 }

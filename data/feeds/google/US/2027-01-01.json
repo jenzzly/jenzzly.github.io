@@ -246,6 +246,261 @@
           "imageSource": "Entertainment Weekly"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T11:36:37.044Z",
+      "items": [
+        {
+          "title": "home prices",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Home Asking Prices Dropped the Most in These Cities in 2026, Offering Buyers Some Relief",
+              "url": "https://www.realtor.com/news/trends/home-prices-falling-cities-2026/",
+              "source": "Realtor.com"
+            },
+            {
+              "title": "104 housing markets where home prices are falling heading into 2027",
+              "url": "https://www.fastcompany.com/91662577/housing-market-2027-markets-where-home-prices-are-falling",
+              "source": "Fast Company"
+            },
+            {
+              "title": "Map Reveals Top US Cities with Biggest 2026 Home Price Drops",
+              "url": "https://www.newsweek.com/map-reveals-top-us-cities-with-biggest-2026-home-price-drops-12899410",
+              "source": "Newsweek"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPgFpdXemd_b3kPAdADjq56MH8O7jVKMsYrouvXRYMhoejvUCUhuJs_oSwfHs",
+          "imageSource": "Realtor.com"
+        },
+        {
+          "title": "flash flood warning",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Storm live updates: Bay Area assesses damage after atmospheric river storm",
+              "url": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/",
+              "source": "ABC7 Bay Area"
+            },
+            {
+              "title": "California rainfall map: See exactly how much rain your neighborhood got during the latest storm",
+              "url": "https://www.sfchronicle.com/weather/article/bay-area-storm-rainfall-22603152.php",
+              "source": "San Francisco Chronicle"
+            },
+            {
+              "title": "Bay Area storm updates: Scattered showers stick around",
+              "url": "https://www.ktvu.com/live-blog/news/bay-area-storm-updates-flood-advisory-nye-fireworks",
+              "source": "KTVU"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSWZHWKnTNjmL3uQ2eW4lLpeo7ozeUocb4GK_rfXE5gS_Sp5uzWCCy80MvfK3Y",
+          "imageSource": "ABC7 Bay Area"
+        },
+        {
+          "title": "housing market",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": [
+            {
+              "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+              "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+              "source": "CNBC"
+            },
+            {
+              "title": "‘Playmakers’: Industry execs make bold predictions for 2027",
+              "url": "https://www.realestatenews.com/2026/12/30/playmakers-industry-execs-make-bold-predictions-for-2027",
+              "source": "RealEstateNews.com"
+            },
+            {
+              "title": "The 2027 housing market: Hope for a rebound, plan around reality",
+              "url": "https://ktla.com/news/the-2027-housing-market-hope-for-a-rebound-plan-around-reality/",
+              "source": "KTLA"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDP2U6Ih5OCzEKxUc8HduRrQDGC4AgkdA23dY4dI9tJP0JnqziiTWPJkLJnsQ",
+          "imageSource": "CNBC"
+        },
+        {
+          "title": "movie times",
+          "traffic": "1000+",
+          "category": "Movies",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+              "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "The 5 Biggest Takeaways From a Resurgent, $10.5 Billion 2026 Box Office",
+              "url": "https://www.thewrap.com/creative-content/movies/2026-box-office-year-in-review/",
+              "source": "TheWrap"
+            },
+            {
+              "title": "Box-Office: 2026 Was the Best Year for Non-Franchise Movies Since 2004",
+              "url": "https://www.worldofreel.com/blog/2026/12/31/box-office-2026-was-the-best-year-for-non-franchise-movies-since-2004",
+              "source": "World of Reel"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAwccmxHE41muwEbPiIhIyjvtWu9tHOlGLJ2NFhAP6eLsAlqpVmvrb2a2V_qU",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "jonesboro mayor donya sartor",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "Jonesboro mayor arrested, released from jail after felony charges",
+              "url": "https://www.wsbtv.com/news/local/jonesboro-mayor-arrested-released-jail/DHCWZWDOTNBSFJLH5HJTIFL4AA/",
+              "source": "WSB-TV"
+            },
+            {
+              "title": "Arrest warrants filed against Jonesboro mayor after council votes to remove her",
+              "url": "https://www.ajc.com/news/2026/12/jonesboro-mayor-donya-sartor-arrest-warrants/",
+              "source": "The Atlanta Journal-Constitution"
+            },
+            {
+              "title": "Jonesboro mayor's mugshot released; legal team preps for hearing",
+              "url": "https://www.fox5atlanta.com/news/ousted-jonesboro-mayor-does-not-appear-court-thursday",
+              "source": "FOX 5 Atlanta"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSyxidqa83wIBBL5OwDKE8WujYx8AuQmSm30QZmrEgEreuh7lPrlWhsHDeE9fg",
+          "imageSource": "WSB-TV"
+        },
+        {
+          "title": "torrie wilson",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "Torrie Wilson geared up for New Year in nothing but lights, Alessandra Ambrosio surfs & Ric Flair is alive",
+              "url": "https://www.foxnews.com/outkick-sports/torrie-wilson-geared-new-year-nothing-lights-alessandra-ambrosio-surfs-ric-flair-alive",
+              "source": "Fox News"
+            },
+            {
+              "title": "'Playboy' Legend Torrie Wilson, Now 51, Looks Completely Ageless in Head-Turning Cheeky Photo",
+              "url": "https://parade.com/news/playboy-legend-torrie-wilson-now-51-looks-completely-ageless-in-head-turning-cheeky-photo",
+              "source": "Parade Magazine"
+            },
+            {
+              "title": "Torrie Wilson Takes Her Clothes Off, Keeps The Christmas Spirt Alive With This Smokin’ Hot Photo",
+              "url": "https://www.newsbreak.com/ewrestlingnews-335779906/5100032728431-torrie-wilson-takes-her-clothes-off-keeps-the-christmas-spirt-alive-with-this-smokin-hot-photo",
+              "source": "NewsBreak: Local News & Alerts"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcShKb0jFRMttQYw6APOCaJxSvqCBA4ZAwYmpORC82xkR5vWaQlLd8G_i-JDyoA",
+          "imageSource": "Fox News"
+        },
+        {
+          "title": "tornado watch",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": [
+            {
+              "title": "Live updates: Most dangerous storm of weeklong threat moving into Southern California",
+              "url": "https://www.cnn.com/weather/live-news/california-storms-rain-snow-el-nino",
+              "source": "CNN"
+            },
+            {
+              "title": "Tornado watch for Southern California until Friday midday",
+              "url": "https://www.sacbee.com/news/weather-news/article318824724.html",
+              "source": "Sacramento Bee"
+            },
+            {
+              "title": "Severe thunderstorm warning issued for San Luis Obispo and Santa Barbara, California",
+              "url": "https://cedarnews.net/newstasks/1386772/severe-thunderstorm-warning-issued-for-san-luis-obispo-and-santa-barbara-california/",
+              "source": "cedarnews.net"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe_kWP_GuCvNt_CNmykmiFm7sjKjodWO5aL33-T5q3Yn0cwKQybBQ4nsGx8Mo",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "belinda bencic",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": [
+            {
+              "title": "January 2, 2027: Sara Bejlek vs Ekaterina Alexandrova Tennis Prediction Market",
+              "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/e97cb4c7-332c-4043-afa0-217ce931cd65/",
+              "source": "Robinhood"
+            },
+            {
+              "title": "Cabrera L. vs Liutova K. Prediction, Brisbane Dec 31",
+              "url": "https://www.footboom1.com/en/tennis/predictions/lizette-cabrera-kristina-liutova-2027-01-01",
+              "source": "Footboom"
+            },
+            {
+              "title": "Aliaksandra Sasnovich vs Maddison Inglis – H2H & Prediction",
+              "url": "https://www.stevegtennis.com/head-to-head/women/Aliaksandra_Sasnovich/Maddison_Inglis/",
+              "source": "SteveG Tennis"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSpnMnGSEjULifT6hGfyLP2pUFnFU1K5XDV2AxqZuum8RshjILPUzxTYJmeLs",
+          "imageSource": "Robinhood"
+        },
+        {
+          "title": "the twin netflix",
+          "traffic": "100+",
+          "category": "Movies",
+          "started": "2027-01-01T10:30:00.000Z",
+          "news": [
+            {
+              "title": "‘The Twin,’ and 5 More Things to Watch on TV This Week",
+              "url": "https://www.nytimes.com/2026/12/28/arts/television/the-twin-new-years-eve-tv-this-week.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "The Twin review – double Jamie Dornan makes for irresistible fun",
+              "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Jamie Dornan’s (Very) R-Rated 6-Part Thriller Officially Hits Netflix Tomorrow",
+              "url": "https://collider.com/jamie-dornan-the-twin-netflix-premiere-date/",
+              "source": "Collider"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQNknSsBGXn8MIE1DBOHQLj3DlL2YjMYzWvm6EndCQF5BdpjfafES_qpBsQs94",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "chiefs standings after week 16",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T10:10:00.000Z",
+          "news": [
+            {
+              "title": "AFC playoff picture, wild-card race: Chiefs surge as Steelers, Patriots and Browns fight for final spots",
+              "url": "https://www.cbssports.com/nfl/news/afc-playoff-picture-2026-wild-card-race-chiefs-steelers-patriots-browns-fight-for-final-spots/",
+              "source": "CBS Sports"
+            },
+            {
+              "title": "Kansas City Chiefs reaffirmed that they're Super Bowl contenders in NFL's ugly Week 16",
+              "url": "https://www.foxnews.com/outkick-sports/kansas-city-chiefs-reaffirmed-super-bowl-contenders-nfl-ugly-week-16",
+              "source": "Fox News"
+            },
+            {
+              "title": "Updating the AFC playoff picture after the Bengals game Thursday",
+              "url": "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/221014/chiefs-playoff-picture-afc-standings-bengals-week-17",
+              "source": "Arrowhead Pride"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTShwLsWfVJoqnLHTIaQMxKjRDKqBiOhEaq1hLkTdK4hxOfw1GkptzLCbjir5s",
+          "imageSource": "CBS Sports"
+        }
+      ]
     }
   ]
 }

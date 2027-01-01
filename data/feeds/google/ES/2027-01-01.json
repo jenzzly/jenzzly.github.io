@@ -256,6 +256,243 @@
           "imageSource": "Demócrata"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T11:36:37.044Z",
+      "items": [
+        {
+          "title": "once",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Comprobar Euromillones de hoy martes 29 de diciembre de 2026",
+              "url": "https://www.lavanguardia.com/comprobar-loteria/euromillones/euromillones-20261229/",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "Euromillones: comprobar sorteo del martes 29 de diciembre",
+              "url": "https://elpais.com/sorteos/2026-12-29/euromillones-sorteo-del-martes-29-de-diciembre.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "El Euromillones del martes deja un millón de euros en un municipio popular por su tradición panadera y 266.405,90 en una localidad valenciana",
+              "url": "https://www.lasprovincias.es/sorteos/euromillones/euromillones-martes-deja-millon-euros-municipio-popular-20261229220835-nt.html",
+              "source": "Las Provincias"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQZwumZaXR494eganGFh3voo5b_bwaY-xNKzuMsbNQbte6b556XIMKHvYxYU7Y",
+          "imageSource": "La Vanguardia"
+        },
+        {
+          "title": "rafael jódar",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "De Nadal a Alcaraz: el tenis español suspira por repetir en 2027 un hito inédito durante 15 años",
+              "url": "https://www.eurosport.es/tenis/tenis-espanol-suspira-hito-nadal-alcaraz-jodar-davidovich-top-10-15-anos_sto23368178/story.shtml",
+              "source": "Eurosport"
+            },
+            {
+              "title": "El 2026 extremo de Alcaraz, o un año entre dolor y gloria",
+              "url": "https://elpais.com/deportes/tenis/2026-12-28/alcaraz-entre-dolor-y-gloria.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Jódar, Landaluce y Kouame, entre los destacados de la #NextGenATP en 2026",
+              "url": "https://www.atptour.com/es/news/best-of-2026-next-gen",
+              "source": "ATP Tour"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIcIgMFHg4PWrka0KG8dxUuoPXxFoog_7bXpaKtV-V3ejqx7MqCfiShaodFjE",
+          "imageSource": "Eurosport"
+        },
+        {
+          "title": "jorge lorenzo",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "Lorenzo elige sus tres favoritos para el mundial 2027: \"Ahora que se va Márquez...\"",
+              "url": "https://www.lasexta.com/noticias/deportes/motor/lorenzo-elige-sus-tres-favoritos-mundial-2027-ahora-que-marquez_202612296b33d929187d0d4959c36182.html",
+              "source": "LaSexta"
+            },
+            {
+              "title": "La parrilla 2027 reúne a 13 campeones y 24 títulos mundiales, solo cinco de MotoGP",
+              "url": "https://es.motorsport.com/motogp/news/parrilla-2027-motogp-13-campeones-20-titulos-mundiales/10883682/",
+              "source": "Motorsport.com España"
+            },
+            {
+              "title": "Jorge Lorenzo señala a los tres favoritos de MotoGP para 2027: \"Cambian muchas cosas\"",
+              "url": "https://www.sport.es/es/noticias/motor/moto-gp/jorge-lorenzo-senala-tres-favoritos-mundial-motogp-2027-137897525",
+              "source": "SPORT"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRfwQhGd3W2ZI3KzevlNbn0XycJA1ivEGR0E9E2UcbcuWR9BrwFIZg3_dAuV1A",
+          "imageSource": "LaSexta"
+        },
+        {
+          "title": "salario mínimo",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": []
+        },
+        {
+          "title": "playstation",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T10:30:00.000Z",
+          "news": [
+            {
+              "title": "El antiguo jefe de PlayStation quiere que Xbox vuelva a ser potente: \"Hará que ambos sean más fuertes\"",
+              "url": "https://www.vidaextra.com/industria/antiguo-jefe-playstation-quiere-que-xbox-vuelva-a-ser-potente-hara-que-ambos-sean-fuertes",
+              "source": "VidaExtra"
+            },
+            {
+              "title": "Uno de los ex presidentes de PlayStation le pide a XBOX que se ponga las pilas: quiere un buen competidor en videojuegos",
+              "url": "https://www.larazon.es/videojuegos/playstation/uno-ex-presidentes-playstation-le-pide-xbox-se-ponga-pilas-quiere-buen-competidor-videojuegos_202612296b33aa1c187d0d4959c33098.html",
+              "source": "La Razón"
+            },
+            {
+              "title": "\"Espero de verdad que XBOX recupere su chispa\". Lo pide el expresidente de PlayStation y lo hace por el bien de la propia Sony",
+              "url": "https://www.3djuegos.com/ps5/noticias/espero-verdad-que-xbox-recupere-su-chispa-pide-expresidente-playstation-hace-bien-propia-sony",
+              "source": "3DJuegos"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEDDjhb-9XTpaNoxqGxOkeUcjaR0GBcF8uidFXn1tMdvD_bnBoC6LQCvSjHE4",
+          "imageSource": "VidaExtra"
+        },
+        {
+          "title": "inmigración irregular",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:30:00.000Z",
+          "news": [
+            {
+              "title": "Un centenar de detenidos por falsedad documental en los controles entre Ceuta y la Península desde la entrada masiva",
+              "url": "https://www.lavanguardia.com/politica/20261229/11718797/centenar-detenidos-falsedad-documental-controles-ceuta-peninsula-entrada-masiva.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "El paso de Ceuta a la península con DNI falsos o comprados a terceros, un coladero en la provincia de Cádiz",
+              "url": "https://www.lavozdigital.es/provincia/campo-gibraltar/paso-ceuta-peninsula-dni-falsos-comprados-terceros-20261229131833-ntv.html",
+              "source": "La Voz Digital"
+            },
+            {
+              "title": "Detenidos más de 100 inmigrantes ilegales por usar DNI españoles para pasar de Ceuta a la península",
+              "url": "https://okdiario.com/espana/detenidos-mas-100-inmigrantes-ilegales-usar-dni-espanoles-pasar-ceuta-peninsula-21486680",
+              "source": "OkDiario"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3xlojrhMMM8sLoWIj1v2fK2OHxvTEAveBlTXOOnnqidNYIZN7SCfEkOWTXic",
+          "imageSource": "La Vanguardia"
+        },
+        {
+          "title": "estrategias de inversión",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T10:30:00.000Z",
+          "news": [
+            {
+              "title": "El Ibex firma otra tregua antes de final del año",
+              "url": "https://www.expansion.com/mercados/cronica-bolsa/2026/12/29/ibex-busca-tregua-ano.html",
+              "source": "Expansión"
+            },
+            {
+              "title": "Bolsa hoy en directo | El Ibex 35 extiende su racha de subidas e intentará asaltar los 19.600 en la última sesión del año",
+              "url": "https://www.estrategiasdeinversion.com/actualidad/la-bolsa-hoy-en-directo/30-12-2026",
+              "source": "Estrategias de Inversión"
+            },
+            {
+              "title": "El Ibex 35 cierra prácticamente plano tras el ataque de EEUU a Cuba y suma siete sesiones al alza",
+              "url": "https://www.elperiodico.com/es/economia/20261228/ataque-trump-cuba-rompe-calma-137868266",
+              "source": "El Periódico"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSP990P7wUz9Kxm99t2ffLNc03b5Mz-VPMLK-MiC-DEyfBRfO8qVpuZH58djT0",
+          "imageSource": "Expansión"
+        },
+        {
+          "title": "louie pérez",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2027-01-01T10:10:00.000Z",
+          "news": [
+            {
+              "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+              "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Louie Pérez, co-founder of La Bamba hit makers Los Lobos, dies aged 73",
+              "url": "https://www.theguardian.com/music/2027/jan/01/louie-perez-la-bamba-los-lobos-dies",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73",
+              "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
+              "source": "Billboard"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNIlwxYHnTK9wHZwQSkDGvgOIOHkdSow0PejDp3UBIIbkzEtR-6-Bs4IUIyh4",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "joseph culp",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:10:00.000Z",
+          "news": [
+            {
+              "title": "‘Avengers: Doomsday’ Actor Wants Marvel to Finally Release His ‘Fantastic Four’ Movie After 32 Years",
+              "url": "https://people.com/avengers-doomsday-actor-wants-marvel-release-1994-fantastic-four-movie-12431155",
+              "source": "People.com"
+            },
+            {
+              "title": "Original Doctor Doom Petitions for 'Fantastic Four' Movie Release",
+              "url": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
+              "source": "Variety"
+            },
+            {
+              "title": "Release Roger Corman’s ‘Fantastic Four,’ You Cowards",
+              "url": "https://gizmodo.com/release-roger-cormans-fantastic-four-you-cowards-2000859018",
+              "source": "Gizmodo"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7xLjLbUxZTYm1ZqKLbT-1-MNBluyw0yhR1MSeIc71Bk1tX-2fzat6c6oZUTo",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "lamine yamal novia",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T09:50:00.000Z",
+          "news": [
+            {
+              "title": "Inés García es la invitada española mejor vestida de la gala Globe Soccer Awards 2026 celebrada en Dubái",
+              "url": "https://www.elle.com/es/star-style/el-estilo-de/a74808480/ines-garcia-invitada-espanola-mejor-vestida-globe-soccer-awards-dubai/",
+              "source": "ELLE"
+            },
+            {
+              "title": "De encaje floral Ester Expósito, con minifalda y taconazos Georgina Rodríguez... Los looks del día, con sus aciertos y sus extravagancias",
+              "url": "https://www.elmundo.es/album/yodona/moda/2026/12/29/6b337051fdddffc2168b457c.html",
+              "source": "El Mundo"
+            },
+            {
+              "title": "Georgina Rodríguez y Cristiano Ronaldo con Ester Expósito y Kylian Mbappé: la imagen más esperada de las dos grandes parejas del fútbol",
+              "url": "https://www.hola.com/actualidad/20261229943347/georgina-rodriguez-y-cristiano-ronaldo-con-ester-exposito-y-kylian-mbappe-foto/",
+              "source": "HOLA"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQP6Vb6ySJuJf4FcYH7YdWrgjtKdnL5iPPQ7EEeDEiIv0iPqs--GM0tqyLjCXg",
+          "imageSource": "ELLE"
+        }
+      ]
     }
   ]
 }

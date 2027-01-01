@@ -238,6 +238,225 @@
           "imageSource": "日本経済新聞"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T11:36:37.044Z",
+      "items": [
+        {
+          "title": "受信料",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": []
+        },
+        {
+          "title": "エンジェルス",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": [
+            {
+              "title": "The One Player the Los Angeles Angels Must Avoid Trading This Offseason",
+              "url": "https://sports.yahoo.com/mlb/articles/one-player-los-angeles-angels-140006932.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Pitcher who incited famous brawl, 8-year MLB veteran, suddenly retires at 34",
+              "url": "https://www.thebiglead.com/retirement-amir-garrett-brawl-reds-pirates-royals-angels-giants-blue-jays-mlb/",
+              "source": "The Big Lead"
+            },
+            {
+              "title": "Former Angels Pitcher, 8-Year MLB Veteran, Announces Immediate Retirement",
+              "url": "https://www.si.com/mlb/angels/onsi/amir-garrett-retires-reds-pirates-brawl-royals-giants-blue-jays",
+              "source": "Sports Illustrated"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT3ctOovlJ1FNnJxhgRVlWjB2mF0xDvMRtq_7jv6N5CcY3YPN2zUp8oiLLidTM",
+          "imageSource": "Yahoo Sports"
+        },
+        {
+          "title": "中田敦彦",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "焼肉＆舞踏会＆ものまねボス密着でTV初（秘）世界",
+              "url": "https://tver.jp/episodes/epeubzg93e",
+              "source": "TVer"
+            },
+            {
+              "title": "『どの世界にもボスがいる』伊集院光×中田敦彦×藤本美貴が驚がく",
+              "url": "https://www.sankei.com/article/20261229-OWOQLJF5DNLDJME4IYS5ID7YTY/?outputType=theme_oriconnews",
+              "source": "産経ニュース"
+            },
+            {
+              "title": "『どの世界にもボスがいる』焼き肉界、舞踏会、ものまね界の“ボス”に密着見守る（TV LIFE web）",
+              "url": "https://news.yahoo.co.jp/articles/abab90261560287badc627fc8cfd3cd2a325791a",
+              "source": "Yahoo!ニュース"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMTaaDr2Iv3AQ0qGlALuy_svyM2GQucPdVNx0DJXvketBdZye2LynLrqtJjcI",
+          "imageSource": "TVer"
+        },
+        {
+          "title": "遭難",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "富士山で初日の出見ようと入山した男性が遭難、自ら１１０番し救助される…届け出出さず単独で（読売新聞オンライン）",
+              "url": "https://news.yahoo.co.jp/articles/de722fba965197378009ed29919a32b539008886",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "「何日間も痛みや苦しさに耐えなければならない」厳冬期・富士山遭難の現実... 救助経験30年以上の山岳遭難救助隊の隊長が語る＝静岡【2026年の注目記事】",
+              "url": "https://newsdig.tbs.co.jp/articles/-/3182867",
+              "source": "TBS NEWS DIG"
+            },
+            {
+              "title": "\"初日の出\"目的で富士登山した43歳男性が遭難「雪洞が壊れてしまって寒い」山岳救助隊が出動し救助…男性は低体温症か＝静岡県警",
+              "url": "https://topics.smt.docomo.ne.jp/article/sbs/region/sbs-3191669",
+              "source": "ｄメニューニュース"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUlcsbHCYub87Xd-WP4Au3T7bpeUaYC-JQi1L3I_cHZ9JpPIw9fVa8x9a4JA4",
+          "imageSource": "Yahoo!ニュース"
+        },
+        {
+          "title": "重賞",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "日刊スポーツ賞中山金杯",
+              "url": "https://www.jra.go.jp/keiba/race/001/horse.html",
+              "source": "JRA日本中央競馬会"
+            },
+            {
+              "title": "連覇狙うカラマティアノス「G1にいけるようなパフォーマンスを見せて欲しい」／中山金杯",
+              "url": "https://www.nikkansports.com/keiba/news/202612310001531.html",
+              "source": "日刊スポーツ"
+            },
+            {
+              "title": "【中山金杯】追って一言（サンケイスポーツ）",
+              "url": "https://news.yahoo.co.jp/articles/7ddecbc250736f38f413f6d82e30bcc84001842f",
+              "source": "Yahoo!ニュース"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOoabC_vUfZr1DLCK1C7w4AaUJVctNSWltFAP5ONAxmjTGd7uhQCNGTT4bBYk",
+          "imageSource": "JRA日本中央競馬会"
+        },
+        {
+          "title": "アカデミー賞",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "チョン・ドヨン、イタリアでも主演女優賞を受賞…アカデミー賞ノミネートに期待高まる",
+              "url": "https://topics.smt.docomo.ne.jp/article/wowkorea/entertainment/wowkorea-20261231wow016",
+              "source": "ｄメニューニュース"
+            },
+            {
+              "title": "［韓流］映画「もしもの愛」 米授賞式でまた受賞",
+              "url": "https://jp.yna.co.kr/view/AJP20261229000600882",
+              "source": "聯合ニュース"
+            },
+            {
+              "title": "イ・チャンドン監督の『もしもの愛』、カプリ映画祭で最優秀国際映画賞",
+              "url": "https://news.infoseek.co.jp/article/joongangilbo_359636/",
+              "source": "Infoseek"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRGI9lX-nt7epBHnRAZfNwHkJ2eoo3nr8VKqfqHmf5sTRqD5KzlMpLAX8a99k",
+          "imageSource": "聯合ニュース"
+        },
+        {
+          "title": "オスカー",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": []
+        },
+        {
+          "title": "オリエンタルランド",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "減益予想で急落、9月末に100株からの特別株主優待、10月に増益予想へ【オリエンタルランド】の2026年の株価は安値2103円・高値3992円（LIMO）",
+              "url": "https://news.yahoo.co.jp/articles/79277ddaacffc8e4c81de20c5f7602ad60e6fd82",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "オリエンタルランドの株価は5月に年初来安値2103円→11月に年初来高値3992円、業績予想は減益から増益へ。2026年の値動きを振り返る(LIMO)",
+              "url": "https://finance.yahoo.co.jp/news/detail/c2c7a6de4c80cfa44f601068db1d9d54b81874dd",
+              "source": "Yahoo!ファイナンス"
+            },
+            {
+              "title": "こりゃしんどい…東京ディズニーの「従業員限定イベント」におじさんキャストが二度と参加しなかったワケ（ダイヤモンド・オンライン）",
+              "url": "https://news.yahoo.co.jp/articles/964ebcec1bfb967cb91afb2bf8268a718db34090",
+              "source": "Yahoo!ニュース"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7wEcKR7jTspXL8XQsejD0a8uaLuCUcQ5GU_xryvpXedC95xuDQPKHL3cZjQ4",
+          "imageSource": "Yahoo!ニュース"
+        },
+        {
+          "title": "安倍なつみ",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "「嘘…これ今の安倍なつみ⁉」「すっかり…」山崎育三郎と結婚11年〝45歳の姿〟に驚きの声「3人も子供が…」「どんどん活動してほしい」（西スポWEB OTTO!）",
+              "url": "https://news.yahoo.co.jp/articles/547c9a0eb101de266414ff63acf6e3705eb76b39",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "山崎育三郎の関連画像",
+              "url": "https://fan.books.rakuten.co.jp/tags/18202/photos/1147711",
+              "source": "推し楽"
+            },
+            {
+              "title": "「嘘…これ今の安倍なつみ⁉」「すっかり…」山崎育三郎と結婚11年〝45歳の姿〟に驚きの声「3人も子供が…」「どんどん活動してほしい」",
+              "url": "http://www.excite.co.jp/news/article/nsp_1510584694343828422/",
+              "source": "Excite エキサイト"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjYvUvjxSnClG7Nb5FFipDe6uTN1SK6AGBhevdqDBqREHflxzO4DDP0ctQb_w",
+          "imageSource": "Yahoo!ニュース"
+        },
+        {
+          "title": "藤井 秀 悟",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "元ヤクルト・藤井秀悟氏 勤めていた会社を退社 今年50歳で新たな挑戦を報告「心を込めてお届けしたい」（スポニチアネックス）",
+              "url": "https://news.yahoo.co.jp/articles/7189678b03cf18903c51a25bb77a3737c7ab058b",
+              "source": "Yahoo!ニュース"
+            },
+            {
+              "title": "元ヤクルト・藤井秀悟氏 勤めていた会社を退社 今年50歳で新たな挑戦を報告「心を込めてお届けしたい」 (2027年1月1日掲載)",
+              "url": "https://news.livedoor.com/topics/detail/33200519/",
+              "source": "ライブドアニュース"
+            },
+            {
+              "title": "【新春対談 オリックス・藤浪晋太郎×能見篤史氏（下）】「俺のグラブ渡してからおかしく？」「違います」（スポニチアネックス）",
+              "url": "https://news.yahoo.co.jp/articles/7f094afd532abd1736b7184a1eb66ad484f12012",
+              "source": "Yahoo!ニュース"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvnyxgdf5zMJ8wtHx5c7lDZJ1BGraqQQHUD7zao0Zp7QJ9mZFwL59PL3JzWps",
+          "imageSource": "Yahoo!ニュース"
+        }
+      ]
     }
   ]
 }

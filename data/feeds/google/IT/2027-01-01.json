@@ -251,6 +251,256 @@
           "imageSource": "New York Post"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T11:36:37.044Z",
+      "items": [
+        {
+          "title": "nico hülkenberg",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Starting numbers in Formula 1: Nico Hülkenberg, by chance, like Ayrton Senna",
+              "url": "https://www.speedweek.com/en/a/formula-1/formula-1-start-numbers-huelkenberg-senna",
+              "source": "SPEEDWEEK.com"
+            },
+            {
+              "title": "Kimi Antonelli rejects No.1 for 2027: 'Number one has never been a good number for me'",
+              "url": "https://m.dongqiudi.com/en/news/539663",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Antonelli Keeps the 12 and Colapinto Will Stick With the 43",
+              "url": "https://roundtable.io/sports/f1/news/antonelli-keeps-the-12-and-colapinto-will-stick-with-the-43",
+              "source": "roundtable.io"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTFcbHzls1ajvFnimgXxEZM_OfZ-SGyuCw7b--Z2uIgcUfzSlrfZp7v6RhCyYE",
+          "imageSource": "SPEEDWEEK.com"
+        },
+        {
+          "title": "ford",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:20:00.000Z",
+          "news": [
+            {
+              "title": "Ford’s New Compact Bronco Is Set to Go It Alone",
+              "url": "https://www.autoblog.com/news/fords-new-compact-bronco-is-set-to-go-it-alone",
+              "source": "Autoblog"
+            },
+            {
+              "title": "Ford's New European Bronco Won't Share A Platform With Geely",
+              "url": "https://www.motor1.com/news/820564/ford-europe-bronco-platform/",
+              "source": "Motor1.com"
+            },
+            {
+              "title": "Here's Why Europe's Upcoming Ford Bronco Uses Homegrown Platform",
+              "url": "https://fordauthority.com/2026/12/heres-why-europes-upcoming-ford-bronco-uses-homegrown-platform/",
+              "source": "Ford Authority"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSb3kFmXevjdo2QwHoLvQj_Tj7bEO-4h54C7fqHRP7SP87mjUbvCylAD2V9ZQ",
+          "imageSource": "Autoblog"
+        },
+        {
+          "title": "oggi in tv",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Saudi League e Premier League, lo sport in tv del 31 dicembre e 1° gennaio",
+              "url": "https://www.gazzetta.it/spettacolo-tv-gossip/storie/31-12-2026/sport-in-tv-appuntamenti-del-31-dicembre-2026-e-1-gennaio-2027/gli-appuntamenti-principali.shtml",
+              "source": "La Gazzetta dello Sport"
+            },
+            {
+              "title": "Sci di fondo e salto con gli sci – Programma e orari di venerdì 1 gennaio",
+              "url": "https://www.fondoitalia.it/2027/01/01/sci-di-fondo-e-salto-con-gli-sci-programma-e-orari-di-venerdi-1-gennaio/",
+              "source": "Fondoitalia"
+            },
+            {
+              "title": "Sport in tv oggi venerdì 1° gennaio: Europei di scherma e Quattro Trampolini, Sportface su Prime Video e Samsung TV",
+              "url": "https://news.sportface.it/sport-tv/sport-in-tv-oggi-venerdi-1-gennaio-2027/2835070",
+              "source": "SportFace"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL9etS6hpjEJqI60JD4SO4SZsOGVnGa2swD72NOIkjkI4vIodHoRKSQhdJFV0",
+          "imageSource": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "accisa",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Tutti gli aumenti del 2027: sigarette, telefono, pedaggi e transazioni finanziarie. Ecco la mappa dei rincari",
+              "url": "https://www.corriere.it/economia/finanza/27_gennaio_01/sigarette-telefono-pedaggi-transazioni-finanziarie-ecco-cosa-aumenta-dal-2027-la-mappa-dei-rincari-8db177d6-58b1-42e9-96d7-61ac610abxlk.shtml",
+              "source": "Corriere della Sera"
+            },
+            {
+              "title": "Rincari in vista per le sigarette, nel 2027 doppio rialzo delle accise",
+              "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_8ada993e-378d-4b63-9b2c-45e7f12759da.html",
+              "source": "ANSA"
+            },
+            {
+              "title": "Sigarette, doppio aumento nel 2027: rincari da gennaio e luglio. Quanto costerà un pacchetto",
+              "url": "https://www.lastampa.it/economia/2026/12/29/news/aumenti_sigarette_tabacchi_prezzi-15838633/",
+              "source": "La Stampa"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUNmgVdLuofP4zb3hBKl43Di2cMtn5cHOhElxnbki5mSuoeuoJzndj9xojoek",
+          "imageSource": "Corriere della Sera"
+        },
+        {
+          "title": "cappelleria bellina",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T11:10:00.000Z",
+          "news": [
+            {
+              "title": "Treviso perde un altro pezzo della sua storia: dopo quasi un secolo chiude la Cappelleria Bellina",
+              "url": "https://www.oggitreviso.it/treviso-cappelleria-bellina-chiude-dopo-90-anni-31-12-2026",
+              "source": "OggiTreviso"
+            },
+            {
+              "title": "Chiude la storica cappelleria Bellina, «giù il cappello» dopo 90 anni",
+              "url": "https://www.tribunatreviso.it/cronaca/treviso-chiude-storica-cappelleria-bellina-xlxh4fe9",
+              "source": "Tribuna di Treviso"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-OfxHvqCJC8P9QCYdqwshAY74_YzmfF8IwR6qHZtG4_EPCHGCUABRtaLtWT4",
+          "imageSource": "OggiTreviso"
+        },
+        {
+          "title": "louie pérez",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T11:00:00.000Z",
+          "news": [
+            {
+              "title": "Addio a Louie Pérez, anima dei Los Lobos, reinventarono \"La Bamba\"",
+              "url": "https://www.rainews.it/articoli/2027/01/addio-a-louie-perez-anima-dei-los-lobos-la-bamba-3b991e46-562f-4957-b0ac-e8304d4fa31a.html",
+              "source": "RaiNews"
+            },
+            {
+              "title": "Louie Pérez, morto il cantante che con i Los Lobos trasformò La Bamba in una hit planetaria",
+              "url": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/louie_perez_morto_los_lobos_la_bamba-425839242/",
+              "source": "la Repubblica"
+            },
+            {
+              "title": "Morto Louie Perez, fondatore dei Los Lobos e autore di 'La Bamba'",
+              "url": "https://tg24.sky.it/spettacolo/musica/2027/01/01/louie-perez-morto",
+              "source": "Sky TG24"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtbfpC7bPcGb7zz9ZCtRzKakArOCJj9_p5WVKhovX1bOXhizkqYU3pKJ8abGE",
+          "imageSource": "RaiNews"
+        },
+        {
+          "title": "robinio vaz",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": [
+            {
+              "title": "Giallo Robinio Vaz, l'Hull City: \"Non sappiamo dove sia\". Per la Roma un problema da 30 milioni",
+              "url": "https://www.gazzetta.it/Calcio/Calciomercato/Roma/01-01-2027/robinio-vaz-hull-city-scomparso-roma.shtml",
+              "source": "La Gazzetta dello Sport"
+            },
+            {
+              "title": "Roma, caso Robinio Vaz all'Hull City: \"Non so dove sia\", il brasiliano irreperibile",
+              "url": "https://www.sportmediaset.mediaset.it/mercato/roma/roma-robinio-vaz-hull-city-irreperibile_120744895-202702k.shtml",
+              "source": "Sportmediaset"
+            },
+            {
+              "title": "Calciomercato Cagliari, occhi in casa Roma: avviati i contatti per l’attaccante",
+              "url": "https://www.cagliaripad.it/683174/calciomercato-cagliari-occhi-in-casa-roma-avviati-i-contatti-per-lattaccante/",
+              "source": "Cagliaripad.it"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOikLkrJ8wWUAjTp_HTv8wpcgYgLko3fW9faL_xkQPy1231wgarkQOhYZnJYY",
+          "imageSource": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "nicoletta fabio",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:50:00.000Z",
+          "news": [
+            {
+              "title": "Il cordoglio del Sindaco Fabio e del Comune di Siena per la scomparsa di Massimiliana Quartesan",
+              "url": "https://www.radiosienatv.it/il-cordoglio-del-sindaco-fabio-e-del-comune-di-siena-per-la-scomparsa-di-massimiliana-quartesan/",
+              "source": "Radio Siena Tv"
+            },
+            {
+              "title": "E' morta Massimiliana Quartesan figura di spicco della cultura e dell'insegnamento",
+              "url": "https://www.corrieredisiena.it/news/attualita/472659/e-morta-massimiliana-quartesan-figura-di-spicco-della-cultura-e-dell-insegnamento.html",
+              "source": "Corriere di Siena"
+            },
+            {
+              "title": "Il Santa Maria della Scala piange Massimiliana Quartesan, componente del cda",
+              "url": "https://www.antennaradioesse.it/il-santa-maria-della-scala-piange-massimiliana-quartesan-componente-del-cda/",
+              "source": "Antenna Radio Esse"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvtnl5v0W-fDKoUN0LNG5KmGnlkrtLPqvE6nm48cdbee02P8imccOgq9WMhRw",
+          "imageSource": "Radio Siena Tv"
+        },
+        {
+          "title": "filip stanković",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:40:00.000Z",
+          "news": [
+            {
+              "title": "Frattesi vola, Massolin stenta, Topalovic si fa spazio e ad Atene... Inter, come vanno i 15 in prestito",
+              "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/storie/30-12-2026/inter-da-frattesi-ad-asllani-come-stanno-andando-i-giocator-in-prestito/gli-interisti-in-prestito.shtml",
+              "source": "La Gazzetta dello Sport"
+            },
+            {
+              "title": "Inter, il tesoretto dei prestiti: Frattesi e Akinsanmiro verso il riscatto",
+              "url": "https://notizie-inter.it/inter-il-tesoretto-dei-prestiti-frattesi-e-akinsanmiro-verso-il-riscatto",
+              "source": "Notizie Inter"
+            },
+            {
+              "title": "Frattesi flying, Massolin struggling, Topalovic making his mark and in Athens... Inter, how the 15 loanees are doing",
+              "url": "https://www.gazzetta.it/en/football/teams/inter/news/storie/30-12-2026/inter-from-frattesi-to-asllani-how-the-players-on-loan-are-performing/matteo-spinacce-mantova.shtml",
+              "source": "La Gazzetta dello Sport"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_x7anihzJjOA6_V9RPJOUqVBXvj6UVh51iTdz0_VUkQIM_khzKLAGI0tRxss",
+          "imageSource": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "marco melandri",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T10:40:00.000Z",
+          "news": [
+            {
+              "title": "Razgatlıoğlu cerca una moto per il 2028, secondo Melandri: Yamaha è \"davvero troppo indietro",
+              "url": "https://motorcyclesports.net/it/toprak-razgatlioglu-e-gia-alla-ricerca-di-una-moto-per-il-2028-dice-melandri/",
+              "source": "Motorcycle Sports"
+            },
+            {
+              "title": "Razgatlıoğlu chiude 22° in MotoGP al debutto con Pramac Yamaha",
+              "url": "https://motorcyclesports.net/it/toprak-razgatlioglu-ammette-che-la-yamaha-e-in-ritardo-in-motogp/",
+              "source": "Motorcycle Sports"
+            },
+            {
+              "title": "MotoGP, Melandri: “Toprak? Secondo me ha già cercato una sella per il 2028”",
+              "url": "https://www.gpone.com/it/2027/01/01/motogp/melandri-toprak-secondo-me-ha-gia-cercato-una-sella-per-il-2028.html",
+              "source": "GPOne.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDTkr22yiLgiEXVokGmUDSc5Jt7uFci3oTAviyOZ_-xq1YTs9Xoe2SE2NkcRE",
+          "imageSource": "Motorcycle Sports"
+        }
+      ]
     }
   ]
 }
