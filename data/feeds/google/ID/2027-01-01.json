@@ -1,0 +1,251 @@
+{
+  "country": "ID",
+  "date": "2027-01-01",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-01T03:26:36.908Z",
+      "items": [
+        {
+          "title": "terdakwa",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Hukum: Sidang pembunuhan siswa SMAN 7 Malang Silva, empat terdakwa dituntut 20 tahun penjara",
+              "url": "https://www.bbc.com/indonesia/articles/cqrmmjmg4wxzo",
+              "source": "BBC"
+            },
+            {
+              "title": "3 ABH Kasus Pembunuhan Silva Dibopong Usai Dituntut 20 Tahun Bui",
+              "url": "https://news.detik.com/berita/d-8822444/3-abh-kasus-pembunuhan-silva-dibopong-usai-dituntut-20-tahun-bui",
+              "source": "detikNews"
+            },
+            {
+              "title": "Kasus Kematian Silva, Pengacara Terdakwa Anak Singgung Penyakit Bawaan",
+              "url": "https://www.liputan6.com/news/read/8362976/kasus-kematian-silva-pengacara-terdakwa-anak-singgung-penyakit-bawaan",
+              "source": "Liputan6.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQyaGeR4UV6dqiJ-_5kPDN6s-8cX51594TQZE_78bxv0Dq6nbfu4B0HzaG5LJU",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "auckland fc",
+          "traffic": "100+",
+          "category": "Sports",
+          "started": "2027-01-01T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Auckland FC retain bragging rights over A-League leaders Wellington Phoenix",
+              "url": "https://www.rnz.co.nz/news/sport/3273428/auckland-fc-retain-bragging-rights-over-a-league-leaders-wellington-phoenix",
+              "source": "RNZ"
+            },
+            {
+              "title": "Bayliss brilliance fires Auckland to NZ derby upset",
+              "url": "https://www.canberratimes.com.au/story/9412248/bayliss-brilliance-fires-auckland-to-nz-derby-upset/",
+              "source": "The Canberra Times"
+            },
+            {
+              "title": "LAFC assistant Andy Rose emerges as frontrunner for Auckland FC coaching job",
+              "url": "https://www.stuff.co.nz/sport/361073049/lafc-assistant-andy-rose-emerges-frontrunner-auckland-fc-coaching-job",
+              "source": "Stuff"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLCG2P7oGEax5tETSeS6qdO52FTQZRYKAZQXhyIBrXuteh4FfYEAUOB3zphp0",
+          "imageSource": "RNZ"
+        },
+        {
+          "title": "francesco pio esposito",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Pio: \"Complimenti e critiche, con me si esagera. I soldi non mi cambiano. Gigio? Ci conosciamo fin da bambini\"",
+              "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/31-12-2026/pio-esposito-intervista-inter.shtml",
+              "source": "La Gazzetta dello Sport"
+            },
+            {
+              "title": "Le prime pagine dei quotidiani italiani e stranieri di oggi, giovedì 31 dicembre",
+              "url": "https://www.tuttomercatoweb.com/serie-a/prime-pagine-quotidiani-italiani-stranieri-oggi-giovedi-31-dicembre-2308536",
+              "source": "TUTTOmercatoWEB"
+            },
+            {
+              "title": "Le Prime Pagine di Sportpress24 - Giovedi 31 Dicembre 2026",
+              "url": "https://www.sportpress24.com/2026/12/31/le-prime-pagine-di-sportpress24-giovedi-31-dicembre-2026/",
+              "source": "SportPress24"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjaH8MUponl-ibAr-FyGYzmJ3BJFG6e2feVPekF-4BEVSdhznc8gLQePChuyo",
+          "imageSource": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "cinema 21",
+          "traffic": "100+",
+          "category": "Movies",
+          "started": "2027-01-01T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Cinema XXI Buka Lowongan Kerja Buat Lulusan Sarjana, Cek Syaratnya",
+              "url": "https://www.liputan6.com/bisnis/read/8362484/cinema-xxi-buka-lowongan-kerja-buat-lulusan-sarjana-cek-syaratnya",
+              "source": "Liputan6.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSrmi_S7CgZ7M0lilTwlC0-mBoovddh3HydYokncB2YV3eT7Dc2A5fHtwYEnOs",
+          "imageSource": "Liputan6.com"
+        },
+        {
+          "title": "pesawat terbang",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T03:00:00.000Z",
+          "news": [
+            {
+              "title": "Oktober 2026: Aksi Tak Senonoh Wanita di Pesawat, Maskapai Baru Terbang di CGK",
+              "url": "https://travel.detik.com/travel-news/d-8821018/oktober-2026-aksi-tak-senonoh-wanita-di-pesawat-maskapai-baru-terbang-di-cgk",
+              "source": "detikTravel"
+            },
+            {
+              "title": "Pesawat Jatuh saat Mau Mendarat, Cuma 1 Orang Selamat",
+              "url": "https://www.cnbcindonesia.com/news/20261230091929-7-798307/pesawat-jatuh-saat-mau-mendarat-cuma-1-orang-selamat",
+              "source": "CNBC Indonesia"
+            },
+            {
+              "title": "Pesawat Jatuh di Nigeria, 4 Orang Tewas",
+              "url": "https://news.detik.com/internasional/d-8819021/pesawat-jatuh-di-nigeria-4-orang-tewas",
+              "source": "detikNews"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlIONciBE1qREtQNlCA2YrF9StB_F8oz1Fzp36lxdgpBnNDLck3tkBp4W5N0c",
+          "imageSource": "detikTravel"
+        },
+        {
+          "title": "jalen green",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T03:00:00.000Z",
+          "news": [
+            {
+              "title": "Licensable picture: Erie Otters forward Gairin Michalski takes a first-period shot against the Brantford Bulldogs during an Ontario Hockey League",
+              "url": "https://www.reutersconnect.com/item/erie-otters-forward-gairin-michalski-takes-a-first-period-shot-against-the-brantford-bulldogs-during-an-ontario-hockey-league/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVVTQVRPREFZMzA2OTUxMTQ",
+              "source": "Reuters Connect"
+            },
+            {
+              "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+              "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+              "source": "ESPN"
+            },
+            {
+              "title": "Jaxon Smith-Njigba, Emanuel Wilson help Seahawks move closer to playoffs, put Rams on brink of elimination from postseason race",
+              "url": "https://sports.yahoo.com/nfl/live/seahawks-rams-score-live-updates-highlights-stats-week-16-christmas-000506278.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyypf582GQVMKulnacXqPpnTyoC_r6LCBzq9odpRUgzmE9fSWSDO20_c8M7Us",
+          "imageSource": "Reuters Connect"
+        },
+        {
+          "title": "baterai listrik",
+          "traffic": "100+",
+          "category": "Technology",
+          "started": "2027-01-01T03:00:00.000Z",
+          "news": [
+            {
+              "title": "Geely Siapkan Mobil Listrik dengan Sistem Tukar Baterai, Meluncur 2027",
+              "url": "https://otomotif.kompas.com/read/2026/12/31/142100715/geely-siapkan-mobil-listrik-dengan-sistem-tukar-baterai-meluncur-2027?page=all",
+              "source": "Kompas.com"
+            },
+            {
+              "title": "Tak perlu dicas, mobil listrik kini disiapkan Geely bisa tukar baterai",
+              "url": "https://www.antaranews.com/berita/5944400/tak-perlu-dicas-mobil-listrik-kini-disiapkan-geely-bisa-tukar-baterai",
+              "source": "ANTARA News"
+            },
+            {
+              "title": "Geely Gandeng Nio, Lynk & Co Siapkan Mobil Tukar Baterai",
+              "url": "https://www.idntimes.com/automotive/car/lynk-co-siapkan-mobil-listrik-tukar-baterai-pertama-pada-2027-c1c2-01-spf5w-y6rq0v",
+              "source": "IDN Times"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQuKsLDWz4lydHnXawW7y6CBs07NxFZeDFiym8Um3p755xrQRHhEcVLBTFX2U0",
+          "imageSource": "Kompas.com"
+        },
+        {
+          "title": "endrick",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T03:00:00.000Z",
+          "news": [
+            {
+              "title": "Titah Mourinho: Real Madrid Pertimbangkan Keputusan Penting Usai Cedera Endrick",
+              "url": "https://www.goal.com/id/berita/titah-mourinho-real-madrid-pertimbangkan-keputusan-penting-usai-cedera-endrick/blt37fc15db1606bc4d",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Endrick Patah Jempol Kaki, Batal Tinggalkan Madrid",
+              "url": "https://sport.detik.com/sepakbola/liga-spanyol/d-8822629/endrick-patah-jempol-kaki-batal-tinggalkan-madrid",
+              "source": "detikSport"
+            },
+            {
+              "title": "Susul Courtois, Endirck Absen Saat Real Madrid Melawan Getafe",
+              "url": "https://www.inilah.com/susul-courtois-endirck-absen-saat-real-madrid-melawan-getafe",
+              "source": "Inilah.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyBV3rWl3Tw0_s_o7NWWErp1Az0uJ0zSrd3DihFmeJVNVKcrA7kVQUr3eR-qU",
+          "imageSource": "Goal.com"
+        },
+        {
+          "title": "tiket ancol",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T02:50:00.000Z",
+          "news": [
+            {
+              "title": "Pesta kembang api pergantian tahun di Ancol",
+              "url": "https://www.antarafoto.com/id/view/2940743/pesta-kembang-api-pergantian-tahun-di-ancol",
+              "source": "ANTARA Foto"
+            },
+            {
+              "title": "Meski Hujan, Ancol Tetap Dipadati Puluhan Ribu Pengunjung",
+              "url": "https://www.kompas.id/artikel/meski-hujan-ancol-tetap-dipadati-puluhan-ribu-pengunjung",
+              "source": "Kompas.id"
+            },
+            {
+              "title": "80.000 Orang Diprediksi Padati Ancol Saat Malam Tahun Baru",
+              "url": "https://megapolitan.kompas.com/read/2026/12/31/15084931/80000-orang-diprediksi-padati-ancol-saat-malam-tahun-baru",
+              "source": "Kompas.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzQt82_CLNq35FvtE-O1WwZ4VL7OjQbTVHNi7XagQL9R54lCQwAikx-0qaomA",
+          "imageSource": "ANTARA Foto"
+        },
+        {
+          "title": "suns vs knicks",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T02:20:00.000Z",
+          "news": [
+            {
+              "title": "Knicks vs Suns LIVE, Score Updates, Stats and NBA Play-by-Play (52-71)",
+              "url": "https://www.vavel.com/en-us/nba/2026/12/31/1285684-knicks-vs-suns-live-score-updates-stats-and-nba-regular-season-play-by-play.html",
+              "source": "VAVEL.com"
+            },
+            {
+              "title": "OG Anunoby (toe) ruled out Thursday",
+              "url": "https://www.fantasypros.com/nba/news/630314/og-anunoby-toe-ruled-out-thursday.php",
+              "source": "FantasyPros"
+            },
+            {
+              "title": "Day’Ron Sharpe blocks four shots vs. Sacramento",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-31/dayron-sharpe-blocks-four-shots-vs-sacramento",
+              "source": "NBC Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSQToqrRD8jwdeGmPUE0EjNvLW2Q1CzpJmO8WfNTpzFyCwpGc9ui0dEnpT0S9E",
+          "imageSource": "VAVEL.com"
+        }
+      ]
+    }
+  ]
+}

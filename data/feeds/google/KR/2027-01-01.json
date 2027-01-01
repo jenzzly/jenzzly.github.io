@@ -1,0 +1,189 @@
+{
+  "country": "KR",
+  "date": "2027-01-01",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-01T03:26:36.908Z",
+      "items": [
+        {
+          "title": "발전",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T02:10:00.000Z",
+          "news": [
+            {
+              "title": "신인천-개별요금, 부산-직도입…남부발전 LNG 새판 짰다",
+              "url": "https://www.electimes.com/news/articleView.html?idxno=376894",
+              "source": "전기신문"
+            },
+            {
+              "title": "“전력공급 안정화 역할 기대”…남부발전, 대형 가스복합 2기 연료공급 전환",
+              "url": "https://www.mk.co.kr/news/business/12247633",
+              "source": "매일경제"
+            },
+            {
+              "title": "부산복합 직도입·개별요금제…남부발전 3600㎿ 연료 조달 전환",
+              "url": "https://www.betanews.net/article/view/beta202701010020",
+              "source": "베타뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhcvLPc_Y0PsROt364y9VBHS7DEL0JoSwlz15AlaGrARJAb1CLOF7oSJ2AxA",
+          "imageSource": "전기신문"
+        },
+        {
+          "title": "장윤기",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "해양 오염",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:00:00.000Z",
+          "news": [
+            {
+              "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
+              "url": "https://www.donga.com/news/Society/article/all/20261231/135300723/2",
+              "source": "동아일보"
+            },
+            {
+              "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름",
+              "url": "https://www.yna.co.kr/view/AKR20270101033600056",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "치워도 치워도 밀려든다‥강풍에 방제 '난항'",
+              "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004556_37004.html",
+              "source": "MBC 뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSqHpROknaFJ_bleVIkWoL5ze4ENWpGEOeZUdoxrKbw823AgJ6SRGUUpBc3uM",
+          "imageSource": "동아일보"
+        },
+        {
+          "title": "채널a",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:00:00.000Z",
+          "news": []
+        },
+        {
+          "title": "김상환",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T01:30:00.000Z",
+          "news": [
+            {
+              "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+              "url": "https://www.khan.co.kr/article/202612311200111",
+              "source": "경향신문"
+            },
+            {
+              "title": "김상환 헌재소장 \"헌법재판 독립성·공정성 지키겠다\"",
+              "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101085641u2s",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "대법원장 대행 \"사법부 비상 상황 하루빨리 해소되길\"",
+              "url": "https://www.yna.co.kr/view/MYH20261231008000038",
+              "source": "연합뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNGexqA3dMIRNsGGGRjWqFb08j1yCJCDOBTsEb9buVNwwZOVekNfGA00kFN-8",
+          "imageSource": "경향신문"
+        },
+        {
+          "title": "여자 월드컵",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T01:20:00.000Z",
+          "news": [
+            {
+              "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
+              "url": "https://www.chosun.com/sports/football/2027/01/01/XJCIIVPMDJD4TGHKCOQKN36QRA/",
+              "source": "조선일보"
+            },
+            {
+              "title": "2027년도 월드컵 나간다…한번도 밟지 못한 올림픽, 12년간 닿지 못한 월드컵 16강 → 韓 여자축구의 위대한 도전",
+              "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028044",
+              "source": "SPOTV NEWS"
+            },
+            {
+              "title": "학교에서 성인까지…넓어지는 한국 여자 생활축구의 무대",
+              "url": "https://www.youthassembly.kr/news/1092796",
+              "source": "유스연합"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSa7JIFNcCyHXfJRWUm1hTIK9hKbaKU86dz4CUhCTBFIqOemh5pQd8C1Z7XcZ8",
+          "imageSource": "조선일보"
+        },
+        {
+          "title": "대구신문",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2027-01-01T01:10:00.000Z",
+          "news": []
+        },
+        {
+          "title": "용인반도체클러스터",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T01:00:00.000Z",
+          "news": []
+        },
+        {
+          "title": "구금",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T01:00:00.000Z",
+          "news": [
+            {
+              "title": "[속보] 캄보디아 구금됐던 경주시 공무원 석방…현지서 불구속 재판",
+              "url": "https://www.khan.co.kr/article/202612312020001",
+              "source": "경향신문"
+            },
+            {
+              "title": "캄보디아 출장갔다 구금…경주시 공무원 18일 만에 석방",
+              "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101093228EU4",
+              "source": "연합뉴스TV"
+            },
+            {
+              "title": "경북도, 계절근로자 도입 실태파악 나선다…경주 유사 사례 방지",
+              "url": "https://www.yna.co.kr/view/AKR20261231135100053",
+              "source": "연합뉴스"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQEzN6U1C0nmU5fWzhREK57Mn-T-XdW0Sd0M6CKjzsxS7IjvjHP_gEONJHElI4",
+          "imageSource": "경향신문"
+        },
+        {
+          "title": "신춘문예",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T01:00:00.000Z",
+          "news": [
+            {
+              "title": "[2027 경향 신춘문예]시 부문 심사평 “노동·다문화·돌봄 녹여낸 시편…우리 삶에 힘이 되길”",
+              "url": "https://www.khan.co.kr/article/202701010600035",
+              "source": "경향신문"
+            },
+            {
+              "title": "[2027 신춘문예]AI시대, 우리는 왜 여전히 글을 쓰는가",
+              "url": "https://www.donga.com/news/Culture/article/all/20270101/135300413/2",
+              "source": "동아일보"
+            },
+            {
+              "title": "[2027 신춘문예] 출구 대신 옆: ‘자본주의 리얼리즘’ 시대의 한국 동시대 미술",
+              "url": "https://www.chosun.com/culture-life/culture_general/2027/01/01/JACNOWCD3ZGKZAC2OPJQUYNLNY/",
+              "source": "조선일보"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRu2y55f__y--HM5sf5ZoWo-8VLKNAoWZViSY91qXhLmyxqo7A02zbpyNpWtVQ",
+          "imageSource": "경향신문"
+        }
+      ]
+    }
+  ]
+}

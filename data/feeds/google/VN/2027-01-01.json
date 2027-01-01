@@ -1,0 +1,261 @@
+{
+  "country": "VN",
+  "date": "2027-01-01",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-01T03:26:36.908Z",
+      "items": [
+        {
+          "title": "code",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T03:00:00.000Z",
+          "news": [
+            {
+              "title": "ChatGPT Desktop bug sent users’ code to OpenAI servers",
+              "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+              "source": "SiliconANGLE"
+            },
+            {
+              "title": "OpenAI Disables Codex Analytics Feature After Git Diff Uploads",
+              "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
+              "source": "Unite.AI"
+            },
+            {
+              "title": "Researchers say ChatGPT Desktop uploads Git diffs with training turned off",
+              "url": "https://mlq.ai/news/researchers-say-chatgpt-desktop-uploads-local-git-diffs-even-with-training-and-analytics-off/",
+              "source": "MLQ.ai"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRojGHFJOWl96y7KwGyffqzF0YPj4LNkV51zz7E-jY-CNPJ79lX0mtl3gcLkRU",
+          "imageSource": "SiliconANGLE"
+        },
+        {
+          "title": "cổ tức",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T02:50:00.000Z",
+          "news": [
+            {
+              "title": "“Mưa” cổ tức tiền mặt cuối năm",
+              "url": "https://www.tinnhanhchungkhoan.vn/mua-co-tuc-tien-mat-cuoi-nam-post403864.html",
+              "source": "Tin nhanh chứng khoán"
+            },
+            {
+              "title": "Loạt doanh nghiệp mạnh tay trả cổ tức tiền mặt",
+              "url": "https://baodauthau.vn/loat-doanh-nghiep-manh-tay-tra-co-tuc-tien-mat-post217012.html",
+              "source": "Báo Đấu thầu"
+            },
+            {
+              "title": "Ngân hàng dồn dập huy động nhiều nghìn tỉ đồng trái phiếu, lãi suất sát 10%/năm",
+              "url": "https://tuoitre.vn/ngan-hang-don-dap-huy-dong-nhieu-nghin-ti-dong-trai-phieu-lai-suat-sat-10-nam-100261229154332662.htm",
+              "source": "Báo Tuổi Trẻ"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYF2v6LPPKm7kbe98jv_R5jQQidFZiY9wvIx4RiIxWyR8LT5z43YIa0prjYzI",
+          "imageSource": "Tin nhanh chứng khoán"
+        },
+        {
+          "title": "giáo sư",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T02:40:00.000Z",
+          "news": [
+            {
+              "title": "Hiệu lực quyết định bổ nhiệm giáo sư, phó giáo sư theo quy định mới",
+              "url": "https://laodong.vn/ban-tin/hieu-luc-quyet-dinh-bo-nhiem-giao-su-pho-giao-su-theo-quy-dinh-moi-1824976.ldo",
+              "source": "Laodong.vn"
+            },
+            {
+              "title": "Tự chủ bổ nhiệm giáo sư, phó giáo sư phải đi đôi với năng lực trọng dụng nhân tài",
+              "url": "https://baochinhphu.vn/tu-chu-bo-nhiem-giao-su-pho-giao-su-phai-di-doi-voi-nang-luc-trong-dung-nhan-tai-102261228093426819.htm",
+              "source": "baochinhphu.vn"
+            },
+            {
+              "title": "2026 nhiều biến động của giáo dục đại học: Bỏ Hội đồng trường, 2 lần sửa quy chế tuyển sinh, trường tự bổ nhiệm Giáo sư",
+              "url": "https://svvn.tienphong.vn/2026-nhieu-bien-dong-cua-giao-duc-dai-hoc-bo-hoi-dong-truong-2-lan-sua-quy-che-tuyen-sinh-truong-tu-bo-nhiem-giao-su-post1907444.tpo",
+              "source": "Sinh viên Việt Nam"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpMXdYo69bxWwN-c0uW-qhRiMTsEr79WXrX19h1FmLOV-o8S-hQAJAYZX_C58",
+          "imageSource": "Laodong.vn"
+        },
+        {
+          "title": "uefa",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:40:00.000Z",
+          "news": [
+            {
+              "title": "UEFA president sees potential for major football events in Vietnam",
+              "url": "https://english.vov.vn/en/sports/uefa-president-sees-potential-for-major-football-events-in-vietnam-post1802082.vov",
+              "source": "english.vov.vn"
+            },
+            {
+              "title": "Will the Vietnamese national team play their 2030 World Cup qualifiers at the 60,000-seat PVF Stadium?",
+              "url": "https://www.vietnam.vn/en/doi-tuyen-viet-nam-da-vong-loai-world-cup-2030-tren-sieu-san-pvf-60-000-cho-ngoi",
+              "source": "Vietnam.vn"
+            },
+            {
+              "title": "Chủ tịch UEFA ấn tượng với sân 135.000 chỗ ngồi của Việt Nam",
+              "url": "https://bongda24h.vn/bong-da-viet-nam/chu-tich-uefa-an-tuong-san-co-suc-chua-135-000-cho-cua-viet-nam-168-468325.html",
+              "source": "Bongda24h"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx-PkOFD2f_6QSC6hPk_EBUpM8EwUDAXQB9i-BJkebpZxdKiORyKIwUbNt0Qg",
+          "imageSource": "english.vov.vn"
+        },
+        {
+          "title": "google play",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:20:00.000Z",
+          "news": [
+            {
+              "title": "tỷ số và tỷ lệ kèo nhà cái hôm nay - Ứng dụng trên Google Play",
+              "url": "http://vannghequandoi.com.vn/sukien-20261231/ty-so-va-ty-le-keo-nha-cai-hom-nay/",
+              "source": "Tạp chí Văn nghệ quân đội"
+            },
+            {
+              "title": "xem video kèo nhà cái",
+              "url": "http://phongkhongkhongquan.vn/sukien-20261230/xem-video-keo-nha-cai/",
+              "source": "www.phongkhongkhongquan.vn"
+            },
+            {
+              "title": "tỷ lệ kèo nhà cái vaobo247 - Ứng dụng trên Google Play",
+              "url": "http://vannghequandoi.com.vn/sukien-20261231/ty-le-keo-nha-cai-vaobo247/",
+              "source": "Tạp chí Văn nghệ quân đội"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ_wCu9ECCDXoMhhhUgHi5v88dTRCa33ecpUs3WlHNejeGe8YnSYQW4esTE4qo",
+          "imageSource": "Tạp chí Văn nghệ quân đội"
+        },
+        {
+          "title": "passion",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:20:00.000Z",
+          "news": [
+            {
+              "title": "Death of Classical 2026-27 Review: The Little Match Girl Passion",
+              "url": "https://operawire.com/death-of-classical-2026-27-review-the-little-match-girl-passion/",
+              "source": "OperaWire"
+            },
+            {
+              "title": "Review: THE LITTLE MATCH GIRL PASSION at The Church Of The Intercession",
+              "url": "https://www.broadwayworld.com/bwwopera/article/Review-THE-LITTLE-MATCH-GIRL-PASSION-at-The-Church-Of-The-Intercession-20261227",
+              "source": "BroadwayWorld"
+            },
+            {
+              "title": "Big Bull Rice Fuels the Passion of Football Fans",
+              "url": "https://www.thisdaylive.com/2027/01/01/big-bull-rice-fuels-the-passion-of-football-fans/",
+              "source": "THISDAYLIVE"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaHwKhlgx7dxgQx73V5ceXwl5pZhZXKOe_jKUbVVNYAKfGZUDkAG6w8OX67r4",
+          "imageSource": "OperaWire"
+        },
+        {
+          "title": "giá heo hơi hôm nay",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T02:00:00.000Z",
+          "news": [
+            {
+              "title": "Giá heo hơi hôm nay 1/1/2027: Thị trường lặng sóng trong ngày đầu năm mới",
+              "url": "https://vietnambiz.vn/gia-heo-hoi-hom-nay-112027-thi-truong-lang-song-trong-ngay-dau-nam-moi-2027110398808.htm",
+              "source": "VietnamBiz"
+            },
+            {
+              "title": "Giá lợn hơi đang thấp nhất trong 3 năm",
+              "url": "https://www.24h.com.vn/thi-truong-tieu-dung/gia-lon-hoi-dang-thap-nhat-trong-3-nam-c52a1823275.html",
+              "source": "Tin tức 24h"
+            },
+            {
+              "title": "Giá heo hơi hôm nay 31.12.2026: Thị trường đảo chiều đón năm mới",
+              "url": "https://thanhnien.vn/gia-heo-hoi-hom-nay-31122026-thi-truong-dao-chieu-don-nam-moi-185261231071100658.htm",
+              "source": "Báo Thanh Niên"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoOlPDLDasMFVunwbuSYACIYBany00GeEIfASGyhlE89UnoI3GWElqmEZ-UIw",
+          "imageSource": "VietnamBiz"
+        },
+        {
+          "title": "1 tháng 1",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T01:50:00.000Z",
+          "news": [
+            {
+              "title": "Con số may mắn hôm nay 1/1 - số hút tài lộc 12 con giáp ngày đầu năm 2027",
+              "url": "https://suckhoedoisong.vn/con-so-may-man-hom-nay-1-1-so-hut-tai-loc-12-con-giap-ngay-dau-nam-2027-169261231164131035.htm",
+              "source": "Báo Sức khỏe & Đời sống"
+            },
+            {
+              "title": "Tử vi ngày 1 tháng 1: Con giáp nào mở hàng may mắn năm 2027?",
+              "url": "https://thanhnien.vn/tu-vi-ngay-1-thang-1-con-giap-nao-mo-hang-may-man-nam-2027-185261231164217461.htm",
+              "source": "Báo Thanh Niên"
+            },
+            {
+              "title": "Ngày đẹp tháng 1/2027: Lịch ngày tốt và giờ hoàng đạo",
+              "url": "https://cellphones.com.vn/sforum/ngay-dep-thang-1-2027",
+              "source": "CellphoneS"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8UoK1wGcmPv55N3bg6hizSSyA36FqwZsWqki-bPec0HFzGF23vEXuY8SYhEE",
+          "imageSource": "Báo Sức khỏe & Đời sống"
+        },
+        {
+          "title": "giấy phép lái xe",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T01:00:00.000Z",
+          "news": [
+            {
+              "title": "Quy trình sát hạch lái xe năm 2027 có gì mới?",
+              "url": "https://dantri.com.vn/o-to-xe-may/quy-trinh-sat-hach-lai-xe-nam-2027-co-gi-moi-20270101013950643.htm",
+              "source": "Báo Dân trí"
+            },
+            {
+              "title": "Xác thực khuôn mặt, truyền hình trực tiếp khi sát hạch lái xe từ 1-1-2027",
+              "url": "https://kinhtedothi.vn/xac-thuc-khuon-mat-truyen-hinh-truc-tiep-khi-sat-hach-lai-xe-tu-1-1-2027-259993493.htm",
+              "source": "Báo Kinh Tế Đô Thị"
+            },
+            {
+              "title": "Minh bạch sát hạch lái xe bằng kết nối camera",
+              "url": "https://vtv.vn/the-thao/video/minh-bach-sat-hach-lai-xe-bang-ket-noi-camera-108705353.htm",
+              "source": "VTV.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5ck6z_F3DHg_-X2fO7sbtXdVCtvt-XNKIBc-GIlJI2nqrKt7r1rQL4-7HnrM",
+          "imageSource": "Báo Dân trí"
+        },
+        {
+          "title": "thành ủy thành phố hồ chí minh",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T01:00:00.000Z",
+          "news": [
+            {
+              "title": "Phó Bí thư thường trực Thành ủy Nguyễn Văn Được trao quà Tết cho công nhân khó khăn tại phường Linh Xuân",
+              "url": "https://tuoitre.vn/pho-bi-thu-thuong-truc-thanh-uy-nguyen-van-duoc-trao-qua-tet-cho-cong-nhan-kho-khan-tai-phuong-linh-xuan-100261231134811694.htm",
+              "source": "Báo Tuổi Trẻ"
+            },
+            {
+              "title": "Phó Bí thư Thường trực Thành ủy TPHCM Nguyễn Văn Được: Đánh giá hiệu quả cấp ủy từ những việc làm được cho người dân",
+              "url": "https://www.sggp.org.vn/pho-bi-thu-thuong-truc-thanh-uy-tphcm-nguyen-van-duoc-danh-gia-hieu-qua-cap-uy-tu-nhung-viec-lam-duoc-cho-nguoi-dan-post889521.html",
+              "source": "BÁO SÀI GÒN GIẢI PHÓNG"
+            },
+            {
+              "title": "Phó Bí thư Thường trực Thành ủy Nguyễn Văn Được trao tặng quà người dân có hoàn cảnh khó khăn",
+              "url": "https://voh.com.vn/tin-tp-ho-chi-minh/pho-bi-thu-thuong-truc-thanh-uy-nguyen-van-duoc-trao-tang-qua-nguoi-dan-co-hoan-canh-kho-khan-689308.html",
+              "source": "VOH"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxuIUSIPRXvTH13CciwLZHPVhFakicixt0if8Hz-m27uffP9VeqFt83Vc4eQ0",
+          "imageSource": "Báo Tuổi Trẻ"
+        }
+      ]
+    }
+  ]
+}

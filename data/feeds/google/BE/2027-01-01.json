@@ -1,0 +1,256 @@
+{
+  "country": "BE",
+  "date": "2027-01-01",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-01T03:26:36.908Z",
+      "items": [
+        {
+          "title": "pelicans – lakers",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:00:00.000Z",
+          "news": [
+            {
+              "title": "Lakers star sits out of New Year’s Eve game at Pelicans",
+              "url": "https://nypost.com/2026/12/31/sports/lakers-lose-walker-kessler-pelicans-game-illness/",
+              "source": "New York Post"
+            },
+            {
+              "title": "【WESTERN CONFERENCE】++ New Orleans vs Los Angeles: NBA Match Report and Latest Basketball News",
+              "url": "https://steady.page/en/livesportstv/posts/bd99f739-480b-4507-98dc-56eef32a08ef",
+              "source": "Steady"
+            },
+            {
+              "title": "Cleveland Cavaliers vs Charlotte Hornets Prediction, 2 Jan 2027",
+              "url": "https://scoregpt.app/ai-nba-predictions/cleveland-cavaliers-vs-charlotte-hornets-2027-01-02",
+              "source": "ScoreGPT"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdfDm7_L-17nHeCTWaQe4K1xHQE95h_WoHHIcKRhQPqx2EkYC5MgThOrnl3Z4",
+          "imageSource": "New York Post"
+        },
+        {
+          "title": "hln",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Meerdere steden schrappen vuurwerk door harde wind, in Antwerpen gaat het wél door - 1.500 agenten in Brussel",
+              "url": "https://www.hln.be/nieuws/meerdere-steden-schrappen-vuurwerk-door-harde-wind-in-antwerpen-gaat-het-wel-door-1-500-agenten-in-brussel~a520b337/",
+              "source": "HLN"
+            },
+            {
+              "title": "LIVE Verschillende Vlaamse steden schrappen vuurwerk door hevige wind, ook in China is 2027 ingezet",
+              "url": "https://www.vrt.be/vrtnws/nl/liveblog/verschillende-vlaamse-steden-schrappen-vuurwerk-door-hevige-wind~1797932475745/",
+              "source": "VRT"
+            },
+            {
+              "title": "LIVE OUDJAAR. Meerdere gemeenten annuleren vuurwerk door mogelijke windvlagen - Australië zet 2027 in met groots vuurwerk",
+              "url": "https://www.nieuwsblad.be/binnenland/live-oudjaar.-meerdere-gemeenten-annuleren-vuurwerk-door-mogelijke-windvlagen-australie-zet-2027-in-met-groots-vuurwerk/166912969.html",
+              "source": "Nieuwsblad"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX6xwXwSNg1TEQkgZgJi1sZC7a40t8xX4n_bAqomzyHra5BLMPcXzT6IsY1qQ",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "hln be",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Molotovcocktail gegooid in Gent - 50.000 mensen genieten van vuurwerk bij Atomium",
+              "url": "https://www.standaard.be/binnenland/molotovcocktail-gegooid-in-gent-50.000-mensen-genieten-van-vuurwerk-bij-atomium/166898814.html",
+              "source": "De Standaard"
+            },
+            {
+              "title": "Oproerpolitie moet ingrijpen in Gentse Baudelopark",
+              "url": "https://www.hln.be/gent/oproerpolitie-moet-ingrijpen-in-gentse-baudelopark~a0a97c34/",
+              "source": "HLN"
+            },
+            {
+              "title": "Molotovcocktail, oproerpolitie en het waterkanon: woelige oudejaarsavond in Gent",
+              "url": "https://www.nieuwsblad.be/binnenland/molotovcocktail-oproerpolitie-en-het-waterkanon-woelige-oudejaarsavond-in-gent/166940142.html",
+              "source": "Nieuwsblad"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSqw1ywRzj0XeYaabJXIZ590R27oyGUF5Ud6rCSNudHt7D3cybCV5u7B8vuVqs",
+          "imageSource": "De Standaard"
+        },
+        {
+          "title": "vrt nws",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T00:00:00.000Z",
+          "news": [
+            {
+              "title": "LIVE Het is 2027! Gelukkig Nieuwjaar van VRT NWS",
+              "url": "https://www.vrt.be/vrtnws/nl/liveblog/het-is-2027-gelukkig-nieuwjaar-van-vrt-nws~1797932475745/",
+              "source": "VRT"
+            },
+            {
+              "title": "LIVE JAARWISSELING | Nederland telt af naar 2027, ‘redelijk rustige dag’ in Rotterdam",
+              "url": "https://www.ad.nl/binnenland/live-jaarwisseling-nederland-telt-af-naar-2027-redelijk-rustige-dag-in-rotterdam~a7f65aaf/",
+              "source": "AD.nl"
+            },
+            {
+              "title": "Liveblog oud en nieuw | Meerdere auto's in brand - Zes mensen gered bij brand in portiekwoning",
+              "url": "https://www.omroepwest.nl/cultuur/5193010/liveblog-oud-en-nieuw-meerdere-autos-in-brand-zes-mensen-gered-bij-brand-in-portiekwoning",
+              "source": "Omroep West"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRPGI2Z3cuOAlqvuXbDdNoleXhvESdZYZdtLFGR6-jBmiCMM53jpsQkKPDdb84",
+          "imageSource": "VRT"
+        },
+        {
+          "title": "moerbeke",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2026-12-31T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Bestuurder zwaargewond na hevige hagelbui: vijf wagens in gracht langs E34 in Moerbeke",
+              "url": "https://www.hln.be/lokeren/bestuurder-zwaargewond-na-hevige-hagelbui-vijf-wagens-in-gracht-langs-e34-in-moerbeke~a89ca4496/",
+              "source": "HLN"
+            },
+            {
+              "title": "Vijf voertuigen in gracht langs E34: autobestuurder zwaargewond",
+              "url": "https://www.nieuwsblad.be/nieuws/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/166939989.html",
+              "source": "Nieuwsblad"
+            },
+            {
+              "title": "Vijf voertuigen in gracht langs E34 in Moerbeke: autobestuurder zwaargewond",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/31/vijf-voertuigen-in-gracht-langs-e34-autobestuurder-zwaargewond/",
+              "source": "VRT"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRNY8mNIZSu7z2GxcR1ZF49-EMedhN1SJqttMlu0kyQR7zYKdf_OsIZESB-WWA",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "new year's day",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-31T23:30:00.000Z",
+          "news": [
+            {
+              "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
+              "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994",
+              "source": "Gulf Coast News and Weather"
+            },
+            {
+              "title": "Three US grocery store chains to close for New Year’s Day",
+              "url": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html",
+              "source": "The Independent"
+            },
+            {
+              "title": "Aldi opening hours over the New Year’s period",
+              "url": "https://newswav.com/article/aldi-opening-hours-over-the-new-year-s-period-A2612_t4akVk",
+              "source": "Newswav"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQM4LVoJM-DJzr_6PxOPBoJzGDmnY93lr6K4ND0uALfxA9xc30XHLvHxXWs",
+          "imageSource": "Gulf Coast News and Weather"
+        },
+        {
+          "title": "jour de l'an",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2026-12-31T23:20:00.000Z",
+          "news": [
+            {
+              "title": "Le feu d’artifice maintenu à Bruxelles, la foule se presse au pied de l’Atomium",
+              "url": "https://www.7sur7.be/actu/le-feu-dartifice-maintenu-a-bruxelles-la-foule-se-presse-au-pied-de-latomium~a8cdb606/",
+              "source": "7sur7.be"
+            },
+            {
+              "title": "Le feu d'artifice de l'Atomium est-il maintenu ce soir? Voici la communication des organisateurs",
+              "url": "https://www.lalibre.be/belgique/societe/2026/12/31/le-feu-dartifice-de-latomium-est-il-maintenu-ce-soir-voici-la-communication-des-organisateurs-WJ6IFFWBBZA4RDFKU7MHAPQ6BQ/",
+              "source": "La Libre.be"
+            },
+            {
+              "title": "DJ, foodtrucks et des milliers de feux d’artifice : voici ce qui attend les visiteurs au pied de l’Atomium pour le Nouvel An",
+              "url": "https://www.rtl.be/actu/belgique/societe/dj-foodtrucks-et-des-milliers-de-feux-dartifice-voici-ce-qui-attend-les/2026-12-31/article/811559",
+              "source": "RTL Info"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRyYPT93lyt7Wi44LUBntk23_h5E3sH2GR1TIpZZ80JcsayjcHfAsbwpr-VCqY",
+          "imageSource": "7sur7.be"
+        },
+        {
+          "title": "nieuwjaarsdag",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2026-12-31T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Hoge Venen starten nieuw jaar met sneeuwtapijt van 10 centimeter: “Ook in Vlaanderen kan het morgen eventjes tijdelijk wit liggen”",
+              "url": "https://www.hln.be/weernieuws/hoge-venen-starten-nieuw-jaar-met-sneeuwtapijt-van-10-centimeter-ook-in-vlaanderen-kan-het-morgen-eventjes-tijdelijk-wit-liggen~a9fff405/",
+              "source": "HLN"
+            },
+            {
+              "title": "KMI waarschuwt voor gladde wegen op nieuwjaarsdag",
+              "url": "https://www.nieuwsblad.be/binnenland/kmi-waarschuwt-voor-gladde-wegen-op-nieuwjaarsdag/166923237.html",
+              "source": "Nieuwsblad"
+            },
+            {
+              "title": "Koudefront brengt veel regen, zelfs sneeuw mogelijk op nieuwjaarsdag in de Ardennen",
+              "url": "https://www.gva.be/binnenland/koudefront-brengt-veel-regen-zelfs-sneeuw-mogelijk-op-nieuwjaarsdag-in-de-ardennen/166872068.html",
+              "source": "GVA"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRuctp_WRFiE2eIh2gVv2atvvNnmKymhdXnOirMa6Q4Nu0xwE_X1Yh5ewVr1sQ",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "rtve",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2026-12-31T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Inés Hernand says she is not worried about her RTVE future amid possible PP-Vox pact",
+              "url": "https://periskopi.com/en/2026/12/ines-hernand-worried-rtve-future-vox-pact",
+              "source": "Periskopi"
+            },
+            {
+              "title": "'Hitster' says goodbye to the year in style on RTVE and leads with a 10.8% share and four million unique viewers in its double installment",
+              "url": "https://www.elconstitucional.es/en/qtv/more-tv/hitster-says-goodbye-to-the-year-in-style-on-rtve-and-leads-with-108-share-and-four-million-unique-viewers-in-its-double-installment_13108_102.html",
+              "source": "El Constitucional"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtjTZMwEmi_TSrqFmk5AYrpOrTWTIycr6CCM7BKKthTJTF4fNbjKlvxulZ-uE",
+          "imageSource": "Periskopi"
+        },
+        {
+          "title": "staatsloterij",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2026-12-31T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Jaarwisseling | Toch geknal in meerdere steden, recordverkoop voor Staatsloterij",
+              "url": "https://www.nu.nl/binnenland/6421483/jaarwisseling-toch-geknal-in-meerdere-steden-recordverkoop-voor-staatsloterij.html",
+              "source": "NU"
+            },
+            {
+              "title": "Uitslag Oudejaarsloterij bekend: deze lotnummers zijn miljoenen waard",
+              "url": "https://www.ad.nl/binnenland/uitslag-oudejaarsloterij-bekend-deze-lotnummers-zijn-miljoenen-waard~a01cd808/",
+              "source": "AD.nl"
+            },
+            {
+              "title": "Hoofdprijs Staatsloterij valt op twee halve loten: hier zijn de winnende miljoenenloten verkocht",
+              "url": "https://www.telegraaf.nl/binnenland/hoofdprijs-staatsloterij-valt-op-twee-halve-loten-hier-zijn-de-winnende-miljoenenloten-verkocht/166930607.html",
+              "source": "De Telegraaf"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSy9AvXu2Dyalus3hloRhXFidcHekEkabnzhPbWtREQyFWsVFjSLKRQDi2kUcM",
+          "imageSource": "NU"
+        }
+      ]
+    }
+  ]
+}

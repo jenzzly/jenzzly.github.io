@@ -1,0 +1,261 @@
+{
+  "country": "RU",
+  "date": "2027-01-01",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-01T03:26:36.908Z",
+      "items": [
+        {
+          "title": "республика бурятия",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Глава Бурятии поздравил жителей с Новым 2027-м годом",
+              "url": "https://www.baikal-daily.ru/news/19/537445/",
+              "source": "Байкал-Дейли"
+            },
+            {
+              "title": "Председатель Народного Хурала поздравил жителей Бурятии с Новым годом",
+              "url": "https://arigus.tv/news/politika/182585-predsedatel-narodnogo-khurala-pozdravil-zhiteley-buryatii-s-novym-godom/",
+              "source": "Arigus.tv"
+            },
+            {
+              "title": "Чимит Бальжинимаев поблагодарил улан-удэнцев за вклад в развитие города",
+              "url": "https://www.infpol.ru/282695-chimit-balzhinimaev-poblagodaril-ulan-udentsev-za-vklad-v-razvitie-goroda/",
+              "source": "Infpol.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzJWnEmMSvPuCnPf42iCDttLDj7ijOMI85kxsI64nQSu-cvS-jBZOLtXZRC7I",
+          "imageSource": "Байкал-Дейли"
+        },
+        {
+          "title": "чиновник",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T03:10:00.000Z",
+          "news": [
+            {
+              "title": "Бывшего первого замгубернатора Виктора Гончарова предложили отправить в колонию на 11 лет",
+              "url": "https://bloknot-rostov.ru/news/byvshego-pervogo-zamgubernatora-viktora-goncharova-2039237",
+              "source": "Блокнот Ростов"
+            },
+            {
+              "title": "Наказание для Гончарова и Рачаловского: в Ростове запросили сроки для экс-чиновников",
+              "url": "https://rostovgazeta.ru/news/2026-12-29/nakazanie-dlya-goncharova-i-rachalovskogo-v-rostove-zaprosili-sroki-dlya-eks-chinovnikov-5771205",
+              "source": "rostovgazeta.ru"
+            },
+            {
+              "title": "В Ростове экс-замгубернатора Виктора Гончарова оставили в СИЗО до апреля",
+              "url": "https://donday.ru/obshhestvo/142433-v-rostove-jeks-zamgubernatora-viktora-goncharova-ostavili-v-sizo-do-aprelja.html",
+              "source": "DonDay"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTHsvVtyCX-y3eEPW3QNc3G2nCdfzuE9h0Cr6wnNzPfX8XuZrr_RjGBneUNRdA",
+          "imageSource": "Блокнот Ростов"
+        },
+        {
+          "title": "боб хартли",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T03:10:00.000Z",
+          "news": [
+            {
+              "title": "«Шанхайские Драконы» объявили о назначении Боба Хартли на пост главного тренера",
+              "url": "https://www.khl.ru/news/2027/01/01/576749.html",
+              "source": "KHL"
+            },
+            {
+              "title": "Боб Хартли стал главным тренером клуба КХЛ «Шанхайские драконы»",
+              "url": "https://news.sportbox.ru/Vidy_sporta/Hokkej/spbnews_NI2401102_Bob_Khartli_stal_glavnym_trenerom_kluba_KKhL_Shankhajskije_drakony",
+              "source": "Sportbox"
+            },
+            {
+              "title": "«Шанхай» объявил о назначении Боба Хартли на пост главного тренера",
+              "url": "https://sport24.ru/hockey/news-909463-shankhay-obyavil-o-naznachenii-boba-khartli-na-post-glavnogo-trenera",
+              "source": "Sport24.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTzCizGozryUuMmfj0ZD5UeH4ND4rv48D70WuFXDnQiscjFlKfY7giHFCu6bbw",
+          "imageSource": "KHL"
+        },
+        {
+          "title": "цена",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T02:50:00.000Z",
+          "news": [
+            {
+              "title": "Оптовые цены на социально значимый продукт рухнули в декабре",
+              "url": "https://ura.news/news/1053157423",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Ажиотаж прошел. В России подешевел сахар",
+              "url": "https://newsvo.ru/ekonomika/7565910-ajiotaj-proshel-v-rossii-podeshevel-sahar",
+              "source": "NewsVO"
+            },
+            {
+              "title": "В Ростовской области сахар за месяц подешевел на 7%",
+              "url": "https://donday.ru/obshhestvo/142436-v-rostovskoj-oblasti-sahar-za-mesjac-podeshevel-na-7.html",
+              "source": "DonDay"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ0HKFeABCwif3etb72tbuC2IHVUBRvOmqZ12a386pDZP37Rlg7i4Pmhxa_pE8",
+          "imageSource": "URA.RU"
+        },
+        {
+          "title": "михаил мишустин",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T02:50:00.000Z",
+          "news": [
+            {
+              "title": "Мишустин в поздравлении россиянам пожелал, чтобы наступающий год стал для всех временем новых достижений",
+              "url": "https://www.interfax.ru/russia/1140007",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Мишустин назвал ценности, которые объединяют россиян",
+              "url": "https://news.ru/russia/mishustin-nazval-cennosti-kotorye-obedinyayut-rossiyan",
+              "source": "NEWS.ru"
+            },
+            {
+              "title": "Глава Правительства РФ обратился к жителям Брянской области с праздничным поздравлением",
+              "url": "https://prospect.com.ru/news/7287696/glava-pravitelstva-rf-obratilsya-k-gitelyam-bryanskoj-oblasti-s-prazdnichnym-pozdravleniem.html",
+              "source": "prospect.com.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSgNpTSA8A35JAZWJLidlHtKUcUZ_XFszIwBJDaT2Tui6FtkVKZiYu1_B8nZ8c",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "астрология",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2027-01-01T02:40:00.000Z",
+          "news": [
+            {
+              "title": "Стрелец откроет год с удачи, а Весы — с разочарования: полный гороскоп на новогодние выходные для всех знаков",
+              "url": "https://klops.ru/zodiac/2026-12-31/398042-strelets-otkroet-god-s-udachi-a-vesy-s-razocharovaniya-polnyy-goroskop-na-novogodnie-vyhodnye-dlya-vseh-znakov",
+              "source": "Клопс - новости Калининград"
+            },
+            {
+              "title": "Гороскоп на завтра, 1 января 2027 года, для Нижнего Новгорода",
+              "url": "https://www.opennov.ru/articles/obshchestvo/goroskop-na-zavtra-1-yanvarya-2027-goda-dlya-nizhnego-novgoroda.html",
+              "source": "Открытый Нижний"
+            },
+            {
+              "title": "1 января – день колоссальной силы: что сегодня решить, чтобы 2027 стал годом побед",
+              "url": "https://gubernia.com/1-yanvarya-den-kolossalnoy-sily-chto-segodnya-reshit-chtoby-2027-stal-godom-pobed/",
+              "source": "Губерния Онлайн"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6-xOEuguq_oF5dadimkwYtAkBSbeBxPQs04YqNAmczSewoxSwwxUAA6DqpZ4",
+          "imageSource": "Клопс - новости Калининград"
+        },
+        {
+          "title": "соединенные штаты америки",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T02:40:00.000Z",
+          "news": [
+            {
+              "title": "Трамп запретил поставки китайских автомобилей в США до 2042 года",
+              "url": "https://www.bfm.ru/news/628624",
+              "source": "BFM.ru"
+            },
+            {
+              "title": "Китай пообещал ответить на запрет импорта китайских автомобилей в США",
+              "url": "https://www.vedomosti.ru/politics/news/2026/12/31/1425419-poobeschal-otvetit",
+              "source": "Ведомости"
+            },
+            {
+              "title": "Запрет на импорт легковых автомобилей из КНР принят в США — КНР субсидирует EV",
+              "url": "https://oilcapital.ru/news/2026-12-31/zapret-na-import-legkovyh-avtomobiley-iz-knr-prinyat-v-ssha-knr-subsidiruet-ev-5772418",
+              "source": "oilcapital.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQU8um4xoBuff1yHoCdqYCN_Wff1KreKZ4bG2gzKIi70k89A8sBFVyH_u23S6I",
+          "imageSource": "BFM.ru"
+        },
+        {
+          "title": "новый год",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T02:10:00.000Z",
+          "news": [
+            {
+              "title": "Мир встречает 2027 год: фото",
+              "url": "https://www.bbc.com/russian/articles/crd99lepv42eo",
+              "source": "BBC"
+            },
+            {
+              "title": "2027 год уже наступил: первыми Новый год встретили жители острова Киритимати",
+              "url": "https://www.banki.ru/news/lenta/?id=11030431",
+              "source": "Банки.ру"
+            },
+            {
+              "title": "Жители Новой Зеландии и Океании первыми встретили новый, 2027-й, год",
+              "url": "https://www.dw.com/ru/ziteli-novoj-zelandii-i-okeanii-pervymi-vstretili-novyj-2027j-god/a-80326719",
+              "source": "DW.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ-ghAIz5VndHJzqMbrmJGUsJlb_O9FaRPeNbUfL9tuGR6PJaiyy1xybNQH9XM",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "омская область",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T02:10:00.000Z",
+          "news": [
+            {
+              "title": "В начале нового 2027 года на Омскую область обрушатся морозы до -27 градусов",
+              "url": "https://gorod55.ru/news/2026-12-31/v-nachale-novogo-2027-goda-na-omskuyu-oblast-obrushatsya-morozy-do-27-gradusov-5772455",
+              "source": "gorod55.ru"
+            },
+            {
+              "title": "В первый день нового года в Омской области немного похолодает",
+              "url": "https://bk55.ru/news/article/264404/",
+              "source": "Bk55.ru"
+            },
+            {
+              "title": "В начале года в Омской области мощно похолодает",
+              "url": "https://pogoda.mail.ru/news/73675167/",
+              "source": "Погода Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTihnMIJOPnp2xC7BEc1Vyl6BnlJI8y8wCbun-38OEz-7hX2AJNITU8SKrRrqg",
+          "imageSource": "gorod55.ru"
+        },
+        {
+          "title": "белгородская область",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T02:10:00.000Z",
+          "news": [
+            {
+              "title": "БПЛА атаковал многоквартирный дом в Белгородской области, ранен мужчина",
+              "url": "https://www.interfax.ru/russia/1140008",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Пять человек погибли при атаке ВСУ на Белгородскую область",
+              "url": "https://www.vedomosti.ru/society/news/2026/12/31/1425401-atake-na-belgorodskuyu",
+              "source": "Ведомости"
+            },
+            {
+              "title": "В Белгородской области после ударов ВСУ ранены две женщины",
+              "url": "https://vfokuse.mail.ru/news/69658562-v-belgorodskoj-oblasti-posle-udarov-vsu-ranenyi-dve-zhenschinyi/",
+              "source": "ВФокусе Mail"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaliIQqEdMk99JcGDqAklLfnyexFzDovO_qu_HIytB-oj09x4G6IoX4npiQdw",
+          "imageSource": "Интерфакс"
+        }
+      ]
+    }
+  ]
+}
