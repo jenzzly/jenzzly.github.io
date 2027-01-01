@@ -450,6 +450,243 @@
           "imageSource": "Yahoo News UK"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T19:12:36.461Z",
+      "items": [
+        {
+          "title": "al hilal",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T18:40:00.000Z",
+          "news": [
+            {
+              "title": "Another painful blow: Al-Hilal deprive Al-Nassr of João Félix",
+              "url": "https://www.goal.com/en-in/news/another-painful-blow-al-hilal-deprive-al-nassr-of-joao-felix/blt8d64e88bd596ec47",
+              "source": "Goal.com"
+            },
+            {
+              "title": "João Félix booked vs Al Hilal, suspended for Al Nassr FC clash with Al Fateh",
+              "url": "https://m.dongqiudi.com/en/article/100114951",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Al Nassr vs. Al Hilal Start Time Today: How to Watch the Riyadh Derby",
+              "url": "https://aroundprague.cz/en/news/world/al-nassr-vs-al-hilal-start-time-today-how-to-watch-the-riyadh-derby",
+              "source": "Around Prague"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqM7AUhGQcoxVuu0bCEOjJkq_t-9b30W2OO1Jw3EV5FtiBLBmmgy87K6bOCqE",
+          "imageSource": "Goal.com"
+        },
+        {
+          "title": "burnley - sheffield united",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T18:30:00.000Z",
+          "news": [
+            {
+              "title": "Burnley v Sheffield United: Boss on 'disrespect' as striker prepares to run the gauntlet - again",
+              "url": "https://www.yorkshirepost.co.uk/sport/football/sheffield-united/burnley-v-sheffield-united-chris-wilder-on-disrespect-as-ben-brereton-diaz-prepares-to-run-the-gauntlet-again-9533940",
+              "source": "Yorkshire Post"
+            },
+            {
+              "title": "Burnley v Blades - confirmed teams",
+              "url": "https://www.sufc.co.uk/news/2027/january/01/burnley-v-blades/",
+              "source": "Sheffield United FC"
+            },
+            {
+              "title": "Pick of the stats: Burnley v Sheffield United",
+              "url": "https://sports.yahoo.com/general/articles/pick-stats-burnley-v-sheffield-114021214.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRmwL-ldgfGHt5p8I6J6Nr32JGoa5VcY-YH9zWmAx8i-nCEFKsetPFUi_uPLHQ",
+          "imageSource": "Yorkshire Post"
+        },
+        {
+          "title": "china",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T18:30:00.000Z",
+          "news": [
+            {
+              "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+              "url": "https://www.reuters.com/business/aerospace-defense/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-2026-12-31/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Visual Analysis Undercuts Trump’s Claim That Cuban Drones Were a Threat",
+              "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-drone-photos-trump-us-strikes.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "U.S. intelligence officials declassify details about Cuba drone program",
+              "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+              "source": "CBS News"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0JwhglvstADd1JSdYSLL8vHZvq1V0g9Ecedgnol3ufrUivJQ1-ZwO5__xW5c",
+          "imageSource": "Reuters"
+        },
+        {
+          "title": "posiciones de bristol city contra west ham",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T18:10:00.000Z",
+          "news": [
+            {
+              "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+              "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham",
+              "source": "ESPN"
+            },
+            {
+              "title": "Aaron Ramsey’s Bristol City reign starts with painful late defeat to West Ham",
+              "url": "https://www.theguardian.com/football/2027/jan/01/bristol-city-west-ham-championship-match-report",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Parker | We showed massive character",
+              "url": "https://www.whufc.com/en/news/parker-or-we-showed-massive-character",
+              "source": "West Ham United"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRincxV64cBMGrH4HSGQ4xJ7TXl2KRdhHCM4JYw0ZlcxICvhDMONzGT-DT7nWE",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "incendio bogota",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Nuevo incendio forestal en Bogotá: Bomberos controlaron emergencia en Chapinero",
+              "url": "https://www.elespectador.com/bogota/nuevo-incendio-forestal-en-bogota-bomberos-controlaron-emergencia-en-chapinero/",
+              "source": "El Espectador"
+            },
+            {
+              "title": "Incendios forestales en Bogotá y Cundinamarca este jueves 24 de diciembre: presidente De La Espriella ordena desplegar capacidades para Sopó",
+              "url": "https://www.eltiempo.com/bogota/incendios-forestales-en-bogota-y-cundinamarca-este-jueves-24-de-diciembre-ultimos-reportes-novedades-y-pronunciamientos-sobre-las-emergencias-3611840",
+              "source": "El Tiempo"
+            },
+            {
+              "title": "Fueron capturadas dos personas señaladas de provocar incendios forestales en vereda Quiba, al sur de Bogotá",
+              "url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/capturadas-2-personas-por-incendios-forestales-vereda-quiba-en-bogota",
+              "source": "Bogota.gov.co"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcREhvlnu3v6QA5wLEVIeGuksPTCOoH-VCKeuuldOY9msONXPTMch_eZ7_Evp8w",
+          "imageSource": "El Espectador"
+        },
+        {
+          "title": "transporte público",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Manizales define tarifas de transporte público para 2027",
+              "url": "https://centrodeinformacion.manizales.gov.co/manizales-define-tarifas-de-transporte-publico-para-2027/",
+              "source": "Centro de Información – Alcaldía de Manizales"
+            },
+            {
+              "title": "Tarifas de buses, busetas y microbuses en Manizales aumentarían en $250 para el 2027, se espera el decreto",
+              "url": "https://www.lapatria.com/economia/tarifas-de-buses-busetas-y-microbuses-en-manizales-aumentarian-en-250-para-el-2027-se",
+              "source": "La Patria"
+            },
+            {
+              "title": "Tarifas de transporte colectivo en Manizales, con ajustes más moderados para el 2027 ante efectos económicos",
+              "url": "https://www.lapatria.com/manizales/tarifas-de-transporte-colectivo-en-manizales-con-ajustes-mas-moderados-para-el-2027-ante",
+              "source": "La Patria"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_yDGa3pRDUFLAq_XMJ4Yb-17Awwsiag8x1QwhQgisPfr6q5btUaYiGox8vg8",
+          "imageSource": "Centro de Información – Alcaldía de Manizales"
+        },
+        {
+          "title": "avianca",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Colombianos podrán ganarse 5.000 millas o un descuento de Avianca por hacer un sencillo trámite antes del 16 de enero: Migración detalla el beneficio",
+              "url": "https://www.infobae.com/colombia/2026/12/29/colombianos-podran-ganarse-5000-millas-o-un-descuento-de-avianca-por-hacer-un-sencillo-tramite-antes-del-16-de-enero-migracion-detalla-el-beneficio/",
+              "source": "Infobae"
+            },
+            {
+              "title": "Estas son algunas recomendaciones para viajar por vía aérea en temporada de fin de año",
+              "url": "https://www.larepublica.co/empresas/recomendaciones-para-viajar-en-avion-en-temporada-de-fin-de-ano-4555997",
+              "source": "LaRepublica.co"
+            },
+            {
+              "title": "Recomendaciones para viajar con Avianca",
+              "url": "https://abceconomia.co/2026/12/29/recomendaciones-para-viajar-avianca-biomi/",
+              "source": "ABC Economía"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSALVUXUYebgvfkCMh6T9TTfOq6hCFbEBw35CW018KtGQJzZkZ5ypTJMd62ocI",
+          "imageSource": "Infobae"
+        },
+        {
+          "title": "arthur sales",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T16:50:00.000Z",
+          "news": [
+            {
+              "title": "Orlando Pirates coach Abdeslam Ouaddou pays tribute to Arthur Sales",
+              "url": "https://m.dongqiudi.com/en/article/100114875",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+              "url": "https://www.reuters.com/sports/soccer/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-2027-01-01/",
+              "source": "Reuters"
+            },
+            {
+              "title": "CAF expresses its condolences following the passing of Mamelodi Sundowns player Arthur Sales",
+              "url": "https://www.cafonline.com/inside-caf/news/caf-expresses-its-condolences-following-the-passing-of-mamelodi-sundowns-player-arthur-sales/",
+              "source": "CAFOnline.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSMUpJ09uF_8oLju-C2fspoGOcSg0ySPYOP2EHMcamkmDONJs_oHVoT5-ISOQ",
+          "imageSource": "懂球帝"
+        },
+        {
+          "title": "posiciones de neom sc contra al-ahli saudi",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T16:10:00.000Z",
+          "news": [
+            {
+              "title": "Galtier Says NEOM Deserved to Beat Al-Ahli Late On",
+              "url": "https://jadwallive.com/en/news/24071",
+              "source": "jadwallive.com"
+            },
+            {
+              "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+              "url": "https://m.dongqiudi.com/en/article/100114019",
+              "source": "懂球帝"
+            },
+            {
+              "title": "NEOM, Al-Ahli Draw 2-2 in Saudi Pro League",
+              "url": "https://www.spa.gov.sa/en/N2769968",
+              "source": "وكالة الأنباء السعودية"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDS3gtQ37Dh9PQ-nrM8PnM7tWNhnNrWRC0qnw8D4vIc-M7Vcc0Tv7WtryzwsY",
+          "imageSource": "jadwallive.com"
+        },
+        {
+          "title": "salario mínimo 2027",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T16:00:00.000Z",
+          "news": []
+        }
+      ]
     }
   ]
 }

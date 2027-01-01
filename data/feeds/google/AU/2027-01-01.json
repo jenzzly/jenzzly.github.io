@@ -501,6 +501,256 @@
           "imageSource": "graziamagazine.com"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-01T19:12:36.461Z",
+      "items": [
+        {
+          "title": "college football",
+          "traffic": "100+",
+          "category": "Sports",
+          "started": "2027-01-01T18:20:00.000Z",
+          "news": [
+            {
+              "title": "Sights and sounds from the College Football Playoff quarterfinals",
+              "url": "https://www.espn.com.au/college-football/story/_/id/50931074/college-football-playoff-quarterfinal-sights-sounds",
+              "source": "ESPN"
+            },
+            {
+              "title": "Bowl game schedule today: Previewing the College Football Playoff matchups on Jan. 1",
+              "url": "https://www.usatoday.com/story/sports/ncaaf/2027/01/01/what-college-football-bowl-games-are-today-jan-1/93433712007/",
+              "source": "USA Today"
+            },
+            {
+              "title": "College Football Playoff: Live updates, schedule, scores for the quarterfinals",
+              "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-live-updates-schedule-scores-quarterfinals",
+              "source": "NCAA.com"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB2IifARxxZUpXySWc26dTP046RBiCaQMuHuw3QAT3m1T1GFmKUWOQ3gPa_qA",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "twitch",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T16:10:00.000Z",
+          "news": [
+            {
+              "title": "Twitch streamers rake in thousands from 24/7 reruns dubbed “free money”",
+              "url": "https://www.dexerto.com/twitch/twitch-streamers-rake-in-thousands-from-24-7-reruns-dubbed-free-money-3440050/",
+              "source": "Dexerto"
+            },
+            {
+              "title": "Old streams, new money",
+              "url": "https://www.tubefilter.com/newsletter/old-streams-new-money/",
+              "source": "Tubefilter"
+            },
+            {
+              "title": "Why does Asmongold want Twitch to ban 24/7 rerun channels? Streamer explains how they are harming the pla",
+              "url": "https://timesofindia.indiatimes.com/world/us-streamers/why-does-asmongold-want-twitch-to-ban-24/7-rerun-channels-streamer-explains-how-they-are-harming-the-platform/articleshow/137204253.cms",
+              "source": "The Times of India"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOjvYVbTwhN3qPaHNi9eg487dhFpIt0--5QXxTkIK4g83qsnoDELNuHd1VDk0",
+          "imageSource": "Dexerto"
+        },
+        {
+          "title": "al-nassr vs al-hilal",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T15:50:00.000Z",
+          "news": [
+            {
+              "title": "Ronaldo Lattenkracher! Al Nassr unterliegt im Spitzenspiel knapp | Al Nassr - Al Hilal",
+              "url": "https://onefootball.com/en/video/ronaldo-lattenkracher-al-nassr-unterliegt-im-spitzenspiel-knapp-al-nassr-al-hilal-44057127",
+              "source": "OneFootball"
+            },
+            {
+              "title": "Video: Al-Hilal win Riyadh derby against Al-Nassr and pull clear at the top of the Roshn League",
+              "url": "https://www.goal.com/en/news/video-al-hilal-win-riyadh-derby-against-al-nassr-and-pull-clear-at-the-top-of-the-roshn-league/blt35e0ec7e5f21f1e4",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Al Nassr vs Al Hilal: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+              "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-al-nassr-fc-v-al-hilal/blt144bac4673596e3c",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtBvQioxP7O6Eo06a5ZHJRvrPNGzxi0BCa9CMP8lzXg-qJyhRtk7AOdVhcjZE",
+          "imageSource": "OneFootball"
+        },
+        {
+          "title": "australian driving licence",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T15:40:00.000Z",
+          "news": [
+            {
+              "title": "Driver's licence rule scrapped in more Australian states from today in nationwide backflip",
+              "url": "https://au.news.yahoo.com/drivers-licence-rule-scrapped-in-more-australian-states-from-today-in-nationwide-backflip-180000598.html",
+              "source": "Yahoo News Australia"
+            },
+            {
+              "title": "Major road rule changes coming in 2027 and what they mean for Australian motorists",
+              "url": "https://7news.com.au/travel/transport/major-road-rule-changes-coming-in-2027-and-what-they-mean-for-australian-motorists-c-23346725",
+              "source": "7NEWS"
+            },
+            {
+              "title": "New overseas driver licence rules take effect across SA",
+              "url": "https://glamadelaide.com.au/new-overseas-driver-licence-rules-take-effect-across-sa/",
+              "source": "Glam Adelaide"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcScpiLA1Q20ymtxdp8MdHGkxRPloIBxCcWyIoUTMUhlavXr92fxBh5DguqNscI",
+          "imageSource": "Yahoo News Australia"
+        },
+        {
+          "title": "wrexham vs bolton",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T15:20:00.000Z",
+          "news": [
+            {
+              "title": "Wrexham 1-2 Bolton: Trotters rise into top half of Championship with win",
+              "url": "https://www.bbc.com/sport/football/live/cq8jj8w13wk8t",
+              "source": "BBC"
+            },
+            {
+              "title": "Wrexham 1-2 Bolton (2 Jan, 2027) Game Analysis",
+              "url": "https://www.espn.com.au/football/report/_/gameId/401880564",
+              "source": "ESPN"
+            },
+            {
+              "title": "Team News | Wrexham v Wanderers",
+              "url": "https://www.bwfc.co.uk/news/team-news-wrexham-v-wanderers-1",
+              "source": "Bolton Wanderers FC"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZzF7ckqW213qqqGYvcXqd0Sd2xR3moeogurtrILzNliCiAp-KDWp4jcCiF14",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "neom vs al-ahli",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T15:10:00.000Z",
+          "news": [
+            {
+              "title": "Saudi Pro League - NEOM 2 - 2 Al-Ahli",
+              "url": "https://onefootball.com/en/video/saudi-pro-league-neom-2-2-al-ahli-3OIP00ASesWQbGq1dOqHzmNxRhx",
+              "source": "OneFootball"
+            },
+            {
+              "title": "Al-Ahli SFC hit by double blow: Mendy injured, Toney suspended for NEOM SC clash",
+              "url": "https://m.dongqiudi.com/en/article/100114019",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Prediction NEOM SC vs Al Ahli: analysis, odds and betting tips",
+              "url": "https://betmines.com/match-preview/neom-sc-vs-al-ahli-prediction-match-preview-and-analysis-pro-league-01-01-2027",
+              "source": "BetMines"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU8hWacGS4yfuXSJH55XDpgBKGz_0i3MP5B0uYNmjhbGlEP2myZurgMXZ9btc",
+          "imageSource": "OneFootball"
+        },
+        {
+          "title": "bristol city vs west ham",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T14:50:00.000Z",
+          "news": [
+            {
+              "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+              "url": "https://www.espn.com.au/football/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham",
+              "source": "ESPN"
+            },
+            {
+              "title": "Match Report | Kanté strikes late to give Hammers winning start to 2027",
+              "url": "https://www.whufc.com/en/news/match-report-or-kante-strikes-late-to-give-hammers-winning-start-to-2027",
+              "source": "West Ham United"
+            },
+            {
+              "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
+              "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live?page=with:block-6b37e5668f08571f4744e648",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRincxV64cBMGrH4HSGQ4xJ7TXl2KRdhHCM4JYw0ZlcxICvhDMONzGT-DT7nWE",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "british royal family 2027 challenges",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T13:30:00.000Z",
+          "news": [
+            {
+              "title": "The Royal Family Face a Big Danger in 2027, Per Royal Author",
+              "url": "https://www.marieclaire.com/celebrity/royals/royal-family-biggest-danger-2027-princess-kate-prince-william-king-charles/",
+              "source": "Marie Claire"
+            },
+            {
+              "title": "Let’s Survey All the Royal Jewels That Will Be Sparkling in 2027",
+              "url": "https://www.thecourtjeweller.com/2027/01/lets-survey-all-the-royal-jewels-that-will-be-sparkling-in-2027.html",
+              "source": "The Court Jeweller"
+            },
+            {
+              "title": "What It Means for the Royal Family That Princess Diana’s Story Will Take Center Stage in 2027",
+              "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/means-royal-family-princess-diana-120000578.html",
+              "source": "Yahoo"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRG7xjUHiSCcAy4QD-72imtBmLzM_xTP485FZ5GfPJlMa0z0LSEsXOpIueY1Xo",
+          "imageSource": "Marie Claire"
+        },
+        {
+          "title": "robinio vaz",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T12:30:00.000Z",
+          "news": [
+            {
+              "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+              "url": "https://www.espn.com.au/football/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+              "source": "ESPN"
+            },
+            {
+              "title": "\"I don't know where he is\" - Hull City boss Sergej Jakirovic slams AWOL striker after 13-DAYS disappearance",
+              "url": "https://www.goal.com/en-au/news/hull-city-sergej-jakirovic-robinio-vaz-awol-13-days/blt71c314f54daac08a",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSfwV4oANleCjZHLlf9WOYANfXZLE0U_RfRh4iCNhHY4xr-LLiW4YNpOxppxP8",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "ashley judd",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T12:10:00.000Z",
+          "news": [
+            {
+              "title": "Ashley Judd Marks 20 Years of Sobriety, Recovery",
+              "url": "https://www.newser.com/story/402534/ashley-judd-celebrates-20-years-of-sobriety.html",
+              "source": "Newser"
+            },
+            {
+              "title": "Ashley Judd Reveals 20-Year Battle With Alcoholism and Self-Harm in Emotional Year-End Message",
+              "url": "https://www.jubileecast.com/articles/42439/20261230/ashley-judd-reveals-20-year-battle-with-alcoholism-and-self-harm-in-emotional-year-end-message.htm",
+              "source": "JubileeCast"
+            },
+            {
+              "title": "Licensable video: Ashley Judd fête 20 ans de sobriété",
+              "url": "https://www.reutersconnect.com/item/ashley-judd-fete-20-ans-de-sobriete/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMjI2NDc",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNp5RYFRNn6W0YRf1uHcmEqmVGCUNm2aFUD2ndoJ22CU1PXTaU-3NpJQ4PeJE",
+          "imageSource": "Newser"
+        }
+      ]
     }
   ]
 }
