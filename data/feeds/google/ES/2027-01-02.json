@@ -256,6 +256,251 @@
           "imageSource": "Redacción Médica"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-02T07:21:11.250Z",
+      "items": [
+        {
+          "title": "pensión",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-02T07:10:00.000Z",
+          "news": [
+            {
+              "title": "Jessica Alba’s Ex Cash Warren to Receive Share of Her Acting Pension for Life (Exclusive)",
+              "url": "https://people.com/jessica-alba-ex-cash-warren-to-receive-share-of-her-acting-pension-for-life-exclusive-12438269",
+              "source": "People.com"
+            },
+            {
+              "title": "Jessica Alba’s ex Cash Warren secures lifelong payout from actress’ pension after $3M divorce settlement",
+              "url": "https://www.yahoo.com/entertainment/celebrity/articles/jessica-alba-ex-cash-warren-004505319.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Jessica Alba to pay ex-husband Cash Warren half of her acting pension for life following divorce",
+              "url": "https://ew.com/jessica-alba-to-pay-ex-husband-cash-warren-half-of-her-acting-pension-for-life-following-divorce-12438685",
+              "source": "Entertainment Weekly"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyyAtDJ4YkEx8A96-oRGAmbvP-sGS2DEcv_ijM1ef5CCmVjAeYDsi8GMcI8lQ",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "bitcoin",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T07:10:00.000Z",
+          "news": [
+            {
+              "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+              "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67",
+              "source": "MarketWatch"
+            },
+            {
+              "title": "$BTC Interesting monthly close ahead, EMA100 Monthly. To mak",
+              "url": "https://www.bybit.com/en/social/post/8358680908401707453",
+              "source": "Bybit"
+            },
+            {
+              "title": "Historical Data for HOOKIT in USD",
+              "url": "https://cryptorank.io/price/hookit/historical-data",
+              "source": "CryptoRank"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgpNNfPP6AFq_pxizLdqg5_3w5X6CThydxpSkJ5NnR1AO7HXO1g9UAOWKM-TE",
+          "imageSource": "MarketWatch"
+        },
+        {
+          "title": "ultimas noticias",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Cuarta jornada de caídas en Wall Street para despedir 2026",
+              "url": "https://www.eleconomista.es/flash/20261231/",
+              "source": "El Economista"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO-cV94ZGQmtRfLBPZ5a4V8CpVFwkjjVjC1fhdSVppygz7nhJWKciRcI9RY0s",
+          "imageSource": "El Economista"
+        },
+        {
+          "title": "weer",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Apeldoorn begint 2027 met regen en kans op natte sneeuw, in het weekend mogelijk nachtvorst",
+              "url": "https://drimble.nl/regio/gelderland/apeldoorn/109061838/apeldoorn-begint-2027-met-regen-en-kans-op-natte-sneeuw-in-het-weekend-mogelijk-nachtvorst.html",
+              "source": "Drimble"
+            },
+            {
+              "title": "Kans op sneeuw, hagel en gladheid tijdens wisselvallige start van 2027",
+              "url": "https://www.omroepflevoland.nl/nieuws/537395/kans-op-sneeuw-hagel-en-gladheid-tijdens-wisselvallige-start-van-2027",
+              "source": "Omroep Flevoland"
+            },
+            {
+              "title": "Januari begint winters, daarna waarschijnlijk zachter met regen",
+              "url": "https://www.denieuwsbode.nl/lokaal/natuur-en-milieu/1339247/januari-begint-winters-daarna-waarschijnlijk-zachter-met-regen",
+              "source": "De Nieuwsbode"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZMePO4jlInqL_Tkm5qb9IeMliIpSoxBFkvlmYeJkax6Q0xrQmI8UtcTplsqo",
+          "imageSource": "Drimble"
+        },
+        {
+          "title": "wetter",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Schnee, Frost und viel Wind: Kehrt jetzt der Winter in Oberbayern zurück?",
+              "url": "https://www.rosenheim24.de/bayern/wetter-in-oberbayern-schnee-frost-und-wind-kehrt-der-winter-zurueck-94661095.html",
+              "source": "Rosenheim24"
+            },
+            {
+              "title": "Neues Jahr startet mit Wintercomeback",
+              "url": "https://www.wetteronline.de/wetterticker/neues-jahr-startet-mit-wintercomeback--e0e1b225-b366-4025-9820-a1aa49fbc238",
+              "source": "WetterOnline"
+            },
+            {
+              "title": "Extremer Lawinenwinter: Die unterschätzte Gefahr",
+              "url": "https://www.wienerzeitung.at/a/extremer-lawinenwinter-unterschaetzte-gefahr",
+              "source": "Wiener Zeitung"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_EefoDjdlB-BT02A_VZzsukJGSSjM9hPeY0b2lfDLfyDj6EJhqe-egxsZkT0",
+          "imageSource": "Rosenheim24"
+        },
+        {
+          "title": "cursa dels nassos",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Amebaw, Gressier and Battocletti end year on a high",
+              "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/amebaw-battocletti-cursa-nassos-barcelona-boclassic-bolzano",
+              "source": "World Athletics"
+            },
+            {
+              "title": "2026 Cursa dels Nassos Results - Resultados 2026 Cursa dels Nassos - Likina Amebaw's WR attempt comes up 12 seconds short",
+              "url": "https://www.letsrun.com/news/2026/12/2026-cursa-dels-nassos-results-resultados-2026-cursa-dels-nassos-likina-amebaws-wr-attempt-comes-up-12-seconds-short/",
+              "source": "LetsRun.com"
+            },
+            {
+              "title": "Chaid beats Pinto in Barcelona's New Year's Eve 5km",
+              "url": "https://jadwallive.com/en/news/23731",
+              "source": "jadwallive.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShwA3fpSR60FSLLZxx5gLOg0hFGnH8ag0O-E5_DbaWDn289Fkn61UmYHXHWRw",
+          "imageSource": "World Athletics"
+        },
+        {
+          "title": "guerra iran",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Guerra en Irán en directo | Israel activa el estado de emergencia y hace sonar las alarmas tras el ataque a Irán",
+              "url": "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html",
+              "source": "LaSexta"
+            },
+            {
+              "title": "EEUU subestimó a Irán y su Fuerza Aérea no estaba preparada, admite un informe interno del Ejército",
+              "url": "https://www.vozpopuli.com/internacional/eeuu-subestimo-a-iran-y-su-fuerza-aerea-no-estaba-preparada-admite-un-informe-interno-del-ejercito.html",
+              "source": "Vozpopuli"
+            },
+            {
+              "title": "Un informe revela que la Fuerza Aérea de EE.UU. no estaba preparada contra Irán, según el 'New York Times'",
+              "url": "https://www.rtve.es/noticias/20261227/informe-revela-eeuu-iran-nyt/17375464.shtml",
+              "source": "RTVE.es"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThHValBJI_jVIEI_wQgVTubJ9fDg8lNroZkxJgf_uhVv9VwwpqtDKPB2If_gE",
+          "imageSource": "LaSexta"
+        },
+        {
+          "title": "天气",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+              "url": "https://www.bbc.com/news/articles/c5x220xz21k4o",
+              "source": "BBC"
+            },
+            {
+              "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+              "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+              "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_H6HMBUorDcsv9MlKl2iV8kgtyDARUfKKdnfK5mPKKEloB73zDOkbMZL74Ak",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "noticias irán",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+              "url": "https://www.cnn.com/2026/12/31/middleeast/trump-iran-strikes-latam-intl",
+              "source": "CNN"
+            },
+            {
+              "title": "Iran’s foreign minister says country is primed for more war in 2027",
+              "url": "https://www.washingtonpost.com/world/2026/12/31/irans-foreign-minister-says-country-is-primed-more-war-2027/",
+              "source": "The Washington Post"
+            },
+            {
+              "title": "Scoop: Trump, Eisenkot speak ahead of New Year's Day U.S. meeting on Iran",
+              "url": "https://www.axios.com/2027/01/01/scoop-eisenkot-call-iran-strikes",
+              "source": "Axios"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStnDi1dNhtrkphts1xHrHTsclKOXcLa0etkPxt4J_XY6LkeUfK2sWZThWey68",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "temps",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Météo. Quel temps est-il prévu à Nevers et ses environs le samedi 2 janvier 2027 ?",
+              "url": "https://www.ouest-france.fr/meteo/bourgogne-franche-comte/nevers-58000/la-meteo-du-jour-a-nevers-2e70b84c-36c7-486a-b4e7-c167428a9875",
+              "source": "Ouest-France"
+            },
+            {
+              "title": "Le temps de lire",
+              "url": "https://madame.lefigaro.fr/celebrites/culture/le-temps-de-lire-20270102",
+              "source": "Madame Figaro"
+            },
+            {
+              "title": "Métro à Labège, Tour de France, Warhol... les rendez-vous de 2027 à Toulouse et dans son agglomération",
+              "url": "https://www.ladepeche.fr/2027/01/01/metro-a-labege-tour-de-france-warhol-les-rendez-vous-de-2027-13726678.php",
+              "source": "ladepeche.fr"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTb3Ju72zFfm5_CDCp6zgiH_ZMMzDKJDApBUjYbqO9_Ch2I-xCZRw5Bta2PJkc",
+          "imageSource": "Ouest-France"
+        }
+      ]
     }
   ]
 }

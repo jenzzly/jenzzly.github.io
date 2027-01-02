@@ -256,6 +256,256 @@
           "imageSource": "BUNTE.de"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-02T07:21:11.250Z",
+      "items": [
+        {
+          "title": "elmshorn",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Pfefferspray-Attacke im Zug bei Elmshorn: 19-Jähriger verletzt 14 Fahrgäste an Silvester",
+              "url": "https://www.shz.de/lokales/elmshorn-barmstedt/artikel/pfefferspray-attacke-im-zug-bei-elmshorn-14-fahrgaeste-verletzt-51964641",
+              "source": "shz"
+            },
+            {
+              "title": "Mann verletzt 14 Reisende in Regionalzug mit Pfefferspray",
+              "url": "https://www.welt.de/regionales/hamburg/article6b36ef3e5a25007e0a373297/mann-verletzt-14-reisende-in-regionalzug-mit-pfefferspray.html",
+              "source": "WELT"
+            },
+            {
+              "title": "Pfefferspray-Attacke am Silvesterabend: 14 Verletzte im Regionalzug",
+              "url": "https://www.ndr.de/nachrichten/schleswig-holstein/regionalzug-nach-elmshorn-mann-verletzt-14-reisende-mit-pfefferspray,bahnangriff-100.html",
+              "source": "NDR.de"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqoFRVavxj0OaiNVnM1JS5vdWFqrXy4W3EPh4F7TF27XWUJ5VDoSN2rxI7xjU",
+          "imageSource": "shz"
+        },
+        {
+          "title": "d you ausweisapp",
+          "traffic": "100+",
+          "category": "Technology",
+          "started": "2027-01-02T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Neue App \"d-you\" holt die EUDI-Wallet nach Deutschland: So kommt der Personalausweis aufs Handy",
+              "url": "https://www1.wdr.de/politik/dyou-d-you-app-eudi-wallet-personalausweis-digital-100.html",
+              "source": "WDR"
+            },
+            {
+              "title": "Digitale Brieftasche: Was kann die neue Ausweis-App d-you?",
+              "url": "https://www.br.de/nachrichten/netzwelt/digitale-brieftasche-was-kann-die-neue-ausweis-app-d-you,VfGkEoY",
+              "source": "BR"
+            },
+            {
+              "title": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+              "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html",
+              "source": "heise online"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzxn8mk2Ybk6rMThSUXEuT-RKRzZq825AYyh8eMQAC7d-0C_7aR87wjDOCFtM",
+          "imageSource": "WDR"
+        },
+        {
+          "title": "fentanyl",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Trump Declassifies Sensitive Intelligence on Iran",
+              "url": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
+              "url": "https://www.reuters.com/world/middle-east/us-intelligence-chiefs-say-iran-accelerating-chemical-weapons-development-2027-01-02/",
+              "source": "Reuters"
+            },
+            {
+              "title": "What Is Aerosolized Fentanyl?",
+              "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/what-is-aerosolized-fentanyl--qpGk2vn81VcCvphiDuOs",
+              "source": "WSJ"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRvmIfL8r7pqj0GjJ3eiEWXgGPQv9XGzaUaKIo2d3_RPYLdPQOI-WdypKJ8YOM",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "adler mannheim",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Spengler Cup: College-Auswahl triumphiert in Davos",
+              "url": "https://www.sport1.de/news/eishockey/spengler-cup/2026/12/spengler-cup-college-auswahl-triumphiert-in-davos",
+              "source": "SPORT1"
+            },
+            {
+              "title": "Adler Mannheim am Scheideweg: Spengler-Cup blamiert Team",
+              "url": "https://www.mannheimer-morgen.de/sport/vereine_artikel,-adler-mannheim-warum-die-adler-mannheim-am-scheideweg-stehen-_arid,2421498.html",
+              "source": "Mannheimer Morgen"
+            },
+            {
+              "title": "Dieser Final hat auch gezeigt, warum SCB und ZSC für den Spengler Cup nicht geeignet sind",
+              "url": "https://www.watson.ch/sport/eismeister-zaugg/398162157-warum-scb-und-die-zsc-lions-fuer-den-spengler-cup-nicht-geeignet-sind",
+              "source": "Watson"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8TLknU_mjFY49ch0ZveNDRJty97sj3MFn567lrdJa3ZpH1UDY1pg_gBrai9Y",
+          "imageSource": "SPORT1"
+        },
+        {
+          "title": "dahoam is dahoam",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "\"'Dahoam is Dahoam'-Babys sind schon entstanden\": ARD-Star über Partys nach Drehende",
+              "url": "https://www.t-online.de/unterhaltung/stars/id_101565046/-dahoam-is-dahoam-ard-star-christine-reimer-uebt-kritik.html",
+              "source": "T-Online"
+            },
+            {
+              "title": "Das erwartet euch ab dem 11. Januar bei \"Dahoam is Dahoam\": \"Neis aus Lansing\" im Januar | BR.de",
+              "url": "https://www.br.de/br-fernsehen/sendungen/dahoam-is-dahoam/januar-2027-news-neuigkeiten-did-100.html",
+              "source": "BR"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHieMG1PXvGarCyWrpWy1Mv__SE3RDEkgXIJMi20s3BciCwxe3yhIfVjcPnCU",
+          "imageSource": "T-Online"
+        },
+        {
+          "title": "ripple xrp",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "XRP-Kurs bei 589 Dollar? Analyst erkennt dasselbe Muster wie vor der Rally 2017",
+              "url": "https://newsbit.de/xrp-kurs-bei-589-dollar-analyst-erkennt-dasselbe-muster-wie-vor-der-rally-2017/",
+              "source": "Newsbit.de"
+            },
+            {
+              "title": "XRP IST AM ENDE?! KRIPPENREITER PACKT AUS! Ripple-Masterplan für 2027!",
+              "url": "https://de.investing.com/analysis/xrp-ist-am-ende-krippenreiter-packt-aus-ripplemasterplan-fur-2027-200516643",
+              "source": "Investing.com Deutsch"
+            },
+            {
+              "title": "XRP verliert Anlegerenergie: Wale und US-ETF-Flüsse schwächen den Kurs um 0,70 bis 0,75 US-Dollar",
+              "url": "https://www.it-boltwise.de/xrp-verliert-anlegerenergie-wale-und-us-etf-fluesse-schwaechen-den-kurs-um-070-bis-075-us-dollar.html",
+              "source": "it boltwise"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-nuW_0CldnQbIjaP4PNv0bgXgnO2MsI5iZamu-aqSKdD4JG4sitbsrAsSB7k",
+          "imageSource": "Newsbit.de"
+        },
+        {
+          "title": "passagier",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "„Weigern sich“: Flugbegleiter ärgern sich über neue Marotte der Passagiere beim Einsteigen",
+              "url": "https://www.merkur.de/welt/weigern-sich-flugbegleiter-aergern-sich-ueber-neue-marotte-der-passagiere-beim-einsteigen-94630874.html",
+              "source": "Merkur.de"
+            },
+            {
+              "title": "Viele Passagiere machen diesen Fehler beim Handgepäck",
+              "url": "https://www.watson.de/leben/urlaub-freizeit/839263114-viele-passagiere-machen-diesen-fehler-beim-handgepaeck",
+              "source": "Watson.de"
+            },
+            {
+              "title": "Crew spürt es sofort: Pilot verrät, wie viele Passagiere mit der Angst kämpfen",
+              "url": "https://www.tz.de/muenchen/region/flugangst-pilot-aus-gilching-verraet-wie-viele-passagiere-mit-der-angst-kaempfen-94660606.html",
+              "source": "TZ"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf4Kje5jlA7wADtGu8fIGzM59s8vLCWkHZ9K1GlAgcqqZrvxxAd4tHb9xK4R0",
+          "imageSource": "Merkur.de"
+        },
+        {
+          "title": "king manu",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Fußball: Erstligist jagt deutschen Zweitliga-Star von Energie Cottbus",
+              "url": "https://www.bild.de/sport/fussball/fussball-erstligist-jagt-deutschen-zweitliga-star-von-energie-cottbus-6b37bdeea11b8fcd3185192c",
+              "source": "BILD"
+            },
+            {
+              "title": "Cigerci vor Wechsel: MSV-Edelfan lockt, RWE winkt ab – doch es gibt ein Aber",
+              "url": "https://www.waz.de/sport/rot-weiss-essen/article414065575/cigerci-vor-wechsel-msv-edelfan-lockt-rwe-winkt-ab-doch-es-gibt-ein-aber.html",
+              "source": "WAZ"
+            },
+            {
+              "title": "Neues Stadion für Energie Cottbus: Drei Standorte und ein Versprechen von Lemke an die Fans",
+              "url": "https://www.lr-online.de/energie-cottbus/neues-stadion-fuer-energie-cottbus-drei-standorte-und-ein-versprechen-von-lemke-an-die-fans-79904171.html",
+              "source": "Lausitzer Rundschau"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT-kfneioqNXv30kh9M-vptBL2x8xvcyfGtxxNeC2b3jQDtOAO5W8c8x6lCsCE",
+          "imageSource": "BILD"
+        },
+        {
+          "title": "neubrandenburg",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Hallenfußball: 1. FC Neubrandenburg gewinnt den AWO-Cup",
+              "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/hallenfussball-1-fc-neubrandenburg-gewinnt-awo-cup,mvregioneubrandenburg-6312.html",
+              "source": "tagesschau.de"
+            },
+            {
+              "title": "Fans des FC Hansa Rostock beim AWO-Cup in Neubrandenburg",
+              "url": "https://www.ostsee-zeitung.de/sport/regional/fans-des-fc-hansa-rostock-beim-awo-cup-in-neubrandenburg-e8e8cacd-d3a6-4115-a103-4147030527bd.html",
+              "source": "Ostsee Zeitung"
+            },
+            {
+              "title": "Neubrandenburg holt vor Prenzlau den Titel, Hansa Rostock II Fünfter",
+              "url": "https://www.fupa.net/news/neubrandenburg-holt-vor-prenzlau-den-titel-hansa-rostock-ii-fuenfter-3240223",
+              "source": "FuPa ⚽️"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTTUkvErebk2m_CtNU5eW0Eqb7w-iVgBq6kpc19lSTej-_oO6XipClfw9aEV5Q",
+          "imageSource": "tagesschau.de"
+        },
+        {
+          "title": "harper's bazaar",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": [
+            {
+              "title": "Bella Hadid’s 30th Birthday Outfit Mixed Boho With Western Style",
+              "url": "https://www.harpersbazaar.com/celebrity/latest/a74826865/bella-hadid-30th-birthday-outfit/",
+              "source": "Harper's BAZAAR"
+            },
+            {
+              "title": "Bella Hadid shares what made her 30th birthday so special",
+              "url": "https://www.yahoo.com/entertainment/celebrity/articles/bella-hadid-shares-made-her-210605802.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Hailey Bieber Wears an Itty-Bitty Black String Bikini for Sensual Snowy Photoshoot",
+              "url": "https://www.instyle.com/hailey-bieber-new-years-eve-bikini-12436853",
+              "source": "InStyle"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPBP9_LgtfbtppR43aaWhuYk4Obe5IMkk_OC2zUEf0jPD_yQK7rMJ1RJeF57Q",
+          "imageSource": "Harper's BAZAAR"
+        }
+      ]
     }
   ]
 }

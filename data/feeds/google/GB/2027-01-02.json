@@ -238,6 +238,256 @@
           "news": []
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-02T07:21:11.250Z",
+      "items": [
+        {
+          "title": "itv news",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-02T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Two arrested after man dies in Slough triple stabbing",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+              "source": "BBC"
+            },
+            {
+              "title": "Murder investigation launched after Slough triple stabbing",
+              "url": "https://news.sky.com/video/murder-investigation-launched-after-slough-triple-stabbing-13629056",
+              "source": "Sky News"
+            },
+            {
+              "title": "Man killed in triple stabbing",
+              "url": "https://www.telegraph.co.uk/news/2027/01/01/man-killed-triple-stabbing/",
+              "source": "The Telegraph"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRn30cJRldc9jqZ_w6kHCuqwv8qAPWJHjMpF99mc-35zpHlvpFXO_nQfE4SNs",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "singapore airlines",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T05:50:00.000Z",
+          "news": [
+            {
+              "title": "Here's How Much A First Class Ticket On Singapore Airlines' Airbus A380 Actually Costs",
+              "url": "https://simpleflying.com/how-much-first-class-ticket-singapore-airlines-airbus-a380-costs-2026/",
+              "source": "Simple Flying"
+            },
+            {
+              "title": "Munich (MUC) to Singapore (SIN) January 2028 Flight Schedule",
+              "url": "https://flyteam.jp/en/airline_route/muc_sin/flight_schedule/2028/01",
+              "source": "FlyTeam"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGoWxssHXLV94fyCJhosFcrlvI8UPKi8pZ0tzFcO3jPnV2QJelyz5oKj-Tq4U",
+          "imageSource": "Simple Flying"
+        },
+        {
+          "title": "park bo young",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Park Bo Young Pens Heartfelt Letter To Fans After Confirming Relationship With Gong Myoung",
+              "url": "https://www.soompi.com/article/1902268wpp/park-bo-young-pens-heartfelt-letter-to-fans-after-confirming-relationship-with-gong-myoung",
+              "source": "Soompi"
+            },
+            {
+              "title": "Actors Park Bo-young and Gong Myung confirmed to be dating",
+              "url": "https://www.koreajoongangdaily.com/entertainment/actors-park-boyoung-and-gong-myung-confirmed-to-be-dating/13050887",
+              "source": "Korea JoongAng Daily"
+            },
+            {
+              "title": "Park Bo-young Swiftly Shut Down Kim Hee-won Rumors With 'Threat to Sue,' While Her Agency Says 'Checking' on Gong Myung; A Heart-Fluttering Contrast",
+              "url": "https://www.sportschosun.com/en/celebrity/2027-01-02/202701020100006410000319",
+              "source": "스포츠조선"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA76E3F3VX1TpRQbZubaUWpFXmsj2G616vl_3-ph3BmYcBoVwLlJ1LQfBiwIU",
+          "imageSource": "Soompi"
+        },
+        {
+          "title": "turkish airlines",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Turkish Airlines switches batch of A350s to -1000 variant and expands A350F order",
+              "url": "https://www.flightglobal.com/fleets/2026/12/turkish-airlines-switches-batch-of-a350s-to-1000-variant-and-expands-a350f-order/",
+              "source": "FlightGlobal"
+            },
+            {
+              "title": "Turkish Airlines triples A350F order and increases A350-1000 commitment to 40 jets",
+              "url": "https://www.airdatanews.com/turkish-airlines-triples-a350-f-order-and-increases-a350-1000-commitment-to-40-jets/",
+              "source": "Air Data News"
+            },
+            {
+              "title": "Turk Hava Yollari AO Announces Changes to 25 Airbus Orders and Purchase Rights",
+              "url": "https://www.tipranks.com/news/company-announcements/turk-hava-yollari-ao-announces-changes-to-25-airbus-orders-and-purchase-rights",
+              "source": "TipRanks"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkDfTiWnNQUYmrzYh3Ojwh8UV9ErDRq6OEnl7Fl3iGmoo8UzJeMMZy0qG1oYo",
+          "imageSource": "FlightGlobal"
+        },
+        {
+          "title": "etihad airways",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T05:20:00.000Z",
+          "news": [
+            {
+              "title": "Abu Dhabi’s Etihad Airways fleet hits record 150 aircraft with latest Airbus A350 delivery",
+              "url": "https://gulfnews.com/business/aviation/abu-dhabis-etihad-airways-fleet-hits-record-150-aircraft-with-latest-airbus-a350-delivery-1.500801772",
+              "source": "Gulf News"
+            },
+            {
+              "title": "Airbus A350-1000 Helps Break A Record",
+              "url": "https://djsaviation.net/airbus-a350-1000-helps-break-a-record/",
+              "source": "Dj's Aviation"
+            },
+            {
+              "title": "Etihad Airways welcomes A350-1000 marking record fleet expansion in 2026",
+              "url": "https://aircargoweek.com/etihad-airways-a350-1000-record-fleet-2026/",
+              "source": "Air Cargo Week"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSB175U9KgJVV_hi4vDjQGPtDg9KTV48ecFAbcxVcXLh1Akill5Ot_E96dL_rE",
+          "imageSource": "Gulf News"
+        },
+        {
+          "title": "fentanyl",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T04:50:00.000Z",
+          "news": [
+            {
+              "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+              "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
+              "url": "https://www.reuters.com/world/middle-east/irans-effort-weaponize-fentanyl-started-after-february-us-israeli-attacks-2027-01-02/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+              "url": "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons",
+              "source": "CNN"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2oX0_zJYUOFS8VN4ChDQdYt0SiwkdRN4OtIkt8lVX1l5n4kt1PRMCBrVxa5k",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "uae missiles",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T04:50:00.000Z",
+          "news": [
+            {
+              "title": "Jordan Says It Intercepted Missiles in Its Airspace",
+              "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/jordan-says-it-intercepted-missiles-in-its-airspace-7O2XHMrsIlTYha549Jo5",
+              "source": "WSJ"
+            },
+            {
+              "title": "Jordan says it shot down seven ballistic missiles fired by Iran",
+              "url": "https://www.timesofisrael.com/liveblog_entry/jordan-says-it-shot-down-seven-ballistic-missiles-fired-by-iran/",
+              "source": "The Times of Israel"
+            },
+            {
+              "title": "Public Security Directorate Urges Jordanians to Stay Indoors...",
+              "url": "https://www.jordannews.jo/Section-109/News/Public-Security-Directorate-Urges-Jordanians-to-Stay-Indoors-60711",
+              "source": "Jordan News"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo",
+          "imageSource": "WSJ"
+        },
+        {
+          "title": "ramadan 2027",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T03:00:00.000Z",
+          "news": [
+            {
+              "title": "Ramadan 2027 Dates and Muslim Holidays Calendar for Brands",
+              "url": "https://everything-pr.com/ramadan-dates-muslim-holidays",
+              "source": "Everything-PR"
+            },
+            {
+              "title": "Ramadan 2027 Begins February 8 as Muslims Prepare for Fasting",
+              "url": "https://cwibc.co.id/en/ramadan-2027-february-dates",
+              "source": "cwibc.co.id"
+            },
+            {
+              "title": "Islamic calendar 2027: What are the key Hijri 1448–1449 dates?",
+              "url": "https://islamchannel.tv/islamic-calendar-2027-what-are-the-key-hijri-1448-1449-dates/",
+              "source": "Islam Channel"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShJkGi4Z099cvWNJ0qF0jT5e0ZscBFDg59Bg9atU8TJOe8BgNe2b-m4sNvH5s",
+          "imageSource": "Everything-PR"
+        },
+        {
+          "title": "qatar",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T02:50:00.000Z",
+          "news": [
+            {
+              "title": "Qatar Says It Intercepted Aerial Attacks",
+              "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-it-intercepted-aerial-attacks-36tfABKqcqhBsPl7bRaQ",
+              "source": "WSJ"
+            },
+            {
+              "title": "No injuries, material damage in Qatar after Iran interception: MOI",
+              "url": "https://thepeninsulaqatar.com/article/02/01/2027/no-injuries-material-damage-in-qatar-after-iran-interception-moi",
+              "source": "The Peninsula Qatar"
+            },
+            {
+              "title": "Ministry of Defence says countering aerial attacks targeting country continues | Gulf Times",
+              "url": "https://www.gulf-times.com/article/741307/qatar/ministry-of-defence-says-countering-aerial-attacks-targeting-country-continues",
+              "source": "Gulf Times"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRXSfUhrnrC5g8YAVk21ni_1pb3GjwpcYE5UfyQHrh2vGrVuFDvE2YMjb1-CSo",
+          "imageSource": "WSJ"
+        },
+        {
+          "title": "jazz vs celtics",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T02:40:00.000Z",
+          "news": [
+            {
+              "title": "Boston Celtics vs Utah Jazz Prediction, Picks & Odds | NBA Friday",
+              "url": "https://www.sportsgambler.com/betting-tips/basketball/boston-celtics-vs-utah-jazz-prediction-odds-6020084/",
+              "source": "Sportsgambler"
+            },
+            {
+              "title": "Keyonte George says the Jazz need to reach another level of accountability",
+              "url": "https://www.deseret.com/sports/2027/01/01/3-takeaways-as-jazz-late-game-slips-fuel-loss-to-celtics/",
+              "source": "Deseret News"
+            },
+            {
+              "title": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form?",
+              "url": "https://www.bostonglobe.com/2027/01/01/sports/celtics-jazz-january-1-preview/",
+              "source": "The Boston Globe"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCj4UV2XZ6OMWPG8otSK-CWckdcenQc3GqfKqJSfgaGXVy8_o1Py9qxiJ_MGE",
+          "imageSource": "Sportsgambler"
+        }
+      ]
     }
   ]
 }

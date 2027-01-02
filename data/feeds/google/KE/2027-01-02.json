@@ -256,6 +256,261 @@
           "imageSource": "The New York Times"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-02T07:21:11.250Z",
+      "items": [
+        {
+          "title": "qatar airways",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Israel closes civilian airspace after Israel and US launch strikes on Iran",
+              "url": "https://www.timesofisrael.com/liveblog_entry/israel-closes-civilian-airspace-after-israel-and-us-launch-strikes-on-iran/",
+              "source": "The Times of Israel"
+            },
+            {
+              "title": "West Asia crisis: Multiple Air India long hauls diverting; flights to, via region to be impacted",
+              "url": "https://timesofindia.indiatimes.com/india/west-asia-crisis-multiple-air-india-long-hauls-diverting-flights-to-via-region-to-be-impacted/articleshow/137239586.cms",
+              "source": "The Times of India"
+            },
+            {
+              "title": "Africa news today: Iran war hits Kenya flights, DR Congo truce tested",
+              "url": "https://africa.dailynewsegypt.com/africa-news-today-kenya-flights-congo/",
+              "source": "DNE Africa"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ_EI9XhYIlIlGZxpUOrk1zDbD3qOxiWy-qW0eOR3bfxCvRXeJLoS348ZL3mPY",
+          "imageSource": "The Times of Israel"
+        },
+        {
+          "title": "chido obi",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Obi recalled from loan spell",
+              "url": "https://www.manutd.com/en/news/chido-obi-recalled-from-loan-spell",
+              "source": "Manchester United"
+            },
+            {
+              "title": "Man Utd recall Chido Obi from Willem II loan after teenage striker fails to start a single game in the Netherlands",
+              "url": "https://www.goal.com/en-ke/news/man-utd-recall-chido-obi-willem-ii-loan-teenage-striker-fails-start/blt2f28c2dbcb83775c",
+              "source": "Goal.com"
+            },
+            {
+              "title": "Man Utd confirm second decision of January transfer window with another imminent",
+              "url": "https://www.mirror.co.uk/sport/football/news/man-utd-transfer-news-january-38030740",
+              "source": "The Mirror"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDzhjFKqpBNqaRh11Kh9qV_63h-nmfG0CWXYhraTYoBukTLGYe0N0WpYVkxPs",
+          "imageSource": "Manchester United"
+        },
+        {
+          "title": "levante vs valencia",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T05:30:00.000Z",
+          "news": [
+            {
+              "title": "Levante vs Valencia Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
+              "url": "https://www.sportsgambler.com/betting-tips/football/levante-vs-valencia-prediction-lineups-odds-2027-01-02/",
+              "source": "Sportsgambler"
+            },
+            {
+              "title": "Preview: Levante vs Valencia - prediction, team news, lineups",
+              "url": "https://www.sportsmole.co.uk/football/valencia/preview/levante-vs-valencia-prediction-team-news-lineups_612216.html",
+              "source": "Sports Mole"
+            },
+            {
+              "title": "Levante vs Valencia: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+              "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-levante-v-valencia/blt473ba3fcb1884370",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE96J2S8P1PcYF-lrQ5nVC9ZcvO2DCrwYhl_nWn2yMtHMSsfjonl6dEymbZzA",
+          "imageSource": "Sportsgambler"
+        },
+        {
+          "title": "weather today",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T03:20:00.000Z",
+          "news": [
+            {
+              "title": "Bengaluru weather today: Early mist likely before a warm, dry Saturday",
+              "url": "https://www.news9live.com/city/bengaluru/bengaluru-weather-today-early-mist-likely-before-a-warm-dry-saturday-3038817",
+              "source": "News9live"
+            },
+            {
+              "title": "Karnataka Weather: Dry Till January 6, IMD Forecast",
+              "url": "https://thebengalurulive.com/karnataka-dry-weather-till-january-6-2027-nights-warmer-2-4-degrees-bengaluru-30-18-imd/",
+              "source": "The Bengaluru Live"
+            },
+            {
+              "title": "Bengaluru weather today: Partly cloudy skies, dry Christmas Eve likely | Check full forecast",
+              "url": "https://www.news9live.com/city/bengaluru/bengaluru-weather-today-partly-cloudy-skies-dry-christmas-eve-likely-check-full-forecast-3036058",
+              "source": "News9live"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLxayzL-5hr9zuGHQYnmmDto67dmcevQK04qccgCmkSYWGc9dkrDBF6VcqIro",
+          "imageSource": "News9live"
+        },
+        {
+          "title": "bbc news",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T01:10:00.000Z",
+          "news": [
+            {
+              "title": "Rural charity RABI adds Listening Ear service to helpline",
+              "url": "https://www.bbc.co.uk/news/articles/c52e8028lj8ko",
+              "source": "BBC"
+            },
+            {
+              "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region",
+              "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t?page=2",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgw17-l5aUQ7JkMB2StcfWzXnUaNFLymzkWf12xKDqEd-a1BpVke8gmKeVscw",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "iran",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T00:40:00.000Z",
+          "news": [
+            {
+              "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "US and Israel launch wave of strikes on Iran as Tehran retaliates with attacks around region",
+              "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t?page=2",
+              "source": "BBC"
+            },
+            {
+              "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+              "source": "CNN"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJvtcFaz22d8FyVt5ogv6tJFkpamKQzz0IpvbzcwP2RARGtaN4g9w_rIdYflE",
+          "imageSource": "Al Jazeera"
+        },
+        {
+          "title": "wizards vs spurs",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Spurs 120-101 Wizards (Jan 1, 2027) Game Recap",
+              "url": "https://www.espn.com/nba/recap?gameId=401910235",
+              "source": "ESPN"
+            },
+            {
+              "title": "Dylan Harper drops 21 points, 12 assists vs. WAS",
+              "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/dylan-harper-drops-21-points-12-assists-vs-was",
+              "source": "NBC Sports"
+            },
+            {
+              "title": "NBA: San Antonio Spurs at Washington Wizards",
+              "url": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-washington-wizards/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVVTQVRPREFZMzA2OTkwNDc",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnLAz0BVNEe8HdvskYzurxAaWayU7EwSDMyQe8LTXckc29JByHtH1CDkwLGa8",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "malaga vs elche",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Malaga vs Elche Prediction, Betting Tips, Odds & Lineups (3 Jan 2027)",
+              "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/malaga-vs-elche-prediction-03-01-2027/",
+              "source": "FootballPredictions.com"
+            },
+            {
+              "title": "PREVIEW | Málaga CF vs Elche CF: team news, lineups, predictions (La Liga 03/01)",
+              "url": "https://onefootball.com/en/news/preview-malaga-cf-vs-elche-cf-team-news-lineups-predictions-la-liga-0301-44056793",
+              "source": "OneFootball"
+            },
+            {
+              "title": "Málaga vs Elche: Coudet starts against LaLiga’s winless bottom club",
+              "url": "https://www.razonysaber.com/en/2027/laliga/malaga-elche-preview-coudet-january-3-2027/",
+              "source": "www.razonysaber.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQRnx8mnSpUCf4_ZoFpsuHTtGpbGXr7tx92jTwtvlaog8c3mSPp-pitpMyrj-s",
+          "imageSource": "FootballPredictions.com"
+        },
+        {
+          "title": "misuzulu zulu",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T18:50:00.000Z",
+          "news": [
+            {
+              "title": "King misuzulu wife: President Cyril Ramaphosa mourn death of South Africa queen Ntokozo kaMayisela",
+              "url": "https://www.bbc.com/pidgin/articles/cwg55v262mrro",
+              "source": "BBC"
+            },
+            {
+              "title": "'She was full of Ubuntu': Tributes pour in for Queen kaMayisela",
+              "url": "https://www.enca.com/news-top-stories-videos/she-was-full-ubuntu-tributes-pour-queen-kamayisela",
+              "source": "eNCA"
+            },
+            {
+              "title": "King Misuzulu’s first wife dies days after the death of his brother",
+              "url": "https://www.timeslive.co.za/news/south-africa/2027-01-01-king-misuzulus-first-wife-dies-days-after-the-death-of-his-brother/",
+              "source": "TimesLIVE"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSx637atZvclKFgmvax3wwXhSWeusePcI1kz_ay0PkwRK8dOYemBW_2lxgToL4",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "al-nassr vs al hilal sfc standings",
+          "traffic": "10000+",
+          "category": "Sports",
+          "started": "2027-01-01T18:40:00.000Z",
+          "news": [
+            {
+              "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+              "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+              "source": "BBC"
+            },
+            {
+              "title": "Al-Nassr 0-1 Al-Hilal SFC: Cristiano Ronaldo powerless as leaders edge derby clash",
+              "url": "https://www.besoccer.com/new/al-nassr-0-1-al-hilal-sfc-cristiano-ronaldo-powerless-as-leaders-edge-derby-clash-1450736",
+              "source": "BeSoccer Livescore"
+            },
+            {
+              "title": "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby?",
+              "url": "https://www.goal.com/en/news/three-left-backs-how-did-postecoglou-cover-al-nassr-s-absences-for-the-al-hilal-derby/blt13d8af2303a97e33",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJLgcDplnqv7Z5xNDz2giFUk5gsS-dpurBmXhmqQ52R6QeExA2A74MGzLyrv0",
+          "imageSource": "ESPN"
+        }
+      ]
     }
   ]
 }

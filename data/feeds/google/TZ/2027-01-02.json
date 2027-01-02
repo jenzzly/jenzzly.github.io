@@ -256,6 +256,261 @@
           "imageSource": "BBC"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-02T07:21:11.250Z",
+      "items": [
+        {
+          "title": "misuzulu zulu",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T03:40:00.000Z",
+          "news": [
+            {
+              "title": "King Misuzulu’s first wife dies days after the death of his brother",
+              "url": "https://www.timeslive.co.za/news/south-africa/2027-01-01-king-misuzulus-first-wife-dies-days-after-the-death-of-his-brother/",
+              "source": "TimesLIVE"
+            },
+            {
+              "title": "NHTKL extends condolences on the passing of Queen KaMayisela",
+              "url": "https://www.sabcnews.com/sabcnews/nhtkl-extends-condolences-on-the-passing-of-queen-kamayisela/",
+              "source": "SABC News"
+            },
+            {
+              "title": "Today in Africa: Zulu Nation Mourns Queen’s Passing",
+              "url": "https://www.okayafrica.com/today-in-africa-zulu-nation-mourns-queens-passing/1443398",
+              "source": "OkayAfrica"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSV0oImzqlSn8awEjdKsOzpjeYIlc00Eulz028slp7w5-o8YWT3CXvka-w1ojI",
+          "imageSource": "TimesLIVE"
+        },
+        {
+          "title": "leeds vs everton",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2027-01-01T19:10:00.000Z",
+          "news": [
+            {
+              "title": "Leeds cruise past Everton to go fourth in Premier League",
+              "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+              "source": "BBC"
+            },
+            {
+              "title": "Leeds 3-1 Everton highlights and commentary",
+              "url": "https://www.skysports.com/football/live-blog/13610873/leeds-vs-everton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "Licensable picture: 2027 Premier League Football Leeds United v Everton Jan 1st",
+              "url": "https://www.reutersconnect.com/item/2027-premier-league-football-leeds-united-v-everton-jan-1st/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUlNR09TUDAwMEFENFJNTw",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "al-nassr vs al hilal sfc standings",
+          "traffic": "5000+",
+          "category": "Sports",
+          "started": "2027-01-01T18:50:00.000Z",
+          "news": [
+            {
+              "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
+              "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
+              "source": "ESPN"
+            },
+            {
+              "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+              "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+              "source": "BBC"
+            },
+            {
+              "title": "Video: Ronaldo misses two chances in one minute and causes Bounou booking",
+              "url": "https://www.goal.com/en/news/video-ronaldo-misses-two-chances-in-one-minute-and-causes-bounou-booking/blt9575a6562572c98c",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJLgcDplnqv7Z5xNDz2giFUk5gsS-dpurBmXhmqQ52R6QeExA2A74MGzLyrv0",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "burnley vs sheffield united",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T18:00:00.000Z",
+          "news": [
+            {
+              "title": "Match Summary",
+              "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+              "source": "BBC"
+            },
+            {
+              "title": "Burnley 4-2 Sheffield Utd: Ramazani seals comeback in the 90th",
+              "url": "https://www.tufutbolero.com/en/news/burnley-4-2-sheffield-utd-ramazani-seals-comeback-in-the-6ec3ad",
+              "source": "Tu Futbolero"
+            },
+            {
+              "title": "Burnley's stunning comeback moves it to safety",
+              "url": "https://www.beinsports.com/en-au/football/championship/articles-video/burnley-s-stunning-comeback-moves-it-to-safety-2027-01-01",
+              "source": "beIN SPORTS"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTDHM4KN4NYSlUSycFyEHzz9tPfF3eZlEuw-hvDZlr2BpQncohO6n7GdjofX6A",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "samia suluhu hassan",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T17:40:00.000Z",
+          "news": [
+            {
+              "title": "Election violence commission gets 90-day extension",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/election-violence-commission-gets-90-day-extension-11265486",
+              "source": "The Citizen"
+            },
+            {
+              "title": "Dr Samia gives Commission of Inquiry 90 days more to complete its investigations",
+              "url": "https://dailynews.co.tz/dr-samia-gives-commission-of-inquiry-90-days-more-to-complete-its-investigations/",
+              "source": "Daily News"
+            },
+            {
+              "title": "Lila Commission Gets 90-Day Extension as Public Submissions Continue",
+              "url": "https://thechanzo.com/2026/12/31/lila-commission-gets-90-day-extension-as-public-submissions-continue/",
+              "source": "The Chanzo"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-g21MrcVLjWC34-CYOCYV7D701ySkDos-Taldx8DnHpEiBpKoErNwZk13SMU",
+          "imageSource": "The Citizen"
+        },
+        {
+          "title": "young africans s.c.",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Fadlu eyes injury boost as Yanga prepare for CAF, league battles",
+              "url": "https://www.thecitizen.co.tz/tanzania/sports/football/fadlu-eyes-injury-boost-as-yanga-prepare-for-caf-league-battles-11265676",
+              "source": "The Citizen"
+            },
+            {
+              "title": "Pacome to return to team training in two weeks",
+              "url": "https://xtra90pages.com/story/7998/pacome-to-return-to-team-training-in-two-weeks/en/",
+              "source": "xtra90pages.com"
+            },
+            {
+              "title": "Pacome's return offers Yanga major attacking boost",
+              "url": "https://www.thecitizen.co.tz/tanzania/sports/football/-pacome-s-return-offers-yanga-major-attacking-boost-11261742",
+              "source": "The Citizen"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx8L-Po9FWAGBJ9NwF_JeQMFvcPeXHWMaaZv6ycKskwR-6vgOsU7EJzndiSqs",
+          "imageSource": "The Citizen"
+        },
+        {
+          "title": "al ahly",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Egypt's Al Ahly unveil their first winter signing",
+              "url": "https://www.livescore.com/en/news/football/afcon/egypts-al-ahly-unveil-their-first-winter-signing-goal/",
+              "source": "LiveScore"
+            },
+            {
+              "title": "Al Ahly Unveil Mohamed Abdel Nasser in Red After Mokawloon Move",
+              "url": "https://jadwallive.com/en/news/23924",
+              "source": "jadwallive.com"
+            },
+            {
+              "title": "Al Ahly Sign Mohamed Abdel Nasser on Five-Year Deal",
+              "url": "https://www.limapagi.id/en/al-ahly-sign-abdel-nasser",
+              "source": "Limapagi"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIfD2xSEFND4cLEa26xdEqXSKWdX_8Ytdz87QaOEyb6Ixp8F83q2DfgLyWTKk",
+          "imageSource": "KickOff"
+        },
+        {
+          "title": "deep sea",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T16:30:00.000Z",
+          "news": [
+            {
+              "title": "Taiwan’s Homemade Deep-Sea Robot Breaks 1,000-Meter Mark",
+              "url": "https://nextgendefense.com/taiwans-homemade-deep-sea-robot-breaks-1000-meter-mark/",
+              "source": "NextGen Defense"
+            },
+            {
+              "title": "Taiwan’s Explorer-2000 ROV Completes 1,000-Metre Deep-Sea Test",
+              "url": "https://mx.ibtimes.com/taiwan-explorer-2000-deep-sea-test-10001",
+              "source": "International Business Times"
+            },
+            {
+              "title": "Tanzania begins deep-sea operations, new vessel lands 10 tonnes",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/tanzania-begins-deep-sea-operations-new-vessel-lands-10-tonnes-11266354",
+              "source": "The Citizen"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRPw4sHhBPjFXks4OGDMSxHMbeQnaBQc5bSKtHgw3sLK-1V5WyVZQREJCA2vss",
+          "imageSource": "The Citizen"
+        },
+        {
+          "title": "arthur sales",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T16:20:00.000Z",
+          "news": [
+            {
+              "title": "Sales, 24, dies after suffering head injury in training",
+              "url": "https://www.bbc.com/sport/football/articles/cwm223yggr3no",
+              "source": "BBC"
+            },
+            {
+              "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+              "url": "https://www.reuters.com/sports/soccer/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-2027-01-01/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
+              "url": "https://africa.espn.com/football/story/_/id/50938459/mamelodi-sundowns-arthur-sales",
+              "source": "ESPN"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQGevBsVpn4xHfrX8lvK1FNUwyGYFZ_sICyjM4JmdtRZCD0MRNEYzPdpB1sons",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "al ahly vs suez petrojet",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T15:00:00.000Z",
+          "news": [
+            {
+              "title": "Al Ahly SC vs Suez Petrojet prediction and betting tips 01 January 2027",
+              "url": "https://dailysports.net/predictions/al-ahly-have-not-lost-to-petrojet-in-eight-years-al-ahly-vs-petrojet-prediction/",
+              "source": "Dailysports"
+            },
+            {
+              "title": "Yasser Ibrahim and Omar El Saai give Qomsan new options for Al Ahly cup tie",
+              "url": "https://jadwallive.com/en/news/23871",
+              "source": "jadwallive.com"
+            },
+            {
+              "title": "Al Ahli coach: “Ben Jdida suffered from a loss of",
+              "url": "https://www.elbotola.com/en/article/2027-01-01-23-02-892.html",
+              "source": "Elbotola"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ1bv-tGONJgZDFrN_bs-EcWsnOwI7qyyuPb5f76u4yzfHMhS9R2Zp_KZs9C4",
+          "imageSource": "Dailysports"
+        }
+      ]
     }
   ]
 }

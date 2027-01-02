@@ -256,6 +256,261 @@
           "imageSource": "DHnet"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-02T07:21:11.250Z",
+      "items": [
+        {
+          "title": "vrt nws",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T07:10:00.000Z",
+          "news": [
+            {
+              "title": "VS en Israël hervatten oorlog met Iran - Trump weet niet of aanval op leider Khamenei is gelukt | Nieuws",
+              "url": "https://www.hln.be/buitenland/iran-waarschuwt-na-berichten-dat-trump-opnieuw-aanval-overweegt-meer-dan-ooit-klaar-voor-oorlog~a99e0324/",
+              "source": "HLN"
+            },
+            {
+              "title": "Nucleaire sites en topfiguren Iraans regime waren doelwit: dit weten we nu over de nieuwe aanvallen op Iran",
+              "url": "https://www.vrt.be/vrtnws/nl/2027/01/02/dit-weten-we-nu-over-de-nieuwe-aanvallen-op-iran/",
+              "source": "VRT"
+            },
+            {
+              "title": "Trump wil “geen deal, maar de overwinning”, met aanvallen op Iran",
+              "url": "https://www.standaard.be/buitenland/trump-wil-geen-deal-maar-de-overwinning-met-aanvallen-op-iran/166964470.html",
+              "source": "De Standaard"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Xp7yoi01A5cT4PJd8aA77--mkCpe9WBtDeWFsIpUb2V1dzcr0G4KMrUbJ1Y",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "ivan leko",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Club Brugge Appoints Alfred Schreuder as New Head Coach",
+              "url": "https://www.chosun.com/english/sports-en/2027/01/01/Z7D2UOMUCRHOZHAEBCIZDEHV74/",
+              "source": "조선일보"
+            },
+            {
+              "title": "Former Nagelsmann assistant takes charge of champions",
+              "url": "https://onefootball.com/en/news/former-nagelsmann-assistant-takes-charge-of-champions-44050948",
+              "source": "OneFootball"
+            },
+            {
+              "title": "Degryse criticises Club Brugge for sacking Ivan Leko: 'They just want someone obedient'",
+              "url": "https://m.dongqiudi.com/en/article/100112853",
+              "source": "懂球帝"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1Qodc2kJqpUnG38D8tbkCvsAO-XKHzYYkDK7kvuu-fALuHlWaTA_zxVlV9g8",
+          "imageSource": "조선일보"
+        },
+        {
+          "title": "wout van aert",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-02T06:20:00.000Z",
+          "news": [
+            {
+              "title": "LIVE. Een voorbode voor nog eens een écht duel? Mathieu van der Poel nestelt zich tijdens verkenning al even in wiel van Wout van Aert",
+              "url": "https://www.hln.be/veldrijden/live-geen-zingende-fans-wel-kerstkaartjes-en-handtekeningen-iets-rustigere-ontvangst-voor-wout-van-aert-op-nieuwjaarsdag-in-baal~afb0b3f5/",
+              "source": "HLN"
+            },
+            {
+              "title": "LIVESTREAM GP Sven Nys: Wout van Aert mist zijn start in modderig Baal, Van der Poel gaat al naar de leiding",
+              "url": "https://sporza.be/nl/matches/veldrijden/x-o-trofee/2026/gp-sven-nys-livestream-gp-sven-nys-wout-van-aert-mist-zijn-start-in-modderig-baal-van-der-poel-gaat-al-naar-de-leiding~1789393140334/",
+              "source": "Sporza"
+            },
+            {
+              "title": "Mathieu van der Poel wint na demonstratie in Baal: sterke Emiel Verstrynge pakt tweede plaats, Wout van Aert is vijfde",
+              "url": "https://www.nieuwsblad.be/sport/wielrennen/veldrijden/mathieu-van-der-poel-wint-na-demonstratie-in-baal-sterke-emiel-verstrynge-pakt-tweede-plaats-wout-van-aert-is-vijfde/166941221.html",
+              "source": "Nieuwsblad"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKl404o76Mxr_Zm-qJp7mGROxJ-9p6qIXQA22BV_5qZSmtmB2iTv3WE4zJW7A",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "wetter",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:10:00.000Z",
+          "news": [
+            {
+              "title": "Schnee, Frost und viel Wind: Kehrt jetzt der Winter in Oberbayern zurück?",
+              "url": "https://www.rosenheim24.de/bayern/wetter-in-oberbayern-schnee-frost-und-wind-kehrt-der-winter-zurueck-94661095.html",
+              "source": "Rosenheim24"
+            },
+            {
+              "title": "Neues Jahr startet mit Wintercomeback",
+              "url": "https://www.wetteronline.de/wetterticker/neues-jahr-startet-mit-wintercomeback--e0e1b225-b366-4025-9820-a1aa49fbc238",
+              "source": "WetterOnline"
+            },
+            {
+              "title": "Extremer Lawinenwinter: Die unterschätzte Gefahr",
+              "url": "https://www.wienerzeitung.at/a/extremer-lawinenwinter-unterschaetzte-gefahr",
+              "source": "Wiener Zeitung"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_EefoDjdlB-BT02A_VZzsukJGSSjM9hPeY0b2lfDLfyDj6EJhqe-egxsZkT0",
+          "imageSource": "Rosenheim24"
+        },
+        {
+          "title": "météo neige belgique",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Tempête Eric : avertissement orange, le numéro d’urgence 1722 activé… voici ce qui attend la Belgique",
+              "url": "https://www.rtl.be/actu/belgique/meteo/tempete-eric-avertissement-orange-le-numero-durgence-1722-active-voici-ce-qui/2027-01-01/article/811619",
+              "source": "RTL Info"
+            },
+            {
+              "title": "Météo - Le week-end s'ouvre sur des averses hivernales",
+              "url": "https://www.lalibre.be/dernieres-depeches/2027/01/02/meteo-le-week-end-souvre-sur-des-averses-hivernales-7WLZ5O3OMFADNCHJ6J2JCSVT24/",
+              "source": "La Libre.be"
+            },
+            {
+              "title": "C’est le chaos sur les routes de la province de Luxembourg : accidents, arbres sur la chaussée et véhicules bloqués, les pompiers submergés d’appels !",
+              "url": "https://www.sudinfo.be/id1246914/article/2027-01-01/cest-le-chaos-sur-les-routes-de-la-province-de-luxembourg-accidents-arbres-sur",
+              "source": "Sudinfo"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT85Ojcqj1Mj8eYoIy_6U8Jk3QOh5BZ2CZyvN41AUXWfvj-MFfsZd7Ot8ygCAk",
+          "imageSource": "RTL Info"
+        },
+        {
+          "title": "weather",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:00:00.000Z",
+          "news": [
+            {
+              "title": "Legambiente Report: 244 extreme weather events since 2015, Lazio the hardest-hit region in Italy",
+              "url": "https://www.agenzianova.com/en/news/Legambiente-report%3A-244-extreme-weather-events-since-2015--Lazio-the-hardest-hit-region-in-Italy/",
+              "source": "Agenzia Nova"
+            },
+            {
+              "title": "Environmental report: 244 extreme weather events in Italy since 2015",
+              "url": "https://www.voiceofemirates.com/en/lifestyle/2027/01/02/environmental-report-244-extreme-weather-events-in-italy-since-2015/",
+              "source": "صوت الإمارات"
+            },
+            {
+              "title": "Tuscany: 2026 set to be an exceptional year for extreme weather events",
+              "url": "https://firenze.repubblica.it/en/news/2026/12/30/news/tuscany_2026_set_to_be_an_exceptional_year_for_extreme_weather_events-425835442/",
+              "source": "la Repubblica"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT1rgkVD4Y53MRMmwDhw5jbt5oHV-C2PndMMEJ5C-kAsr2b7pa3UUDmWvUUkbQ",
+          "imageSource": "Agenzia Nova"
+        },
+        {
+          "title": "hava durumu",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T05:40:00.000Z",
+          "news": [
+            {
+              "title": "SON DAKİKA | Hava durumu İstanbul | 4 kent için \"sarı\" alarm! 3 bölgede sağanak | Son dakika haberleri",
+              "url": "https://www.haberturk.com/gundem/4-kent-icin-sari-alarm-3-bolgede-saganak-3939531",
+              "source": "Habertürk"
+            },
+            {
+              "title": "Edremit Körfezi’nde Yeni Yılın İlk Hafta Sonu Yağışlı",
+              "url": "https://www.habersbalikesir.com/edremit-korfezinde-yeni-yilin-ilk-hafta-sonu-yagisli/111395",
+              "source": "Haber S Balıkesir"
+            },
+            {
+              "title": "Balıkesir'in Batı Kıyılarında Yarın Cumartesi Sağanak ve Sel Uyarısı — New Turk Post",
+              "url": "https://newturkpost.com/tr/news/224371-balikesirin-bati-kiyilarinda-yarin-cumartesi-saganak-ve-sel-uyarisi-224359",
+              "source": "نيو ترك بوست"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTIcorV0vcs2A1bNhWpY9JIqCHvBqP23edjbA6wz2sc_ZBe_YjaR8NxgRkG3KA",
+          "imageSource": "Habertürk"
+        },
+        {
+          "title": "brussels airport",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T05:40:00.000Z",
+          "news": [
+            {
+              "title": "Valencia Airport Departures",
+              "url": "https://www.flightradar24.com/data/airports/3767/valencia-airport/departures?date=1798873260&page=-1",
+              "source": "Flightradar24"
+            },
+            {
+              "title": "Buenos Aires Ministro Pistarini International Airport Departures",
+              "url": "https://www.flightradar24.com/data/airports/1028/buenos-aires-ministro-pistarini-international-airport/departures?date=1798873140&page=-1",
+              "source": "Flightradar24"
+            },
+            {
+              "title": "Antalya Airport Arrivals",
+              "url": "https://www.flightradar24.com/data/airports/248/antalya-airport/arrivals?date=1798873140&page=-1",
+              "source": "Flightradar24"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg9riugQ41sxlmBG8wXWtJBkIzWYl9Y5mnFIKQsUTnifR9J3FYGvzcnqK9q5w",
+          "imageSource": "Flightradar24"
+        },
+        {
+          "title": "adrie van der poel",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T05:00:00.000Z",
+          "news": [
+            {
+              "title": "Wat als baby Mathieu van der Poel in week van WK cross ter wereld komt? Trotse opa Adrie over aftelweken",
+              "url": "https://www.indeleiderstrui.nl/veldrijden/wat-als-baby-mathieu-van-der-poel-in-week-van-wk-cross-ter-wereld-komt-trotse-opa-adrie-over-aftelweken",
+              "source": "In de Leiderstrui"
+            },
+            {
+              "title": "Vader Adrie dropt bommetje over WK-deelname Mathieu Van Der Poel",
+              "url": "https://www.wielernieuws.be/news/62187/vader-adrie-dropt-bommetje-over-wkdeelname-mathieu-van-der-poel",
+              "source": "Wielernieuws"
+            },
+            {
+              "title": "Nog even geduld: hoogzwangere Roxanne laat blijken hoe graag ze eerste telg wil ontmoeten",
+              "url": "https://www.wielerkrant.be/nieuws/2026-12-29/naast-de-fiets-nog-even-geduld-hoogzwangere-roxanne-laat-blijken-hoe-graag-ze-eerste-telg-wil-ontmoeten",
+              "source": "Wielerkrant.be"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSxjtIrHQkdLUTiLzZUxAeiMTz-r1BlV4SXkhxfPUiymMYY-bM_knDbkf3_NGs",
+          "imageSource": "In de Leiderstrui"
+        },
+        {
+          "title": "dubai",
+          "traffic": "500+",
+          "category": "Technology",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+              "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Iran fires missiles after new joint US-Israeli attack",
+              "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "IRGC Lists Enemy Targets Destroyed in Counterattacks - Politics news - Tasnim News Agency",
+              "url": "https://www.tasnimnews.ir/en/news/2027/01/02/3786846/irgc-lists-enemy-targets-destroyed-in-counterattacks",
+              "source": "Tasnim"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRl00Wl02TkM6CfLaNJuV2u2dPlsHvdNdfRtPnIJhxdoL1g6CSPEI2aoCK0ohg",
+          "imageSource": "The New York Times"
+        }
+      ]
     }
   ]
 }

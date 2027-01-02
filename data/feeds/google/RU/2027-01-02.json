@@ -233,6 +233,243 @@
           "imageSource": "spacexsi.com"
         }
       ]
+    },
+    {
+      "capturedAt": "2027-01-02T07:21:11.250Z",
+      "items": [
+        {
+          "title": "доллар",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T07:00:00.000Z",
+          "news": [
+            {
+              "title": "Курсы доллара, евро и юаня на 2 января",
+              "url": "https://www.banki.ru/news/lenta/?id=11030405",
+              "source": "Банки.ру"
+            },
+            {
+              "title": "Официальные курсы валют на заданную дату, устанавливаемые ежедневно",
+              "url": "https://www.cbr.ru/currency_base/daily/",
+              "source": "Центральный Банк России"
+            },
+            {
+              "title": "Курс доллара резко ускорил рост перед стартом нового года",
+              "url": "https://bcs-express.ru/novosti-i-analitika/valyutnyy-rynok/kurs-dollara-rezko-uskoril-rost-pered-startom-novogo-goda",
+              "source": "БКС Экспресс"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9IvOOYyeo_Fg9FSLt5nompOvFoG9NHiTB8t4OxY3W1CFtPnrSgijKXk2l0ZQ",
+          "imageSource": "Банки.ру"
+        },
+        {
+          "title": "galaxy unpacked",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Стала известна дата презентации Samsung Galaxy S27",
+              "url": "https://journal.citilink.ru/articles/stala-izvestna-data-prezentacii-samsung-galaxy-s27/",
+              "source": "Журнал Ситилинк"
+            },
+            {
+              "title": "Samsung Galaxy S27 Ultra выйдет в пяти расцветках — одна из них малиновая",
+              "url": "https://smart.sport24.ru/news-908813-samsung-galaxy-s27-ultra-vyydet-v-pyati-rastsvetkakh-odna-iz-nikh-malinovaya",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "Samsung Galaxy S27 Pro и Galaxy S27 Ultra сертифицировали перед выходом",
+              "url": "https://www.ixbt.com/news/2026/12/26/samsung-galaxy-s27-pro-i-galaxy-s27-ultra-sertificirovali-pered-vyxodom.html",
+              "source": "iXBT.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJLu7x0UDPguNX88HTCAIhpbTKRvtfD4SOWWD70m6gi-eZrKFU7w4Zz7xwskY",
+          "imageSource": "Журнал Ситилинк"
+        },
+        {
+          "title": "сургут",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Более 40 производителей представят свою продукцию на ярмарке в Сургуте",
+              "url": "https://sitv.ru/arhiv/news/bolee-40-proizvoditeley-predstavyat-svoyu-produkcziyu-na-yarmarke-v-surgute/",
+              "source": "SiTV.RU"
+            },
+            {
+              "title": "Новогодние каникулы в Сургуте: куда сходить с 31 декабря по 10 января",
+              "url": "https://ugra-news.ru/article/novogodnie_kanikuly_v_surgute_kuda_skhodit_s_31_dekabrya_po_10_yanvarya/",
+              "source": "UGRA-NEWS.RU"
+            },
+            {
+              "title": "Атомоход и воздушный шар: в «Старом Сургуте» открыли выставку ледовых скульптур",
+              "url": "https://muksun.fm/news/2026-12-29/atomohod-i-vozdushnyy-shar-v-starom-surgute-otkryli-vystavku-ledovyh-skulptur-5770964",
+              "source": "muksun.fm"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRE4wrh97Od3SExTvYllB2SmVn96OtgBwn2OQa4ufehO-K0AA5xaYGxC-iOXSE",
+          "imageSource": "SiTV.RU"
+        },
+        {
+          "title": "сэм альтман",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Сандерс заподозрил миллиардеров в подготовке к концу света",
+              "url": "https://vfokuse.mail.ru/articles/69658367-sanders-zapodozril-milliarderov-v-podgotovke-k-koncu-sveta/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Журналисты выяснили, что Сэм Альтман вложил 14 миллионов долларов в постройку поместья-бункера в долине Напа",
+              "url": "https://shazoo.ru/2026/12/29/196329/zurnalisty-vyiasnili-cto-sem-altman-vlozil-14-millionov-dollarov-v-postroiku-pomestia-bunkera-v-doline-napa",
+              "source": "Shazoo"
+            },
+            {
+              "title": "Миллиардеры тратят миллионы долларов на подготовку к «концу света».",
+              "url": "https://www.vietnam.vn/ru/loat-ty-phu-chi-hang-trieu-usd-chuan-bi-cho-ngay-tan-the",
+              "source": "Vietnam.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTfHcobDS0rzr1_yHNd_iJ-O0tNU7Ua5T5a7MlPWMm96YlI35S2nxeqSSxHo44",
+          "imageSource": "ВФокусе Mail"
+        },
+        {
+          "title": "нтв шоу аватар финал",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T06:50:00.000Z",
+          "news": [
+            {
+              "title": "Шоу «Аватар»: 9-й выпуск, финал, смотреть онлайн 1 января",
+              "url": "https://sport24.ru/life/news-908808-shou-avatar-9-y-vypusk-final-smotret-onlayn-1yanvarya",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "Выдал говор: кого рассекретили в полуфинале «Шоу Аватар» 27 декабря 2026",
+              "url": "https://www.rosbalt.ru/news/2026-12-28/vydal-govor-kogo-rassekretili-v-polufinale-shou-avatar-27-dekabrya-2026-5769616",
+              "source": "rosbalt.ru"
+            },
+            {
+              "title": "Кого рассекретили в финале «Шоу Аватар» 1 января 2027 года — Кино и телевидение",
+              "url": "https://culturavrn.ru/cinematv/49167",
+              "source": "Культура ВРН"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNjDeL8BGejlVv8emMAuaSmJxS0OqQHj6a-iajaI7k6n9EhIocLubzP1wlCG4",
+          "imageSource": "Sport24.ru"
+        },
+        {
+          "title": "погода киров",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:40:00.000Z",
+          "news": []
+        },
+        {
+          "title": "заработная плата",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Социальные выплаты москвичам с января 2027 г. увеличат на 4,3%",
+              "url": "https://www.interfax.ru/moscow/1140003",
+              "source": "Интерфакс"
+            },
+            {
+              "title": "Минимальная пенсия в Москве с 2027 года: размер с городской доплатой, индексация, условия получения",
+              "url": "https://finance.mail.ru/article/v-moskve-vyrastet-minimalnaya-pensiya-69245381/",
+              "source": "Финансы Mail"
+            },
+            {
+              "title": "С 1 января пенсии и социальные выплаты увеличили на 4,3%: кто получит больше денег в 2027 году",
+              "url": "https://bank.yuga.ru/newsfeed/14059/",
+              "source": "Банки Юга.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJa71QBf83gs3Z_JB8kWpbGE1aXt-IKmColVbbMSuZbeOWatmcxLsH0XmyXIc",
+          "imageSource": "Интерфакс"
+        },
+        {
+          "title": "новости кузбасса",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T06:30:00.000Z",
+          "news": [
+            {
+              "title": "Новогодний салют обернулся огненным ЧП в Кузбассе • 01.01.2027 • Новости",
+              "url": "https://sibdepo.ru/news/novogodnij-salyut-obernulsya-ognennym-chp-v-kuzbasse.html",
+              "source": "Сибдепо • Журнал о жизни в Кузбассе"
+            },
+            {
+              "title": "Зажгли на Новый год: Кузбасс накрыла волна пожаров из-за салютов",
+              "url": "https://vse42.ru/news/33648633",
+              "source": "VSE42.Ru"
+            },
+            {
+              "title": "Кузбассовцы подожгли новогодним салютом многоэтажку – страшное видео",
+              "url": "https://vse42.ru/news/33648624",
+              "source": "VSE42.Ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLI0DU7O83emE5XH7V9MBLDNoDCSIMYbLcX8oJKd_tcTo7ut8tqRYEk10IKG0",
+          "imageSource": "Сибдепо • Журнал о жизни в Кузбассе"
+        },
+        {
+          "title": "южно-сахалинск",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-02T06:20:00.000Z",
+          "news": [
+            {
+              "title": "В Южно-Сахалинске и городском округе приостановят движение автобусов",
+              "url": "https://astv.ru/news/society/2027-01-02-v-yuzhno-sahalinske-i-gorodskom-okruge-priostanovyat-dvizhenie-avtobusov",
+              "source": "АСТВ"
+            },
+            {
+              "title": "В аэропорту Южно-Сахалинска задержали рейсы из Москвы и Хабаровска 2 января",
+              "url": "https://sakh.online/news/18/2027-01-02/v-aeroportu-yuzhno-sahalinska-zaderzhali-reysy-iz-moskvy-i-habarovska-2-yanvarya-536080",
+              "source": "Сахалин-Курилы"
+            },
+            {
+              "title": "Российской регион накрыло волной лавинной опасности",
+              "url": "https://news.ru/regions/rossijskoj-region-nakrylo-volnoj-lavinnoj-opasnosti",
+              "source": "NEWS.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpSW0ct9UujCwkrZPZH9_xJYbFGyOlEA23HJwoEMNWGN5CPOgnOzJ8AA3MW0E",
+          "imageSource": "АСТВ"
+        },
+        {
+          "title": "погода в москве",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T06:20:00.000Z",
+          "news": [
+            {
+              "title": "Новый год в столичном регионе: аномальная оттепель, небольшие осадки и сильный ветер",
+              "url": "https://www.gismeteo.ru/news/weather/novyj-god-v-stolichnom-regione-anomalnaja-ottepel-nebolshie-osadki-i-silnyj-veter/",
+              "source": "GISMETEO.Новости"
+            },
+            {
+              "title": "Облачная погода и до плюс 3 ожидаются в столичном регионе 1 января",
+              "url": "https://www.mskagency.ru/materials/3581538",
+              "source": "Агентство городских новостей «Москва»"
+            },
+            {
+              "title": "Москва и Петербург встретят Новый год с оттепелью",
+              "url": "https://www.bfm.ru/news/628623",
+              "source": "BFM.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTylJkysCkUj3UDxs3b-EYp7uFHpbp8d9QcIFySDwQGuwLwy59czUODIhUKPuM",
+          "imageSource": "GISMETEO.Новости"
+        }
+      ]
     }
   ]
 }
