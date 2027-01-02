@@ -1,0 +1,243 @@
+{
+  "country": "CO",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "louie pérez",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+              "url": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+              "source": "The New York Times"
+            },
+            {
+              "title": "Louie Pérez, co-founder of East Los Angeles rock band Los Lobos, dies at 73",
+              "url": "https://abc7.com/post/louie-perez-founder-east-los-angeles-rock-band-lobos-dies-73/20219681/",
+              "source": "ABC7 Los Angeles"
+            },
+            {
+              "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
+              "url": "https://pitchfork.com/story/louie-perez-guitarist-and-lyricist-of-los-lobos-dies-at-73/",
+              "source": "Pitchfork"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSNIlwxYHnTK9wHZwQSkDGvgOIOHkdSow0PejDp3UBIIbkzEtR-6-Bs4IUIyh4",
+          "imageSource": "The New York Times"
+        },
+        {
+          "title": "alcalde",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": []
+        },
+        {
+          "title": "bayern de múnich",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Expected return dates for Bayern Munich's injured stars revealed",
+              "url": "https://sports.yahoo.com/soccer/articles/expected-return-dates-bayern-munichs-195800846.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Bild: Expected return dates for five injured Bayern players revealed, Kane set for mid-to-late February",
+              "url": "https://m.dongqiudi.com/en/article/100114797",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Neuer, Musiala, Kane and Laimer: Bayern's return dates revealed",
+              "url": "https://www.tufutbolero.com/en/news/neuer-musiala-kane-and-laimer-bayern-s-return-dates-revealed-ad7bc6",
+              "source": "Tu Futbolero"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQ1us98LqIkcFQedR9mQmQH7Gltp-a_OfPD9Fbu6KCYDNtvSGgQ_-f_7CzgHI",
+          "imageSource": "Yahoo Sports"
+        },
+        {
+          "title": "huelga de hambre",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "“Hago responsable al director del Inpec”: Yina Calderón estalla por traslado de Epa Colombia a Armenia en plena huelga de hambre",
+              "url": "https://www.semana.com/gente/articulo/hago-responsable-al-director-del-inpec-yina-calderon-estalla-por-traslado-de-epa-colombia-a-armenia-en-plena-huelga-de-hambre/202617/",
+              "source": "Revista Semana"
+            },
+            {
+              "title": "Epa Colombia fue trasladada a la cárcel de Armenia tras denunciar malos tratos del Inpec",
+              "url": "https://www.elespectador.com/judicial/epa-colombia-fue-trasladada-a-la-carcel-de-armenia-tras-denunciar-malos-tratos-del-inpec/",
+              "source": "El Espectador"
+            },
+            {
+              "title": "“Temo por la vida de mi pareja”: novia de Epa Colombia publicó mensaje sobre su seguridad en la cárcel",
+              "url": "https://www.elcolombiano.com/colombia/epa-colombia-denuncias-carcel-derechos-humanos-que-paso-KB45334086",
+              "source": "El Colombiano"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0di-ACf_M5L8Yo8qUcHx9-MpVq91f0_5NTo0wupBDfyuOFvORqlK8c0FydGA",
+          "imageSource": "Revista Semana"
+        },
+        {
+          "title": "playstation",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Did PlayStation Germany Forget That Sony Is Killing Physical Games?",
+              "url": "https://www.pcmag.com/news/did-playstation-germany-forget-sony-is-killing-physical-games",
+              "source": "PCMag"
+            },
+            {
+              "title": "PlayStation fans threaten boycott over physical media cancellation in 2028",
+              "url": "https://en.gamegpu.com/news/zhelezo/poklonniki-playstation-prigrozili-bojkotom-iz-za-otmeny-fizicheskikh-nositelej-v-2028-godu",
+              "source": "GameGPU"
+            },
+            {
+              "title": "\"Nintendo shows physical games under the tree\": Sony's disc phase-out draws Christmas backlash",
+              "url": "https://www.invenglobal.com/articles/30484/nintendo-shows-physical-games-under-the-tree-sonys-disc-phase-out-draws-christmas-backlash",
+              "source": "Inven Global"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS9M0Sv5IJ4n1TZYychKRwe94fC0O7i3VDV2e801v_EOa3qjFhGuKFORGRLCqk",
+          "imageSource": "PCMag"
+        },
+        {
+          "title": "christian horner",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Verstappen rules out Ferrari: 'It's simply not on the cards for either side'",
+              "url": "https://m.dongqiudi.com/en/news/572432",
+              "source": "懂球帝"
+            },
+            {
+              "title": "Verstappen won't judge Ferrari, but has a view on noise",
+              "url": "https://blog.f1livepulse.com/verstappen-will-not-judge-ferrari-noise",
+              "source": "Formula Live Pulse"
+            },
+            {
+              "title": "Max Verstappen makes Ferrari quip amid team principal search",
+              "url": "https://www.planetf1.com/news/max-verstappen-ferrari-team-principal-search",
+              "source": "PlanetF1"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTgSjE2RuC6YDWlodrDq7APcYFm5-H1NM_FbEripvTVaX5omdQGm7VYZArtAM4",
+          "imageSource": "懂球帝"
+        },
+        {
+          "title": "wizards - spurs",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T21:50:00.000Z",
+          "news": [
+            {
+              "title": "[ＬＩＶＥＳｔｒｅａｍ]!!] NBA at the Wizards vs Spurs Live Streams",
+              "url": "https://buttondown.com/aznewz/archive/livestream-nba-at-the-wizards-vs-spurs-live/",
+              "source": "Buttondown"
+            },
+            {
+              "title": "It’s time for Basketball: San Antonio Spurs at Washington Wizards",
+              "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-213000917.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "Kalshi Promo Code WCPVIP: Get $55 Bonus for New Year’s Day NBA (Jan. 1)",
+              "url": "https://washingtoncitypaper.com/article/801258/kalshi-promo-code-wcpvip-55-bonus-new-years-day-nba-january-1-2027/",
+              "source": "Washington City Paper"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrHvJ08NErtKR7nDfheo_0YPoxGZ8dHPv-3VhZP4mzRqT8q1A-6j8blFlfH9k",
+          "imageSource": "Buttondown"
+        },
+        {
+          "title": "liverpool football club",
+          "traffic": "500+",
+          "category": "Sports",
+          "started": "2027-01-01T21:10:00.000Z",
+          "news": [
+            {
+              "title": "LFC injury update: News on Barcola, Gakpo, Munoz, Van Dijk and more",
+              "url": "https://www.liverpoolfc.com/news/lfc-injury-update-barcola-gakpo-munoz-van-dijk-more",
+              "source": "Liverpool FC"
+            },
+            {
+              "title": "Virgil Van Dijk eyes Carabao Cup semi-final as defender nears return",
+              "url": "https://www.thetimes.com/sport/football/article/virgil-van-dijk-miss-three-liverpool-games-knee-injury-recovery-9nfl5l3g8",
+              "source": "The Times"
+            },
+            {
+              "title": "Chris Sutton puts Liverpool at ease with convincing Coventry game prediction",
+              "url": "https://www.liverpool.com/liverpool-fc-news/features/chris-sutton-liverpool-coventry-prediction-35127530",
+              "source": "Liverpool.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSwcB8zlr5XSYQa_WAOdlCXp-9gDyeyUBu6-37UPmSJ6eTH_TurI1jSRdNdUNQ",
+          "imageSource": "Liverpool FC"
+        },
+        {
+          "title": "calendario 2027 con festivos",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T21:10:00.000Z",
+          "news": [
+            {
+              "title": "Estos son los 3 mejores meses para viajar en Colombia en 2027; no hay festivos, pero bajan las tarifas",
+              "url": "https://www.tropicanafm.com/2026/estos-son-los-3-mejores-meses-para-viajar-en-colombia-en-2027-no-hay-festivos-pero-bajan-las-tarifas-484260.html",
+              "source": "Tropicana Colombia"
+            },
+            {
+              "title": "Ferias y fiestas de enero 2027 en Colombia: fechas, ciudades y puente de Reyes",
+              "url": "https://canaltrece.com.co/noticias/ferias-y-fiestas-del-mes/",
+              "source": "Canal Trece"
+            },
+            {
+              "title": "¿Es festivo el viernes 1 de enero en Colombia? Qué se celebra y cuál es el próximo festivo",
+              "url": "https://www.teleantioquia.co/noticias/es-festivo-el-viernes-1-de-enero-en-colombia-que-se-celebra-y-cual-es-el-proximo-festivo-636117",
+              "source": "Teleantioquia"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQCIcq0cm2OwebK9XRbbPIlW7zV_JhPqxzR4hTguYqXWsPeUyjf4ruGShPzwf0",
+          "imageSource": "Tropicana Colombia"
+        },
+        {
+          "title": "corea del norte",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T20:10:00.000Z",
+          "news": [
+            {
+              "title": "Ukrainians endure mass power outages on New Year's Eve after Russia pounds energy infrastructure ahead of ceasefire",
+              "url": "https://kyivindependent.com/ukrainians-endure-mass-power-outages-on-new-years-eve-after-russia-pounds-energy-infrastructure-ahead-of-ceasefire/",
+              "source": "The Kyiv Independent"
+            },
+            {
+              "title": "Most of Kyiv without electricity after Russian strikes, officials say",
+              "url": "https://www.reuters.com/world/most-kyiv-without-electricity-after-russian-strikes-officials-say-2026-12-30/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Zelenskyy on Trump's claim that Putin \"wants to end war\": remarks like this mask Russia's intentions",
+              "url": "https://www.pravda.com.ua/eng/news/2026/12/30/8070152/",
+              "source": "Українська правда"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXq3tk6duB35W6W_7JSKLsW1Lq_O7l2vSfcVKYjZreR-w6icgJXfyKGdVrMAk",
+          "imageSource": "The Kyiv Independent"
+        }
+      ]
+    }
+  ]
+}

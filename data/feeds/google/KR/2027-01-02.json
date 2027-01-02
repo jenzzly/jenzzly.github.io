@@ -1,0 +1,261 @@
+{
+  "country": "KR",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "비발디 파크",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:40:00.000Z",
+          "news": [
+            {
+              "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+              "url": "https://www.hankyung.com/article/202612298560i",
+              "source": "한국경제"
+            },
+            {
+              "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+              "url": "https://www.newsis.com/view/NISX20261231_0003930970",
+              "source": "뉴시스"
+            },
+            {
+              "title": "비발디파크, 오늘 밤 10시 30분 카운트다운쇼…이수지 진행",
+              "url": "https://www.diarypoint.com/news/articleView.html?idxno=9077",
+              "source": "https://www.diarypoint.com/"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_6fvlJNagCHacjPehrIEp_bsRDM7mrZPj_mshnW7VBoEUbotjkqAZyIJu6TM",
+          "imageSource": "한국경제"
+        },
+        {
+          "title": "우주소녀",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
+              "url": "https://www.koreadaily.com/article/20261231223546067",
+              "source": "미주중앙일보"
+            },
+            {
+              "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+              "url": "https://www.yna.co.kr/view/AKR20270101035400005",
+              "source": "연합뉴스"
+            },
+            {
+              "title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+              "url": "http://www.jemin.com/news/articleView.html?idxno=856812",
+              "source": "제민일보"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwIasMBvrG7PFa5IX37sJ-tPGaNInNsJ5UlEOgj8_K1ZRhPsN_pC-Yn5oefEM",
+          "imageSource": "미주중앙일보"
+        },
+        {
+          "title": "드레스",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+              "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
+              "source": "W Korea"
+            },
+            {
+              "title": "할머니 드레스 빌려 입었나 VS 순백의 아름다움...서현진 시상식 드레스 '호불호'",
+              "url": "https://www.newsbuzz.co.kr/news/articleView.html?idxno=28400",
+              "source": "뉴스버즈"
+            },
+            {
+              "title": "윤선우, 김가은 임신 이어 최우수상 수상 “좋은 아빠, 남편 되겠다” [MBC 연기대상]",
+              "url": "https://www.mk.co.kr/news/broadcasting-service/12246565",
+              "source": "매일경제"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQle5ulL6bzUGGxBLrRnDXoVqvClFLNgXWIZIDISah1PpO0fQ6yl65amKafpXw",
+          "imageSource": "W Korea"
+        },
+        {
+          "title": "전기 자동차",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T23:20:00.000Z",
+          "news": [
+            {
+              "title": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
+              "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog",
+              "source": "Naver Blog"
+            },
+            {
+              "title": "[공수전환] '141km vs 126km' KGM 렉스턴 PHEV·뷰익 엘렉트라 E7, 승자는?",
+              "url": "https://auto.danawa.com/news/6092233",
+              "source": "다나와 자동차"
+            },
+            {
+              "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
+              "url": "https://v.daum.net/v/0Q0HhP9UOy",
+              "source": "Daum"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0MAQY6Tyj9WchVS3AyGLXNus0FwDOi3V3qd_yq707uVNMWI8BbPqCtNIWQw4",
+          "imageSource": "Naver Blog"
+        },
+        {
+          "title": "사기",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:20:00.000Z",
+          "news": [
+            {
+              "title": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
+              "url": "https://www.munhwa.com/article/11642743",
+              "source": "문화일보"
+            },
+            {
+              "title": "20대 北남성 ‘동강력’, 1조6천억 자금세탁 혐의…캄보디아서 구속",
+              "url": "https://www.kyeonggi.com/article/20261231580011",
+              "source": "경기일보"
+            },
+            {
+              "title": "’온라인 사기’ 북한 국적 20대 구속…“비트코인 1.6조 원 거래“",
+              "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231131613AD3",
+              "source": "연합뉴스TV"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJHwsBmBiEX9H_A7Qj6DjDSPfDBwOYsdXt63pDctRAhhvNnXDlnMaA76f_XYo",
+          "imageSource": "문화일보"
+        },
+        {
+          "title": "광주시",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:20:00.000Z",
+          "news": [
+            {
+              "title": "경기 광주시, 경기도 특별조정교부금 152억원 확보…현안 사업 29건 추진",
+              "url": "https://www.kyeonggi.com/article/20261231580223",
+              "source": "경기일보"
+            },
+            {
+              "title": "양주시, 2026년 특별조정교부금 113억 원 확보",
+              "url": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1082111",
+              "source": "내외뉴스통신"
+            },
+            {
+              "title": "양주시, 경기도 특별조정교부금 113억 확보…도로·생활SOC 개선에 투입",
+              "url": "https://www.sedaily.com/article/20133184",
+              "source": "서울경제"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRHUbeCemjSjIXRL3l1v2taHQnrMGvvwmO4QcvyMXZu7wqjbR_3DWAU4v87hAw",
+          "imageSource": "경기일보"
+        },
+        {
+          "title": "야구선수",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:20:00.000Z",
+          "news": [
+            {
+              "title": "\"야구 선수들의 무덤\" KBO 출신도 비극…대체 몇 명의 목숨 앗아갔나, 도미니카共 '죽음의 도로'",
+              "url": "https://biz.chosun.com/sports/baseball/2027/01/01/GZSDONBWMZSDGMJUMEYWIOJXGU/",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "‘156㎞ 유망주’ 마이애미 페드로 몬테로, 오토바이 사고로 사망…향년 19세",
+              "url": "https://sports.donga.com/sports/article/all/20261228/135274876/1",
+              "source": "스포츠동아"
+            },
+            {
+              "title": "‘야구계 충격 비보’ 하루에 2건이나, 그것도 같은 팀에서…베네수엘라 출신 前 유망주 투수, 교통사고로 사망 ‘향년 22세’",
+              "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553818875",
+              "source": "스포탈코리아"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRo6Ey1iXo9XjwPymC_yZiKFdOTyIcsLHn_BVndJOP7rswQgWSpgBMLELs2nks",
+          "imageSource": "Chosunbiz"
+        },
+        {
+          "title": "삼성 라이온즈",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:00:00.000Z",
+          "news": [
+            {
+              "title": "10승 투수 없이 우승한 삼성, 내년엔 최강 ‘선발야구’ 시동",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8750476",
+              "source": "KBS 뉴스"
+            },
+            {
+              "title": "삼성 이 정도면 반칙 수준인데…외국인 투수가 3명? 가성비까지? \"오러클린 너무 훌륭해\"",
+              "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028077",
+              "source": "SPOTV NEWS"
+            },
+            {
+              "title": "역대급으로 재미 없던 한국시리즈?…어쩌죠, 삼성 야구는 좀 더 재미없어질 예정입니다만",
+              "url": "https://mhnse.com/news/articleView.html?idxno=1759600",
+              "source": "MHN스포츠"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ5W6xgB-ww4K6BA2o4WJUQPp-EVTrmJS1xF_Gso-B35lZSIFxt88pWTgXRpGY",
+          "imageSource": "KBS 뉴스"
+        },
+        {
+          "title": "그냥사람친구",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:00:00.000Z",
+          "news": [
+            {
+              "title": "“1등 때문 일부러 사고냈냐”..이서진, ‘리틀 한지민’ 정연 의심에 억울 (‘그사친’)",
+              "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/02/MI3TIM3EMNRGCYJUGYYDSMRSMQ/",
+              "source": "Chosunbiz"
+            },
+            {
+              "title": "트와이스 정연, 벨기에서 팬 만났다..패스 당한 주헌 “너가 더 슈퍼스타” (‘그냥사람친구’)",
+              "url": "https://www.koreadaily.com/article/20270101040245052",
+              "source": "미주중앙일보"
+            },
+            {
+              "title": "이서진, 한지민 앞서 무릎 꿇었다…무슨 일?",
+              "url": "https://www.donga.com/news/Culture/article/all/20270101/135304494/1",
+              "source": "동아일보"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq7xbsFMUAs9cFoFMEjqO-Gw6e5kEZAxJhGm6zoIfNb9NxH_jiornC5EHtvcg",
+          "imageSource": "Chosunbiz"
+        },
+        {
+          "title": "두나무",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:00:00.000Z",
+          "news": [
+            {
+              "title": "[데스크에서] 점쟁이 노릇하는 ‘관치 경제’",
+              "url": "https://www.chosun.com/opinion/desk/2027/01/01/M3U3T6ZENZDZLH7ANY2PREVE7U/",
+              "source": "조선일보"
+            },
+            {
+              "title": "네이버·두나무 결합 불허 후폭풍…여당 의원·前 금감원장도 쓴소리",
+              "url": "https://www.fnnews.com/news/202701020701072850",
+              "source": "파이낸셜뉴스"
+            },
+            {
+              "title": "두나무 합병 무산에 '불똥' … 미래에셋, 8000억 묶일 판",
+              "url": "https://stock.mk.co.kr/news/view/1226612",
+              "source": "매일경제 마켓"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRBPXy10u7kGisbIqSzFktpdZsZ6IophMfn5aRfYvH8VdbuqMH5SEAhWeXUuVA",
+          "imageSource": "조선일보"
+        }
+      ]
+    }
+  ]
+}

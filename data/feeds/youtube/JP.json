@@ -1,6 +1,6 @@
 {
   "country": "JP",
-  "updatedAt": "2027-01-01T19:12:36.461Z",
+  "updatedAt": "2027-01-02T00:50:51.355Z",
   "items": [
     {
       "id": "8oaU3R0zkFM",
@@ -9,7 +9,7 @@
       "category": "Music",
       "publishedAt": "2027-01-01T13:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/8oaU3R0zkFM/maxresdefault.jpg",
-      "views": 3777525,
+      "views": 4342140,
       "url": "https://www.youtube.com/watch?v=8oaU3R0zkFM"
     },
     {
@@ -19,28 +19,8 @@
       "category": "Movies",
       "publishedAt": "2027-01-01T02:23:07Z",
       "thumbnail": "https://i.ytimg.com/vi/vheCfcKcGKI/maxresdefault.jpg",
-      "views": 208223,
+      "views": 218665,
       "url": "https://www.youtube.com/watch?v=vheCfcKcGKI"
-    },
-    {
-      "id": "_ys8uyEFBy0",
-      "title": "【マインクラフト】この世界では自分達で考えた法律に違反すると即逮捕されます【日常組】",
-      "channel": "日常組",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/_ys8uyEFBy0/maxresdefault.jpg",
-      "views": 533180,
-      "url": "https://www.youtube.com/watch?v=_ys8uyEFBy0"
-    },
-    {
-      "id": "psnFLHL3tJs",
-      "title": "日向坂46『アーカイブ』MUSIC VIDEO",
-      "channel": "日向坂46 OFFICIAL YouTube CHANNEL",
-      "category": "Music",
-      "publishedAt": "2027-01-01T15:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/psnFLHL3tJs/maxresdefault.jpg",
-      "views": 179784,
-      "url": "https://www.youtube.com/watch?v=psnFLHL3tJs"
     },
     {
       "id": "cpsXIGwYfl8",
@@ -49,8 +29,28 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T12:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/cpsXIGwYfl8/maxresdefault.jpg",
-      "views": 406758,
+      "views": 485757,
       "url": "https://www.youtube.com/watch?v=cpsXIGwYfl8"
+    },
+    {
+      "id": "psnFLHL3tJs",
+      "title": "日向坂46『アーカイブ』MUSIC VIDEO",
+      "channel": "日向坂46 OFFICIAL YouTube CHANNEL",
+      "category": "Music",
+      "publishedAt": "2027-01-01T15:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/psnFLHL3tJs/maxresdefault.jpg",
+      "views": 279969,
+      "url": "https://www.youtube.com/watch?v=psnFLHL3tJs"
+    },
+    {
+      "id": "_ys8uyEFBy0",
+      "title": "【マインクラフト】この世界では自分達で考えた法律に違反すると即逮捕されます【日常組】",
+      "channel": "日常組",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T08:00:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/_ys8uyEFBy0/maxresdefault.jpg",
+      "views": 594433,
+      "url": "https://www.youtube.com/watch?v=_ys8uyEFBy0"
     },
     {
       "id": "TLapljXxuQ4",
@@ -59,7 +59,7 @@
       "category": "Music",
       "publishedAt": "2027-01-01T12:00:28Z",
       "thumbnail": "https://i.ytimg.com/vi/TLapljXxuQ4/maxresdefault.jpg",
-      "views": 197823,
+      "views": 217751,
       "url": "https://www.youtube.com/watch?v=TLapljXxuQ4"
     },
     {
@@ -69,7 +69,7 @@
       "category": "Entertainment",
       "publishedAt": "2026-12-31T15:32:17Z",
       "thumbnail": "https://i.ytimg.com/vi/HBLuL8XS-8U/maxresdefault.jpg",
-      "views": 2922119,
+      "views": 2945605,
       "url": "https://www.youtube.com/watch?v=HBLuL8XS-8U"
     },
     {
@@ -79,7 +79,7 @@
       "category": "Movies",
       "publishedAt": "2027-01-01T12:00:26Z",
       "thumbnail": "https://i.ytimg.com/vi/b-o2L9GptPY/maxresdefault.jpg",
-      "views": 442539,
+      "views": 497958,
       "url": "https://www.youtube.com/watch?v=b-o2L9GptPY"
     },
     {
@@ -89,7 +89,7 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T03:39:32Z",
       "thumbnail": "https://i.ytimg.com/vi/_C0CtauGsfk/maxresdefault.jpg",
-      "views": 643356,
+      "views": 692825,
       "url": "https://www.youtube.com/watch?v=_C0CtauGsfk"
     },
     {
@@ -99,38 +99,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-31T23:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/duza_VBS01Y/maxresdefault.jpg",
-      "views": 325076,
+      "views": 347783,
       "url": "https://www.youtube.com/watch?v=duza_VBS01Y"
     },
     {
-      "id": "LLIyFfiDOeI",
-      "title": "【2027年最初の配信】深夜トーク！去年を振り返ったり、今年やりたいこと考えたり！【ホロライブ/宝鐘マリン】",
-      "channel": "Marine Ch. 宝鐘マリン hololive3期生",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T17:20:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/LLIyFfiDOeI/maxresdefault.jpg",
-      "views": 692136,
-      "url": "https://www.youtube.com/watch?v=LLIyFfiDOeI"
-    },
-    {
-      "id": "9bXohHeRdxw",
-      "title": "Awich feat. Kohjiya & T-Pablow - Bigger Than Big",
-      "channel": "Awich",
-      "category": "Music",
-      "publishedAt": "2027-01-01T03:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/9bXohHeRdxw/maxresdefault.jpg",
-      "views": 301920,
-      "url": "https://www.youtube.com/watch?v=9bXohHeRdxw"
-    },
-    {
-      "id": "uwRORvEVXWM",
-      "title": "【新年】今年最強の福男は誰だ！福男レース2027！！！【マイクラ】",
-      "channel": "ドズル社",
+      "id": "kjwMsrPLaZw",
+      "title": "【🔴LIVE】機会だと判断したので、色々話します【モンスト/ちょこ】",
+      "channel": "ちょこ",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T09:15:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/uwRORvEVXWM/maxresdefault.jpg",
-      "views": 287101,
-      "url": "https://www.youtube.com/watch?v=uwRORvEVXWM"
+      "publishedAt": "2027-01-01T19:38:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/kjwMsrPLaZw/maxresdefault.jpg",
+      "views": 162822,
+      "url": "https://www.youtube.com/watch?v=kjwMsrPLaZw"
     },
     {
       "id": "JamU25Q-vjQ",
@@ -139,8 +119,28 @@
       "category": "Music",
       "publishedAt": "2027-01-01T08:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/JamU25Q-vjQ/maxresdefault.jpg",
-      "views": 216231,
+      "views": 230120,
       "url": "https://www.youtube.com/watch?v=JamU25Q-vjQ"
+    },
+    {
+      "id": "uwRORvEVXWM",
+      "title": "【新年】今年最強の福男は誰だ！福男レース2027！！！【マイクラ】",
+      "channel": "ドズル社",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:15:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/uwRORvEVXWM/maxresdefault.jpg",
+      "views": 312186,
+      "url": "https://www.youtube.com/watch?v=uwRORvEVXWM"
+    },
+    {
+      "id": "9bXohHeRdxw",
+      "title": "Awich feat. Kohjiya & T-Pablow - Bigger Than Big",
+      "channel": "Awich",
+      "category": "Music",
+      "publishedAt": "2027-01-01T03:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/9bXohHeRdxw/maxresdefault.jpg",
+      "views": 324910,
+      "url": "https://www.youtube.com/watch?v=9bXohHeRdxw"
     },
     {
       "id": "8KmJzN1SEco",
@@ -149,48 +149,8 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T19:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/8KmJzN1SEco/maxresdefault.jpg",
-      "views": 1080006,
+      "views": 1165651,
       "url": "https://www.youtube.com/watch?v=8KmJzN1SEco"
-    },
-    {
-      "id": "oULt_gX1wxo",
-      "title": "Number_i - 幸せいっぱい腹一杯 (Live from Number_i LIVE TOUR 2026 No.Ⅲ)",
-      "channel": "Number_i",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T15:00:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/oULt_gX1wxo/maxresdefault.jpg",
-      "views": 311384,
-      "url": "https://www.youtube.com/watch?v=oULt_gX1wxo"
-    },
-    {
-      "id": "CDXv7Mzhl7I",
-      "title": "【抽選会】新春🌸ホロライブアソビ大全最強最弱王決定戦抽選トーナメント＆説明会🎍【#ホロアソビ大全最強最弱王】",
-      "channel": "Miko Ch. さくらみこ",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:14:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/CDXv7Mzhl7I/maxresdefault.jpg",
-      "views": 634373,
-      "url": "https://www.youtube.com/watch?v=CDXv7Mzhl7I"
-    },
-    {
-      "id": "fDBUEApwYX4",
-      "title": "HANA / ALL IN - Live at SUMMER SONIC 2026 -",
-      "channel": "HANA official",
-      "category": "Music",
-      "publishedAt": "2027-01-01T03:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/fDBUEApwYX4/maxresdefault.jpg",
-      "views": 350474,
-      "url": "https://www.youtube.com/watch?v=fDBUEApwYX4"
-    },
-    {
-      "id": "OVork5pQcus",
-      "title": "MOBの強さが10000倍の世界で立ち止まったら死ぬ警護対象を50人で10000m介護する - マインクラフト【KUN】",
-      "channel": "KUNの50人クラフト",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:30:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/OVork5pQcus/maxresdefault.jpg",
-      "views": 113558,
-      "url": "https://www.youtube.com/watch?v=OVork5pQcus"
     },
     {
       "id": "G6Jk851jgLw",
@@ -199,108 +159,48 @@
       "category": "Music",
       "publishedAt": "2027-01-01T09:00:19Z",
       "thumbnail": "https://i.ytimg.com/vi/G6Jk851jgLw/maxresdefault.jpg",
-      "views": 139124,
+      "views": 159060,
       "url": "https://www.youtube.com/watch?v=G6Jk851jgLw"
     },
     {
-      "id": "yGWAuDtCQIk",
-      "title": "【新春超獣神祭】「俺のモンスト壊れちゃったよ...w」新年1発目から事件発生でキレ散らかす男ww 新春限定『サーティーン』狙いで超獣神祭ガチャを500連引き散らかした結果！！【モンスト】【しろ】",
-      "channel": "しろ",
+      "id": "CDXv7Mzhl7I",
+      "title": "【抽選会】新春🌸ホロライブアソビ大全最強最弱王決定戦抽選トーナメント＆説明会🎍【#ホロアソビ大全最強最弱王】",
+      "channel": "Miko Ch. さくらみこ",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T18:51:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/yGWAuDtCQIk/maxresdefault.jpg",
-      "views": 406936,
-      "url": "https://www.youtube.com/watch?v=yGWAuDtCQIk"
+      "publishedAt": "2027-01-01T10:14:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/CDXv7Mzhl7I/maxresdefault.jpg",
+      "views": 645223,
+      "url": "https://www.youtube.com/watch?v=CDXv7Mzhl7I"
     },
     {
-      "id": "q8D8CRtB38s",
-      "title": "わためのドドド☆パーリナイ／角巻わため【original】",
-      "channel": "Watame Ch. 角巻わため",
-      "category": "Music",
-      "publishedAt": "2027-01-01T12:30:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/q8D8CRtB38s/maxresdefault.jpg",
-      "views": 107285,
-      "url": "https://www.youtube.com/watch?v=q8D8CRtB38s"
-    },
-    {
-      "id": "6FtxfILkgxE",
-      "title": "【スマブラSP】ドンキーコングの使い方 2",
-      "channel": "清少なごん",
+      "id": "oULt_gX1wxo",
+      "title": "Number_i - 幸せいっぱい腹一杯 (Live from Number_i LIVE TOUR 2026 No.Ⅲ)",
+      "channel": "Number_i",
       "category": "Entertainment",
-      "publishedAt": "2027-01-01T08:34:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/6FtxfILkgxE/maxresdefault.jpg",
-      "views": 219988,
-      "url": "https://www.youtube.com/watch?v=6FtxfILkgxE"
+      "publishedAt": "2026-12-31T15:00:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/oULt_gX1wxo/maxresdefault.jpg",
+      "views": 319188,
+      "url": "https://www.youtube.com/watch?v=oULt_gX1wxo"
     },
     {
-      "id": "kCYG8FS5WW0",
-      "title": "Mrs. GREEN APPLE – GOOD DAY(第77回NHK紅白歌合戦 歌唱曲)【LIVE from “ゼンジン未到とイ/ミュータブル〜間奏編〜”】",
-      "channel": "Mrs. GREEN APPLE",
-      "category": "Music",
-      "publishedAt": "2026-12-31T03:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/kCYG8FS5WW0/maxresdefault.jpg",
-      "views": 647933,
-      "url": "https://www.youtube.com/watch?v=kCYG8FS5WW0"
-    },
-    {
-      "id": "TOhcV8fKk9A",
-      "title": "【最後のエレベーター】Xで今話題の人以外を乗せてはいけない絶叫ホラーゲーム #shorts",
-      "channel": "さきと",
+      "id": "OVork5pQcus",
+      "title": "MOBの強さが10000倍の世界で立ち止まったら死ぬ警護対象を50人で10000m介護する - マインクラフト【KUN】",
+      "channel": "KUNの50人クラフト",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T14:38:51Z",
-      "thumbnail": "https://i.ytimg.com/vi/TOhcV8fKk9A/maxresdefault.jpg",
-      "views": 1758561,
-      "url": "https://www.youtube.com/watch?v=TOhcV8fKk9A"
+      "publishedAt": "2027-01-01T09:30:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/OVork5pQcus/maxresdefault.jpg",
+      "views": 127960,
+      "url": "https://www.youtube.com/watch?v=OVork5pQcus"
     },
     {
-      "id": "ULkBdfpQs_c",
-      "title": "Juice=Juice『盛れ！ミ・アモーレ』LIVE(Room Tour 2026「5ROOMS -ROYAL SUITE-」)",
-      "channel": "Juice=Juice",
+      "id": "fDBUEApwYX4",
+      "title": "HANA / ALL IN - Live at SUMMER SONIC 2026 -",
+      "channel": "HANA official",
       "category": "Music",
-      "publishedAt": "2026-12-31T14:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/ULkBdfpQs_c/maxresdefault.jpg",
-      "views": 238130,
-      "url": "https://www.youtube.com/watch?v=ULkBdfpQs_c"
-    },
-    {
-      "id": "rbM0h75yA5Y",
-      "title": "車まみれで大混雑の街を最高の１０万人都市に育てる",
-      "channel": "ハヤトの野望",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:00:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/rbM0h75yA5Y/maxresdefault.jpg",
-      "views": 213848,
-      "url": "https://www.youtube.com/watch?v=rbM0h75yA5Y"
-    },
-    {
-      "id": "9nrXcWY35Jw",
-      "title": "えれくとりっく・えんじぇぅ-Cover / そらる×となりの坂田。",
-      "channel": "そらる / soraru",
-      "category": "Music",
-      "publishedAt": "2027-01-01T09:00:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/9nrXcWY35Jw/maxresdefault.jpg",
-      "views": 72622,
-      "url": "https://www.youtube.com/watch?v=9nrXcWY35Jw"
-    },
-    {
-      "id": "R_QuCxVJ2d4",
-      "title": "【葬列サーティーン】史上最強級のワンパン友情爆誕！でも物足りない気がするのは大体リンネと時期が悪い【モンスト】",
-      "channel": "がみくん",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T21:02:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/R_QuCxVJ2d4/maxresdefault.jpg",
-      "views": 351569,
-      "url": "https://www.youtube.com/watch?v=R_QuCxVJ2d4"
-    },
-    {
-      "id": "_jJACSM9tuQ",
-      "title": "ONE N' ONLY／ “Drip Drop” Dance Performance Video",
-      "channel": "ONE N' ONLY TV",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T05:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/_jJACSM9tuQ/maxresdefault.jpg",
-      "views": 321642,
-      "url": "https://www.youtube.com/watch?v=_jJACSM9tuQ"
+      "publishedAt": "2027-01-01T03:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/fDBUEApwYX4/maxresdefault.jpg",
+      "views": 365110,
+      "url": "https://www.youtube.com/watch?v=fDBUEApwYX4"
     },
     {
       "id": "eYkOkTEGorQ",
@@ -309,8 +209,108 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T13:37:04Z",
       "thumbnail": "https://i.ytimg.com/vi/eYkOkTEGorQ/maxresdefault.jpg",
-      "views": 79975,
+      "views": 117601,
       "url": "https://www.youtube.com/watch?v=eYkOkTEGorQ"
+    },
+    {
+      "id": "q8D8CRtB38s",
+      "title": "わためのドドド☆パーリナイ／角巻わため【original】",
+      "channel": "Watame Ch. 角巻わため",
+      "category": "Music",
+      "publishedAt": "2027-01-01T12:30:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/q8D8CRtB38s/maxresdefault.jpg",
+      "views": 121540,
+      "url": "https://www.youtube.com/watch?v=q8D8CRtB38s"
+    },
+    {
+      "id": "rbM0h75yA5Y",
+      "title": "車まみれで大混雑の街を最高の１０万人都市に育てる",
+      "channel": "ハヤトの野望",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/rbM0h75yA5Y/maxresdefault.jpg",
+      "views": 240003,
+      "url": "https://www.youtube.com/watch?v=rbM0h75yA5Y"
+    },
+    {
+      "id": "kCYG8FS5WW0",
+      "title": "Mrs. GREEN APPLE – GOOD DAY(第77回NHK紅白歌合戦 歌唱曲)【LIVE from “ゼンジン未到とイ/ミュータブル〜間奏編〜”】",
+      "channel": "Mrs. GREEN APPLE",
+      "category": "Music",
+      "publishedAt": "2026-12-31T03:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/kCYG8FS5WW0/maxresdefault.jpg",
+      "views": 656058,
+      "url": "https://www.youtube.com/watch?v=kCYG8FS5WW0"
+    },
+    {
+      "id": "6FtxfILkgxE",
+      "title": "【スマブラSP】ドンキーコングの使い方 2",
+      "channel": "清少なごん",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T08:34:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/6FtxfILkgxE/maxresdefault.jpg",
+      "views": 242864,
+      "url": "https://www.youtube.com/watch?v=6FtxfILkgxE"
+    },
+    {
+      "id": "ULkBdfpQs_c",
+      "title": "Juice=Juice『盛れ！ミ・アモーレ』LIVE(Room Tour 2026「5ROOMS -ROYAL SUITE-」)",
+      "channel": "Juice=Juice",
+      "category": "Music",
+      "publishedAt": "2026-12-31T14:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/ULkBdfpQs_c/maxresdefault.jpg",
+      "views": 247096,
+      "url": "https://www.youtube.com/watch?v=ULkBdfpQs_c"
+    },
+    {
+      "id": "yGWAuDtCQIk",
+      "title": "【新春超獣神祭】「俺のモンスト壊れちゃったよ...w」新年1発目から事件発生でキレ散らかす男ww 新春限定『サーティーン』狙いで超獣神祭ガチャを500連引き散らかした結果！！【モンスト】【しろ】",
+      "channel": "しろ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T18:51:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/yGWAuDtCQIk/maxresdefault.jpg",
+      "views": 418675,
+      "url": "https://www.youtube.com/watch?v=yGWAuDtCQIk"
+    },
+    {
+      "id": "9nrXcWY35Jw",
+      "title": "えれくとりっく・えんじぇぅ-Cover / そらる×となりの坂田。",
+      "channel": "そらる / soraru",
+      "category": "Music",
+      "publishedAt": "2027-01-01T09:00:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/9nrXcWY35Jw/maxresdefault.jpg",
+      "views": 87128,
+      "url": "https://www.youtube.com/watch?v=9nrXcWY35Jw"
+    },
+    {
+      "id": "Iq7ZUyTL9HU",
+      "title": "【超 魔界村】年越し魔界村楽しかったねッ！ありがとう！！！【鈴原るる/にじさんじ】",
+      "channel": "鈴原るる【にじさんじ所属】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T18:26:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/Iq7ZUyTL9HU/maxresdefault.jpg",
+      "views": 323097,
+      "url": "https://www.youtube.com/watch?v=Iq7ZUyTL9HU"
+    },
+    {
+      "id": "_jJACSM9tuQ",
+      "title": "ONE N' ONLY／ “Drip Drop” Dance Performance Video",
+      "channel": "ONE N' ONLY TV",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-31T05:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/_jJACSM9tuQ/maxresdefault.jpg",
+      "views": 326502,
+      "url": "https://www.youtube.com/watch?v=_jJACSM9tuQ"
+    },
+    {
+      "id": "TOhcV8fKk9A",
+      "title": "【最後のエレベーター】Xで今話題の人以外を乗せてはいけない絶叫ホラーゲーム #shorts",
+      "channel": "さきと",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T14:38:51Z",
+      "thumbnail": "https://i.ytimg.com/vi/TOhcV8fKk9A/maxresdefault.jpg",
+      "views": 1758829,
+      "url": "https://www.youtube.com/watch?v=TOhcV8fKk9A"
     },
     {
       "id": "QiloVIfap5A",
@@ -319,7 +319,7 @@
       "category": "Music",
       "publishedAt": "2026-12-31T13:30:08Z",
       "thumbnail": "https://i.ytimg.com/vi/QiloVIfap5A/maxresdefault.jpg",
-      "views": 90361,
+      "views": 93077,
       "url": "https://www.youtube.com/watch?v=QiloVIfap5A"
     },
     {
@@ -329,7 +329,7 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T04:00:26Z",
       "thumbnail": "https://i.ytimg.com/vi/IbB9KmzLdZE/maxresdefault.jpg",
-      "views": 507392,
+      "views": 575274,
       "url": "https://www.youtube.com/watch?v=IbB9KmzLdZE"
     },
     {
@@ -339,18 +339,18 @@
       "category": "Music",
       "publishedAt": "2026-12-31T14:30:10Z",
       "thumbnail": "https://i.ytimg.com/vi/U598v7UI_Ig/maxresdefault.jpg",
-      "views": 97474,
+      "views": 99624,
       "url": "https://www.youtube.com/watch?v=U598v7UI_Ig"
     },
     {
-      "id": "JAdkYoh7pA0",
-      "title": "もう二度とプレイしたくない「2026年にプレイしてて苦しかった」クソゲーランキングTOP8",
-      "channel": "からすまAチャンネル",
+      "id": "R_QuCxVJ2d4",
+      "title": "【葬列サーティーン】史上最強級のワンパン友情爆誕！でも物足りない気がするのは大体リンネと時期が悪い【モンスト】",
+      "channel": "がみくん",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T11:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/JAdkYoh7pA0/maxresdefault.jpg",
-      "views": 660647,
-      "url": "https://www.youtube.com/watch?v=JAdkYoh7pA0"
+      "publishedAt": "2026-12-31T21:02:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/R_QuCxVJ2d4/maxresdefault.jpg",
+      "views": 358620,
+      "url": "https://www.youtube.com/watch?v=R_QuCxVJ2d4"
     },
     {
       "id": "NqBs8w0TuOY",
@@ -359,8 +359,28 @@
       "category": "Music",
       "publishedAt": "2026-12-31T14:00:38Z",
       "thumbnail": "https://i.ytimg.com/vi/NqBs8w0TuOY/maxresdefault.jpg",
-      "views": 486632,
+      "views": 502924,
       "url": "https://www.youtube.com/watch?v=NqBs8w0TuOY"
+    },
+    {
+      "id": "JAdkYoh7pA0",
+      "title": "もう二度とプレイしたくない「2026年にプレイしてて苦しかった」クソゲーランキングTOP8",
+      "channel": "からすまAチャンネル",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T11:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/JAdkYoh7pA0/maxresdefault.jpg",
+      "views": 680763,
+      "url": "https://www.youtube.com/watch?v=JAdkYoh7pA0"
+    },
+    {
+      "id": "4Hh-BZMYRqQ",
+      "title": "Kvi Baba / Stay With Me (Live at K-Arena Yokohama)",
+      "channel": "Kvi Baba",
+      "category": "People & Blogs",
+      "publishedAt": "2027-01-01T12:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/4Hh-BZMYRqQ/maxresdefault.jpg",
+      "views": 87402,
+      "url": "https://www.youtube.com/watch?v=4Hh-BZMYRqQ"
     },
     {
       "id": "nnMMSEYfbIo",
@@ -369,7 +389,7 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T10:00:11Z",
       "thumbnail": "https://i.ytimg.com/vi/nnMMSEYfbIo/maxresdefault.jpg",
-      "views": 110804,
+      "views": 120938,
       "url": "https://www.youtube.com/watch?v=nnMMSEYfbIo"
     },
     {
@@ -379,18 +399,18 @@
       "category": "People & Blogs",
       "publishedAt": "2026-12-30T13:00:10Z",
       "thumbnail": "https://i.ytimg.com/vi/jAXzWwo5e4o/maxresdefault.jpg",
-      "views": 558259,
+      "views": 565003,
       "url": "https://www.youtube.com/watch?v=jAXzWwo5e4o"
     },
     {
-      "id": "qtHKsjFvs1M",
-      "title": "【GTA6】大晦日スペシャル - ヒカキンのグラセフ6実況生配信【Day11】ストーリー最終回 & 年越しで暴走",
-      "channel": "HikakinGames",
+      "id": "5735SZkNKsc",
+      "title": "【ホロじゃん】正月だ！麻雀だ！役満耐久🔥大会「元旦こんこよ杯」ホロじゃんにて開催中‼️2枠目【博衣こより/ホロライブ】",
+      "channel": "Koyori ch. 博衣こより - holoX -",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T17:37:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/qtHKsjFvs1M/maxresdefault.jpg",
-      "views": 1901649,
-      "url": "https://www.youtube.com/watch?v=qtHKsjFvs1M"
+      "publishedAt": "2027-01-01T20:36:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/5735SZkNKsc/maxresdefault.jpg",
+      "views": 800404,
+      "url": "https://www.youtube.com/watch?v=5735SZkNKsc"
     },
     {
       "id": "qVPD-nmP7j8",
@@ -399,7 +419,7 @@
       "category": "People & Blogs",
       "publishedAt": "2027-01-01T09:59:33Z",
       "thumbnail": "https://i.ytimg.com/vi/qVPD-nmP7j8/maxresdefault.jpg",
-      "views": 55661,
+      "views": 60895,
       "url": "https://www.youtube.com/watch?v=qVPD-nmP7j8"
     },
     {
@@ -409,7 +429,7 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T10:57:03Z",
       "thumbnail": "https://i.ytimg.com/vi/Rjy9TBVcakE/maxresdefault.jpg",
-      "views": 113408,
+      "views": 123305,
       "url": "https://www.youtube.com/watch?v=Rjy9TBVcakE"
     },
     {
@@ -419,38 +439,18 @@
       "category": "Music",
       "publishedAt": "2026-12-31T14:15:09Z",
       "thumbnail": "https://i.ytimg.com/vi/8Evp8SrD9w0/maxresdefault.jpg",
-      "views": 59235,
+      "views": 60652,
       "url": "https://www.youtube.com/watch?v=8Evp8SrD9w0"
     },
     {
-      "id": "1ItwYHWqxKI",
-      "title": "【あけおめ】激アツ福袋で新年早々やらかしたww2027年1発目の動画で凄い事が起きたぞ！！【プロスピA】# 2045",
-      "channel": "【V.I.P】",
+      "id": "ww9LF8bdO7A",
+      "title": "はろー！！２０２７！！！【ライブ後】",
+      "channel": "LEOの遊び場【山田涼介】",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T11:22:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/1ItwYHWqxKI/maxresdefault.jpg",
-      "views": 125871,
-      "url": "https://www.youtube.com/watch?v=1ItwYHWqxKI"
-    },
-    {
-      "id": "4Hh-BZMYRqQ",
-      "title": "Kvi Baba / Stay With Me (Live at K-Arena Yokohama)",
-      "channel": "Kvi Baba",
-      "category": "People & Blogs",
-      "publishedAt": "2027-01-01T12:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/4Hh-BZMYRqQ/maxresdefault.jpg",
-      "views": 76896,
-      "url": "https://www.youtube.com/watch?v=4Hh-BZMYRqQ"
-    },
-    {
-      "id": "cy7WA2UI1w4",
-      "title": "【ドラクエウォーク】ギガモンダークドレアムの1位オート中心攻略！領域を守り続けるのが重要です！",
-      "channel": "ノゴローチャンネル",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T05:37:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/cy7WA2UI1w4/maxresdefault.jpg",
-      "views": 126005,
-      "url": "https://www.youtube.com/watch?v=cy7WA2UI1w4"
+      "publishedAt": "2027-01-01T18:27:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/ww9LF8bdO7A/maxresdefault.jpg",
+      "views": 432776,
+      "url": "https://www.youtube.com/watch?v=ww9LF8bdO7A"
     },
     {
       "id": "IH54No8nUA8",
@@ -459,208 +459,28 @@
       "category": "Music",
       "publishedAt": "2027-01-01T09:00:24Z",
       "thumbnail": "https://i.ytimg.com/vi/IH54No8nUA8/maxresdefault.jpg",
-      "views": 68990,
+      "views": 77698,
       "url": "https://www.youtube.com/watch?v=IH54No8nUA8"
     },
     {
-      "id": "xps_HyyRGFM",
-      "title": "【無料】正月アーノルドのエッジクロスが強すぎて大クロスゲー時代到来が確定しました【eFootball2027アプリ】",
-      "channel": "令和ちゃんねる",
-      "category": "People & Blogs",
-      "publishedAt": "2027-01-01T05:53:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/xps_HyyRGFM/maxresdefault.jpg",
-      "views": 133299,
-      "url": "https://www.youtube.com/watch?v=xps_HyyRGFM"
+      "id": "1ItwYHWqxKI",
+      "title": "【あけおめ】激アツ福袋で新年早々やらかしたww2027年1発目の動画で凄い事が起きたぞ！！【プロスピA】# 2045",
+      "channel": "【V.I.P】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T11:22:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/1ItwYHWqxKI/maxresdefault.jpg",
+      "views": 137641,
+      "url": "https://www.youtube.com/watch?v=1ItwYHWqxKI"
     },
     {
-      "id": "2gA5ulLvwgE",
-      "title": "つばきファクトリー『今夜だけ浮かれたかった』LIVE (CONCERT 2026 AUTUMN Bloomy Groovy Story 秋山眞緒 Final「花音 -はなおと-」)",
-      "channel": "つばきファクトリー",
+      "id": "e5N780U2SpQ",
+      "title": "モエチャッカファイア (Cover)",
+      "channel": "Ave Mujica - Topic",
       "category": "Music",
-      "publishedAt": "2026-12-31T13:45:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/2gA5ulLvwgE/maxresdefault.jpg",
-      "views": 52751,
-      "url": "https://www.youtube.com/watch?v=2gA5ulLvwgE"
-    },
-    {
-      "id": "SZkWS3J6bAM",
-      "title": "【バイオハザード作品全部】バイオ３０周年！時系列順にクリアするまで終われません!!2027 ＃12【Resident Evil】",
-      "channel": "コジマ店員のホラーは恐くない",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T16:49:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/SZkWS3J6bAM/maxresdefault.jpg",
-      "views": 340691,
-      "url": "https://www.youtube.com/watch?v=SZkWS3J6bAM"
-    },
-    {
-      "id": "8DtlDuhJUck",
-      "title": "夜明けと蛍  / 甲斐田晴 (cover) 【歌ってみた】",
-      "channel": "甲斐田 晴 / Kaida Haru【にじさんじ】",
-      "category": "Music",
-      "publishedAt": "2026-12-31T11:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/8DtlDuhJUck/maxresdefault.jpg",
-      "views": 110289,
-      "url": "https://www.youtube.com/watch?v=8DtlDuhJUck"
-    },
-    {
-      "id": "jFFUBj7aajU",
-      "title": "【FGO】蒼崎橙子の難解な性能を解説！天特攻宝具！NP0でも宝具が使える！？注意点や強い使い方も紹介！",
-      "channel": "FGO攻略班 - AppMedia",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T05:31:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/jFFUBj7aajU/maxresdefault.jpg",
-      "views": 177076,
-      "url": "https://www.youtube.com/watch?v=jFFUBj7aajU"
-    },
-    {
-      "id": "dT2brB-fGK4",
-      "title": "OCHA NORMA『女の愛想は武器じゃない』LIVE（LIVE TOUR 2026 AUTUMN ～Original CHAracter～）",
-      "channel": "OCHA NORMA",
-      "category": "Music",
-      "publishedAt": "2026-12-31T13:15:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/dT2brB-fGK4/maxresdefault.jpg",
-      "views": 55502,
-      "url": "https://www.youtube.com/watch?v=dT2brB-fGK4"
-    },
-    {
-      "id": "p9gLO2p4cpw",
-      "title": "【ツムツム】やりやがった！！この環境破壊だるま！！平均でもまさかの四天王に入れそうなレベル！！だるまベイマックスのスキル６のコイン稼ぎ効率検証結果を紹介！！",
-      "channel": "とある高校生がツムツムをしてみた",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T05:53:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/p9gLO2p4cpw/maxresdefault.jpg",
-      "views": 174020,
-      "url": "https://www.youtube.com/watch?v=p9gLO2p4cpw"
-    },
-    {
-      "id": "nUu9a_a9saA",
-      "title": "kreha STAGE（孫GONG vs yayui）：KING OF KINGS 2026 GRAND CHAMPIONSHIP FINAL",
-      "channel": "KING OF KINGS",
-      "category": "Music",
-      "publishedAt": "2027-01-01T12:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/nUu9a_a9saA/maxresdefault.jpg",
-      "views": 21845,
-      "url": "https://www.youtube.com/watch?v=nUu9a_a9saA"
-    },
-    {
-      "id": "Dx_gBhzG53Q",
-      "title": "懐かしのパワプロ2000(N64)！諦めきれない男【パワプロ2000】",
-      "channel": "あたまろのゲーム日記",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T17:05:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/Dx_gBhzG53Q/maxresdefault.jpg",
-      "views": 350913,
-      "url": "https://www.youtube.com/watch?v=Dx_gBhzG53Q"
-    },
-    {
-      "id": "V860gLmkJhs",
-      "title": "aiko new year movie 2027",
-      "channel": "aikoOfficial",
-      "category": "Music",
-      "publishedAt": "2026-12-31T15:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/V860gLmkJhs/maxresdefault.jpg",
-      "views": 151456,
-      "url": "https://www.youtube.com/watch?v=V860gLmkJhs"
-    },
-    {
-      "id": "TWm_ws-BzUw",
-      "title": "【 かまいたちの夜 特別篇 】こんや、12じ、だれかがしぬ『かまいたちの夜』に挑むのら！！！＃１【姫森ルーナ/ホロライブ】",
-      "channel": "Luna Ch. 姫森ルーナ",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T16:57:21Z",
-      "thumbnail": "https://i.ytimg.com/vi/TWm_ws-BzUw/maxresdefault.jpg",
-      "views": 409819,
-      "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
-    },
-    {
-      "id": "BVz9D5EUnV0",
-      "title": "Henceforth (Cover)",
-      "channel": "MyGO!!!!! - Topic",
-      "category": "Music",
-      "publishedAt": "2026-12-31T10:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/BVz9D5EUnV0/maxresdefault.jpg",
-      "views": 47103,
-      "url": "https://www.youtube.com/watch?v=BVz9D5EUnV0"
-    },
-    {
-      "id": "7ic7E8XNjUU",
-      "title": "【全員必見】お正月BT&EPIC当たりランキング,能力育成解説!!ペレ,ルンメニゲ,ベッケンバウアーが神!!初回500コイン【eFootballアプリ2027/イーフト】",
-      "channel": "シュート。",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T19:44:41Z",
-      "thumbnail": "https://i.ytimg.com/vi/7ic7E8XNjUU/maxresdefault.jpg",
-      "views": 266370,
-      "url": "https://www.youtube.com/watch?v=7ic7E8XNjUU"
-    },
-    {
-      "id": "JihdmcPT2Xk",
-      "title": "INI｜'SUPER NOSTALGIC' Memory Film",
-      "channel": "INI",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T13:05:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/JihdmcPT2Xk/maxresdefault.jpg",
-      "views": 79014,
-      "url": "https://www.youtube.com/watch?v=JihdmcPT2Xk"
-    },
-    {
-      "id": "u4e1hzt_Gew",
-      "title": "ISHOWSPEED ENTERS BRAWL STARS!",
-      "channel": "Brawl Stars",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T16:09:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/u4e1hzt_Gew/maxresdefault.jpg",
-      "views": 7480817,
-      "url": "https://www.youtube.com/watch?v=u4e1hzt_Gew"
-    },
-    {
-      "id": "-XKke5xrSPk",
-      "title": "【LIVE映像】『倍倍FIGHT!』at CANDY TUNE JAPAN TOUR 2026-AUTUMN- CANDY CIRCUS (2026/12/9)",
-      "channel": "CANDY TUNE",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T10:00:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/-XKke5xrSPk/maxresdefault.jpg",
-      "views": 39197,
-      "url": "https://www.youtube.com/watch?v=-XKke5xrSPk"
-    },
-    {
-      "id": "i4wHrxTR5og",
-      "title": "【モンスト】【新春超獣神祭ガチャ】「新限定サーティーン」《オーブ3000個》※まじで全然出ないぞ…さらに意味が分からんやばい現象が起こる!オーブ3000個(13万)で2体以上出るまで引いた結果!!",
-      "channel": "シアルブラザーズ",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T02:03:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/i4wHrxTR5og/maxresdefault.jpg",
-      "views": 183397,
-      "url": "https://www.youtube.com/watch?v=i4wHrxTR5og"
-    },
-    {
-      "id": "3xmgZ7-iYIY",
-      "title": "ロージークロニクル『なじられたって泣けない 愛されたって泣けない』LIVE (ライブツアー2026 ～BOOKMARK～)",
-      "channel": "ロージークロニクル",
-      "category": "Music",
-      "publishedAt": "2026-12-31T13:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/3xmgZ7-iYIY/maxresdefault.jpg",
-      "views": 55653,
-      "url": "https://www.youtube.com/watch?v=3xmgZ7-iYIY"
-    },
-    {
-      "id": "dZOxSxQUo8Y",
-      "title": "TYPE-MOON Project 大晦日TVスペシャル2026 ～年越しアフタートーク～",
-      "channel": "【公式】Fate/Grand Order チャンネル",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-31T15:45:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/dZOxSxQUo8Y/maxresdefault.jpg",
-      "views": 776059,
-      "url": "https://www.youtube.com/watch?v=dZOxSxQUo8Y"
-    },
-    {
-      "id": "PbIAnewuqaM",
-      "title": "【LIVE映像】綺羅 (KIRA) 日産スタジアム【Ado】",
-      "channel": "Ado",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T13:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/PbIAnewuqaM/maxresdefault.jpg",
-      "views": 518637,
-      "url": "https://www.youtube.com/watch?v=PbIAnewuqaM"
+      "publishedAt": "2027-01-01T10:00:24Z",
+      "thumbnail": "https://i.ytimg.com/vi/e5N780U2SpQ/maxresdefault.jpg",
+      "views": 28325,
+      "url": "https://www.youtube.com/watch?v=e5N780U2SpQ"
     },
     {
       "id": "H3WZJ7qNSkU",
@@ -669,68 +489,178 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T12:00:33Z",
       "thumbnail": "https://i.ytimg.com/vi/H3WZJ7qNSkU/maxresdefault.jpg",
-      "views": 201625,
+      "views": 271410,
       "url": "https://www.youtube.com/watch?v=H3WZJ7qNSkU"
     },
     {
-      "id": "wvZrvvyxjjI",
-      "title": "ME:I (ミーアイ)：'Red' @ ME:I 5TH SINGLE \"𝑹𝒐𝒄𝒌 & 𝑹𝒐𝒍𝒍 𝑷𝒓𝒆𝒕𝒕𝒚\" リリース & 3RD アニバーサリー記念SHOWCASE",
-      "channel": "ME:I",
+      "id": "2gA5ulLvwgE",
+      "title": "つばきファクトリー『今夜だけ浮かれたかった』LIVE (CONCERT 2026 AUTUMN Bloomy Groovy Story 秋山眞緒 Final「花音 -はなおと-」)",
+      "channel": "つばきファクトリー",
       "category": "Music",
-      "publishedAt": "2027-01-01T09:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/wvZrvvyxjjI/maxresdefault.jpg",
-      "views": 34215,
-      "url": "https://www.youtube.com/watch?v=wvZrvvyxjjI"
+      "publishedAt": "2026-12-31T13:45:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/2gA5ulLvwgE/maxresdefault.jpg",
+      "views": 53869,
+      "url": "https://www.youtube.com/watch?v=2gA5ulLvwgE"
     },
     {
-      "id": "_Fj4DFcAHV8",
-      "title": "【PUKEY GODDESS SHOT TRICK】実際に呑む🍶かわいい女の子と新年早々お酒を吞みましょう✌【風真いろは/ホロライブ】※本配信はゲームのネタバレを含みます",
-      "channel": "Iroha ch. 風真いろは - holoX -",
+      "id": "qtHKsjFvs1M",
+      "title": "【GTA6】大晦日スペシャル - ヒカキンのグラセフ6実況生配信【Day11】ストーリー最終回 & 年越しで暴走",
+      "channel": "HikakinGames",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T17:08:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/_Fj4DFcAHV8/maxresdefault.jpg",
-      "views": 335250,
-      "url": "https://www.youtube.com/watch?v=_Fj4DFcAHV8"
+      "publishedAt": "2026-12-31T17:37:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/qtHKsjFvs1M/maxresdefault.jpg",
+      "views": 1907849,
+      "url": "https://www.youtube.com/watch?v=qtHKsjFvs1M"
     },
     {
-      "id": "Cfs9IufpwQo",
-      "title": "年一釈放の日しか触られないアビゲイルのはずが驚異的なアドリブコンボを決めてコソ錬を疑われるストーム久保【スト5】【エド/ダン/ナッシュ/ファルケ】",
-      "channel": "ストーム久保",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:00:28Z",
-      "thumbnail": "https://i.ytimg.com/vi/Cfs9IufpwQo/maxresdefault.jpg",
-      "views": 112715,
-      "url": "https://www.youtube.com/watch?v=Cfs9IufpwQo"
+      "id": "8DtlDuhJUck",
+      "title": "夜明けと蛍  / 甲斐田晴 (cover) 【歌ってみた】",
+      "channel": "甲斐田 晴 / Kaida Haru【にじさんじ】",
+      "category": "Music",
+      "publishedAt": "2026-12-31T11:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/8DtlDuhJUck/maxresdefault.jpg",
+      "views": 113865,
+      "url": "https://www.youtube.com/watch?v=8DtlDuhJUck"
     },
     {
-      "id": "UFITKcQDIjk",
-      "title": "飯を食わないと餓死する世界で人狼だけが腹を空かせないマイクラ人狼 - マインクラフト【KUN】",
-      "channel": " ニート部",
+      "id": "cy7WA2UI1w4",
+      "title": "【ドラクエウォーク】ギガモンダークドレアムの1位オート中心攻略！領域を守り続けるのが重要です！",
+      "channel": "ノゴローチャンネル",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T08:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/UFITKcQDIjk/maxresdefault.jpg",
-      "views": 80565,
-      "url": "https://www.youtube.com/watch?v=UFITKcQDIjk"
+      "publishedAt": "2027-01-01T05:37:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/cy7WA2UI1w4/maxresdefault.jpg",
+      "views": 133048,
+      "url": "https://www.youtube.com/watch?v=cy7WA2UI1w4"
     },
     {
-      "id": "ARQtZoYPPoM",
-      "title": "【完全網羅】過去最高級に豪華なお正月ガチャが来た！特殊スキル3つ持ちが2人？！超当たり3名いる1/1搭載World Classic All-Stars比較【eFootball/イーフト2027アプリ】",
-      "channel": "HikacGamesヒカックゲームズ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T22:54:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/ARQtZoYPPoM/maxresdefault.jpg",
-      "views": 210446,
-      "url": "https://www.youtube.com/watch?v=ARQtZoYPPoM"
+      "id": "dT2brB-fGK4",
+      "title": "OCHA NORMA『女の愛想は武器じゃない』LIVE（LIVE TOUR 2026 AUTUMN ～Original CHAracter～）",
+      "channel": "OCHA NORMA",
+      "category": "Music",
+      "publishedAt": "2026-12-31T13:15:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/dT2brB-fGK4/maxresdefault.jpg",
+      "views": 56682,
+      "url": "https://www.youtube.com/watch?v=dT2brB-fGK4"
     },
     {
-      "id": "x4QFFneatyA",
-      "title": "【FGO】福袋＆全力ガチャ🍷橙子さんがきたあああああああああああああああああああっ【星川サラ/にじさんじ】",
-      "channel": "星川サラ / Sara Hoshikawa",
+      "id": "SZkWS3J6bAM",
+      "title": "【バイオハザード作品全部】バイオ３０周年！時系列順にクリアするまで終われません!!2027 ＃12【Resident Evil】",
+      "channel": "コジマ店員のホラーは恐くない",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T14:50:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/x4QFFneatyA/maxresdefault.jpg",
-      "views": 192754,
-      "url": "https://www.youtube.com/watch?v=x4QFFneatyA"
+      "publishedAt": "2027-01-01T16:49:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/SZkWS3J6bAM/maxresdefault.jpg",
+      "views": 349860,
+      "url": "https://www.youtube.com/watch?v=SZkWS3J6bAM"
+    },
+    {
+      "id": "nUu9a_a9saA",
+      "title": "kreha STAGE（孫GONG vs yayui）：KING OF KINGS 2026 GRAND CHAMPIONSHIP FINAL",
+      "channel": "KING OF KINGS",
+      "category": "Music",
+      "publishedAt": "2027-01-01T12:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/nUu9a_a9saA/maxresdefault.jpg",
+      "views": 24296,
+      "url": "https://www.youtube.com/watch?v=nUu9a_a9saA"
+    },
+    {
+      "id": "xps_HyyRGFM",
+      "title": "【無料】正月アーノルドのエッジクロスが強すぎて大クロスゲー時代到来が確定しました【eFootball2027アプリ】",
+      "channel": "令和ちゃんねる",
+      "category": "People & Blogs",
+      "publishedAt": "2027-01-01T05:53:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/xps_HyyRGFM/maxresdefault.jpg",
+      "views": 140948,
+      "url": "https://www.youtube.com/watch?v=xps_HyyRGFM"
+    },
+    {
+      "id": "V860gLmkJhs",
+      "title": "aiko new year movie 2027",
+      "channel": "aikoOfficial",
+      "category": "Music",
+      "publishedAt": "2026-12-31T15:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/V860gLmkJhs/maxresdefault.jpg",
+      "views": 160195,
+      "url": "https://www.youtube.com/watch?v=V860gLmkJhs"
+    },
+    {
+      "id": "WoJe9SniMkE",
+      "title": "【2試合11G!?】結局ルンメニゲーが最強じゃん。速いし強いしアクバでロースクでアタサジて...【eFootballアプリ2027/イーフト】",
+      "channel": "シュート。",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T13:13:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/WoJe9SniMkE/maxresdefault.jpg",
+      "views": 99744,
+      "url": "https://www.youtube.com/watch?v=WoJe9SniMkE"
+    },
+    {
+      "id": "BVz9D5EUnV0",
+      "title": "Henceforth (Cover)",
+      "channel": "MyGO!!!!! - Topic",
+      "category": "Music",
+      "publishedAt": "2026-12-31T10:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/BVz9D5EUnV0/maxresdefault.jpg",
+      "views": 51392,
+      "url": "https://www.youtube.com/watch?v=BVz9D5EUnV0"
+    },
+    {
+      "id": "X2W14XQpUdI",
+      "title": "😱 THE LAST ELEVATOR में कौन मिलेगा? 💀 | LIVE Hindi Gameplay #horror #shorts #live",
+      "channel": "Xivamgaming ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T23:59:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/X2W14XQpUdI/maxresdefault.jpg",
+      "views": 3133910,
+      "url": "https://www.youtube.com/watch?v=X2W14XQpUdI"
+    },
+    {
+      "id": "JihdmcPT2Xk",
+      "title": "INI｜'SUPER NOSTALGIC' Memory Film",
+      "channel": "INI",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-31T13:05:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/JihdmcPT2Xk/maxresdefault.jpg",
+      "views": 80075,
+      "url": "https://www.youtube.com/watch?v=JihdmcPT2Xk"
+    },
+    {
+      "id": "jFFUBj7aajU",
+      "title": "【FGO】蒼崎橙子の難解な性能を解説！天特攻宝具！NP0でも宝具が使える！？注意点や強い使い方も紹介！",
+      "channel": "FGO攻略班 - AppMedia",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T05:31:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/jFFUBj7aajU/maxresdefault.jpg",
+      "views": 186265,
+      "url": "https://www.youtube.com/watch?v=jFFUBj7aajU"
+    },
+    {
+      "id": "-XKke5xrSPk",
+      "title": "【LIVE映像】『倍倍FIGHT!』at CANDY TUNE JAPAN TOUR 2026-AUTUMN- CANDY CIRCUS (2026/12/9)",
+      "channel": "CANDY TUNE",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T10:00:20Z",
+      "thumbnail": "https://i.ytimg.com/vi/-XKke5xrSPk/maxresdefault.jpg",
+      "views": 44635,
+      "url": "https://www.youtube.com/watch?v=-XKke5xrSPk"
+    },
+    {
+      "id": "p9gLO2p4cpw",
+      "title": "【ツムツム】やりやがった！！この環境破壊だるま！！平均でもまさかの四天王に入れそうなレベル！！だるまベイマックスのスキル６のコイン稼ぎ効率検証結果を紹介！！",
+      "channel": "とある高校生がツムツムをしてみた",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T05:53:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/p9gLO2p4cpw/maxresdefault.jpg",
+      "views": 180926,
+      "url": "https://www.youtube.com/watch?v=p9gLO2p4cpw"
+    },
+    {
+      "id": "TWm_ws-BzUw",
+      "title": "【 かまいたちの夜 特別篇 】こんや、12じ、だれかがしぬ『かまいたちの夜』に挑むのら！！！＃１【姫森ルーナ/ホロライブ】",
+      "channel": "Luna Ch. 姫森ルーナ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T16:57:21Z",
+      "thumbnail": "https://i.ytimg.com/vi/TWm_ws-BzUw/maxresdefault.jpg",
+      "views": 420987,
+      "url": "https://www.youtube.com/watch?v=TWm_ws-BzUw"
     },
     {
       "id": "UUCpku1EoO0",
@@ -739,18 +669,68 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T11:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/UUCpku1EoO0/maxresdefault.jpg",
-      "views": 146813,
+      "views": 169116,
       "url": "https://www.youtube.com/watch?v=UUCpku1EoO0"
     },
     {
-      "id": "olrFuw9Znmg",
-      "title": "新年ですぞ！ガチャですぞ！ | グランブルーファンタジー【にじさんじ/叶】",
-      "channel": "Kanae Channel",
+      "id": "_Fj4DFcAHV8",
+      "title": "【PUKEY GODDESS SHOT TRICK】実際に呑む🍶かわいい女の子と新年早々お酒を吞みましょう✌【風真いろは/ホロライブ】※本配信はゲームのネタバレを含みます",
+      "channel": "Iroha ch. 風真いろは - holoX -",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T16:20:38Z",
-      "thumbnail": "https://i.ytimg.com/vi/olrFuw9Znmg/maxresdefault.jpg",
-      "views": 267181,
-      "url": "https://www.youtube.com/watch?v=olrFuw9Znmg"
+      "publishedAt": "2027-01-01T17:08:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/_Fj4DFcAHV8/maxresdefault.jpg",
+      "views": 351462,
+      "url": "https://www.youtube.com/watch?v=_Fj4DFcAHV8"
+    },
+    {
+      "id": "i4wHrxTR5og",
+      "title": "【モンスト】【新春超獣神祭ガチャ】「新限定サーティーン」《オーブ3000個》※まじで全然出ないぞ…さらに意味が分からんやばい現象が起こる!オーブ3000個(13万)で2体以上出るまで引いた結果!!",
+      "channel": "シアルブラザーズ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T02:03:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/i4wHrxTR5og/maxresdefault.jpg",
+      "views": 191989,
+      "url": "https://www.youtube.com/watch?v=i4wHrxTR5og"
+    },
+    {
+      "id": "Cfs9IufpwQo",
+      "title": "年一釈放の日しか触られないアビゲイルのはずが驚異的なアドリブコンボを決めてコソ錬を疑われるストーム久保【スト5】【エド/ダン/ナッシュ/ファルケ】",
+      "channel": "ストーム久保",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:00:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/Cfs9IufpwQo/maxresdefault.jpg",
+      "views": 127430,
+      "url": "https://www.youtube.com/watch?v=Cfs9IufpwQo"
+    },
+    {
+      "id": "x4QFFneatyA",
+      "title": "【FGO】福袋＆全力ガチャ🍷橙子さんがきたあああああああああああああああああああっ【星川サラ/にじさんじ】",
+      "channel": "星川サラ / Sara Hoshikawa",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T14:50:48Z",
+      "thumbnail": "https://i.ytimg.com/vi/x4QFFneatyA/maxresdefault.jpg",
+      "views": 204091,
+      "url": "https://www.youtube.com/watch?v=x4QFFneatyA"
+    },
+    {
+      "id": "Dx_gBhzG53Q",
+      "title": "懐かしのパワプロ2000(N64)！諦めきれない男【パワプロ2000】",
+      "channel": "あたまろのゲーム日記",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T17:05:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/Dx_gBhzG53Q/maxresdefault.jpg",
+      "views": 351340,
+      "url": "https://www.youtube.com/watch?v=Dx_gBhzG53Q"
+    },
+    {
+      "id": "UFITKcQDIjk",
+      "title": "飯を食わないと餓死する世界で人狼だけが腹を空かせないマイクラ人狼 - マインクラフト【KUN】",
+      "channel": " ニート部",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T08:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/UFITKcQDIjk/maxresdefault.jpg",
+      "views": 89840,
+      "url": "https://www.youtube.com/watch?v=UFITKcQDIjk"
     },
     {
       "id": "EE8ZndR54lk",
@@ -759,98 +739,48 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T11:10:21Z",
       "thumbnail": "https://i.ytimg.com/vi/EE8ZndR54lk/maxresdefault.jpg",
-      "views": 103434,
+      "views": 114895,
       "url": "https://www.youtube.com/watch?v=EE8ZndR54lk"
     },
     {
-      "id": "URfpOD4GvcA",
-      "title": "【祝2027年】２７コンボするまで絶対に終われない配信！！#パズドラ #shorts",
-      "channel": "ゆうこる/Yuukoru",
+      "id": "olrFuw9Znmg",
+      "title": "新年ですぞ！ガチャですぞ！ | グランブルーファンタジー【にじさんじ/叶】",
+      "channel": "Kanae Channel",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T16:43:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/URfpOD4GvcA/maxresdefault.jpg",
-      "views": 197493,
-      "url": "https://www.youtube.com/watch?v=URfpOD4GvcA"
+      "publishedAt": "2027-01-01T16:20:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/olrFuw9Znmg/maxresdefault.jpg",
+      "views": 281133,
+      "url": "https://www.youtube.com/watch?v=olrFuw9Znmg"
     },
     {
-      "id": "AGVEEqUZqfA",
-      "title": "【スプラトゥーン3】咲夜だってリッターを使いたい！【ゆっくり実況+茶番】",
-      "channel": "ほしりゅう",
+      "id": "u4e1hzt_Gew",
+      "title": "ISHOWSPEED ENTERS BRAWL STARS!",
+      "channel": "Brawl Stars",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T08:00:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/AGVEEqUZqfA/maxresdefault.jpg",
-      "views": 88779,
-      "url": "https://www.youtube.com/watch?v=AGVEEqUZqfA"
+      "publishedAt": "2026-12-31T16:09:28Z",
+      "thumbnail": "https://i.ytimg.com/vi/u4e1hzt_Gew/maxresdefault.jpg",
+      "views": 7894659,
+      "url": "https://www.youtube.com/watch?v=u4e1hzt_Gew"
     },
     {
-      "id": "ShD3ObVBzms",
-      "title": "サイゼリヤ級の間違い探しとジャンプスケアが交互に襲い掛かってくる8番出口ライクのゲームでサクサク頭がおかしくなる【Ten Bells】",
-      "channel": "らっだぁ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T09:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/ShD3ObVBzms/maxresdefault.jpg",
-      "views": 491741,
-      "url": "https://www.youtube.com/watch?v=ShD3ObVBzms"
+      "id": "dZOxSxQUo8Y",
+      "title": "TYPE-MOON Project 大晦日TVスペシャル2026 ～年越しアフタートーク～",
+      "channel": "【公式】Fate/Grand Order チャンネル",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-31T15:45:59Z",
+      "thumbnail": "https://i.ytimg.com/vi/dZOxSxQUo8Y/maxresdefault.jpg",
+      "views": 777812,
+      "url": "https://www.youtube.com/watch?v=dZOxSxQUo8Y"
     },
     {
-      "id": "FU6-GnG8vwc",
-      "title": "【VCR STORY】紫宮と葛葉の絡みまとめ！まさかの名前被りのアッカーマンるな、イエーガーの葛葉に会うたびに絡まれるｗ【ぶいすぽっ！/切り抜き/紫宮るな/葛葉】",
-      "channel": "ぶいとこどり【切り抜き】",
+      "id": "ARQtZoYPPoM",
+      "title": "【完全網羅】過去最高級に豪華なお正月ガチャが来た！特殊スキル3つ持ちが2人？！超当たり3名いる1/1搭載World Classic All-Stars比較【eFootball/イーフト2027アプリ】",
+      "channel": "HikacGamesヒカックゲームズ",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T00:04:43Z",
-      "thumbnail": "https://i.ytimg.com/vi/FU6-GnG8vwc/maxresdefault.jpg",
-      "views": 198811,
-      "url": "https://www.youtube.com/watch?v=FU6-GnG8vwc"
-    },
-    {
-      "id": "sQ-tslGeRQA",
-      "title": "★★★ 2027の運試しハードコアマイクラ!! ★★★",
-      "channel": "Okayu Ch. 猫又おかゆ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T23:53:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/sQ-tslGeRQA/maxresdefault.jpg",
-      "views": 804459,
-      "url": "https://www.youtube.com/watch?v=sQ-tslGeRQA"
-    },
-    {
-      "id": "pZB6M-0xl4I",
-      "title": "【ゆっくり開けてください】化物を絶対に入れるな #shorts #ゆっくり開けてください  #ゲーム実況",
-      "channel": "かえるてんぐ",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:53:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/pZB6M-0xl4I/maxresdefault.jpg",
-      "views": 631284,
-      "url": "https://www.youtube.com/watch?v=pZB6M-0xl4I"
-    },
-    {
-      "id": "HYXWGa4kZe4",
-      "title": "【公式】「ポケモンサウンドコレクション」（第77回NHK紅白歌合戦）",
-      "channel": "ポケモン公式YouTubeチャンネル",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T14:00:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/HYXWGa4kZe4/maxresdefault.jpg",
-      "views": 753245,
-      "url": "https://www.youtube.com/watch?v=HYXWGa4kZe4"
-    },
-    {
-      "id": "7bbOf2_ye7c",
-      "title": "【帰ってきた 魔界村】二枠目！帰ってきたよ！年越し魔界村ッ！！！【鈴原るる/にじさんじ】",
-      "channel": "鈴原るる【にじさんじ所属】",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T13:24:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/7bbOf2_ye7c/maxresdefault.jpg",
-      "views": 605879,
-      "url": "https://www.youtube.com/watch?v=7bbOf2_ye7c"
-    },
-    {
-      "id": "8hhVTRoBTu0",
-      "title": "【FGO】蒼崎橙子ガチャ＆性能検証！ヤバすぎるガチャ結果がヤバいと話題に",
-      "channel": "こやはん",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T19:40:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/8hhVTRoBTu0/maxresdefault.jpg",
-      "views": 262536,
-      "url": "https://www.youtube.com/watch?v=8hhVTRoBTu0"
+      "publishedAt": "2026-12-31T22:54:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/ARQtZoYPPoM/maxresdefault.jpg",
+      "views": 215586,
+      "url": "https://www.youtube.com/watch?v=ARQtZoYPPoM"
     },
     {
       "id": "y1ag3ShCN2M",
@@ -859,38 +789,18 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T11:58:15Z",
       "thumbnail": "https://i.ytimg.com/vi/y1ag3ShCN2M/maxresdefault.jpg",
-      "views": 73854,
+      "views": 91370,
       "url": "https://www.youtube.com/watch?v=y1ag3ShCN2M"
     },
     {
-      "id": "rJ9DvXahEvM",
-      "title": "もしも序盤にナイスダマを完全強化してしまったらどうなる...！？【splatoon3】【爆速ゆっくり実況】#サイドオーダー",
-      "channel": "コブレッティ",
+      "id": "AGVEEqUZqfA",
+      "title": "【スプラトゥーン3】咲夜だってリッターを使いたい！【ゆっくり実況+茶番】",
+      "channel": "ほしりゅう",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T09:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/rJ9DvXahEvM/maxresdefault.jpg",
-      "views": 63807,
-      "url": "https://www.youtube.com/watch?v=rJ9DvXahEvM"
-    },
-    {
-      "id": "c74_VO5b6e0",
-      "title": "【ゆっくり実況】こんなのクソガキに理解できるわけねえだろ系タイトル ファミコン版サイドポケットを救いたい　レトロゲーム",
-      "channel": "レトロゲーゆっくり実況チャンネル",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:59:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/c74_VO5b6e0/maxresdefault.jpg",
-      "views": 115573,
-      "url": "https://www.youtube.com/watch?v=c74_VO5b6e0"
-    },
-    {
-      "id": "aAzmU-np1LU",
-      "title": "日本の田舎でGTAを作る【Part7】",
-      "channel": "たのさばさん【ゲーム解説】",
-      "category": "People & Blogs",
-      "publishedAt": "2027-01-01T09:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/aAzmU-np1LU/maxresdefault.jpg",
-      "views": 70688,
-      "url": "https://www.youtube.com/watch?v=aAzmU-np1LU"
+      "publishedAt": "2027-01-01T08:00:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/AGVEEqUZqfA/maxresdefault.jpg",
+      "views": 97938,
+      "url": "https://www.youtube.com/watch?v=AGVEEqUZqfA"
     },
     {
       "id": "srmq-AqHfJ8",
@@ -899,38 +809,68 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T12:00:25Z",
       "thumbnail": "https://i.ytimg.com/vi/srmq-AqHfJ8/maxresdefault.jpg",
-      "views": 51047,
+      "views": 60654,
       "url": "https://www.youtube.com/watch?v=srmq-AqHfJ8"
     },
     {
-      "id": "hnXHhxYg5-0",
-      "title": "【🔴LIVE】2027新春ガチャ!! ｢サーティーン｣即引いて即使ってみる【モンスト/ちょこ】",
-      "channel": "ちょこ",
+      "id": "c74_VO5b6e0",
+      "title": "【ゆっくり実況】こんなのクソガキに理解できるわけねえだろ系タイトル ファミコン版サイドポケットを救いたい　レトロゲーム",
+      "channel": "レトロゲーゆっくり実況チャンネル",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T18:10:47Z",
-      "thumbnail": "https://i.ytimg.com/vi/hnXHhxYg5-0/maxresdefault.jpg",
-      "views": 266051,
-      "url": "https://www.youtube.com/watch?v=hnXHhxYg5-0"
+      "publishedAt": "2027-01-01T10:59:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/c74_VO5b6e0/maxresdefault.jpg",
+      "views": 137931,
+      "url": "https://www.youtube.com/watch?v=c74_VO5b6e0"
     },
     {
-      "id": "wJucq5sGT7E",
-      "title": "【 バイオハザード レクイエム 】完全初見！新年からやりますか・・・【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
-      "channel": "Lui ch. 鷹嶺ルイ - holoX -",
+      "id": "FU6-GnG8vwc",
+      "title": "【VCR STORY】紫宮と葛葉の絡みまとめ！まさかの名前被りのアッカーマンるな、イエーガーの葛葉に会うたびに絡まれるｗ【ぶいすぽっ！/切り抜き/紫宮るな/葛葉】",
+      "channel": "ぶいとこどり【切り抜き】",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T10:21:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/wJucq5sGT7E/maxresdefault.jpg",
-      "views": 453741,
-      "url": "https://www.youtube.com/watch?v=wJucq5sGT7E"
+      "publishedAt": "2027-01-01T00:04:43Z",
+      "thumbnail": "https://i.ytimg.com/vi/FU6-GnG8vwc/maxresdefault.jpg",
+      "views": 208121,
+      "url": "https://www.youtube.com/watch?v=FU6-GnG8vwc"
     },
     {
-      "id": "g52nsOIDmAI",
-      "title": "【前編】正月だしプライドを賭けて色んな格ゲーで5番勝負してみた【スト6・カワノ】",
-      "channel": "カワノKawano",
+      "id": "ShD3ObVBzms",
+      "title": "サイゼリヤ級の間違い探しとジャンプスケアが交互に襲い掛かってくる8番出口ライクのゲームでサクサク頭がおかしくなる【Ten Bells】",
+      "channel": "らっだぁ",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T09:00:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/g52nsOIDmAI/maxresdefault.jpg",
-      "views": 296783,
-      "url": "https://www.youtube.com/watch?v=g52nsOIDmAI"
+      "publishedAt": "2026-12-31T09:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/ShD3ObVBzms/maxresdefault.jpg",
+      "views": 504209,
+      "url": "https://www.youtube.com/watch?v=ShD3ObVBzms"
+    },
+    {
+      "id": "URfpOD4GvcA",
+      "title": "【祝2027年】２７コンボするまで絶対に終われない配信！！#パズドラ #shorts",
+      "channel": "ゆうこる/Yuukoru",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T16:43:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/URfpOD4GvcA/maxresdefault.jpg",
+      "views": 199103,
+      "url": "https://www.youtube.com/watch?v=URfpOD4GvcA"
+    },
+    {
+      "id": "rJ9DvXahEvM",
+      "title": "もしも序盤にナイスダマを完全強化してしまったらどうなる...！？【splatoon3】【爆速ゆっくり実況】#サイドオーダー",
+      "channel": "コブレッティ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/rJ9DvXahEvM/maxresdefault.jpg",
+      "views": 69689,
+      "url": "https://www.youtube.com/watch?v=rJ9DvXahEvM"
+    },
+    {
+      "id": "aAzmU-np1LU",
+      "title": "日本の田舎でGTAを作る【Part7】",
+      "channel": "たのさばさん【ゲーム解説】",
+      "category": "People & Blogs",
+      "publishedAt": "2027-01-01T09:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/aAzmU-np1LU/maxresdefault.jpg",
+      "views": 78231,
+      "url": "https://www.youtube.com/watch?v=aAzmU-np1LU"
     },
     {
       "id": "8hPYjLTP2JA",
@@ -939,98 +879,8 @@
       "category": "Gaming",
       "publishedAt": "2026-12-31T15:00:37Z",
       "thumbnail": "https://i.ytimg.com/vi/8hPYjLTP2JA/maxresdefault.jpg",
-      "views": 236642,
+      "views": 255840,
       "url": "https://www.youtube.com/watch?v=8hPYjLTP2JA"
-    },
-    {
-      "id": "_23kLTl0cd8",
-      "title": "【最新】最強ペレ登場！ルンメニゲも最強！激熱お正月ガチャきた！このガチャ引くべき？選手評価＆レべマ能力まで徹底解説！【eFootball,イーフットボール,イーフト,ベッケン】",
-      "channel": "ちょぶり【イーフト解説】",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T16:34:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/_23kLTl0cd8/maxresdefault.jpg",
-      "views": 228444,
-      "url": "https://www.youtube.com/watch?v=_23kLTl0cd8"
-    },
-    {
-      "id": "1QmZn0Fp5fI",
-      "title": "新春VALORANT紅白戦やります!!!【Fortnite/フォートナイト】",
-      "channel": "こよた",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T15:50:53Z",
-      "thumbnail": "https://i.ytimg.com/vi/1QmZn0Fp5fI/maxresdefault.jpg",
-      "views": 129246,
-      "url": "https://www.youtube.com/watch?v=1QmZn0Fp5fI"
-    },
-    {
-      "id": "_Gf8FGg4Uhc",
-      "title": "ストローだけで海の水を飲みつくすゲームが面白い！🏖『 Drink The Ocean 』",
-      "channel": "ちろぴの",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T09:00:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/_Gf8FGg4Uhc/maxresdefault.jpg",
-      "views": 372483,
-      "url": "https://www.youtube.com/watch?v=_Gf8FGg4Uhc"
-    },
-    {
-      "id": "OciAluOD2s4",
-      "title": "[Limbus Company - PV] Chapter 10.5 -  Raindrops Keep Falling on My Head / 신규 외형 투영",
-      "channel": "ProjectMoon Official",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:00:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/OciAluOD2s4/maxresdefault.jpg",
-      "views": 492682,
-      "url": "https://www.youtube.com/watch?v=OciAluOD2s4"
-    },
-    {
-      "id": "Djss9VDrjCY",
-      "title": "【これ大空警察で出し忘れてた】自分の動画でも大爆笑！弁当から景品狙い!?動画内のスバルとWツッコミなもはや参加してる新感覚同時視聴で皆を笑顔にする裏話付きスバルのゆくホロくるホロまとめ【大空スバル】",
-      "channel": "ホロ番長",
-      "category": "Entertainment",
-      "publishedAt": "2026-12-31T23:22:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/Djss9VDrjCY/maxresdefault.jpg",
-      "views": 76808,
-      "url": "https://www.youtube.com/watch?v=Djss9VDrjCY"
-    },
-    {
-      "id": "6oo4_QZh_EA",
-      "title": "2026年最高の瞬間！2時間スペシャル",
-      "channel": "葉ちゅべ",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T09:00:18Z",
-      "thumbnail": "https://i.ytimg.com/vi/6oo4_QZh_EA/maxresdefault.jpg",
-      "views": 386955,
-      "url": "https://www.youtube.com/watch?v=6oo4_QZh_EA"
-    },
-    {
-      "id": "v2k14sGQ4HE",
-      "title": "化物を見抜け！【最後のエレベーター】THE LAST ELEVATOR",
-      "channel": "アガレス F. カルパナンテ ハムスター大好き系Vtuber🐹",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T17:38:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/v2k14sGQ4HE/maxresdefault.jpg",
-      "views": 282821,
-      "url": "https://www.youtube.com/watch?v=v2k14sGQ4HE"
-    },
-    {
-      "id": "EnoEf-kzeBs",
-      "title": "加藤純一キラーでサバイバー大効かせ！2026年総まとめ",
-      "channel": "加藤純一切り抜き集",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T05:09:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/EnoEf-kzeBs/maxresdefault.jpg",
-      "views": 83587,
-      "url": "https://www.youtube.com/watch?v=EnoEf-kzeBs"
-    },
-    {
-      "id": "8ML5D3GCtgY",
-      "title": "【一撃おみくじ】何も考えずに一撃必殺技だけを撃ちまくれば、全員一撃で倒して勝てるので最強説【ポケモンチャンピオンズ】【ゆっくり実況】",
-      "channel": "しぇいどch",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:00:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/8ML5D3GCtgY/maxresdefault.jpg",
-      "views": 71826,
-      "url": "https://www.youtube.com/watch?v=8ML5D3GCtgY"
     },
     {
       "id": "lNSQKnPhzj4",
@@ -1039,8 +889,88 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T11:28:40Z",
       "thumbnail": "https://i.ytimg.com/vi/lNSQKnPhzj4/maxresdefault.jpg",
-      "views": 132977,
+      "views": 158776,
       "url": "https://www.youtube.com/watch?v=lNSQKnPhzj4"
+    },
+    {
+      "id": "wJucq5sGT7E",
+      "title": "【 バイオハザード レクイエム 】完全初見！新年からやりますか・・・【鷹嶺ルイ/ホロライブ】※ネタバレ注意",
+      "channel": "Lui ch. 鷹嶺ルイ - holoX -",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:21:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/wJucq5sGT7E/maxresdefault.jpg",
+      "views": 459456,
+      "url": "https://www.youtube.com/watch?v=wJucq5sGT7E"
+    },
+    {
+      "id": "sQ-tslGeRQA",
+      "title": "★★★ 2027の運試しハードコアマイクラ!! ★★★",
+      "channel": "Okayu Ch. 猫又おかゆ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T23:53:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/sQ-tslGeRQA/maxresdefault.jpg",
+      "views": 810103,
+      "url": "https://www.youtube.com/watch?v=sQ-tslGeRQA"
+    },
+    {
+      "id": "HYXWGa4kZe4",
+      "title": "【公式】「ポケモンサウンドコレクション」（第77回NHK紅白歌合戦）",
+      "channel": "ポケモン公式YouTubeチャンネル",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T14:00:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/HYXWGa4kZe4/maxresdefault.jpg",
+      "views": 766551,
+      "url": "https://www.youtube.com/watch?v=HYXWGa4kZe4"
+    },
+    {
+      "id": "pZB6M-0xl4I",
+      "title": "【ゆっくり開けてください】化物を絶対に入れるな #shorts #ゆっくり開けてください  #ゲーム実況",
+      "channel": "かえるてんぐ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:53:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/pZB6M-0xl4I/maxresdefault.jpg",
+      "views": 631386,
+      "url": "https://www.youtube.com/watch?v=pZB6M-0xl4I"
+    },
+    {
+      "id": "EnoEf-kzeBs",
+      "title": "加藤純一キラーでサバイバー大効かせ！2026年総まとめ",
+      "channel": "加藤純一切り抜き集",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T05:09:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/EnoEf-kzeBs/maxresdefault.jpg",
+      "views": 92092,
+      "url": "https://www.youtube.com/watch?v=EnoEf-kzeBs"
+    },
+    {
+      "id": "8hhVTRoBTu0",
+      "title": "【FGO】蒼崎橙子ガチャ＆性能検証！ヤバすぎるガチャ結果がヤバいと話題に",
+      "channel": "こやはん",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T19:40:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/8hhVTRoBTu0/maxresdefault.jpg",
+      "views": 263993,
+      "url": "https://www.youtube.com/watch?v=8hhVTRoBTu0"
+    },
+    {
+      "id": "g52nsOIDmAI",
+      "title": "【前編】正月だしプライドを賭けて色んな格ゲーで5番勝負してみた【スト6・カワノ】",
+      "channel": "カワノKawano",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T09:00:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/g52nsOIDmAI/maxresdefault.jpg",
+      "views": 301016,
+      "url": "https://www.youtube.com/watch?v=g52nsOIDmAI"
+    },
+    {
+      "id": "Djss9VDrjCY",
+      "title": "【これ大空警察で出し忘れてた】自分の動画でも大爆笑！弁当から景品狙い!?動画内のスバルとWツッコミなもはや参加してる新感覚同時視聴で皆を笑顔にする裏話付きスバルのゆくホロくるホロまとめ【大空スバル】",
+      "channel": "ホロ番長",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-31T23:22:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/Djss9VDrjCY/maxresdefault.jpg",
+      "views": 82079,
+      "url": "https://www.youtube.com/watch?v=Djss9VDrjCY"
     },
     {
       "id": "iRobHN9Bvy0",
@@ -1049,18 +979,58 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T08:58:15Z",
       "thumbnail": "https://i.ytimg.com/vi/iRobHN9Bvy0/maxresdefault.jpg",
-      "views": 57320,
+      "views": 63701,
       "url": "https://www.youtube.com/watch?v=iRobHN9Bvy0"
     },
     {
-      "id": "MUM1aoB_Ydg",
-      "title": "ぷにぷに 「新年早々虹4個事件!!!」フリーレンコラボガシャ正月に引いた結果www【妖怪ウォッチぷにぷに】   Yo-kai Watch  part1938とーまゲーム",
-      "channel": "とーまゲーム",
+      "id": "_Gf8FGg4Uhc",
+      "title": "ストローだけで海の水を飲みつくすゲームが面白い！🏖『 Drink The Ocean 』",
+      "channel": "ちろぴの",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T10:15:56Z",
-      "thumbnail": "https://i.ytimg.com/vi/MUM1aoB_Ydg/maxresdefault.jpg",
-      "views": 69714,
-      "url": "https://www.youtube.com/watch?v=MUM1aoB_Ydg"
+      "publishedAt": "2026-12-31T09:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/_Gf8FGg4Uhc/maxresdefault.jpg",
+      "views": 380143,
+      "url": "https://www.youtube.com/watch?v=_Gf8FGg4Uhc"
+    },
+    {
+      "id": "1QmZn0Fp5fI",
+      "title": "新春VALORANT紅白戦やります!!!【Fortnite/フォートナイト】",
+      "channel": "こよた",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T15:50:53Z",
+      "thumbnail": "https://i.ytimg.com/vi/1QmZn0Fp5fI/maxresdefault.jpg",
+      "views": 132428,
+      "url": "https://www.youtube.com/watch?v=1QmZn0Fp5fI"
+    },
+    {
+      "id": "_23kLTl0cd8",
+      "title": "【最新】最強ペレ登場！ルンメニゲも最強！激熱お正月ガチャきた！このガチャ引くべき？選手評価＆レべマ能力まで徹底解説！【eFootball,イーフットボール,イーフト,ベッケン】",
+      "channel": "ちょぶり【イーフト解説】",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T16:34:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/_23kLTl0cd8/maxresdefault.jpg",
+      "views": 230305,
+      "url": "https://www.youtube.com/watch?v=_23kLTl0cd8"
+    },
+    {
+      "id": "8ML5D3GCtgY",
+      "title": "【一撃おみくじ】何も考えずに一撃必殺技だけを撃ちまくれば、全員一撃で倒して勝てるので最強説【ポケモンチャンピオンズ】【ゆっくり実況】",
+      "channel": "しぇいどch",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:00:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/8ML5D3GCtgY/maxresdefault.jpg",
+      "views": 79725,
+      "url": "https://www.youtube.com/watch?v=8ML5D3GCtgY"
+    },
+    {
+      "id": "6oo4_QZh_EA",
+      "title": "2026年最高の瞬間！2時間スペシャル",
+      "channel": "葉ちゅべ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T09:00:18Z",
+      "thumbnail": "https://i.ytimg.com/vi/6oo4_QZh_EA/maxresdefault.jpg",
+      "views": 400503,
+      "url": "https://www.youtube.com/watch?v=6oo4_QZh_EA"
     },
     {
       "id": "UcRQwZ3F4kk",
@@ -1069,268 +1039,18 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T07:53:41Z",
       "thumbnail": "https://i.ytimg.com/vi/UcRQwZ3F4kk/maxresdefault.jpg",
-      "views": 177320,
+      "views": 215054,
       "url": "https://www.youtube.com/watch?v=UcRQwZ3F4kk"
     },
     {
-      "id": "77z_Jbqy8To",
-      "title": "最終日に不破湊への恨みが爆発する神楽めあに爆笑するSHAKA【VCR STORY】",
-      "channel": "SHAKAch",
+      "id": "OciAluOD2s4",
+      "title": "[Limbus Company - PV] Chapter 10.5 -  Raindrops Keep Falling on My Head / 신규 외형 투영",
+      "channel": "ProjectMoon Official",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T09:30:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/77z_Jbqy8To/maxresdefault.jpg",
-      "views": 280811,
-      "url": "https://www.youtube.com/watch?v=77z_Jbqy8To"
-    },
-    {
-      "id": "C6uX-sdICL4",
-      "title": "【モンスト】M4宮坊のサーティーン狙い新春超獣神祭ガチャ！神引きして今年はドパれるか!?",
-      "channel": "桜井宮坊馬場園のニューゲーマーチャンネル",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:00:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/C6uX-sdICL4/maxresdefault.jpg",
-      "views": 55859,
-      "url": "https://www.youtube.com/watch?v=C6uX-sdICL4"
-    },
-    {
-      "id": "f5DUK-eiLXY",
-      "title": "【新年初ドパ】命懸けのスロットゲー「CloverPit」でお年玉稼ぐのじゃ！【ホロライブ/熱千めら】",
-      "channel": "Mela Ch. 熱千めら‐ アソビ★まわり隊!",
-      "category": "People & Blogs",
-      "publishedAt": "2027-01-01T14:22:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/f5DUK-eiLXY/maxresdefault.jpg",
-      "views": 187682,
-      "url": "https://www.youtube.com/watch?v=f5DUK-eiLXY"
-    },
-    {
-      "id": "9TfAD-yoR5Y",
-      "title": "ゆらぎから涙のお礼電話がくるも、カードゲームの手を止めずに爆笑するけんき【VCR STORY / けんき切り抜き】",
-      "channel": "けんき",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T06:00:14Z",
-      "thumbnail": "https://i.ytimg.com/vi/9TfAD-yoR5Y/maxresdefault.jpg",
-      "views": 85957,
-      "url": "https://www.youtube.com/watch?v=9TfAD-yoR5Y"
-    },
-    {
-      "id": "uZOraXNPoMc",
-      "title": "天井すべき？年末年始レジェフェス総評 【グラブル】",
-      "channel": "田楽",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T04:25:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/uZOraXNPoMc/maxresdefault.jpg",
-      "views": 114674,
-      "url": "https://www.youtube.com/watch?v=uZOraXNPoMc"
-    },
-    {
-      "id": "jymOdOcfrVo",
-      "title": "【妖怪ウォッチ】ゲームのお金が現実に！？そんな夢がかなうみたいなので敵を倒してお金を稼ぎまくれ！！！",
-      "channel": "なごまる",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:34:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/jymOdOcfrVo/maxresdefault.jpg",
-      "views": 42009,
-      "url": "https://www.youtube.com/watch?v=jymOdOcfrVo"
-    },
-    {
-      "id": "jdszh6BENJw",
-      "title": "【超極ネコ祭開催！新限定キャラ登場】幼獣アル / 神獣アルミス 性能紹介　【にゃんこ大戦争】",
-      "channel": "7 / しち",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T16:34:02Z",
-      "thumbnail": "https://i.ytimg.com/vi/jdszh6BENJw/maxresdefault.jpg",
-      "views": 308222,
-      "url": "https://www.youtube.com/watch?v=jdszh6BENJw"
-    },
-    {
-      "id": "j6jNAKivOAY",
-      "title": "【昨年と段違い】正月ガチャの評価とオススメ育成を解説【イーフトアプリ2027】",
-      "channel": "メロンパン（ゲーム実況）",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T11:34:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/j6jNAKivOAY/maxresdefault.jpg",
-      "views": 50713,
-      "url": "https://www.youtube.com/watch?v=j6jNAKivOAY"
-    },
-    {
-      "id": "9a3Veeaqu84",
-      "title": "【モンスト】新限定『サーティーン』！オーブ１０００個は甘えでした《新春超獣神祭》【ろあ】",
-      "channel": "ろあのゲームチャンネル♪",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T04:49:50Z",
-      "thumbnail": "https://i.ytimg.com/vi/9a3Veeaqu84/maxresdefault.jpg",
-      "views": 89855,
-      "url": "https://www.youtube.com/watch?v=9a3Veeaqu84"
-    },
-    {
-      "id": "b-FOWjeXSSs",
-      "title": "覚醒ツルギ、ヘリデビュー戦で警察を追い返し銀行で3タテしてしまう【VCR STORY】",
-      "channel": "柊ツルギ / Hiiragi Tsurugi",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T10:20:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/b-FOWjeXSSs/maxresdefault.jpg",
-      "views": 43836,
-      "url": "https://www.youtube.com/watch?v=b-FOWjeXSSs"
-    },
-    {
-      "id": "RTECaObptYQ",
-      "title": "モンストカウントダウン 2026⇒2027 -ENCORE-【モンスト公式】",
-      "channel": "モンスト（モンスターストライク）公式",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T15:25:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/RTECaObptYQ/maxresdefault.jpg",
-      "views": 600510,
-      "url": "https://www.youtube.com/watch?v=RTECaObptYQ"
-    },
-    {
-      "id": "PZjnY44365I",
-      "title": "大晦日10連勝チャレンジ、最後の1戦でまさかの結末を迎えるPeace【APEX】",
-      "channel": "Peace Apex",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T00:00:16Z",
-      "thumbnail": "https://i.ytimg.com/vi/PZjnY44365I/maxresdefault.jpg",
-      "views": 90707,
-      "url": "https://www.youtube.com/watch?v=PZjnY44365I"
-    },
-    {
-      "id": "clo3b9S9MmE",
-      "title": "史上最高傑作と称賛された神ゲー『 ゼルダの伝説 時のオカリナ 』#7 END",
-      "channel": "キヨ。",
-      "category": "Gaming",
-      "publishedAt": "2026-12-30T08:30:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/clo3b9S9MmE/maxresdefault.jpg",
-      "views": 1322360,
-      "url": "https://www.youtube.com/watch?v=clo3b9S9MmE"
-    },
-    {
-      "id": "nZTiMstOzlQ",
-      "title": "【縦型配信】IQ143の天才IGLが遂にソロコンペデビュー！",
-      "channel": "とち丸ちゃん【毎日19時配信】",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T21:16:48Z",
-      "thumbnail": "https://i.ytimg.com/vi/nZTiMstOzlQ/maxresdefault.jpg?v=6b377590",
-      "views": 267578,
-      "url": "https://www.youtube.com/watch?v=nZTiMstOzlQ"
-    },
-    {
-      "id": "goBud-ULFgc",
-      "title": "国の言う通りに生きた男に用意された結末が・・・。圧倒的評価が高い海外ゲーが想像を超えていた【鬱ゲー】【Beholder】",
-      "channel": "良作鬱ゲーサークル【ゆっくり解説】",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/goBud-ULFgc/maxresdefault.jpg",
-      "views": 42755,
-      "url": "https://www.youtube.com/watch?v=goBud-ULFgc"
-    },
-    {
-      "id": "pN8_zPj39t4",
-      "title": "第7期TOPANGA CHAMPIONSHIP【FINAL STAGE｜DAY1】",
-      "channel": "TOPANGA",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:00:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/pN8_zPj39t4/maxresdefault.jpg",
-      "views": 164564,
-      "url": "https://www.youtube.com/watch?v=pN8_zPj39t4"
-    },
-    {
-      "id": "zbPeYapekF0",
-      "title": "【第１夜】EIKOのバイオハザード5 ぶっ続けスペシャル！【作業用】",
-      "channel": "狩野英孝【公式チャンネル】EIKO!GO!!",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T15:00:08Z",
-      "thumbnail": "https://i.ytimg.com/vi/zbPeYapekF0/maxresdefault.jpg",
-      "views": 557310,
-      "url": "https://www.youtube.com/watch?v=zbPeYapekF0"
-    },
-    {
-      "id": "u9WSfc1qFbE",
-      "title": "アローアローに継ぐ広告のアレをついに見つけたｗｗ【Last Warzone】",
-      "channel": "しんじさん",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T07:44:00Z",
-      "thumbnail": "https://i.ytimg.com/vi/u9WSfc1qFbE/maxresdefault.jpg",
-      "views": 42255,
-      "url": "https://www.youtube.com/watch?v=u9WSfc1qFbE"
-    },
-    {
-      "id": "hgV6KjUn0Mo",
-      "title": "【ジージェネエターナル】Gレコの開発機が強過ぎる! SP化SSP化おすすめランキング デスティニーガンダムspecⅡ GセルフPパック　 Gジェネエターナル Gジェネ　エターナル EXPERT",
-      "channel": "ぜろチュー",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:19:55Z",
-      "thumbnail": "https://i.ytimg.com/vi/hgV6KjUn0Mo/maxresdefault.jpg",
-      "views": 83652,
-      "url": "https://www.youtube.com/watch?v=hgV6KjUn0Mo"
-    },
-    {
-      "id": "VRqU2UUSnAk",
-      "title": "【#ホロドリ】お正月に深夜ポカジャンタイム！！【ホロライブ/夏色まつり】",
-      "channel": "Matsuri Channel 夏色まつり",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T15:07:05Z",
-      "thumbnail": "https://i.ytimg.com/vi/VRqU2UUSnAk/maxresdefault.jpg",
-      "views": 121584,
-      "url": "https://www.youtube.com/watch?v=VRqU2UUSnAk"
-    },
-    {
-      "id": "7lISVOLJD1I",
-      "title": "【生放送】2026年を振り返るカウントダウン雑談「ゆくドコくるドコ２０２６」",
-      "channel": "ドコムスチャンネル",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T19:20:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/7lISVOLJD1I/maxresdefault.jpg",
-      "views": 346431,
-      "url": "https://www.youtube.com/watch?v=7lISVOLJD1I"
-    },
-    {
-      "id": "O2RZNkBIxI0",
-      "title": "【火がついた車でルシア迎えに行ったら】GTA6ゼロキル縛り攻略#2",
-      "channel": "ジャモジャムのゲーム実況!（jamojam）",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:00:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/O2RZNkBIxI0/maxresdefault.jpg",
-      "views": 49668,
-      "url": "https://www.youtube.com/watch?v=O2RZNkBIxI0"
-    },
-    {
-      "id": "MP8Zv7eZ6NE",
-      "title": "【小人になるマイクラ】トイレに隠れろ！悪ガキ巨人の部屋の中に勝手に住み着いてみた結果！？(#ぴこみんず)秘密基地 バレるな！",
-      "channel": "【 ぴこみんず 】",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:00:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/MP8Zv7eZ6NE/maxresdefault.jpg",
-      "views": 59760,
-      "url": "https://www.youtube.com/watch?v=MP8Zv7eZ6NE"
-    },
-    {
-      "id": "T3Iap0_Kb9s",
-      "title": "【#モンスト】無課金オーブでサーティーン運極配信🍀毎年恒例イベントきました。365日の我慢が報われます【#Vtuber 】【#モンスターストライク 】",
-      "channel": "なっちゃんねる ",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T15:54:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/T3Iap0_Kb9s/maxresdefault.jpg",
-      "views": 204935,
-      "url": "https://www.youtube.com/watch?v=T3Iap0_Kb9s"
-    },
-    {
-      "id": "YCz6XYtOfCs",
-      "title": "【 ゼルダの伝説 ブレス オブ ザ ワイルド #1 】ついにブレワイの世界へ！新しい冒険だああああああああああ【 にじさんじ所属 ／ 石神のぞみ 】",
-      "channel": "石神のぞみ / Ishigami Nozomi【にじさんじ】",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T15:42:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/YCz6XYtOfCs/maxresdefault.jpg",
-      "views": 600980,
-      "url": "https://www.youtube.com/watch?v=YCz6XYtOfCs"
-    },
-    {
-      "id": "RS-PvNSVKC8",
-      "title": "10億個のレモンを搾るのが途方もなさ過ぎて発狂ですww 【Too Many Lemons】",
-      "channel": "そらね",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T09:00:30Z",
-      "thumbnail": "https://i.ytimg.com/vi/RS-PvNSVKC8/maxresdefault.jpg",
-      "views": 270844,
-      "url": "https://www.youtube.com/watch?v=RS-PvNSVKC8"
+      "publishedAt": "2027-01-01T10:00:10Z",
+      "thumbnail": "https://i.ytimg.com/vi/OciAluOD2s4/maxresdefault.jpg",
+      "views": 553125,
+      "url": "https://www.youtube.com/watch?v=OciAluOD2s4"
     },
     {
       "id": "2-G8Vqi5T5Q",
@@ -1339,48 +1059,288 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T14:13:17Z",
       "thumbnail": "https://i.ytimg.com/vi/2-G8Vqi5T5Q/maxresdefault.jpg",
-      "views": 39717,
+      "views": 65441,
       "url": "https://www.youtube.com/watch?v=2-G8Vqi5T5Q"
     },
     {
-      "id": "NTwcmtNT1Rk",
-      "title": "【メロちょま視点】リモーネ先生 VS ルンルン まとめ【VCR STORY】 #shorts #ルンルン #メロコ #リモーネ先生 #るんちょま #にじさんじ #切り抜き",
-      "channel": "ルンルンのぽんぽん",
+      "id": "goBud-ULFgc",
+      "title": "国の言う通りに生きた男に用意された結末が・・・。圧倒的評価が高い海外ゲーが想像を超えていた【鬱ゲー】【Beholder】",
+      "channel": "良作鬱ゲーサークル【ゆっくり解説】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/goBud-ULFgc/maxresdefault.jpg",
+      "views": 53668,
+      "url": "https://www.youtube.com/watch?v=goBud-ULFgc"
+    },
+    {
+      "id": "MUM1aoB_Ydg",
+      "title": "ぷにぷに 「新年早々虹4個事件!!!」フリーレンコラボガシャ正月に引いた結果www【妖怪ウォッチぷにぷに】   Yo-kai Watch  part1938とーまゲーム",
+      "channel": "とーまゲーム",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:15:56Z",
+      "thumbnail": "https://i.ytimg.com/vi/MUM1aoB_Ydg/maxresdefault.jpg",
+      "views": 74307,
+      "url": "https://www.youtube.com/watch?v=MUM1aoB_Ydg"
+    },
+    {
+      "id": "C6uX-sdICL4",
+      "title": "【モンスト】M4宮坊のサーティーン狙い新春超獣神祭ガチャ！神引きして今年はドパれるか!?",
+      "channel": "桜井宮坊馬場園のニューゲーマーチャンネル",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:00:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/C6uX-sdICL4/maxresdefault.jpg",
+      "views": 61322,
+      "url": "https://www.youtube.com/watch?v=C6uX-sdICL4"
+    },
+    {
+      "id": "v2k14sGQ4HE",
+      "title": "化物を見抜け！【最後のエレベーター】THE LAST ELEVATOR",
+      "channel": "アガレス F. カルパナンテ ハムスター大好き系Vtuber🐹",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T17:38:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/v2k14sGQ4HE/maxresdefault.jpg",
+      "views": 282878,
+      "url": "https://www.youtube.com/watch?v=v2k14sGQ4HE"
+    },
+    {
+      "id": "b-FOWjeXSSs",
+      "title": "覚醒ツルギ、ヘリデビュー戦で警察を追い返し銀行で3タテしてしまう【VCR STORY】",
+      "channel": "柊ツルギ / Hiiragi Tsurugi",
       "category": "Entertainment",
-      "publishedAt": "2026-12-31T22:13:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/NTwcmtNT1Rk/maxresdefault.jpg",
-      "views": 95932,
-      "url": "https://www.youtube.com/watch?v=NTwcmtNT1Rk"
+      "publishedAt": "2027-01-01T10:20:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/b-FOWjeXSSs/maxresdefault.jpg",
+      "views": 50875,
+      "url": "https://www.youtube.com/watch?v=b-FOWjeXSSs"
     },
     {
-      "id": "wv7yCXgqe8E",
-      "title": "元日にマリメガチ勢はいないはずだから10連勝する",
-      "channel": "しゅうゲームズ",
+      "id": "j6jNAKivOAY",
+      "title": "【昨年と段違い】正月ガチャの評価とオススメ育成を解説【イーフトアプリ2027】",
+      "channel": "メロンパン（ゲーム実況）",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T04:15:22Z",
-      "thumbnail": "https://i.ytimg.com/vi/wv7yCXgqe8E/maxresdefault.jpg",
-      "views": 86601,
-      "url": "https://www.youtube.com/watch?v=wv7yCXgqe8E"
+      "publishedAt": "2027-01-01T11:34:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/j6jNAKivOAY/maxresdefault.jpg",
+      "views": 58144,
+      "url": "https://www.youtube.com/watch?v=j6jNAKivOAY"
     },
     {
-      "id": "LsxsnPbg8yQ",
-      "title": "【ツムツム】三が日セレボ2日目はこのツム狙え！！激熱すぎる2日目厳選ランキング！！当たり枠が多すぎる！！！",
-      "channel": "KOSEI@ツムツム",
+      "id": "77z_Jbqy8To",
+      "title": "最終日に不破湊への恨みが爆発する神楽めあに爆笑するSHAKA【VCR STORY】",
+      "channel": "SHAKAch",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T09:20:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/LsxsnPbg8yQ/maxresdefault.jpg",
-      "views": 60772,
-      "url": "https://www.youtube.com/watch?v=LsxsnPbg8yQ"
+      "publishedAt": "2026-12-31T09:30:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/77z_Jbqy8To/maxresdefault.jpg",
+      "views": 286498,
+      "url": "https://www.youtube.com/watch?v=77z_Jbqy8To"
     },
     {
-      "id": "z2PW2yFf44A",
-      "title": "【タルコフ】知識ゼロ【小柳ロウ/にじさんじ】",
-      "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "id": "uZOraXNPoMc",
+      "title": "天井すべき？年末年始レジェフェス総評 【グラブル】",
+      "channel": "田楽",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T18:20:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/z2PW2yFf44A/maxresdefault.jpg",
-      "views": 223153,
-      "url": "https://www.youtube.com/watch?v=z2PW2yFf44A"
+      "publishedAt": "2027-01-01T04:25:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/uZOraXNPoMc/maxresdefault.jpg",
+      "views": 119563,
+      "url": "https://www.youtube.com/watch?v=uZOraXNPoMc"
+    },
+    {
+      "id": "HeXJ__YjkzU",
+      "title": "元日も ぽこ あ ポケモンやろうぜ！！！④",
+      "channel": "すぎる",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T20:37:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/HeXJ__YjkzU/maxresdefault.jpg",
+      "views": 89937,
+      "url": "https://www.youtube.com/watch?v=HeXJ__YjkzU"
+    },
+    {
+      "id": "9TfAD-yoR5Y",
+      "title": "ゆらぎから涙のお礼電話がくるも、カードゲームの手を止めずに爆笑するけんき【VCR STORY / けんき切り抜き】",
+      "channel": "けんき",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T06:00:14Z",
+      "thumbnail": "https://i.ytimg.com/vi/9TfAD-yoR5Y/maxresdefault.jpg",
+      "views": 92641,
+      "url": "https://www.youtube.com/watch?v=9TfAD-yoR5Y"
+    },
+    {
+      "id": "hgV6KjUn0Mo",
+      "title": "【ジージェネエターナル】Gレコの開発機が強過ぎる! SP化SSP化おすすめランキング デスティニーガンダムspecⅡ GセルフPパック　 Gジェネエターナル Gジェネ　エターナル EXPERT",
+      "channel": "ぜろチュー",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:19:55Z",
+      "thumbnail": "https://i.ytimg.com/vi/hgV6KjUn0Mo/maxresdefault.jpg",
+      "views": 95643,
+      "url": "https://www.youtube.com/watch?v=hgV6KjUn0Mo"
+    },
+    {
+      "id": "jymOdOcfrVo",
+      "title": "【妖怪ウォッチ】ゲームのお金が現実に！？そんな夢がかなうみたいなので敵を倒してお金を稼ぎまくれ！！！",
+      "channel": "なごまる",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T08:34:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/jymOdOcfrVo/maxresdefault.jpg",
+      "views": 46701,
+      "url": "https://www.youtube.com/watch?v=jymOdOcfrVo"
+    },
+    {
+      "id": "u9WSfc1qFbE",
+      "title": "アローアローに継ぐ広告のアレをついに見つけたｗｗ【Last Warzone】",
+      "channel": "しんじさん",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T07:44:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/u9WSfc1qFbE/maxresdefault.jpg",
+      "views": 55074,
+      "url": "https://www.youtube.com/watch?v=u9WSfc1qFbE"
+    },
+    {
+      "id": "PZjnY44365I",
+      "title": "【前編】大晦日10連勝チャレンジ、最後の1戦でまさかの結末を迎えるPeace【APEX】",
+      "channel": "Peace Apex",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T00:00:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/PZjnY44365I/maxresdefault.jpg",
+      "views": 97521,
+      "url": "https://www.youtube.com/watch?v=PZjnY44365I"
+    },
+    {
+      "id": "s7-6O00Nxqg",
+      "title": "あけましておめでとうランク【Apex Legends】",
+      "channel": "tttcheekyttt",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T18:35:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/s7-6O00Nxqg/maxresdefault.jpg",
+      "views": 104852,
+      "url": "https://www.youtube.com/watch?v=s7-6O00Nxqg"
+    },
+    {
+      "id": "9a3Veeaqu84",
+      "title": "【モンスト】新限定『サーティーン』！オーブ１０００個は甘えでした《新春超獣神祭》【ろあ】",
+      "channel": "ろあのゲームチャンネル♪",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T04:49:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/9a3Veeaqu84/maxresdefault.jpg",
+      "views": 95748,
+      "url": "https://www.youtube.com/watch?v=9a3Veeaqu84"
+    },
+    {
+      "id": "hiO3avxy6mI",
+      "title": "#10【 ポケモンZA 】あけおめ2027🎍🌙 色違いボルケニオン目指して今日も走る【小清水 透 / にじさんじ】",
+      "channel": "小清水 透 / Koshimizu Toru【にじさんじ】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T22:58:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/hiO3avxy6mI/maxresdefault.jpg",
+      "views": 196144,
+      "url": "https://www.youtube.com/watch?v=hiO3avxy6mI"
+    },
+    {
+      "id": "f5DUK-eiLXY",
+      "title": "【新年初ドパ】命懸けのスロットゲー「CloverPit」でお年玉稼ぐのじゃ！【ホロライブ/熱千めら】",
+      "channel": "Mela Ch. 熱千めら‐ アソビ★まわり隊!",
+      "category": "People & Blogs",
+      "publishedAt": "2027-01-01T14:22:50Z",
+      "thumbnail": "https://i.ytimg.com/vi/f5DUK-eiLXY/maxresdefault.jpg",
+      "views": 193195,
+      "url": "https://www.youtube.com/watch?v=f5DUK-eiLXY"
+    },
+    {
+      "id": "zbPeYapekF0",
+      "title": "【第１夜】EIKOのバイオハザード5 ぶっ続けスペシャル！【作業用】",
+      "channel": "狩野英孝【公式チャンネル】EIKO!GO!!",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T15:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/zbPeYapekF0/maxresdefault.jpg",
+      "views": 571782,
+      "url": "https://www.youtube.com/watch?v=zbPeYapekF0"
+    },
+    {
+      "id": "O2RZNkBIxI0",
+      "title": "【火がついた車でルシア迎えに行ったら】GTA6ゼロキル縛り攻略#2",
+      "channel": "ジャモジャムのゲーム実況!（jamojam）",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:00:31Z",
+      "thumbnail": "https://i.ytimg.com/vi/O2RZNkBIxI0/maxresdefault.jpg",
+      "views": 55620,
+      "url": "https://www.youtube.com/watch?v=O2RZNkBIxI0"
+    },
+    {
+      "id": "jvZVEuKZYPM",
+      "title": "新春サーティーンが出るか俺の財布が〇ぬかの戦い　#モンスト",
+      "channel": "ななし",
+      "category": "People & Blogs",
+      "publishedAt": "2027-01-01T20:16:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/jvZVEuKZYPM/maxresdefault.jpg",
+      "views": 87568,
+      "url": "https://www.youtube.com/watch?v=jvZVEuKZYPM"
+    },
+    {
+      "id": "clo3b9S9MmE",
+      "title": "史上最高傑作と称賛された神ゲー『 ゼルダの伝説 時のオカリナ 』#7 END",
+      "channel": "キヨ。",
+      "category": "Gaming",
+      "publishedAt": "2026-12-30T08:30:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/clo3b9S9MmE/maxresdefault.jpg",
+      "views": 1350277,
+      "url": "https://www.youtube.com/watch?v=clo3b9S9MmE"
+    },
+    {
+      "id": "jdszh6BENJw",
+      "title": "【超極ネコ祭開催！新限定キャラ登場】幼獣アル / 神獣アルミス 性能紹介　【にゃんこ大戦争】",
+      "channel": "7 / しち",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T16:34:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/jdszh6BENJw/maxresdefault.jpg",
+      "views": 312442,
+      "url": "https://www.youtube.com/watch?v=jdszh6BENJw"
+    },
+    {
+      "id": "MP8Zv7eZ6NE",
+      "title": "【小人になるマイクラ】トイレでかくれんぼ！悪ガキ巨人の部屋の中に勝手に住み着いてみた結果！？(#ぴこみんず)秘密基地 バレるな！",
+      "channel": "【 ぴこみんず 】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T08:00:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/MP8Zv7eZ6NE/maxresdefault.jpg",
+      "views": 64922,
+      "url": "https://www.youtube.com/watch?v=MP8Zv7eZ6NE"
+    },
+    {
+      "id": "Smt5KaTjlKI",
+      "title": "【ゆっくり開けてください】バケモノvs俺  #shorts",
+      "channel": "グライス",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T19:38:58Z",
+      "thumbnail": "https://i.ytimg.com/vi/Smt5KaTjlKI/maxresdefault.jpg",
+      "views": 239970,
+      "url": "https://www.youtube.com/watch?v=Smt5KaTjlKI"
+    },
+    {
+      "id": "pN8_zPj39t4",
+      "title": "第7期TOPANGA CHAMPIONSHIP【FINAL STAGE｜DAY1】",
+      "channel": "TOPANGA",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:00:06Z",
+      "thumbnail": "https://i.ytimg.com/vi/pN8_zPj39t4/maxresdefault.jpg",
+      "views": 171316,
+      "url": "https://www.youtube.com/watch?v=pN8_zPj39t4"
+    },
+    {
+      "id": "RTECaObptYQ",
+      "title": "モンストカウントダウン 2026⇒2027 -ENCORE-【モンスト公式】",
+      "channel": "モンスト（モンスターストライク）公式",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T15:25:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/RTECaObptYQ/maxresdefault.jpg",
+      "views": 601617,
+      "url": "https://www.youtube.com/watch?v=RTECaObptYQ"
+    },
+    {
+      "id": "nZTiMstOzlQ",
+      "title": "【縦型配信】IQ143の天才IGLが遂にソロコンペデビュー！",
+      "channel": "とち丸ちゃん【毎日19時配信】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T23:16:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/nZTiMstOzlQ/maxresdefault.jpg",
+      "views": 271722,
+      "url": "https://www.youtube.com/watch?v=nZTiMstOzlQ"
     },
     {
       "id": "8_NkHnaiDy8",
@@ -1389,48 +1349,8 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T09:00:29Z",
       "thumbnail": "https://i.ytimg.com/vi/8_NkHnaiDy8/maxresdefault.jpg",
-      "views": 55141,
+      "views": 66737,
       "url": "https://www.youtube.com/watch?v=8_NkHnaiDy8"
-    },
-    {
-      "id": "MktfmrO6idM",
-      "title": "【ELDEN RING】2027年、王の時代が始まる👑＃６【夢野あかり/ぶいすぽっ！】",
-      "channel": "夢野 あかり Yumeno Akari",
-      "category": "Entertainment",
-      "publishedAt": "2027-01-01T10:04:03Z",
-      "thumbnail": "https://i.ytimg.com/vi/MktfmrO6idM/maxresdefault.jpg",
-      "views": 338071,
-      "url": "https://www.youtube.com/watch?v=MktfmrO6idM"
-    },
-    {
-      "id": "D0RTtAJR_ys",
-      "title": "【DBTB】配信 連続でやっていいですか...??",
-      "channel": "かずのこチャンネル",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T16:50:39Z",
-      "thumbnail": "https://i.ytimg.com/vi/D0RTtAJR_ys/maxresdefault.jpg",
-      "views": 101496,
-      "url": "https://www.youtube.com/watch?v=D0RTtAJR_ys"
-    },
-    {
-      "id": "XsAgNa4CoV8",
-      "title": "【ネコあり】年末に｢侍戦術｣を編み出しクッパを抜刀するNX☆くさあん【切り抜き】【マリオカート ワールド】",
-      "channel": "NX☆くさあん",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T03:48:44Z",
-      "thumbnail": "https://i.ytimg.com/vi/XsAgNa4CoV8/maxresdefault.jpg",
-      "views": 74670,
-      "url": "https://www.youtube.com/watch?v=XsAgNa4CoV8"
-    },
-    {
-      "id": "WniH_8HABWQ",
-      "title": "『バトオペ２』ターンX！ミニチュアクローが優秀！高耐久×ナノスキン再生×ドレインの生存能力【機動戦士ガンダム バトルオペレーション２】『Gundam Battle Operation 2』新機体",
-      "channel": "オンドレヤス",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T04:18:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/WniH_8HABWQ/maxresdefault.jpg",
-      "views": 84278,
-      "url": "https://www.youtube.com/watch?v=WniH_8HABWQ"
     },
     {
       "id": "G3F_rR0k9nE",
@@ -1439,18 +1359,138 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T10:30:08Z",
       "thumbnail": "https://i.ytimg.com/vi/G3F_rR0k9nE/maxresdefault.jpg",
-      "views": 61112,
+      "views": 69137,
       "url": "https://www.youtube.com/watch?v=G3F_rR0k9nE"
     },
     {
-      "id": "wLTGtrTt_Pg",
-      "title": "【スマブラSP】原作最強のキャラは誰なのか？",
-      "channel": "ほうち国家",
+      "id": "LsxsnPbg8yQ",
+      "title": "【ツムツム】三が日セレボ2日目はこのツム狙え！！激熱すぎる2日目厳選ランキング！！当たり枠が多すぎる！！！",
+      "channel": "KOSEI@ツムツム",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T04:45:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/wLTGtrTt_Pg/maxresdefault.jpg",
-      "views": 28341,
-      "url": "https://www.youtube.com/watch?v=wLTGtrTt_Pg"
+      "publishedAt": "2027-01-01T09:20:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/LsxsnPbg8yQ/maxresdefault.jpg",
+      "views": 66377,
+      "url": "https://www.youtube.com/watch?v=LsxsnPbg8yQ"
+    },
+    {
+      "id": "Z2pc0nEiMDA",
+      "title": "🔴新年の管理者イベントで奇跡を起こす配信！限定キャラ全員配布！絶対に参加して！【ブレインロット】【フォートナイト】",
+      "channel": "お祭りくん",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T19:09:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/Z2pc0nEiMDA/maxresdefault.jpg",
+      "views": 58551,
+      "url": "https://www.youtube.com/watch?v=Z2pc0nEiMDA"
+    },
+    {
+      "id": "7lISVOLJD1I",
+      "title": "【生放送】2026年を振り返るカウントダウン雑談「ゆくドコくるドコ２０２６」",
+      "channel": "ドコムスチャンネル",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T19:20:42Z",
+      "thumbnail": "https://i.ytimg.com/vi/7lISVOLJD1I/maxresdefault.jpg",
+      "views": 350889,
+      "url": "https://www.youtube.com/watch?v=7lISVOLJD1I"
+    },
+    {
+      "id": "bUIrHw4l9NI",
+      "title": "焚き火に敗北して挫折したブレワイに3年ぶりにリベンジする石神【 ゼルダの伝説 ブレス オブ ザ ワイルド / 石神のぞみ #石神のぞみ切り抜き 】",
+      "channel": "石神のぞみ / Ishigami Nozomi【にじさんじ】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T03:25:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/bUIrHw4l9NI/maxresdefault.jpg",
+      "views": 147743,
+      "url": "https://www.youtube.com/watch?v=bUIrHw4l9NI"
+    },
+    {
+      "id": "ms8Mavwdnl0",
+      "title": "【ドラクエウォーク】高速討伐にもある程度対応!! 序盤ロマン砲付きのダークドレアム安定攻略!!【DQW】",
+      "channel": "NAITO Game Channel",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T11:15:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/ms8Mavwdnl0/maxresdefault.jpg",
+      "views": 40169,
+      "url": "https://www.youtube.com/watch?v=ms8Mavwdnl0"
+    },
+    {
+      "id": "NTwcmtNT1Rk",
+      "title": "【メロちょま視点】リモーネ先生 VS ルンルン まとめ【VCR STORY】 #shorts #ルンルン #メロコ #リモーネ先生 #るんちょま #にじさんじ #切り抜き",
+      "channel": "ルンルンのぽんぽん",
+      "category": "Entertainment",
+      "publishedAt": "2026-12-31T22:13:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/NTwcmtNT1Rk/maxresdefault.jpg",
+      "views": 102198,
+      "url": "https://www.youtube.com/watch?v=NTwcmtNT1Rk"
+    },
+    {
+      "id": "qLnpqDaR0IM",
+      "title": "【マイクラ】2027年ハードコアエンドラ討伐【ドズル社 / おらふくん】",
+      "channel": "おらふくん / ドズル社",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T15:38:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/qLnpqDaR0IM/maxresdefault.jpg",
+      "views": 107437,
+      "url": "https://www.youtube.com/watch?v=qLnpqDaR0IM"
+    },
+    {
+      "id": "wv7yCXgqe8E",
+      "title": "元日にマリメガチ勢はいないはずだから10連勝する",
+      "channel": "しゅうゲームズ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T04:15:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/wv7yCXgqe8E/maxresdefault.jpg",
+      "views": 91392,
+      "url": "https://www.youtube.com/watch?v=wv7yCXgqe8E"
+    },
+    {
+      "id": "VRqU2UUSnAk",
+      "title": "【#ホロドリ】お正月に深夜ポカジャンタイム！！【ホロライブ/夏色まつり】",
+      "channel": "Matsuri Channel 夏色まつり",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T15:07:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/VRqU2UUSnAk/maxresdefault.jpg",
+      "views": 128612,
+      "url": "https://www.youtube.com/watch?v=VRqU2UUSnAk"
+    },
+    {
+      "id": "RS-PvNSVKC8",
+      "title": "10億個のレモンを搾るのが途方もなさ過ぎて発狂ですww 【Too Many Lemons】",
+      "channel": "そらね",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T09:00:30Z",
+      "thumbnail": "https://i.ytimg.com/vi/RS-PvNSVKC8/maxresdefault.jpg",
+      "views": 277596,
+      "url": "https://www.youtube.com/watch?v=RS-PvNSVKC8"
+    },
+    {
+      "id": "tDJz32GS3qs",
+      "title": "【ブロスタ】緊急バランス調整来たwww環境最強キャラが全員弱体化でこれからどうなっちまうんだwwww【最新情報】【ガチバトル】",
+      "channel": "がん",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T16:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/tDJz32GS3qs/maxresdefault.jpg",
+      "views": 24823,
+      "url": "https://www.youtube.com/watch?v=tDJz32GS3qs"
+    },
+    {
+      "id": "T3Iap0_Kb9s",
+      "title": "【#モンスト】無課金オーブでサーティーン運極配信🍀毎年恒例イベントきました。365日の我慢が報われます【#Vtuber 】【#モンスターストライク 】",
+      "channel": "なっちゃんねる ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T15:54:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/T3Iap0_Kb9s/maxresdefault.jpg",
+      "views": 205939,
+      "url": "https://www.youtube.com/watch?v=T3Iap0_Kb9s"
+    },
+    {
+      "id": "pwI6QjTDU8I",
+      "title": "【クラロワ】新年からガチマルチ！大復活した最強クロスが楽しすぎてヤバいですww",
+      "channel": "むぎ",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T15:15:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/pwI6QjTDU8I/maxresdefault.jpg",
+      "views": 25904,
+      "url": "https://www.youtube.com/watch?v=pwI6QjTDU8I"
     },
     {
       "id": "a4awY6OI35o",
@@ -1459,28 +1499,58 @@
       "category": "Entertainment",
       "publishedAt": "2027-01-01T12:41:58Z",
       "thumbnail": "https://i.ytimg.com/vi/a4awY6OI35o/maxresdefault.jpg",
-      "views": 172249,
+      "views": 178315,
       "url": "https://www.youtube.com/watch?v=a4awY6OI35o"
     },
     {
-      "id": "gYrlWLm6XqE",
-      "title": "【VCR STORY】メロコ先輩をめぐりリモーネ先生と決闘するちょま/ダークルンルンな一面が出てリモ先を大煽りするちょま【ルンルン/にじさんじ切り抜き/狂蘭メロコ/リグゼ/天開司/GTA】",
-      "channel": "ルンルンを推したいのです【るんちょま切り抜き】",
+      "id": "Y9ZUYybSDzQ",
+      "title": "【パワフルプロ野球2026-2027】あけおめ！新年なので栄冠ナイン3年モードいくぞ！そろそろ優勝を・・・【ぶいすぽっ！ / 紡木こかげ】",
+      "channel": "紡木こかげ",
       "category": "Gaming",
-      "publishedAt": "2026-12-30T19:19:36Z",
-      "thumbnail": "https://i.ytimg.com/vi/gYrlWLm6XqE/maxresdefault.jpg",
-      "views": 492867,
-      "url": "https://www.youtube.com/watch?v=gYrlWLm6XqE"
+      "publishedAt": "2027-01-02T00:02:16Z",
+      "thumbnail": "https://i.ytimg.com/vi/Y9ZUYybSDzQ/maxresdefault.jpg",
+      "views": 262131,
+      "url": "https://www.youtube.com/watch?v=Y9ZUYybSDzQ"
     },
     {
-      "id": "gvYBQse5RFo",
-      "title": "【#2 ディエスイレの星墓】※今年の新春の性能についても少し語る。ギルティ/ロキシー編成など出回ってきたが、結局どの編成が一番やりやすい？各編成を数十回プレイした結果、あの編成に\"ガチパ更新\"しました",
-      "channel": "けーどらチャンネル",
+      "id": "WniH_8HABWQ",
+      "title": "『バトオペ２』ターンX！ミニチュアクローが優秀！高耐久×ナノスキン再生×ドレインの生存能力【機動戦士ガンダム バトルオペレーション２】『Gundam Battle Operation 2』新機体",
+      "channel": "オンドレヤス",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T07:25:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/gvYBQse5RFo/maxresdefault.jpg",
-      "views": 58860,
-      "url": "https://www.youtube.com/watch?v=gvYBQse5RFo"
+      "publishedAt": "2027-01-01T04:18:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/WniH_8HABWQ/maxresdefault.jpg",
+      "views": 88426,
+      "url": "https://www.youtube.com/watch?v=WniH_8HABWQ"
+    },
+    {
+      "id": "wLTGtrTt_Pg",
+      "title": "【スマブラSP】原作最強のキャラは誰なのか？",
+      "channel": "ほうち国家",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T04:45:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/wLTGtrTt_Pg/maxresdefault.jpg",
+      "views": 31184,
+      "url": "https://www.youtube.com/watch?v=wLTGtrTt_Pg"
+    },
+    {
+      "id": "XsAgNa4CoV8",
+      "title": "【ネコあり】年末に｢侍戦術｣を編み出しクッパを抜刀するNX☆くさあん【切り抜き】【マリオカート ワールド】",
+      "channel": "NX☆くさあん",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T03:48:44Z",
+      "thumbnail": "https://i.ytimg.com/vi/XsAgNa4CoV8/maxresdefault.jpg",
+      "views": 78168,
+      "url": "https://www.youtube.com/watch?v=XsAgNa4CoV8"
+    },
+    {
+      "id": "z2PW2yFf44A",
+      "title": "【タルコフ】知識ゼロ【小柳ロウ/にじさんじ】",
+      "channel": "小柳ロウ / Koyanagi Rou【にじさんじ】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T18:20:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/z2PW2yFf44A/maxresdefault.jpg",
+      "views": 230471,
+      "url": "https://www.youtube.com/watch?v=z2PW2yFf44A"
     },
     {
       "id": "OvVc84S1Yec",
@@ -1489,18 +1559,118 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T03:00:14Z",
       "thumbnail": "https://i.ytimg.com/vi/OvVc84S1Yec/maxresdefault.jpg",
-      "views": 156935,
+      "views": 169061,
       "url": "https://www.youtube.com/watch?v=OvVc84S1Yec"
     },
     {
-      "id": "jKwfbLDdTg0",
-      "title": "ぷにぷに 24時間以内に初期アカウントで『スコアカンスト』を目指せ！サマブシを手に入れるための驚きの作戦とは！？果たしてカンスト達成なるか！！(後編)【妖怪ウォッチぷにぷに】",
-      "channel": "つちのこ",
+      "id": "MktfmrO6idM",
+      "title": "【ELDEN RING】2027年、王の時代が始まる👑＃６【夢野あかり/ぶいすぽっ！】",
+      "channel": "夢野 あかり Yumeno Akari",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T10:04:03Z",
+      "thumbnail": "https://i.ytimg.com/vi/MktfmrO6idM/maxresdefault.jpg",
+      "views": 339915,
+      "url": "https://www.youtube.com/watch?v=MktfmrO6idM"
+    },
+    {
+      "id": "SPeBCz4mPPI",
+      "title": "【注意喚起】かなり悪質！PS5ソフト買ったら詐欺にあいました…最悪の新年スタート",
+      "channel": "ホリメロチャンネル",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T13:00:11Z",
-      "thumbnail": "https://i.ytimg.com/vi/jKwfbLDdTg0/maxresdefault.jpg",
-      "views": 102342,
-      "url": "https://www.youtube.com/watch?v=jKwfbLDdTg0"
+      "publishedAt": "2027-01-01T13:12:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/SPeBCz4mPPI/maxresdefault.jpg",
+      "views": 42659,
+      "url": "https://www.youtube.com/watch?v=SPeBCz4mPPI"
+    },
+    {
+      "id": "D0RTtAJR_ys",
+      "title": "【DBTB】配信 連続でやっていいですか...??",
+      "channel": "かずのこチャンネル",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T16:50:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/D0RTtAJR_ys/maxresdefault.jpg",
+      "views": 105768,
+      "url": "https://www.youtube.com/watch?v=D0RTtAJR_ys"
+    },
+    {
+      "id": "i-0Z_gWD8Wc",
+      "title": "波で剣とオオカミを作って最強になりました！",
+      "channel": "ハレユ",
+      "category": "People & Blogs",
+      "publishedAt": "2027-01-01T08:56:35Z",
+      "thumbnail": "https://i.ytimg.com/vi/i-0Z_gWD8Wc/maxresdefault.jpg",
+      "views": 31698,
+      "url": "https://www.youtube.com/watch?v=i-0Z_gWD8Wc"
+    },
+    {
+      "id": "gvYBQse5RFo",
+      "title": "【#2 ディエスイレの星墓】※今年の新春の性能についても少し語る。ギルティ/ロキシー編成など出回ってきたが、結局どの編成が一番やりやすい？各編成を数十回プレイした結果、あの編成に\"ガチパ更新\"しました",
+      "channel": "けーどらチャンネル",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T07:25:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/gvYBQse5RFo/maxresdefault.jpg",
+      "views": 62705,
+      "url": "https://www.youtube.com/watch?v=gvYBQse5RFo"
+    },
+    {
+      "id": "kjmraZthc4c",
+      "title": "【Escape From Tarkov】あけおめ！！！ lv25~【白雪レイド 光葉エニ】",
+      "channel": "白雪レイドーReid Channelー",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T18:33:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/kjmraZthc4c/maxresdefault.jpg",
+      "views": 213419,
+      "url": "https://www.youtube.com/watch?v=kjmraZthc4c"
+    },
+    {
+      "id": "8tkVneJoMmA",
+      "title": "バウアーの強い配球はここに投げてください！！！【プロスピA】",
+      "channel": "ぴーちゃん",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:46:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/8tkVneJoMmA/maxresdefault.jpg",
+      "views": 48543,
+      "url": "https://www.youtube.com/watch?v=8tkVneJoMmA"
+    },
+    {
+      "id": "gYrlWLm6XqE",
+      "title": "【VCR STORY】メロコ先輩をめぐりリモーネ先生と決闘するちょま/ダークルンルンな一面が出てリモ先を大煽りするちょま【ルンルン/にじさんじ切り抜き/狂蘭メロコ/リグゼ/天開司/GTA】",
+      "channel": "ルンルンを推したいのです【るんちょま切り抜き】",
+      "category": "Gaming",
+      "publishedAt": "2026-12-30T19:19:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/gYrlWLm6XqE/maxresdefault.jpg",
+      "views": 500266,
+      "url": "https://www.youtube.com/watch?v=gYrlWLm6XqE"
+    },
+    {
+      "id": "hskq5LhdzjU",
+      "title": "人柱になるバトルパス課金!!PK LL3の新装備を実践投入する出血ラムネマン山本【EFT】",
+      "channel": "sasatikk",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T11:00:13Z",
+      "thumbnail": "https://i.ytimg.com/vi/hskq5LhdzjU/maxresdefault.jpg",
+      "views": 60393,
+      "url": "https://www.youtube.com/watch?v=hskq5LhdzjU"
+    },
+    {
+      "id": "vDQuhN7M2wo",
+      "title": "【年越し企画76時間目~】ドンキー  バナナ100本取るたびドラクエ1作品クリアする耐久配信【睡眠あり】",
+      "channel": "あきのちゃんねる",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T22:38:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/vDQuhN7M2wo/maxresdefault.jpg",
+      "views": 37098,
+      "url": "https://www.youtube.com/watch?v=vDQuhN7M2wo"
+    },
+    {
+      "id": "SCHy70uUZUY",
+      "title": "【#ホロ鉄千】第2回チーム対抗ホロ鉄千 各視点まとめ【ホロライブ切り抜き】",
+      "channel": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:37:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/SCHy70uUZUY/maxresdefault.jpg",
+      "views": 33205,
+      "url": "https://www.youtube.com/watch?v=SCHy70uUZUY"
     },
     {
       "id": "1o9Y355FzHA",
@@ -1509,8 +1679,28 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T09:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/1o9Y355FzHA/maxresdefault.jpg",
-      "views": 43553,
+      "views": 47698,
       "url": "https://www.youtube.com/watch?v=1o9Y355FzHA"
+    },
+    {
+      "id": "59MVR69_t5o",
+      "title": "【ファンパレ終わった】3周年の超インフレ環境で夢幻廻楼61〜90階タイムアタックしたら完全に別ゲーだったww【ファンパレ】【呪術廻戦ファントムパレード】",
+      "channel": "ぼっちのティーチャンネル",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:40:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/59MVR69_t5o/maxresdefault.jpg",
+      "views": 37026,
+      "url": "https://www.youtube.com/watch?v=59MVR69_t5o"
+    },
+    {
+      "id": "jKwfbLDdTg0",
+      "title": "ぷにぷに 24時間以内に初期アカウントで『スコアカンスト』を目指せ！サマブシを手に入れるための驚きの作戦とは！？果たしてカンスト達成なるか！！(後編)【妖怪ウォッチぷにぷに】",
+      "channel": "つちのこ",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T13:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/jKwfbLDdTg0/maxresdefault.jpg",
+      "views": 104649,
+      "url": "https://www.youtube.com/watch?v=jKwfbLDdTg0"
     },
     {
       "id": "T0LFTjG8WCI",
@@ -1519,7 +1709,7 @@
       "category": "Gaming",
       "publishedAt": "2026-12-31T22:15:10Z",
       "thumbnail": "https://i.ytimg.com/vi/T0LFTjG8WCI/maxresdefault.jpg",
-      "views": 180758,
+      "views": 183847,
       "url": "https://www.youtube.com/watch?v=T0LFTjG8WCI"
     },
     {
@@ -1529,8 +1719,68 @@
       "category": "Gaming",
       "publishedAt": "2026-12-31T23:00:17Z",
       "thumbnail": "https://i.ytimg.com/vi/jalJHAB3_AQ/maxresdefault.jpg",
-      "views": 105842,
+      "views": 109634,
       "url": "https://www.youtube.com/watch?v=jalJHAB3_AQ"
+    },
+    {
+      "id": "E66q6XPhy-Q",
+      "title": "[Gジェネエターナル]今までで一番優秀なMSが多い!? Gレコ開発産MSのSP化やSSP化のおすすめ！ 新パイロットもSP化超おすすめ！",
+      "channel": "🐼パンパンダTV【Gジェネエターナル】",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:10:57Z",
+      "thumbnail": "https://i.ytimg.com/vi/E66q6XPhy-Q/maxresdefault.jpg",
+      "views": 41134,
+      "url": "https://www.youtube.com/watch?v=E66q6XPhy-Q"
+    },
+    {
+      "id": "4b2nVpEAQBE",
+      "title": "チャンネル名を懸けた一世一代の勝負に敗れYoutubeの公式マークが消え去りました。",
+      "channel": "エクちゃん",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:30:27Z",
+      "thumbnail": "https://i.ytimg.com/vi/4b2nVpEAQBE/maxresdefault.jpg",
+      "views": 48118,
+      "url": "https://www.youtube.com/watch?v=4b2nVpEAQBE"
+    },
+    {
+      "id": "3eP2vsO9p9A",
+      "title": "刑務所の4時44分にだけ現れる都市伝説「囚人666」を見つけてしまった...(ロブロックス)【にげよん刑務所】【パート7】",
+      "channel": "ぜるふぃー坂 / ZELLFYZAKA",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T01:00:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/3eP2vsO9p9A/maxresdefault.jpg",
+      "views": 92514,
+      "url": "https://www.youtube.com/watch?v=3eP2vsO9p9A"
+    },
+    {
+      "id": "nfjKaGBbKWQ",
+      "title": "【スト6】ガチるなら数をこなそう！ MRを上げるために重要な試行回数について語るどぐら",
+      "channel": "どぐら 生駒デビル",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:00:17Z",
+      "thumbnail": "https://i.ytimg.com/vi/nfjKaGBbKWQ/maxresdefault.jpg",
+      "views": 88679,
+      "url": "https://www.youtube.com/watch?v=nfjKaGBbKWQ"
+    },
+    {
+      "id": "pw8uCNKFHB8",
+      "title": "ゴミを漁っただけなのに【Dumpster Gang】",
+      "channel": "SANNINSHOW",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:00:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/pw8uCNKFHB8/maxresdefault.jpg",
+      "views": 66784,
+      "url": "https://www.youtube.com/watch?v=pw8uCNKFHB8"
+    },
+    {
+      "id": "IL7OsBbV_rs",
+      "title": "【星5確定ガチャ3つ全部回す】新年早々福袋召喚で有償石を溶かし続けた漢の衝撃の末路。。。。。。。。。【FGO】",
+      "channel": "KEN KEN Channel",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T08:49:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/IL7OsBbV_rs/maxresdefault.jpg",
+      "views": 87477,
+      "url": "https://www.youtube.com/watch?v=IL7OsBbV_rs"
     },
     {
       "id": "KxfMKoTEmGo",
@@ -1539,7 +1789,7 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T15:16:58Z",
       "thumbnail": "https://i.ytimg.com/vi/KxfMKoTEmGo/maxresdefault.jpg",
-      "views": 132750,
+      "views": 138531,
       "url": "https://www.youtube.com/watch?v=KxfMKoTEmGo"
     },
     {
@@ -1549,18 +1799,28 @@
       "category": "Gaming",
       "publishedAt": "2026-12-31T07:47:43Z",
       "thumbnail": "https://i.ytimg.com/vi/WyQ2xI6zUIg/maxresdefault.jpg",
-      "views": 141740,
+      "views": 143539,
       "url": "https://www.youtube.com/watch?v=WyQ2xI6zUIg"
     },
     {
-      "id": "ms8Mavwdnl0",
-      "title": "【ドラクエウォーク】高速討伐にもある程度対応!! 序盤ロマン砲付きのダークドレアム安定攻略!!【DQW】",
-      "channel": "NAITO Game Channel",
+      "id": "s8iTcoXfbh8",
+      "title": "プロがブロンズに負ける訳ないよね？Nico vs ブロンズ5人の仁義なき戦いが今始まる！！？【オーバーウォッチ/OW】",
+      "channel": "Nico",
+      "category": "Entertainment",
+      "publishedAt": "2027-01-01T12:30:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/s8iTcoXfbh8/maxresdefault.jpg",
+      "views": 56249,
+      "url": "https://www.youtube.com/watch?v=s8iTcoXfbh8"
+    },
+    {
+      "id": "EiKUuPGL7TU",
+      "title": "【ドラクエウォーク】ギガモン「ダークドレアム」攻略！シールド4つ破壊で1位を取った編成と立ち回り",
+      "channel": "モモのDQウォーク攻略チャンネル",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T11:15:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/ms8Mavwdnl0/maxresdefault.jpg",
-      "views": 33632,
-      "url": "https://www.youtube.com/watch?v=ms8Mavwdnl0"
+      "publishedAt": "2027-01-01T08:59:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/EiKUuPGL7TU/maxresdefault.jpg",
+      "views": 29994,
+      "url": "https://www.youtube.com/watch?v=EiKUuPGL7TU"
     },
     {
       "id": "AiXtx_Ydm0c",
@@ -1569,7 +1829,7 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T09:00:09Z",
       "thumbnail": "https://i.ytimg.com/vi/AiXtx_Ydm0c/maxresdefault.jpg",
-      "views": 22706,
+      "views": 25167,
       "url": "https://www.youtube.com/watch?v=AiXtx_Ydm0c"
     },
     {
@@ -1579,108 +1839,8 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T12:17:55Z",
       "thumbnail": "https://i.ytimg.com/vi/DFcE6bHZNwg/maxresdefault.jpg",
-      "views": 179917,
+      "views": 182194,
       "url": "https://www.youtube.com/watch?v=DFcE6bHZNwg"
-    },
-    {
-      "id": "3eP2vsO9p9A",
-      "title": "刑務所の4時44分にだけ現れる都市伝説「囚人666」を見つけてしまった...(ロブロックス)【にげよん刑務所】【パート7】",
-      "channel": "ぜるふぃー坂 / ZELLFYZAKA",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T01:00:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/3eP2vsO9p9A/maxresdefault.jpg",
-      "views": 89394,
-      "url": "https://www.youtube.com/watch?v=3eP2vsO9p9A"
-    },
-    {
-      "id": "8tkVneJoMmA",
-      "title": "バウアーの強い配球はここに投げてください！！！【プロスピA】",
-      "channel": "ぴーちゃん",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:46:52Z",
-      "thumbnail": "https://i.ytimg.com/vi/8tkVneJoMmA/maxresdefault.jpg",
-      "views": 43680,
-      "url": "https://www.youtube.com/watch?v=8tkVneJoMmA"
-    },
-    {
-      "id": "VgMu38un1yI",
-      "title": "【2027 vs 鬼畜ゲー】年超し前に「バトルトード」クリアなるか！？！？！？",
-      "channel": "Korone Ch. 戌神ころね",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T18:23:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/VgMu38un1yI/maxresdefault.jpg",
-      "views": 991587,
-      "url": "https://www.youtube.com/watch?v=VgMu38un1yI"
-    },
-    {
-      "id": "Zc1LWUSNiNE",
-      "title": "【速報】卵を盗むイベント待ち生放送！「新年イベント」が再びやってきた！【卵を盗む/ロブロックス/ROBLOX】",
-      "channel": "ザタ TV | ロブロックス実況",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T15:54:32Z",
-      "thumbnail": "https://i.ytimg.com/vi/Zc1LWUSNiNE/maxresdefault.jpg",
-      "views": 61923,
-      "url": "https://www.youtube.com/watch?v=Zc1LWUSNiNE"
-    },
-    {
-      "id": "59MVR69_t5o",
-      "title": "【ファンパレ終わった】3周年の超インフレ環境で夢幻廻楼61〜90階タイムアタックしたら完全に別ゲーだったww【ファンパレ】【呪術廻戦ファントムパレード】",
-      "channel": "ぼっちのティーチャンネル",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:40:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/59MVR69_t5o/maxresdefault.jpg",
-      "views": 32276,
-      "url": "https://www.youtube.com/watch?v=59MVR69_t5o"
-    },
-    {
-      "id": "lE9tTGlR2Dw",
-      "title": "ゼルダの伝説 時のオカリナ #1 加藤小夏",
-      "channel": "SILENT HILL f を本人がやります",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T16:13:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/lE9tTGlR2Dw/maxresdefault.jpg",
-      "views": 1029167,
-      "url": "https://www.youtube.com/watch?v=lE9tTGlR2Dw"
-    },
-    {
-      "id": "IL7OsBbV_rs",
-      "title": "【星5確定ガチャ3つ全部回す】新年早々福袋召喚で有償石を溶かし続けた漢の衝撃の末路。。。。。。。。。【FGO】",
-      "channel": "KEN KEN Channel",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:49:09Z",
-      "thumbnail": "https://i.ytimg.com/vi/IL7OsBbV_rs/maxresdefault.jpg",
-      "views": 80976,
-      "url": "https://www.youtube.com/watch?v=IL7OsBbV_rs"
-    },
-    {
-      "id": "pw8uCNKFHB8",
-      "title": "ゴミを漁っただけなのに【Dumpster Gang】",
-      "channel": "SANNINSHOW",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:00:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/pw8uCNKFHB8/maxresdefault.jpg",
-      "views": 60255,
-      "url": "https://www.youtube.com/watch?v=pw8uCNKFHB8"
-    },
-    {
-      "id": "4b2nVpEAQBE",
-      "title": "チャンネル名を懸けた一世一代の勝負に敗れYoutubeの公式マークが消え去りました。",
-      "channel": "エクちゃん",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:30:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/4b2nVpEAQBE/maxresdefault.jpg",
-      "views": 43089,
-      "url": "https://www.youtube.com/watch?v=4b2nVpEAQBE"
-    },
-    {
-      "id": "lRFpJ2PNrzw",
-      "title": "【歴代最弱新春】新春限定『サーティーン』の初日の使用感について嘘偽りなしの本音で徹底解説します！！！【モンスト/使ってみた】",
-      "channel": "Palette Ch. ぱれっと",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:00:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/lRFpJ2PNrzw/maxresdefault.jpg",
-      "views": 19777,
-      "url": "https://www.youtube.com/watch?v=lRFpJ2PNrzw"
     },
     {
       "id": "9_qNsjuYtj4",
@@ -1689,8 +1849,18 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T04:00:08Z",
       "thumbnail": "https://i.ytimg.com/vi/9_qNsjuYtj4/maxresdefault.jpg",
-      "views": 34834,
+      "views": 37410,
       "url": "https://www.youtube.com/watch?v=9_qNsjuYtj4"
+    },
+    {
+      "id": "VgMu38un1yI",
+      "title": "【2027 vs 鬼畜ゲー】年超し前に「バトルトード」クリアなるか！？！？！？",
+      "channel": "Korone Ch. 戌神ころね",
+      "category": "Gaming",
+      "publishedAt": "2026-12-31T18:23:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/VgMu38un1yI/maxresdefault.jpg",
+      "views": 994332,
+      "url": "https://www.youtube.com/watch?v=VgMu38un1yI"
     },
     {
       "id": "rELj9bJd9J4",
@@ -1699,228 +1869,18 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T08:00:15Z",
       "thumbnail": "https://i.ytimg.com/vi/rELj9bJd9J4/maxresdefault.jpg",
-      "views": 74238,
+      "views": 79784,
       "url": "https://www.youtube.com/watch?v=rELj9bJd9J4"
     },
     {
-      "id": "H3cVrHIpmwI",
-      "title": "あのULTRAキャラを大幅強化できる、新天使悟空3を使ってみた【ドラゴンボールレジェンズ】【DRAGONBALL LEGENDS】【レジェンズフェスティバル】【ゲーム実況】",
-      "channel": "92",
+      "id": "Zc1LWUSNiNE",
+      "title": "【速報】卵を盗むイベント待ち生放送！「新年イベント」が再びやってきた！【卵を盗む/ロブロックス/ROBLOX】",
+      "channel": "ザタ TV | ロブロックス実況",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T09:45:34Z",
-      "thumbnail": "https://i.ytimg.com/vi/H3cVrHIpmwI/maxresdefault.jpg",
-      "views": 43973,
-      "url": "https://www.youtube.com/watch?v=H3cVrHIpmwI"
-    },
-    {
-      "id": "_5uDJ74YXRs",
-      "title": "まったりコンビニをお片付けしながら質問返答する動画【ゆっくり実況】",
-      "channel": "いぬけん",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:00:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/_5uDJ74YXRs/maxresdefault.jpg",
-      "views": 34333,
-      "url": "https://www.youtube.com/watch?v=_5uDJ74YXRs"
-    },
-    {
-      "id": "hskq5LhdzjU",
-      "title": "人柱になるバトルパス課金!!PK LL3の新装備を実践投入する出血ラムネマン山本【EFT】",
-      "channel": "sasatikk",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T11:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/hskq5LhdzjU/maxresdefault.jpg",
-      "views": 49290,
-      "url": "https://www.youtube.com/watch?v=hskq5LhdzjU"
-    },
-    {
-      "id": "EiKUuPGL7TU",
-      "title": "【ドラクエウォーク】ギガモン「ダークドレアム」攻略！シールド4つ破壊で1位を取った編成と立ち回り",
-      "channel": "モモのDQウォーク攻略チャンネル",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:59:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/EiKUuPGL7TU/maxresdefault.jpg",
-      "views": 26999,
-      "url": "https://www.youtube.com/watch?v=EiKUuPGL7TU"
-    },
-    {
-      "id": "l2AjZO7iitQ",
-      "title": "【ブロスタ】2027年あけましておめでとう！プロ対抗お年玉大会！！！",
-      "channel": "YAPIMARU/やぴまる",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:43:23Z",
-      "thumbnail": "https://i.ytimg.com/vi/l2AjZO7iitQ/maxresdefault.jpg",
-      "views": 35450,
-      "url": "https://www.youtube.com/watch?v=l2AjZO7iitQ"
-    },
-    {
-      "id": "jZry0bFvWts",
-      "title": "【ホロじゃん】正月だ！麻雀だ！役満耐久🔥大会「元旦こんこよ杯」ホロじゃんにて開催中‼️【博衣こより/ホロライブ】",
-      "channel": "Koyori ch. 博衣こより - holoX -",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T04:34:24Z",
-      "thumbnail": "https://i.ytimg.com/vi/jZry0bFvWts/maxresdefault.jpg",
-      "views": 689935,
-      "url": "https://www.youtube.com/watch?v=jZry0bFvWts"
-    },
-    {
-      "id": "ByPBishVkR4",
-      "title": "【衝撃】ヤバ過ぎ、、大会で「天空城」が崩されても諦めずに地上で戦った結果、まさかの大逆転劇、、【フォートナイト】【ゆっくり実況】【チャプター8】【シーズン1】",
-      "channel": "やわらちゃんねる",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:20:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/ByPBishVkR4/maxresdefault.jpg",
-      "views": 37042,
-      "url": "https://www.youtube.com/watch?v=ByPBishVkR4"
-    },
-    {
-      "id": "nfjKaGBbKWQ",
-      "title": "【スト6】ガチるなら数をこなそう！ MRを上げるために重要な試行回数について語るどぐら",
-      "channel": "どぐら 生駒デビル",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:00:17Z",
-      "thumbnail": "https://i.ytimg.com/vi/nfjKaGBbKWQ/maxresdefault.jpg",
-      "views": 75631,
-      "url": "https://www.youtube.com/watch?v=nfjKaGBbKWQ"
-    },
-    {
-      "id": "2He7eLjecF0",
-      "title": "【夫婦】SHAKA ×ごりら(川上とと)の絡みまとめ【VCR STORY GTA】",
-      "channel": "【切り抜き】SHAKAファンの作業部屋　",
-      "category": "People & Blogs",
-      "publishedAt": "2026-12-31T23:00:37Z",
-      "thumbnail": "https://i.ytimg.com/vi/2He7eLjecF0/maxresdefault.jpg",
-      "views": 192522,
-      "url": "https://www.youtube.com/watch?v=2He7eLjecF0"
-    },
-    {
-      "id": "SCHy70uUZUY",
-      "title": "【#ホロ鉄千】第2回チーム対抗ホロ鉄千 各視点まとめ【ホロライブ切り抜き】",
-      "channel": "かざま隊 切り抜き侍 / ゆずみかん【ホロライブ切り抜き】",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T09:37:26Z",
-      "thumbnail": "https://i.ytimg.com/vi/SCHy70uUZUY/maxresdefault.jpg",
-      "views": 29326,
-      "url": "https://www.youtube.com/watch?v=SCHy70uUZUY"
-    },
-    {
-      "id": "t2bMdFKhBHM",
-      "title": "今フェーズDiv.１達成出来なければペレ放出【eFootball2027】",
-      "channel": "極限リミットTV※高岡",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T15:48:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/t2bMdFKhBHM/maxresdefault.jpg",
-      "views": 90182,
-      "url": "https://www.youtube.com/watch?v=t2bMdFKhBHM"
-    },
-    {
-      "id": "FIw08SDrELM",
-      "title": "【新春2000個】どうなってんだ!!どういう確率だよww《超獣神祭サーティン》狙いで引く!!【ぺんぺん】",
-      "channel": "ぺんぺん",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T17:05:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/FIw08SDrELM/sddefault.jpg",
-      "views": 97620,
-      "url": "https://www.youtube.com/watch?v=FIw08SDrELM"
-    },
-    {
-      "id": "l9lcTVZ9u-Q",
-      "title": "PS1【パワプロ９９決定版】サクセス選手だけで自分の球団を作る!!",
-      "channel": "西鍋ん家【にしなべんち】",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T18:34:40Z",
-      "thumbnail": "https://i.ytimg.com/vi/l9lcTVZ9u-Q/maxresdefault.jpg",
-      "views": 123277,
-      "url": "https://www.youtube.com/watch?v=l9lcTVZ9u-Q"
-    },
-    {
-      "id": "jCdR_uXwcDI",
-      "title": "【 Minecraft 】新年一発目ヴォルタでハードコアエンドラリベンジ！！！！【にじさんじ/風楽奏斗】",
-      "channel": "風楽奏斗 / Fura Kanato ",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T12:14:31Z",
-      "thumbnail": "https://i.ytimg.com/vi/jCdR_uXwcDI/maxresdefault.jpg",
-      "views": 115592,
-      "url": "https://www.youtube.com/watch?v=jCdR_uXwcDI"
-    },
-    {
-      "id": "YkaRj6OkDwI",
-      "title": "『Fate/EXTRA Record』岸波白野はわからせたい #1「Fate/EXTRA Recordを…」（『FGO 藤丸立香はわからない』コラボ）",
-      "channel": "【公式】TYPE-MOON GAMES",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T13:35:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/YkaRj6OkDwI/maxresdefault.jpg",
-      "views": 554543,
-      "url": "https://www.youtube.com/watch?v=YkaRj6OkDwI"
-    },
-    {
-      "id": "FrgedRbJM1E",
-      "title": "『輝き伏せるルガ・エアルダ』の大技すげぇｗｗｗ【モンハンアウトランダーズ】",
-      "channel": "よしなま",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T03:54:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/FrgedRbJM1E/maxresdefault.jpg",
-      "views": 61985,
-      "url": "https://www.youtube.com/watch?v=FrgedRbJM1E"
-    },
-    {
-      "id": "_5pkGB0DTq0",
-      "title": "【完全版】2026年のまえよんマリオカート最終序列を発表します【マリオカート8DX】",
-      "channel": "まえよん",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:45:06Z",
-      "thumbnail": "https://i.ytimg.com/vi/_5pkGB0DTq0/maxresdefault.jpg",
-      "views": 22050,
-      "url": "https://www.youtube.com/watch?v=_5pkGB0DTq0"
-    },
-    {
-      "id": "tGdGNrQ3I2E",
-      "title": "宿敵関係のザングースとハブネークに差ができすぎてるので無理矢理共闘させてみた【ポケモンチャンピオンズ】【ゆっくり実況】",
-      "channel": "エルトライト",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T10:00:13Z",
-      "thumbnail": "https://i.ytimg.com/vi/tGdGNrQ3I2E/maxresdefault.jpg",
-      "views": 189817,
-      "url": "https://www.youtube.com/watch?v=tGdGNrQ3I2E"
-    },
-    {
-      "id": "qLnpqDaR0IM",
-      "title": "【マイクラ】2027年ハードコアエンドラ討伐【ドズル社 / おらふくん】",
-      "channel": "おらふくん / ドズル社",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T15:38:27Z",
-      "thumbnail": "https://i.ytimg.com/vi/qLnpqDaR0IM/maxresdefault.jpg",
-      "views": 100975,
-      "url": "https://www.youtube.com/watch?v=qLnpqDaR0IM"
-    },
-    {
-      "id": "E66q6XPhy-Q",
-      "title": "[Gジェネエターナル]新開発産MSのSP化やSSP化のおすすめ！ SSP化候補は4体（3体+1体）!? そうでなくても全体的に優秀なMSばかり！ 新パイロットもSP化超おすすめ！",
-      "channel": "🐼パンパンダTV【Gジェネエターナル】",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:10:57Z",
-      "thumbnail": "https://i.ytimg.com/vi/E66q6XPhy-Q/maxresdefault.jpg",
-      "views": 32855,
-      "url": "https://www.youtube.com/watch?v=E66q6XPhy-Q"
-    },
-    {
-      "id": "EDZgvi0N72o",
-      "title": "【新査定】「対ピンチ」で環境投手に復活！？いきなりOBで登場したかつての最強投手•バウアーが環境投手に帰ってきたかもしれません。【プロスピA】【リアタイ】",
-      "channel": "like プロスピ",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T08:30:10Z",
-      "thumbnail": "https://i.ytimg.com/vi/EDZgvi0N72o/maxresdefault.jpg",
-      "views": 37231,
-      "url": "https://www.youtube.com/watch?v=EDZgvi0N72o"
-    },
-    {
-      "id": "h3-wa16QVPw",
-      "title": "加藤純一のトモダチコレクション わくわく生活ダイジェスト【2026/12/31】",
-      "channel": "加藤純一ロードショー",
-      "category": "Gaming",
-      "publishedAt": "2026-12-31T15:30:19Z",
-      "thumbnail": "https://i.ytimg.com/vi/h3-wa16QVPw/maxresdefault.jpg",
-      "views": 181185,
-      "url": "https://www.youtube.com/watch?v=h3-wa16QVPw"
+      "publishedAt": "2027-01-01T15:54:32Z",
+      "thumbnail": "https://i.ytimg.com/vi/Zc1LWUSNiNE/maxresdefault.jpg",
+      "views": 63422,
+      "url": "https://www.youtube.com/watch?v=Zc1LWUSNiNE"
     },
     {
       "id": "RpqOtg8a29M",
@@ -1929,28 +1889,88 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T10:00:02Z",
       "thumbnail": "https://i.ytimg.com/vi/RpqOtg8a29M/maxresdefault.jpg",
-      "views": 42066,
+      "views": 47561,
       "url": "https://www.youtube.com/watch?v=RpqOtg8a29M"
     },
     {
-      "id": "sLNUNHnzM3s",
-      "title": "【マイクラ】すべてが平面の世界でエンドラ討伐!!【AMPTAKxCOLORS】【アンプタック】",
-      "channel": "AMPTAKxCOLORS(アンプタックカラーズ)",
+      "id": "lE9tTGlR2Dw",
+      "title": "ゼルダの伝説 時のオカリナ #1 加藤小夏",
+      "channel": "SILENT HILL f を本人がやります",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T08:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/sLNUNHnzM3s/maxresdefault.jpg",
-      "views": 40437,
-      "url": "https://www.youtube.com/watch?v=sLNUNHnzM3s"
+      "publishedAt": "2026-12-31T16:13:26Z",
+      "thumbnail": "https://i.ytimg.com/vi/lE9tTGlR2Dw/maxresdefault.jpg",
+      "views": 1035597,
+      "url": "https://www.youtube.com/watch?v=lE9tTGlR2Dw"
     },
     {
-      "id": "kqyj2apipv4",
-      "title": "【新年特別企画・後編】カワノと新春五番勝負!!立川のキャラピックがキモ過ぎて新年早々頭を抱えるカワノw【カワノ/Good 8 Squad/ファジージャンプ】【立川/CR/切り抜き】",
-      "channel": "立川ちゃんねる",
+      "id": "_5uDJ74YXRs",
+      "title": "まったりコンビニをお片付けしながら質問返答する動画【ゆっくり実況】",
+      "channel": "いぬけん",
       "category": "Gaming",
-      "publishedAt": "2026-12-31T09:07:58Z",
-      "thumbnail": "https://i.ytimg.com/vi/kqyj2apipv4/maxresdefault.jpg",
-      "views": 171455,
-      "url": "https://www.youtube.com/watch?v=kqyj2apipv4"
+      "publishedAt": "2027-01-01T09:00:29Z",
+      "thumbnail": "https://i.ytimg.com/vi/_5uDJ74YXRs/maxresdefault.jpg",
+      "views": 38359,
+      "url": "https://www.youtube.com/watch?v=_5uDJ74YXRs"
+    },
+    {
+      "id": "ByPBishVkR4",
+      "title": "【衝撃】ヤバ過ぎ、、大会で「天空城」が崩されても諦めずに地上で戦った結果、まさかの大逆転劇、、【フォートナイト】【ゆっくり実況】【チャプター8】【シーズン1】",
+      "channel": "やわらちゃんねる",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T08:20:25Z",
+      "thumbnail": "https://i.ytimg.com/vi/ByPBishVkR4/maxresdefault.jpg",
+      "views": 39776,
+      "url": "https://www.youtube.com/watch?v=ByPBishVkR4"
+    },
+    {
+      "id": "uf1qCx15tGk",
+      "title": "【 #VCRSTORY 】振り返り&切り抜き鑑賞会！【群青ロマン / ゆにれいど！】",
+      "channel": "群青ロマン / Gunjo Roman",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T16:32:22Z",
+      "thumbnail": "https://i.ytimg.com/vi/uf1qCx15tGk/maxresdefault.jpg",
+      "views": 136154,
+      "url": "https://www.youtube.com/watch?v=uf1qCx15tGk"
+    },
+    {
+      "id": "2He7eLjecF0",
+      "title": "【夫婦】SHAKA ×ごりら(川上とと)の絡みまとめ【VCR STORY GTA】",
+      "channel": "【切り抜き】SHAKAファンの作業部屋　",
+      "category": "People & Blogs",
+      "publishedAt": "2026-12-31T23:00:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/2He7eLjecF0/maxresdefault.jpg",
+      "views": 206514,
+      "url": "https://www.youtube.com/watch?v=2He7eLjecF0"
+    },
+    {
+      "id": "H3cVrHIpmwI",
+      "title": "あのULTRAキャラを大幅強化できる、新天使悟空3を使ってみた【ドラゴンボールレジェンズ】【DRAGONBALL LEGENDS】【レジェンズフェスティバル】【ゲーム実況】",
+      "channel": "92",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T09:45:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/H3cVrHIpmwI/maxresdefault.jpg",
+      "views": 48346,
+      "url": "https://www.youtube.com/watch?v=H3cVrHIpmwI"
+    },
+    {
+      "id": "lRFpJ2PNrzw",
+      "title": "【歴代最弱新春】新春限定『サーティーン』の初日の使用感について嘘偽りなしの本音で徹底解説します！！！【モンスト/使ってみた】",
+      "channel": "Palette Ch. ぱれっと",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T10:00:19Z",
+      "thumbnail": "https://i.ytimg.com/vi/lRFpJ2PNrzw/maxresdefault.jpg",
+      "views": 23318,
+      "url": "https://www.youtube.com/watch?v=lRFpJ2PNrzw"
+    },
+    {
+      "id": "l2AjZO7iitQ",
+      "title": "【ブロスタ】2027年あけましておめでとう！プロ対抗お年玉大会！！！",
+      "channel": "YAPIMARU/やぴまる",
+      "category": "Gaming",
+      "publishedAt": "2027-01-01T08:43:23Z",
+      "thumbnail": "https://i.ytimg.com/vi/l2AjZO7iitQ/maxresdefault.jpg",
+      "views": 37949,
+      "url": "https://www.youtube.com/watch?v=l2AjZO7iitQ"
     },
     {
       "id": "iXilb2AkGDY",
@@ -1959,38 +1979,18 @@
       "category": "Gaming",
       "publishedAt": "2027-01-01T09:00:29Z",
       "thumbnail": "https://i.ytimg.com/vi/iXilb2AkGDY/maxresdefault.jpg",
-      "views": 75477,
+      "views": 86080,
       "url": "https://www.youtube.com/watch?v=iXilb2AkGDY"
     },
     {
-      "id": "kkgBWlcnru8",
-      "title": "10連勝しないと終われまてんpart 2",
-      "channel": "ゆらりまん",
+      "id": "MtDYsf0IQyU",
+      "title": "【最終回】ネジキ100連勝チャレンジ！！～70連勝5ROM有～",
+      "channel": "わらび",
       "category": "Gaming",
-      "publishedAt": "2027-01-01T08:57:59Z",
-      "thumbnail": "https://i.ytimg.com/vi/kkgBWlcnru8/maxresdefault.jpg",
-      "views": 113985,
-      "url": "https://www.youtube.com/watch?v=kkgBWlcnru8"
-    },
-    {
-      "id": "uajO1oVjw4Q",
-      "title": "【Detroit: Become Human 】新年1発目はデトロイト！！！！選択するぞ！！！【#輪堂千速 / #hololive #FLOWGLOW 】",
-      "channel": "Chihaya Ch. 輪堂 千速 - FLOW GLOW",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T12:43:29Z",
-      "thumbnail": "https://i.ytimg.com/vi/uajO1oVjw4Q/maxresdefault.jpg",
-      "views": 208950,
-      "url": "https://www.youtube.com/watch?v=uajO1oVjw4Q"
-    },
-    {
-      "id": "pkx2vdXiZc0",
-      "title": "185％エルバフルフィ！DFなのにワンパンする最強火力！【バウンティラッシュ】",
-      "channel": "ひたまゆ。",
-      "category": "Gaming",
-      "publishedAt": "2027-01-01T10:00:33Z",
-      "thumbnail": "https://i.ytimg.com/vi/pkx2vdXiZc0/maxresdefault.jpg",
-      "views": 35409,
-      "url": "https://www.youtube.com/watch?v=pkx2vdXiZc0"
+      "publishedAt": "2027-01-01T19:44:05Z",
+      "thumbnail": "https://i.ytimg.com/vi/MtDYsf0IQyU/maxresdefault.jpg",
+      "views": 50730,
+      "url": "https://www.youtube.com/watch?v=MtDYsf0IQyU"
     }
   ],
   "error": ""

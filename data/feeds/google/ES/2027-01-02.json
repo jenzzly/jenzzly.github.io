@@ -1,0 +1,261 @@
+{
+  "country": "ES",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "bbc",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:30:00.000Z",
+          "news": [
+            {
+              "title": "The Traitors review – the nation’s favourite bloodsport is back ... and someone’s dropped a Richard E Grant",
+              "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-traitors-review-bbc-season-5",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
+              "url": "https://www.bbc.com/news/articles/cxlyyqglyr4jo",
+              "source": "BBC"
+            },
+            {
+              "title": "The Traitors 2027 live: ‘Murder’ in plain sight throws competition into chaos",
+              "url": "https://www.independent.co.uk/arts-entertainment/tv/news/the-traitors-live-updates-bbc-tonight-b3111049.html",
+              "source": "The Independent"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcToO1Ys65r1vE4IOTkOkuaZ09RbHmWJ4d2NlDxY_ks2ILZfvDng0wwtT3AKhDM",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "victor wembanyama",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:30:00.000Z",
+          "news": [
+            {
+              "title": "Spurs ring in 2027 with designer jackets, Jordans and laid-back streetwear",
+              "url": "https://sports.yahoo.com/general/articles/spurs-ring-2027-designer-jackets-230829431.html",
+              "source": "Yahoo Sports"
+            },
+            {
+              "title": "One last fashion statement: See what the Spurs wore to close out 2026",
+              "url": "https://www.expressnews.com/news/article/spurs-new-years-eve-tunnel-fits-2026-22604678.php",
+              "source": "San Antonio Express-News"
+            },
+            {
+              "title": "Spurs 120-101 Wizards (Jan 1, 2027) Game Recap",
+              "url": "https://www.espn.com/nba/recap?gameId=401910235",
+              "source": "ESPN"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5kkfOkVDJbnp-QGlb43c3ldFxI8OcEANwRlQuVpPtSt7OohbeVSohhFA-l2A",
+          "imageSource": "Yahoo Sports"
+        },
+        {
+          "title": "cnn",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+              "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882",
+              "source": "People.com"
+            },
+            {
+              "title": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
+              "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid",
+              "source": "CNN"
+            },
+            {
+              "title": "What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
+              "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/what-time-is-cnns-new-years-eve-live-how-to-watch-andy-and-andersons-boozy-special/",
+              "source": "Forbes"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAg_4jrF8_x5sPH8z_SBLUX21k9unPFAW7iPsz3xoC7BWz_r8HVf-3VCJPgg",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "mercado de fichajes",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Mercado de fichajes de invierno, en directo | Altas, bajas y última hora hoy en vivo",
+              "url": "https://www.marca.com/futbol/mercado-fichajes/2026/12/28/6b321d7406320bee026e1b03-directo.html",
+              "source": "MARCA"
+            },
+            {
+              "title": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+              "url": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/",
+              "source": "Diario AS"
+            },
+            {
+              "title": "Mercado de fichajes de fútbol, en directo hoy | Traspasos, cesiones y rumores en vivo y online",
+              "url": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267129/mercado-fichajes-futbol-directo-hoy-traspasos-cesiones-rumores.html",
+              "source": "Mundo Deportivo"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDAJGjGJjuFYmx-bi3Pe_7zyFV01gRcbk4I-rpAohLnHycn8EdmE5n-yFF1Js",
+          "imageSource": "MARCA"
+        },
+        {
+          "title": "bancos europeos cortan banca online",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:40:00.000Z",
+          "news": [
+            {
+              "title": "European banks shut off online services as cyberattacks surge",
+              "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+              "source": "The Record from Recorded Future News"
+            },
+            {
+              "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
+              "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Dutch Banks Facing ‘Sharp Increase’ in Cyber Incidents, DNB Says",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-31/dutch-banks-facing-sharp-increase-in-cyber-incidents-dnb-says",
+              "source": "Bloomberg"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtZ32tzPAXDad5FCLkWndZx6FhfRyf5MdUD-zkglxgZSf5vKMj3KvJwGK8Yos",
+          "imageSource": "The Record from Recorded Future News"
+        },
+        {
+          "title": "cuba estados unidos",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T22:50:00.000Z",
+          "news": [
+            {
+              "title": "¿Cuba amenaza la seguridad de Estados Unidos? Cómo Trump ha ido fabricando el pretexto para un ataque militar a la isla",
+              "url": "https://elpais.com/america/2026-12-29/cuba-amenaza-la-seguridad-de-estados-unidos-como-trump-ha-ido-fabricando-el-pretexto-para-un-ataque-militar-a-la-isla.html",
+              "source": "EL PAÍS"
+            },
+            {
+              "title": "Ataque de EE.UU. a Cuba, hoy en directo | Última hora de la ofensiva de Trump en La Habana, situación y reacciones",
+              "url": "https://www.lavanguardia.com/internacional/20261230/11719052/ataque-estados-unidos-cuba-trump-la-habana-ultima-hora-hoy-en-directo.html",
+              "source": "La Vanguardia"
+            },
+            {
+              "title": "Cómo Trump llegó a la conclusión de lanzar un disparo de advertencia contra Cuba tras una campaña de presión de 12 meses",
+              "url": "https://www.elmundo.es/internacional/2026/12/29/6b33c84cfc6c83b4148b4588.html",
+              "source": "El Mundo"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTg7mwBDPsN-8VWCrJ7JPjG-Fw9SntFw_m_q1V-oz8eNOlIX8YvTCSkPg-lUM8",
+          "imageSource": "EL PAÍS"
+        },
+        {
+          "title": "el base estadounidense johnny davis confirma su fichaje por el real madrid de baloncesto tras finalizar su etapa en el korfez basket",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T22:50:00.000Z",
+          "news": [
+            {
+              "title": "2022 NBA Draft top-10 pick confirms his move to Real Madrid",
+              "url": "https://basketnews.com/news-262257-johnny-davis-confirms-his-move-to-real-madrid.html",
+              "source": "BasketNews.com"
+            },
+            {
+              "title": "Johnny Davis joins Real Madrid after his NBA career",
+              "url": "https://karlobag.eu/en/sports/johnny-davis-confirms-real-madrid-move-as-former-nba-tenth-draft-pick-prepares-f-4o737/",
+              "source": "KarloBag.eu"
+            },
+            {
+              "title": "Real Madrid Eyes Johnny Davis from Turkish League",
+              "url": "https://piratasdelbasket.net/en/real-madrid-eyes-johnny-davis-from-turkish-league",
+              "source": "piratasdelbasket"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUKI6A_iX-jIXADS2dQ7-lL6Qqt3oyKScSFt_m7p6eqbJ4xOcUfM_fDVq6klY",
+          "imageSource": "BasketNews.com"
+        },
+        {
+          "title": "action",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Jennifer Connelly's $1.5B Action Thriller Surges on Streaming Worldwide Ahead of Sequel",
+              "url": "https://www.cbr.com/top-gun-maverick-action-paramount-plus-success-december-2026/",
+              "source": "Comic Book Resources"
+            },
+            {
+              "title": "On Netflix, this 2022 Tom Cruise action sequel is among the best movies to stream",
+              "url": "https://3dvf.com/en/on-netflix-this-2022-tom-cruise-action-sequel-is-among-the-best-movies-to-stream/",
+              "source": "3DVF"
+            },
+            {
+              "title": "Top Gun: Maverick is now available on Netflix – 732,000 people saw it at the cinema",
+              "url": "https://metromode.se/en/film-och-tv/top-gun-maverick-finns-nu-pa-netflix-arets-mysigaste-actionkvall/",
+              "source": "Metro Mode"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRgpfirCHOibjcDn9cZxCir_SI39hU8x9zekcEA0cuqy5773Lqk2qr2SmR2OmU",
+          "imageSource": "Comic Book Resources"
+        },
+        {
+          "title": "noticias granada",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T22:00:00.000Z",
+          "news": [
+            {
+              "title": "Unconfirmed earthquake or seismic-like event: 12 km south of Granada, Granada, Andalusia, Spain, Friday, Jan 1, 2027, at 08:14 pm (GMT +1)",
+              "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/24025842/quake-felt-Jan-1-2027-Near-Granada-Andalusia-Spain.html",
+              "source": "Volcano Discovery"
+            },
+            {
+              "title": "Minor mag. 1.0 earthquake - Spain: SE Armilla.Gr on Friday, Jan 1, 2027, at 06:25 pm (GMT +1)",
+              "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/24025669/mag1quake-Jan-1-2027-Spain-SE-ArmillaGr.html",
+              "source": "Volcano Discovery"
+            },
+            {
+              "title": "Seismic-like event, possible earthquake, reported a few minutes ago near Granada, Andalusia, Spain",
+              "url": "https://www.volcanodiscovery.com/earthquakes/news/463535/Seismic-like-event-possible-earthquake-reported-a-few-minutes-ago-near-Granada-Andalusia-Spain.html",
+              "source": "Volcano Discovery"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT54zL38pkj6QKA8BLiFL54dQFh7R-7zTMP8dqZWogi6NL3eyLeJUoc1fqpAdY",
+          "imageSource": "Volcano Discovery"
+        },
+        {
+          "title": "virus gripe",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T21:40:00.000Z",
+          "news": [
+            {
+              "title": "La \"gripe sin gripe\" que llena las Urgencias: el cóctel de virus que dispara un 22% las hospitalizaciones",
+              "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261229/la-gripe-sin-que-llena-las-urgencias-el-coctel-de-virus-dispara-un-hospitalizaciones/369316_0.html",
+              "source": "Redacción Médica"
+            },
+            {
+              "title": "Salud llama a aplazar las visitas en Nochevieja ante síntomas de gripe",
+              "url": "https://nuevecuatrouno.com/2026/12/29/salud-gripe-duplica-hospitalizaciones-rioja-nochevieja/",
+              "source": "NueveCuatroUno"
+            },
+            {
+              "title": "Aumentan las infecciones respiratorias en España y sube la tasa de hospitalizaciones",
+              "url": "https://www.publico.es/sociedad/sanidad/aumentan-infecciones-respiratorias-espana-sube-tasa-hospitalizaciones.html",
+              "source": "Diario Público"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmo5OpywxTKqqnQuTaicoeHsAYTMTQL0ebZ_-Q_CzPPftTqGk-6dErHEOwL1s",
+          "imageSource": "Redacción Médica"
+        }
+      ]
+    }
+  ]
+}

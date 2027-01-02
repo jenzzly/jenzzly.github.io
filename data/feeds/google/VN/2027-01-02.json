@@ -1,0 +1,261 @@
+{
+  "country": "VN",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "iran",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:30:00.000Z",
+          "news": [
+            {
+              "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+              "source": "CNN"
+            },
+            {
+              "title": "Iran war updates: Explosions heard in Tehran and Mashhad",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "(3) Middle East crisis live: Trump says US conducted major strikes on Iran",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "giá vàng miếng sjc",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:30:00.000Z",
+          "news": [
+            {
+              "title": "Sau một năm tăng giảm dữ dội, giá vàng 2027 được dự báo thế nào?",
+              "url": "https://www.24h.com.vn/kinh-doanh/sau-mot-nam-tang-giam-du-doi-gia-vang-2027-duoc-du-bao-the-nao-c161a1824018.html",
+              "source": "Tin tức 24h"
+            },
+            {
+              "title": "Giá vàng hôm nay 2/1: Mất hơn 2.000 USD từ đỉnh, kỳ vọng phục hồi",
+              "url": "https://vietnamnet.vn/gia-vang-hom-nay-2-1-mat-hon-2-000-usd-tu-dinh-ky-vong-phuc-hoi-2590655.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Giá vàng thế giới hôm nay 1.1: Nhà đầu tư đặt cược lớn trong năm 2027",
+              "url": "https://laodong.vn/ban-tin/gia-vang-the-gioi-hom-nay-11-nha-dau-tu-dat-cuoc-lon-trong-nam-2027-1826263.ldo",
+              "source": "Laodong.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTik0g9AexfqHO0HURwU20D7369-bAVBnhG9i8KhS5mXYYPVlFxZKQws7Sp83o",
+          "imageSource": "Tin tức 24h"
+        },
+        {
+          "title": "chi lợn",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Dự báo giá heo hơi ngày 2/1: Sẽ tiếp tục chững giá",
+              "url": "https://vietnambiz.vn/du-bao-gia-heo-hoi-ngay-21-se-tiep-tuc-chung-gia-20271111825390.htm",
+              "source": "VietnamBiz"
+            },
+            {
+              "title": "Giá heo hơi hôm nay 02/01: Chờ bảng giá mới sau kỳ nghỉ",
+              "url": "https://thethao247.vn/395-gia-heo-hoi-hom-nay-02-01-cho-bang-gia-moi-sau-ky-nghi-c123-d454621.html",
+              "source": "Thể Thao 247"
+            },
+            {
+              "title": "Giá heo hơi hôm nay 31.12.2026: Thị trường đảo chiều đón năm mới",
+              "url": "https://thanhnien.vn/gia-heo-hoi-hom-nay-31122026-thi-truong-dao-chieu-don-nam-moi-185261231071100658.htm",
+              "source": "Báo Thanh Niên"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJqH_VjQYAMoGGYaIdmX3a2u6Uiv3gjcqpzmsITdN1IMPnKYEmxU1a_exg7eQ",
+          "imageSource": "VietnamBiz"
+        },
+        {
+          "title": "đánh bạc",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Gia Lai: Khởi tố 17 bị can liên quan đến sới bạc xóc đĩa, 4 người bị điều tra về hành vi tổ chức đánh bạc",
+              "url": "https://phapluatplus.baophapluat.vn/gia-lai-khoi-to-17-bi-can-lien-quan-den-soi-bac-xoc-dia-4-nguoi-bi-dieu-tra-ve-hanh-vi-to-chuc-danh-bac.html",
+              "source": "Pháp Luật Plus"
+            },
+            {
+              "title": "Khởi tố 17 đối tượng vụ đánh bạc trong căn nhà vắng, bố trí cảnh giới",
+              "url": "https://znews.vn/khoi-to-17-doi-tuong-vu-danh-bac-trong-can-nha-vang-bo-tri-canh-gioi-post1707546.html",
+              "source": "Znews"
+            },
+            {
+              "title": "Gia Lai khởi tố 17 bị can trong vụ xóc đĩa ở xã Gào",
+              "url": "https://khoahocdoisong.vn/gia-lai-khoi-to-17-bi-can-trong-vu-xoc-dia-o-xa-gao-post2149139497.html",
+              "source": "Khoa học và Đời sống"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRo9AfLbbpe3H73JzLYaNxXF7mta5F8lIm06Btk49Cdozi152iAXWf0obzVZWI",
+          "imageSource": "Pháp Luật Plus"
+        },
+        {
+          "title": "nguyễn xuân son",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Lịch trực tiếp vòng 16 đội Cúp Quốc gia: Chờ Xuân Son ra mắt CLB Công An Nhân Dân",
+              "url": "https://tuoitre.vn/lich-truc-tiep-vong-16-doi-cup-quoc-gia-cho-xuan-son-ra-mat-clb-cong-an-nhan-dan-100261231225643113.htm",
+              "source": "Báo Tuổi Trẻ"
+            },
+            {
+              "title": "Vòng 1/8 Cúp Quốc gia, Xuân Son ra mắt CAND",
+              "url": "https://vietnamnet.vn/vong-1-8-cup-quoc-gia-xuan-son-ra-mat-cand-2590654.html",
+              "source": "Báo VietNamNet"
+            },
+            {
+              "title": "Xuân Son đến, chân sút số 1 CLB CAND đối mặt nguy cơ mất chỗ",
+              "url": "https://thanhnien.vn/xuan-son-den-chan-sut-so-1-clb-cand-doi-mat-nguy-co-mat-cho-185261231104152605.htm",
+              "source": "Báo Thanh Niên"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6lOHOB6FuG9KBYzC-gvqoJnkDiKDPu2LrGZHxnGfMSyZ-yWqskADC0EHwCWM",
+          "imageSource": "Báo Tuổi Trẻ"
+        },
+        {
+          "title": "burnley gặp câu lạc bộ bóng đá sheffield united",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Burnley 4-2 Sheffield United: Clarets win after stunning comeback",
+              "url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt",
+              "source": "BBC"
+            },
+            {
+              "title": "Championship match updates, score, teams, stream and free highlights",
+              "url": "https://www.skysports.com/football/live-blog/13628538/millwall-vs-wolves-live-championship-match-updates-score-teams-stream-and-free-highlights",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "SUFC News: Frustrated Wilder prepares to wield axe after honest race run verdict",
+              "url": "https://www.thestar.co.uk/sport/football/sheffield-united/frustrated-chris-wilder-prepares-to-wield-axe-on-sheffield-united-players-after-honest-race-run-verdict-9535763",
+              "source": "The Star"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1FA6q68ipuPubgqQWFka-BbOD2NGCNYLGbL5MEZl16Ku6WjAtxImoiMlDjUk",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "погода",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:50:00.000Z",
+          "news": [
+            {
+              "title": "2027 год начинается с небольших морозов на Алтае",
+              "url": "https://www.gorno-altaisk.info/news/199428",
+              "source": "Новости Горного Алтая"
+            },
+            {
+              "title": "Местами изморозь: о погоде в Алтайском крае 2 января",
+              "url": "https://biwork.ru/pogoda/99401-mestami-izmoroz-o-pogode-v-altajskom-krae-2-anvara?utm_source=gnews",
+              "source": "Бийский рабочий"
+            },
+            {
+              "title": "Умеренный мороз и без осадков ожидает барнаульцев 2 января",
+              "url": "https://barnaul.press/news/umerennyy-moroz-i-bez-osadkov-ozhidaet-barnaultsev-2-yanvarya-.html",
+              "source": "Вечерний Барнаул"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSEiuPgPEXRmmWD-MkRClyvSkfWp8U3wDKLUXuZEjOntu6dGmbPk98GyYAzbbw",
+          "imageSource": "Новости Горного Алтая"
+        },
+        {
+          "title": "mu vs brighton",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Cầu thủ 35 tuổi khiến MU ôm hận 7 lần",
+              "url": "https://znews.vn/cau-thu-35-tuoi-khien-mu-om-han-7-lan-post1707313.html",
+              "source": "Znews"
+            },
+            {
+              "title": "Siêu máy tinh dự đoán kết quả bất ngờ trận Brighton vs MU",
+              "url": "https://thethao247.vn/493-sieu-may-tinh-du-doan-ket-qua-bat-ngo-tran-brighton-vs-mu-c8-d454642.html",
+              "source": "Thể Thao 247"
+            },
+            {
+              "title": "Man Utd trả giá đắt sau chiến thắng trước Sunderland",
+              "url": "https://dantri.com.vn/the-thao/man-utd-tra-gia-dat-sau-chien-thang-truoc-sunderland-20261231192847272.htm",
+              "source": "Báo Dân trí"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_l0Au6AthUJAjK9kE8I99zaiCTLyAUoFU9etIBbGSmALa9R3qfsK5K-uQmnE",
+          "imageSource": "Znews"
+        },
+        {
+          "title": "hoàng thùy linh",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Nữ ca sĩ Việt đắt show nhất mùa Countdown 2026, biểu diễn xuyên 3 miền đất nước, có bài hát vươn tầm quốc tế",
+              "url": "https://cafef.vn/nu-ca-si-viet-dat-show-nhat-mua-countdown-2026-bieu-dien-xuyen-3-mien-dat-nuoc-co-bai-hat-vuon-tam-quoc-te-188270101141654401.chn",
+              "source": "CafeF"
+            },
+            {
+              "title": "Ca sĩ Việt kín lịch chạy show, cát-xê tăng cao",
+              "url": "https://znews.vn/ca-si-viet-kin-lich-chay-show-cat-xe-tang-cao-post1707220.html",
+              "source": "Znews"
+            },
+            {
+              "title": "Mùa chạy show cuối năm của sao Việt: Trúc Nhân kín lịch, Sơn Tùng M-TP 'rã đông'",
+              "url": "https://tuoitre.vn/mua-chay-show-cuoi-nam-cua-sao-viet-truc-nhan-kin-lich-son-tung-m-tp-ra-dong-100261230122854765.htm",
+              "source": "Báo Tuổi Trẻ"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5DLHU2eIqPnh3avZlvbBtRGlMHg8v6MGQuh0Ww0eYzo4EI3VcFv2wMjxrAYU",
+          "imageSource": "CafeF"
+        },
+        {
+          "title": "đợt lạnh",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:00:00.000Z",
+          "news": [
+            {
+              "title": "Dự báo các tỉnh thành sắp mưa dông từ đêm nay do không khí lạnh tăng cường",
+              "url": "https://laodong.vn/moi-truong/du-bao-cac-tinh-thanh-sap-mua-dong-tu-dem-nay-do-khong-khi-lanh-tang-cuong-1826300.ldo",
+              "source": "Laodong.vn"
+            },
+            {
+              "title": "Không khí lạnh mở rộng, Bắc Bộ rét sâu, Trung Bộ gia tăng mưa",
+              "url": "https://vtv.vn/khong-khi-lanh-mo-rong-bac-bo-ret-sau-trung-bo-gia-tang-mua-10027010207194627.htm",
+              "source": "VTV.vn"
+            },
+            {
+              "title": "Nhiệt độ ở miền Bắc giảm sâu vì không khí lạnh tăng cường",
+              "url": "https://dantri.com.vn/thoi-tiet/nhiet-do-o-mien-bac-giam-sau-vi-khong-khi-lanh-tang-cuong-20270101215001958.htm",
+              "source": "Báo Dân trí"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTKoTzCejrNryEf823_hWdJVL8KzCKYBGBPe5uy8coU7ugRZpdds4DbL7KaVnQ",
+          "imageSource": "Laodong.vn"
+        }
+      ]
+    }
+  ]
+}

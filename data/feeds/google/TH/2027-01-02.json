@@ -1,0 +1,261 @@
+{
+  "country": "TH",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "จุดพลุระเบิดภูเก็ต",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:30:00.000Z",
+          "news": [
+            {
+              "title": "พลุระเบิดกลางหาดกะรน จ.ภูเก็ต เสียชีวิต 1 คน สาหัส 1 คน",
+              "url": "https://www.thaipbs.or.th/news/content/575064",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "ประกายไฟสุดท้ายของชีวิต! ชะโงกดูพลุไม่ทำงาน ก่อนบึ้มพรากลมหายใจ",
+              "url": "https://www.amarintv.com/video/news/%E0%B8%97%E0%B8%B8%E0%B8%9A%E0%B9%82%E0%B8%95%E0%B9%8A%E0%B8%B0%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7/561666",
+              "source": "อมรินทร์ทีวี ช่อง 34"
+            },
+            {
+              "title": "สยองรับปีใหม่! พลุระเบิดใส่หน้าดับ 1 เจ็บ 1 | 1 ม.ค. 70 | ข่าวเที่ยงไทยรัฐ",
+              "url": "https://www.thairath.co.th/video/channel/thairath-news/thairath-midday/1205183",
+              "source": "Thairath.co.th"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTlBYyuz_CeaflYwk9FqVk25WmOkWggwyYOyj7XlZUP6mjJnrVMxXM4EyJNCK8",
+          "imageSource": "Thai PBS"
+        },
+        {
+          "title": "ทองคำ",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": [
+            {
+              "title": "วันแรกของปีเปิดตลาดราคาทองวันนี้ 1 มกราคม 2570 ปรับขึ้น 300 บาท ส่งผลทองรูปพรรณ ขายออกบาทละ 58,600 บาท",
+              "url": "https://today.line.me/th/v3/article/WBOQLoy",
+              "source": "LINE TODAY"
+            },
+            {
+              "title": "ราคา \"ทองคำ\" เช้านี้ +300 บาท \"ทองแท่ง\" ขายออก 57,800 บาท",
+              "url": "https://www.thaipbs.or.th/news/content/575060",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "ราคาทองรูปพรรณวันนี้ 1 ม.ค. 2570 รวมทุกขนาด เช็กราคาทองแท่งล่าสุด",
+              "url": "https://www.tnnthailand.com/wealth/256381/",
+              "source": "TNN Thailand"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDq0KliRb8bf-N3yZJWOnx22zWe5xnI5Rwa4DtoCJUS9Qism2NG5YajPcuFxs",
+          "imageSource": "LINE TODAY"
+        },
+        {
+          "title": "iran",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+              "source": "CNN"
+            },
+            {
+              "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+              "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+              "source": "BBC"
+            },
+            {
+              "title": "Iran war updates: Explosions heard in Tehran and Mashhad",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+              "source": "Al Jazeera"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "อุตุนิยมวิทยา",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T22:50:00.000Z",
+          "news": [
+            {
+              "title": "สภาพอากาศวันนี้ ไทยตอนบนเย็น ลมแรง ภาคอีสานอุณหภูมิลดลง 1-3 องศาฯ",
+              "url": "https://www.thaipbs.or.th/news/content/575087",
+              "source": "Thai PBS"
+            },
+            {
+              "title": "อุตุฯเตือน \"อีสาน\" หนาวรับปีใหม่อุณหภูมิลด 1-3 องศาฯ เผยมวลอากาศเย็นจากจีนระลอกใหม่ถึงไทยแล้ว",
+              "url": "https://www.dailynews.co.th/news/6480903/",
+              "source": "เดลินิวส์"
+            },
+            {
+              "title": "รีวิว ลมวันนี้ กับสัญญาณลมแรง-อากาศเย็นทั่วไทย 1 ม.ค. 2570",
+              "url": "https://news.trueid.net/detail/Rgx1vxN4LnpV",
+              "source": "TrueID"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYldu18qsJFOr53aVWOIzyCF2AikdxZEkSSxh2RnzufLusNwbklXuvPOSz86M",
+          "imageSource": "Thai PBS"
+        },
+        {
+          "title": "ผลบอลพรีเมียร์ลีก",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T22:40:00.000Z",
+          "news": [
+            {
+              "title": "สรุปผลบอล พรีเมียร์ลีก อังกฤษ คืนวันพุธที่ 30 ธ.ค. 69 สี่ยักษ์ใหญ่คว้าชัย",
+              "url": "https://www.thairath.co.th/sport/eurofootball/premierleague/2981258",
+              "source": "Thairath.co.th"
+            },
+            {
+              "title": "ผลบอลและรายงานผลการแข่งขัน – 31 ธันวาคม 2026",
+              "url": "https://m.dongqiudi.com/th/matches/2026-12-31",
+              "source": "懂球帝"
+            },
+            {
+              "title": "โปรแกรมฟุตบอลวันนี้ 31 ธันวาคม: ลิเวอร์พูลชนะอย่างขาดลอย แมนเชสเตอร์ ยูไนเต็ด แสดงให้เห็นถึงพัฒนาการที่ดีขึ้น",
+              "url": "https://www.vietnam.vn/th/lich-thi-dau-bong-da-hom-nay-31-12-liverpool-thang-dam-mu-khoi-sac",
+              "source": "Vietnam.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE8UT5DSsNU9qwA5w66ftAq-pR7WB_U-JKNPfURXDz7UJvz5kMjZGhykDm_As",
+          "imageSource": "Thairath.co.th"
+        },
+        {
+          "title": "leeds vs everton",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Leeds cruise past Everton to go fourth in Premier League",
+              "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+              "source": "BBC"
+            },
+            {
+              "title": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+              "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "How to watch Leeds United vs Everton for FREE: Live stream details, TV channels and kick-off time",
+              "url": "https://www.fourfourtwo.com/competition/watch-leeds-united-vs-everton-premier-league-2026-27",
+              "source": "FourFourTwo"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "ลีดส์ พบ เอฟเวอร์ตัน",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T19:10:00.000Z",
+          "news": [
+            {
+              "title": "วิเคราะห์บอล ลีดส์ พบ เอฟเวอร์ตัน 1 ม.ค. 70 ยูงทองเปิดปีคั่วอันดับท็อปโฟร์",
+              "url": "https://www.siamsport.co.th/football-international/premierleague/113926/",
+              "source": "Siamsport"
+            },
+            {
+              "title": "\"ยูงทอง\" ขยี้ \"ทอฟฟี\" ผงาดยึดอันดับ 4",
+              "url": "https://www.dailynews.co.th/news/6481066/",
+              "source": "เดลินิวส์"
+            },
+            {
+              "title": "ลีดส์ เปิดรังอัด เอฟเวอร์ตัน 3-1 แซงลิเวอร์พูล ขยับขึ้นท็อปโฟร์ พรีเมียร์ลีก",
+              "url": "https://www.matichon.co.th/sport/footballinter/footballinterengland/news_6033974",
+              "source": "Matichon Online"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcThPnldpN__aUgieLiX_naKkedBiH6FpMiUe_WgNUrOh0ZzfkXsQpPpg2W2iDk",
+          "imageSource": "Siamsport"
+        },
+        {
+          "title": "al nassr",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T17:30:00.000Z",
+          "news": [
+            {
+              "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
+              "url": "https://www.bangkokpost.com/world/3380406/four-dead-14-missing-after-flash-flood-in-indonesias-central-sulawesi",
+              "source": "Bangkok Post"
+            },
+            {
+              "title": "Licensable picture: Missile alert in Tel Aviv: Israelis take cover in shelters",
+              "url": "https://www.reutersconnect.com/item/missile-alert-in-tel-aviv-israelis-take-cover-in-shelters/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VzYy",
+              "source": "Reuters Connect"
+            },
+            {
+              "title": "Licensable video: 5 killed, 12 missing in flash floods on Indonesia's Sulawesi island",
+              "url": "https://www.reutersconnect.com/item/5-killed-12-missing-in-flash-floods-on-indonesias-sulawesi-island/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX09XQU5BQ0FBVklERU8yMDI3MDEwMTQzNTEzNzIy",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSPfSwc1x778ArFwQM3CWbqzHkIU2kD7iaqgbYa6Gu56QS91lX3o_Lagv77eBk",
+          "imageSource": "Bangkok Post"
+        },
+        {
+          "title": "เบิร์นลีย์ พบ เชฟฯ ยูไนเต็ด",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T17:20:00.000Z",
+          "news": [
+            {
+              "title": "Burnley 4-2 Sheffield United: Clarets win after stunning comeback",
+              "url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt",
+              "source": "BBC"
+            },
+            {
+              "title": "SUFC News: Frustrated Wilder prepares to wield axe after honest race run verdict",
+              "url": "https://www.thestar.co.uk/sport/football/sheffield-united/frustrated-chris-wilder-prepares-to-wield-axe-on-sheffield-united-players-after-honest-race-run-verdict-9535763",
+              "source": "The Star"
+            },
+            {
+              "title": "HT: Burnley 0-2 Sheff Utd as Donovan and Ayew strike early",
+              "url": "https://m.dongqiudi.com/en/article/100114936",
+              "source": "懂球帝"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1FA6q68ipuPubgqQWFka-BbOD2NGCNYLGbL5MEZl16Ku6WjAtxImoiMlDjUk",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "ซาอุ โปรลีก",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T17:00:00.000Z",
+          "news": [
+            {
+              "title": "Al-Nassr และ Al-Hilal จวก Istvan Kovacs หลังเกมลีกซาอุฯ",
+              "url": "https://m.dongqiudi.com/th/news/573459",
+              "source": "懂球帝"
+            },
+            {
+              "title": "รถบัสเอเเอล นาส์ร เอฟซี มาถึงสนามล่าช้า อาจถูกลงโทษจากละเมิดกฎลีก",
+              "url": "https://www.allfootballapp.com/th/articles/6404527",
+              "source": "AllFootball"
+            },
+            {
+              "title": "โรนัลโด้ต้องเผชิญกับความท้าทายครั้งใหญ่ในช่วงต้นปีใหม่ ขณะที่เมสซีสร้างความฮือฮาด้วยชุดที่ไม่ธรรมดาของเขา",
+              "url": "https://www.vietnam.vn/th/ronaldo-gap-thu-thach-lon-ngay-dau-nam-moi-messi-mac-ao-la-gay-sot",
+              "source": "Vietnam.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLhnJiVnReZqE4PDVU4gPMCKlByhYwX9VGpEEa10e-E44tXaWySv4rFwyOVlY",
+          "imageSource": "懂球帝"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "country": "RU",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "александр шоуа",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:30:00.000Z",
+          "news": [
+            {
+              "title": "Солиста группы «Непара» Александра Шоуа выписали из больницы 31 декабря",
+              "url": "https://78.ru/news/2026-12-31/solista-gruppi-nepara-aleksandra-shoua-vipisali-iz-bolnici-31-dekabrya",
+              "source": "78.ru"
+            },
+            {
+              "title": "Александр Шоуа признался в потере памяти после госпитализации",
+              "url": "https://vfokuse.mail.ru/news/69658483-aleksandr-shoua-priznalsya-v-potere-pamyati-posle-gospitalizatsii/",
+              "source": "ВФокусе Mail"
+            },
+            {
+              "title": "Александр Шоуа экстренно госпитализирован в реанимацию в свой день рождения: предварительно у него инфаркт",
+              "url": "https://www.starhit.ru/exclusive/aleksandr-shoua-ekstrenno-gospitalizirovan-v-reanimaciyu-v-svoi-den-rozhdeniya-predvaritelno-u-nego-infarkt-76860856/",
+              "source": "StarHit"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRk8UWVv00GEFeEXU1JSg9y6kQkt2VAYOYEvTO3rrZBkW4iqmjUCGaXJp59ofI",
+          "imageSource": "78.ru"
+        },
+        {
+          "title": "larp 2.0",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Неофициальный ПК порт GTA VI Tequila 0.8.2 получил генерацию кадров 3x и 4x для GeForce RTX 20 и 30",
+              "url": "https://gamegpu.com/news/igry/neofitsialnyj-pk-port-gta-vi-tequila-0-8-2-poluchil-generatsiyu-kadrov-3x-i-4x-dlya-geforce-rtx-20-i-30",
+              "source": "GameGPU"
+            },
+            {
+              "title": "GTA 6 на ПК теперь запускается втрое быстрее",
+              "url": "https://mobidevices.com/gta-6-pc-now-launches-three-times-faster",
+              "source": "MobiDevices"
+            },
+            {
+              "title": "Разработчик ПК-порта GTA VI LARP (CNF) сообщил о проблемах с оптимизацией - релиз к Новому году под вопросом",
+              "url": "https://www.playground.ru/gta_6/news/razrabotchik_pk_porta_gta_vi_larp_cnf_soobschil_o_problemah_s_optimizatsiej_reliz_k_novomu_godu_pod_voprosom-1904849",
+              "source": "PlayGround.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTia9hqSrURF_zKIp_Ux3JhP4_0zABn8XzOjL0q1LwzD_fYT9qr0WXGI7RojcQ",
+          "imageSource": "GameGPU"
+        },
+        {
+          "title": "сахали́н",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": []
+        },
+        {
+          "title": "иран",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2027-01-01T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Иранские СМИ: в Тегеране и других городах страны прогремели взрывы",
+              "url": "https://www.bbc.com/russian/articles/cqzeelry8gn6o",
+              "source": "BBC"
+            },
+            {
+              "title": "США и Израиль нанесли серию ударов по городам Ирана",
+              "url": "https://www.svoboda.org/a/ssha-i-izrailj-nanesli-seriyu-udarov-po-gorodam-irana/33931820.html",
+              "source": "Радио Свобода"
+            },
+            {
+              "title": "США и Израиль нанесли авиаудары по нескольким городам Ирана. Тот в ответ запустил баллистические ракеты. В Израиле закрыто воздушное пространство",
+              "url": "https://meduza.io/news/2027/01/02/ssha-i-izrail-nanesli-aviaudary-po-neskolkim-gorodam-irana-v-otvet-iran-nachal-svoyu-operatsiyu-vozdushnoe-prostranstvo-izraila-zakryto-dlya-grazhdanskoy-aviatsii",
+              "source": "Meduza"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJRvxnsYvyxQeQS7bAZR4l4SBt1UkU_YBbONQ1KoPQkxLUfKqVYOJVehiumNk",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "тимати",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T22:40:00.000Z",
+          "news": [
+            {
+              "title": "Возлюбленная Тимати попозировала в бикини",
+              "url": "https://lady.mail.ru/article/608530-vozlyublennaya-timati-popozirovala-v-bikini/",
+              "source": "Леди Mail"
+            },
+            {
+              "title": "«Незаконно быть такой прекрасной»: возлюбленную Тимати сравнили с Барби после эффектного фото",
+              "url": "https://mail.kz/ru/news/show-business/nezakonno-byt-takoi-prekrasnoi-vozlyublennuyu-timati-sravnili-s-barbi-posle-effektnogo-foto",
+              "source": "Mail.KZ"
+            },
+            {
+              "title": "Девушка Тимати Валентина Иванова опубликовала фото с отдыха на Бали",
+              "url": "https://newsroom24.ru/murmansk/news/details/2026/news_403318/",
+              "source": "Newsroom24"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_COzvpgiEKBRC69fSI3JcZQ_EmbLMSpk5mIVvPULRSMn_LpQwhRu3-aCkKIM",
+          "imageSource": "Леди Mail"
+        },
+        {
+          "title": "шоу аватар финал",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T20:20:00.000Z",
+          "news": [
+            {
+              "title": "Шоу «Аватар»: 9-й выпуск, финал, смотреть онлайн 1 января",
+              "url": "https://sport24.ru/life/news-908808-shou-avatar-9-y-vypusk-final-smotret-onlayn-1yanvarya",
+              "source": "Sport24.ru"
+            },
+            {
+              "title": "Кого рассекретили в финале «Шоу Аватар» 1 января 2027 года — Кино и телевидение",
+              "url": "https://culturavrn.ru/cinematv/49167",
+              "source": "Культура ВРН"
+            },
+            {
+              "title": "Выдал говор: кого рассекретили в полуфинале «Шоу Аватар» 27 декабря 2026",
+              "url": "https://www.rosbalt.ru/news/2026-12-28/vydal-govor-kogo-rassekretili-v-polufinale-shou-avatar-27-dekabrya-2026-5769616",
+              "source": "rosbalt.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSNjDeL8BGejlVv8emMAuaSmJxS0OqQHj6a-iajaI7k6n9EhIocLubzP1wlCG4",
+          "imageSource": "Sport24.ru"
+        },
+        {
+          "title": "триггер",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T20:10:00.000Z",
+          "news": [
+            {
+              "title": "«Сейчас время психологов»: Ольга Лерман о новом сезоне «Триггера»",
+              "url": "https://snob.ru/kino/seichas-vremia-psikhologov-olga-lerman-o-novom-sezone-triggera/",
+              "source": "Сноб"
+            },
+            {
+              "title": "Триггер (сериал, 2020-…) - Фото и кадры из 2 эпизода 4 сезона",
+              "url": "https://www.film.ru/serials/trigger/s4/e2/frames",
+              "source": "Film.ru"
+            },
+            {
+              "title": "Чем закончился четвертый сезон «Триггера»? Кажется, сериал можно закрывать",
+              "url": "https://click-or-die.ru/2027/01/chem-zakonchilsya-chetvertyj-sezon-triggera-kazhetsya-serial-mozhno-zakryvat/",
+              "source": "click-or-die.ru"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS4Hqcz5vmNes6xPb31QEJgpaJrZDsovTHcn0mdC_Sw-zpkP3Zf7fOyA7M367c",
+          "imageSource": "Сноб"
+        },
+        {
+          "title": "паулина андреева",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Паулина Андреева показала послание Деду Морозу, написанное ее сыном от Бондарчука",
+              "url": "https://kino.mail.ru/news/149740-paulina-andreeva-pokazala-poslanie-dedu-morozu-napisannoe-synom-ot-bondarchuka/",
+              "source": "Кино Mail"
+            },
+            {
+              "title": "Паулина Андреева растрогала кадром с посланием ее сына от Бондарчука — Ване уже 5 лет",
+              "url": "https://7days.ru/news/paulina-andreeva-rastrogala-kadrom-s-poslaniem-ee-syna-ot-bondarchuka-vane-uzhe-5-let.htm",
+              "source": "7Дней.ру"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTmipySWKPN2wS2XrEzEjg4sPjKDG17dG43XVShJdMpDAXxwzd-w-danGddZ4",
+          "imageSource": "Кино Mail"
+        },
+        {
+          "title": "обращение зеленского 2027",
+          "traffic": "5000+",
+          "category": "News",
+          "started": "2027-01-01T19:50:00.000Z",
+          "news": [
+            {
+              "title": "«Кое-кто в мире сошел с ума»: Зеленский раскритиковал тех, кто отключает Starlink",
+              "url": "https://www.rtvi.com/news/koe-kto-v-mire-soshel-s-uma-zelenskij-raskritikoval-teh-kto-otklyuchaet-starlink/",
+              "source": "RTVI"
+            },
+            {
+              "title": "Зеленский в поздравлении гражданам рассказал, что значит «украинский Новый год»",
+              "url": "https://ura.news/news/1053158012",
+              "source": "URA.RU"
+            },
+            {
+              "title": "Война в Украине: новогоднее перемирие завершается",
+              "url": "https://www.bbc.com/russian/live/c6kgg2k8y0e3t",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT43vxJYVS0Cng9EMr09OjSQqHD2kHE6jPtjpE2vHL8wSwOb02BOExEqoDfYuM",
+          "imageSource": "RTVI"
+        },
+        {
+          "title": "грок 5",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T19:50:00.000Z",
+          "news": [
+            {
+              "title": "Introducing Grok 5 | SpaceX Super Intelligence",
+              "url": "https://spacexsi.com/news/grok-5",
+              "source": "spacexsi.com"
+            },
+            {
+              "title": "Musk: Grok Is “Exceeding All Publicly Released Frontier Models” on Some Tests. Grok 5’s Beta Must Prove It",
+              "url": "https://finance.yahoo.com/technology/ai/articles/musk-grok-exceeding-publicly-released-202056018.html",
+              "source": "Yahoo Finance"
+            },
+            {
+              "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+              "url": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/",
+              "source": "SiliconANGLE"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnAmP5pGi7RD2p7rU94YM4WTv2Irh2fPncKKYiGrHFDt3GlNNZogbmMv1V3kw",
+          "imageSource": "spacexsi.com"
+        }
+      ]
+    }
+  ]
+}

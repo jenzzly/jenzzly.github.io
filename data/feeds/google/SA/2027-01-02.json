@@ -1,0 +1,261 @@
+{
+  "country": "SA",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "iran",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Iran war updates: Explosions heard in Tehran and Mashhad",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+              "source": "Al Jazeera"
+            },
+            {
+              "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+              "source": "CNN"
+            },
+            {
+              "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+              "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaNeTyA7EyaLXerVjlJ8Vk3kRGLca8IGOWQJU5v1tV-DzAdT35kdMedtlZlO8",
+          "imageSource": "Al Jazeera"
+        },
+        {
+          "title": "الذهب",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "\"NeoVision\": الذهب عند 4500 دولار بنهاية 2027.. وقد يبلغ 5 آلاف",
+              "url": "https://www.alarabiya.net/aswaq/videos/market-pulse/2026/12/31/neovision-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%B9%D9%86%D8%AF-4500-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2027-%D9%88%D9%82%D8%AF-%D9%8A%D8%A8%D9%84%D8%BA-5-%D8%A7%D9%84%D8%A7%D9%81",
+              "source": "العربية"
+            },
+            {
+              "title": "الذهب يرتد 0.8% في آخر جلسات 2026 لكنه يتجه لأكبر خسارة سنوية منذ 2013",
+              "url": "https://sabq.org/article/zncre8j",
+              "source": "صحيفة سبق الإلكترونية"
+            },
+            {
+              "title": "انهيار الذهب يقترب ! تحليل الذهب XAUUSD من 30 ديسمبر إلى 1 يناير 2027",
+              "url": "https://sa.investing.com/analysis/article-200505377",
+              "source": "Investing.com"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRR7FXkxsdjJJ9K__Kn7WRDQa7rRbXRX5kpLMB9_41ye3Lww3Ibl6KQbB0M4Uc",
+          "imageSource": "العربية"
+        },
+        {
+          "title": "flightradar24",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:10:00.000Z",
+          "news": [
+            {
+              "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+              "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+              "source": "ESPN"
+            },
+            {
+              "title": "ROTOR Act becomes law",
+              "url": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/",
+              "source": "Flightradar24"
+            },
+            {
+              "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "ايران",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T22:40:00.000Z",
+          "news": [
+            {
+              "title": "ترامب يعلن ضرب إيران ويتوعد بمحو بنيتها التحتية",
+              "url": "https://www.alarabiya.net/iran/2027/01/02/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D8%B6%D8%B1%D8%A8-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D8%A8%D9%85%D8%AD%D9%88-%D8%A8%D9%86%D9%8A%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9",
+              "source": "العربية"
+            },
+            {
+              "title": "ترمب: سنمحو منشآت الطاقة الإيرانية إذا استهدفت طهران طاقة المنطقة",
+              "url": "https://www.okaz.com.sa/politics/na/2283942",
+              "source": "عكاظ"
+            },
+            {
+              "title": "بعدما وصفها بأنها \"تتصرف بشكل سيئ\".. اجتماع \"مرتقب\" لترامب مع إدارته بشأن إيران",
+              "url": "https://arabic.cnn.com/middle-east/article/2027/01/02/trump-expected-to-meet-with-senior-officials-to-discuss-next-steps",
+              "source": "CNN Arabic"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSkqu9GeGkYhngOtJHUf7uO_b1trIngtTJZ1swQriK4VJcx0vjceNJ_f1Drylc",
+          "imageSource": "العربية"
+        },
+        {
+          "title": "samsung galaxy s27 ultra",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T22:30:00.000Z",
+          "news": [
+            {
+              "title": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news",
+              "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php",
+              "source": "GSMArena.com"
+            },
+            {
+              "title": "Samsung reportedly sets February 17 for Galaxy S27 Unpacked, with four phones expected",
+              "url": "https://www.arageek.com/en/samsung-reportedly-sets-february-17-for-galaxy-s27-unpacked-with-four-phones-expected",
+              "source": "Arageek"
+            },
+            {
+              "title": "Samsung Galaxy S27 Ultra leaks: Raspberry colour and no 3x camera tipped – all we know so far",
+              "url": "https://gulfnews.com/technology/samsung-galaxy-s27-ultra-leaks-raspberry-colour-and-no-3x-camera-tipped-all-we-know-so-far-1.500801235",
+              "source": "Gulf News"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE8N3NmrRenPnRPQ3R0WbfoNiVecQ-MlNkINGxN4JB5S-WwBOh4HCWk1iWQ58",
+          "imageSource": "GSMArena.com"
+        },
+        {
+          "title": "leeds united f.c. vs everton f.c. standings",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T22:20:00.000Z",
+          "news": [
+            {
+              "title": "Leeds cruise past Everton to go fourth in Premier League",
+              "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+              "source": "BBC"
+            },
+            {
+              "title": "Leeds eases past struggling Everton 3-1 to climb into fourth place in Premier League",
+              "url": "https://www.arabnews.com/football/leeds-eases-past-struggling-everton-3-1-to-climb-into-fourth-place-in-premier-league-3018526",
+              "source": "Arab News"
+            },
+            {
+              "title": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
+              "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+              "source": "Leeds United | Official Website"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "iulia vantur salman khan",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T22:20:00.000Z",
+          "news": [
+            {
+              "title": "Did Salman Khan just confirm his relationship status? Actor shares cosy picture with mystery woman, fuelli",
+              "url": "https://m.economictimes.com/entertainment/bollywood/did-salman-khan-just-confirm-his-relationship-status-actor-shares-cosy-picture-with-mystery-woman-fuelling-speculation/articleshow/137226215.cms",
+              "source": "The Economic Times"
+            },
+            {
+              "title": "'Two beautiful souls, one lovely story' – Iulia Vantur's sister-like friend made Salman Khan and Iulia's relationship official? Read now –",
+              "url": "https://www.movietalkies.com/news/iulia-vantur-friend-on-salman-khan-viral-pic-12977389",
+              "source": "MovieTalkies"
+            },
+            {
+              "title": "Who is Salman's girlfriend Iulia? | Salman is rumoured to be dating Iulia since 2012 | Inshorts",
+              "url": "https://inshorts.com/en/news/who-is-salman-s-girlfriend-iulia--1798823575825",
+              "source": "Inshorts"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpO1GpFJ1R4ClbfsWn-zz7ben6It7ucXrcynZFUMRTvJpW7vSpTfcSFQfRcE0",
+          "imageSource": "The Economic Times"
+        },
+        {
+          "title": "قواعد تكريم الشهداء والمصابين ام القرى",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T21:00:00.000Z",
+          "news": [
+            {
+              "title": "1.5 مليون ريال لأسرة الشهيد ومبلغ شهري لوالديه وزوجته.. «أم القرى» تنشر قواعد تكريم الشهداء والمصابين والأسرى",
+              "url": "https://sabq.org/article/imkw1yg",
+              "source": "صحيفة سبق الإلكترونية"
+            },
+            {
+              "title": "قواعد تكريم الشهداء: 1.5 مليون ريال لأسرة الشهيد وأرض سكنية وإعفاء من القروض",
+              "url": "https://ajel.sa/local/04hxt38a6",
+              "source": "صحيفة عاجل"
+            },
+            {
+              "title": "الإعفاء من القروض الحكومية وتحمل الدولة سداد القروض العقارية حتى 500 ألف ريال.. الكشف عن الفئات المستفيدة",
+              "url": "https://al-marsd.com/article/274112/c-104592/-%D8%A7%D9%84%D8%A5%D8%B9%D9%81%D8%A7%D8%A1-%D9%85%D9%86-%D8%A7%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D9%88%D8%AA%D8%AD%D9%85%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%B3%D8%AF%D8%A7%D8%AF-%D8%A7%D9%84%D9%82%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-%D8%AD%D8%AA%D9%89-500-%D8%A3%D9%84%D9%81-%D8%B1%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A7%D9%84%D9%81%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%D8%A9",
+              "source": "صحيفة المرصد"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSioj6_TVZjAgZkaP_EtzkBjS00sDE84-QBa1lAQYZwvX9lkkB7vOn59XO1MQ",
+          "imageSource": "صحيفة سبق الإلكترونية"
+        },
+        {
+          "title": "ليدز ضد إيفرتون",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T19:20:00.000Z",
+          "news": [
+            {
+              "title": "ليدز يواصل الإبهار ويرتقي للمركز الرابع في البريميرليج",
+              "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D9%95%D8%A8%D9%87%D8%A7%D8%B1-%D9%88%D9%8A%D8%B1%D8%AA%D9%82%D9%8A-%D9%84%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1%D9%84%D9%8A%D8%AC/bltf969f26135a1eb62",
+              "source": "Kooora"
+            },
+            {
+              "title": "ليدز يونايتد يهزم إيفرتون بـ\"البريميرليغ\"",
+              "url": "https://www.hesport.com/%D9%84%D9%8A%D8%AF%D8%B2-%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF-%D9%8A%D9%87%D8%B2%D9%85-%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D8%A8%D9%80%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D9%85%D9%8A%D8%B1-465535.html",
+              "source": "هسبورت"
+            },
+            {
+              "title": "توقعات مباراة ليدز وإيفرتون: نقطة ساخنة في سباق الصدارة",
+              "url": "https://www.vietnam.vn/ar/nhan-dinh-leeds-vs-everton-diem-nong-cuoc-dua-top-dau",
+              "source": "Vietnam.vn"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSXbc2oYotpn9t43ld2q4A61agrRGuNE6D7_7AIzYkQtxFMeqKPw5P3M4Q-Rw",
+          "imageSource": "Kooora"
+        },
+        {
+          "title": "how is new year's day celebrated",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T19:10:00.000Z",
+          "news": [
+            {
+              "title": "Hikers find chilly air, a fresh start — and leashed goats — in state parks’ ‘First Day’ festivities",
+              "url": "https://www.bostonglobe.com/2027/01/01/metro/dcr-first-day-hike/",
+              "source": "The Boston Globe"
+            },
+            {
+              "title": "Vermonters head outdoors to start 2027",
+              "url": "https://www.wcax.com/2027/01/01/vermonters-head-outdoors-start-2027/",
+              "source": "WCAX"
+            },
+            {
+              "title": "Hikers celebrate the start of 2027 at Lake Wissota State Park",
+              "url": "https://www.weau.com/2027/01/01/hikers-celebrate-start-2027-lake-wissota-state-park/",
+              "source": "WEAU"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYLN-xxfiVH-ywYhi37dg_P3ZWlfwtxivkdBK8Drfne0EVfPXAa7idv0SmFb4",
+          "imageSource": "The Boston Globe"
+        }
+      ]
+    }
+  ]
+}

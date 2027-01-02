@@ -1,0 +1,261 @@
+{
+  "country": "BE",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "iran",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-02T00:10:00.000Z",
+          "news": [
+            {
+              "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+              "source": "CNN"
+            },
+            {
+              "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+              "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+              "source": "BBC"
+            },
+            {
+              "title": "Iran war updates: Explosions heard in Tehran and Mashhad",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+              "source": "Al Jazeera"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZBtQFCFNpTYn69qqxQ68oVA6TXz2StczybUWY-aYGEIfolPmd3dF7ycDFeaE",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "cnn",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+              "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882",
+              "source": "People.com"
+            },
+            {
+              "title": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
+              "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid",
+              "source": "CNN"
+            },
+            {
+              "title": "What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
+              "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/what-time-is-cnns-new-years-eve-live-how-to-watch-andy-and-andersons-boozy-special/",
+              "source": "Forbes"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAg_4jrF8_x5sPH8z_SBLUX21k9unPFAW7iPsz3xoC7BWz_r8HVf-3VCJPgg",
+          "imageSource": "People.com"
+        },
+        {
+          "title": "mark rutte",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T22:20:00.000Z",
+          "news": [
+            {
+              "title": "NAVO bereidt zich voor op mogelijke Russische kernwapens in de ruimte: “Het is van cruciaal belang om Rusland voor te blijven”",
+              "url": "https://www.hln.be/nieuws/navo-bereidt-zich-voor-op-mogelijke-russische-kernwapens-in-de-ruimte-het-is-van-cruciaal-belang-om-rusland-voor-te-blijven~a12379f3/",
+              "source": "HLN"
+            },
+            {
+              "title": "Rusland ontwikkelt mogelijk kernwapen voor de ruimte dat Amerikaanse, Chinese en Russische satellieten kan uitschakelen",
+              "url": "https://businessam.be/rusland-ontwikkelt-mogelijk-kernwapen-voor-de-ruimte-dat-amerikaanse-chinese-en-russische-satellieten-kan-uitschakelen/",
+              "source": "Business AM"
+            },
+            {
+              "title": "Navo bereidt zich voor op mogelijke dreiging van Russische kernwapens in de ruimte: ‘Het is van cruciaal belang om Rusland voor te blijven’",
+              "url": "https://www.ad.nl/buitenland/navo-bereidt-zich-voor-op-mogelijke-dreiging-van-russische-kernwapens-in-de-ruimte-het-is-van-cruciaal-belang-om-rusland-voor-te-blijven~a252c419/",
+              "source": "AD.nl"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2kVw4wMkFkaLJAu9-f0ZJ-39d8QRpLfnoI3pveWhq6cASHJ9L5fG6B07uU58",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "wizards – spurs",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T22:20:00.000Z",
+          "news": [
+            {
+              "title": "Wizards, starting life without Anthony Davis, tasked with slowing Spurs",
+              "url": "https://www.thesportsleader.com/2027/01/01/wizards-starting-life-without-anthony-davis-tasked-with-slowing-spurs/",
+              "source": "KNBR"
+            },
+            {
+              "title": "NBA Matchups: January 1",
+              "url": "https://establishtherun.com/nba-matchups-january-1-4/",
+              "source": "Establish The Run"
+            },
+            {
+              "title": "It’s time for Basketball: San Antonio Spurs at Washington Wizards",
+              "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-213000917.html",
+              "source": "Yahoo Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlFCdXf79sirrZVfLPWA_CW8_LwZldt4ZB8q5waMX7iJ4c5noz4DBxXRJ3TuE",
+          "imageSource": "KNBR"
+        },
+        {
+          "title": "zara",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T22:10:00.000Z",
+          "news": [
+            {
+              "title": "Cheltenham left to count cost after sell-out New Year’s Day meeting abandoned",
+              "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Cheltenham races cancelled and roads closed due to Storm Eric",
+              "url": "https://www.thetimes.com/uk/weather/article/cheltenham-races-cancelled-storm-eric-snow-new-years-day-f8pv2w767",
+              "source": "The Times"
+            },
+            {
+              "title": "Cheltenham's New Year's Day meet abandoned after rain",
+              "url": "https://www.bbc.com/sport/horse-racing/articles/c6e3391nzdp2o",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQpRsih7eK1hikThZSa4VjnuBTMtr704HIVcHYV2tQWAPi5I4g9n7k6x7I5SdY",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "kamal kharmach",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T21:40:00.000Z",
+          "news": [
+            {
+              "title": "Een jaar lang werken aan de rentree, en toen lag alles op straat: de route van Marco Borsato terug naar het podium",
+              "url": "https://www.hln.be/muziek/een-jaar-lang-werken-aan-de-rentree-en-toen-lag-alles-op-straat-de-route-van-marco-borsato-terug-naar-het-podium~a7efaaa4/",
+              "source": "HLN"
+            },
+            {
+              "title": "Alkmaarders reageren op mogelijke comeback Marco Borsato: \"Wij gaan absoluut\"",
+              "url": "https://www.nhnieuws.nl/nieuws/367073/alkmaarders-reageren-op-mogelijke-comeback-marco-borsato-wij-gaan-absoluut",
+              "source": "NH Nieuws"
+            },
+            {
+              "title": "Comeback Marco Borsato zo goed als zeker: zanger zou concertreeks plannen die ook halt zou houden in Antwerpen",
+              "url": "https://www.vrt.be/vrtnws/nl/2026/12/30/marco-borsato-hint-op-comeback/",
+              "source": "VRT"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_IgIB-EskVQ1x3LD321Vdsf-SmB-0tuUkh_1zBVuH6D8T-_AN9UKx7LriW4g",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "storm eric",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T21:30:00.000Z",
+          "news": [
+            {
+              "title": "Storm Eric brings snow and ice for parts of the UK",
+              "url": "https://www.bbc.com/news/articles/c9vgg7l80jjdo",
+              "source": "BBC"
+            },
+            {
+              "title": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
+              "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Busy road to remain closed overnight as Storm Eric brings heavy snowfall",
+              "url": "https://www.gloucestershirelive.co.uk/news/cheltenham-news/busy-road-remain-closed-overnight-11299697",
+              "source": "Gloucestershire Live"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBPbOgsBFlk_QnaSvpUINRCnmAN-PgEOauBmm0gka9IhfJvoVoTIXeDD7Mwmk",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "margot hallemans",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T20:00:00.000Z",
+          "news": [
+            {
+              "title": "Margot Hallemans moet afscheid nemen van ‘Familie’: “Het was met de zakdoekendoos erbij”",
+              "url": "https://www.hln.be/showbizz/margot-hallemans-moet-afscheid-nemen-van-familie-het-was-met-de-zakdoekendoos-erbij~a3627d02/",
+              "source": "HLN"
+            },
+            {
+              "title": "Actrice Margot Hallemans neemt na twee decennia afscheid van 'Familie'",
+              "url": "https://www.gva.be/media-en-cultuur/bv-en-co/actrice-margot-hallemans-neemt-na-twee-decennia-afscheid-van-familie/166947911.html",
+              "source": "GVA"
+            },
+            {
+              "title": "ZIEN: ‘Familie’ neemt afscheid van geliefd personage",
+              "url": "https://www.flair.be/nl/chillax/series-films/familie-afscheid-geliefd-personage/",
+              "source": "Flair"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROi2aH_qalWG38CaKiGcdz5WIQgSOU7-3EExrUuLhViTIc4MUT7XwLM9w_jik",
+          "imageSource": "HLN"
+        },
+        {
+          "title": "luke humphries",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-01T19:40:00.000Z",
+          "news": [
+            {
+              "title": "'We threw everything at each other' - Littler overcomes Cross in quality quarter-final",
+              "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
+              "source": "BBC"
+            },
+            {
+              "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
+              "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+              "source": "The Guardian"
+            },
+            {
+              "title": "World Darts Championship: Why Luke Littler vs Luke Humphries semi-final at Alexandra Palace will be 'absolute belter'",
+              "url": "https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+              "source": "Sky Sports"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQutTeLII60Y8ONtzdP9rfiXhKLip4DoHNR_hvBiucWFqiemR2TDeXrik4XqX4",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "équipe de belgique de football",
+          "traffic": "200+",
+          "category": "Sports",
+          "started": "2027-01-01T19:40:00.000Z",
+          "news": [
+            {
+              "title": "Mercato d'hiver : après De Bruyne et Lukaku, à qui le tour chez les Diables rouges ?",
+              "url": "https://www.dhnet.be/sports/football/diablesrouges/2026/12/31/mercato-dhiver-apres-de-bruyne-et-lukaku-a-qui-le-tour-chez-les-diables-rouges-KD66QLF5B5AHPBADS2RWET7DOY/",
+              "source": "DHnet"
+            },
+            {
+              "title": "Anderlecht étudierait une piste surprenante pour renforcer son attaque",
+              "url": "https://www.walfoot.be/news/2026-12-26/anderlecht-etudierait-une-piste-surprenante-pour-renforcer-son-attaque",
+              "source": "Walfoot.be"
+            },
+            {
+              "title": "MERCATO Anderlecht, Bruges et Genk sous pression",
+              "url": "https://www.footnews.be/news/535616/mercato-anderlecht-bruges-et-genk-sous-pression",
+              "source": "FootNews.BE"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSFQ3SgLgohAyFW4v5cgbZuOKpg7cpsJdqEdx0Pc8ZYm3g59d5DE2mL7F4ZqXw",
+          "imageSource": "DHnet"
+        }
+      ]
+    }
+  ]
+}

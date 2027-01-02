@@ -1,0 +1,261 @@
+{
+  "country": "DE",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "trump iran krieg",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Iran-Krieg: USA und Israel greifen Iran an – Ziel sei „Terrorregime“ in Teheran",
+              "url": "https://www.welt.de/politik/ausland/article6b382d535a25007e0a37461c/iran-krieg-usa-und-israel-greifen-iran-an-ziel-sei-terrorregime-in-teheran.html",
+              "source": "WELT"
+            },
+            {
+              "title": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+              "url": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+              "source": "tagesschau.de"
+            },
+            {
+              "title": "Irankrieg: USA und Israel melden neue Angriffe auf den Iran",
+              "url": "https://www.zeit.de/politik/ausland/2027-01/iran-meldet-explosionen-in-mehreren-staedten",
+              "source": "DIE ZEIT"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSY0j9O8yQMZmVvzEYOmR4Zwd2uVhRbvJw6hWMvOcAozfzONLSS5pQbYxZjlFI",
+          "imageSource": "WELT"
+        },
+        {
+          "title": "lawine",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+              "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+              "source": "tagesschau.de"
+            },
+            {
+              "title": "Mehr als 70 Tote bei Lawinenunglücken im indischen Teil Kaschmirs",
+              "url": "https://www.derstandard.de/story/3000000356475/lawinenungl252ck-im-indischen-teil-kaschmirs-mit-vielen-toten",
+              "source": "derStandard.de"
+            },
+            {
+              "title": "Nach Lawine eingeschlossen: Militär rettet Einwohner mit Hubschraubern aus Kaschmir",
+              "url": "https://www.bild.de/news/nach-lawine-eingeschlossen-militaer-rettet-einwohner-mit-hubschraubern-aus-kaschmir-6b37bedd276c1fdc4cfb0034",
+              "source": "BILD"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT6UzlmZ1xE2AlBAiHqxsS0JOjFqKvaI-NMe8lAdeutZ54070YAYMm_xxByHNI",
+          "imageSource": "tagesschau.de"
+        },
+        {
+          "title": "apple hacker",
+          "traffic": "2000+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "d0wnp0ur: Attackers Build an iOS 27 Exploit Kit Live",
+              "url": "https://www.iverify.com/blog/attackers-build-d0wnp0ur-ios-27-exploit-kit",
+              "source": "iVerify"
+            },
+            {
+              "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+              "url": "https://www.reuters.com/technology/hackers-race-weaponize-recently-discovered-ios-vulnerabilities-researchers-say-2026-12-31/",
+              "source": "Reuters"
+            },
+            {
+              "title": "iVerify to KarloBag.eu: iPhone exposure estimate rises to 504 million",
+              "url": "https://karlobag.eu/en/technology/iverify-to-karlobag-eu-estimated-iphone-exposure-to-the-d0wnp0ur-attack-rose-to-yg6f2/",
+              "source": "KarloBag.eu"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsjBrMK5snH5Uq0qHx_fiKgU4kzXJzn5wM2dVV9F1_HOzimr5BXTOUmqLzZNw",
+          "imageSource": "iVerify"
+        },
+        {
+          "title": "flightradar24",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+              "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+              "source": "ESPN"
+            },
+            {
+              "title": "ROTOR Act becomes law",
+              "url": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/",
+              "source": "Flightradar24"
+            },
+            {
+              "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "cnn news",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:10:00.000Z",
+          "news": [
+            {
+              "title": "What I learned from the world’s healthiest people. (It’s not what you think)",
+              "url": "https://www.cnn.com/2026/12/31/health/blue-zones-longevity-neighborhoods",
+              "source": "CNN"
+            },
+            {
+              "title": "‘The Blue Zones Evolution’ Review: Staying Healthy on National Geographic",
+              "url": "https://www.wsj.com/arts-culture/television/the-blue-zones-evolution-review-staying-healthy-on-national-geographic-8e875467",
+              "source": "WSJ"
+            },
+            {
+              "title": "Got your six? Increase longevity by knowing your neighbors and creating community",
+              "url": "https://southtahoenow.com/12/30/2026/got-your-six-increase-longevity-by-knowing-your-neighbors-and-creating-community",
+              "source": "South Tahoe Now"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQck_W4lRW3Cvu2IHg7bHN6U8PXPOzuyGA3XZF0QmC_2xOAOcHcZ87WPaCW7MQ",
+          "imageSource": "CNN"
+        },
+        {
+          "title": "usa news",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T23:40:00.000Z",
+          "news": [
+            {
+              "title": "Kuba: Kuba soll laut US-Geheimdiensten Drohnenkapazitäten ausgebaut haben",
+              "url": "https://www.zeit.de/politik/ausland/2027-01/kuba-drohnen-militaer-usa-geheimdienste",
+              "source": "DIE ZEIT"
+            },
+            {
+              "title": "USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
+              "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5",
+              "source": "Spiegel"
+            },
+            {
+              "title": "US-Angriff auf Kuba: Völkerrecht war gestern – das hier ist die neue Weltordnung",
+              "url": "https://taz.de/US-Angriff-auf-Kuba/!6235951/",
+              "source": "taz.de"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT0Zd19TG9SXSRl49fTzjRkt7Z_5eDlqU3SRPEOwIM32H94Xi9IPFI6qO-PT8M",
+          "imageSource": "DIE ZEIT"
+        },
+        {
+          "title": "al jazeera",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman",
+              "url": "https://www.reuters.com/world/middle-east/al-jazeera-says-its-cameraman-killed-drone-attack-hotel-eastern-sudan-2026-12-31/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+              "url": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
+              "source": "BBC"
+            },
+            {
+              "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+              "url": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
+              "source": "The New York Times"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgQ_ZGTuSeI-bn0DCoj7RNGhepsyGDxUPiACdGi_WuA9UQku11iG3xCggSaR0",
+          "imageSource": "Reuters"
+        },
+        {
+          "title": "fox news",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Watching one TV network isn't enough to understand issues | Opinion",
+              "url": "https://www.hutchnews.com/story/opinion/columns/2027/01/01/why-cnn-fox-news-and-newsnation-all-have-a-place-in-2027-opinion/93397999007/",
+              "source": "The Hutchinson News"
+            },
+            {
+              "title": "US and Israel launch renewed airstrikes against Iran: Live updates",
+              "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+              "source": "CNN"
+            },
+            {
+              "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+              "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran",
+              "source": "Al Jazeera"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnvUgNM0ssnb_BVrOkJpPubq-xz8hBmjV5z8L_y4L9HkKiIVYA8Zm0ucUsJp8",
+          "imageSource": "The Hutchinson News"
+        },
+        {
+          "title": "bbc news",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:30:00.000Z",
+          "news": [
+            {
+              "title": "Loony Dook: Couple start every new year with freezing plunge in the Firth of Forth",
+              "url": "https://www.bbc.com/news/articles/cj200xly0v01o",
+              "source": "BBC"
+            },
+            {
+              "title": "Revellers brave freezing Firth of Forth for traditional Loony Dook",
+              "url": "https://www.motherwell-today.co.uk/news/national/26859629.revellers-brave-freezing-firth-forth-traditional-loony-dook/",
+              "source": "www.motherwell-today.co.uk"
+            },
+            {
+              "title": "In pictures: Swimmers brace chilly water for traditional new year dip",
+              "url": "https://www.bbc.com/news/articles/cwe99v2gn40go",
+              "source": "BBC"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSj7bQkxGbikyemaKaICvKCXqPwE4iEtJUw1C5m-xm8P9hlFHTPZBlYjVuMNDI",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "das traumschiff vietnam phu quoc",
+          "traffic": "50000+",
+          "category": "News",
+          "started": "2027-01-01T23:20:00.000Z",
+          "news": [
+            {
+              "title": "„Traumschiff“-Star Uschi Glas schwärmt von Florian Silbereisen",
+              "url": "https://www.bunte.de/entertainment/sorgt-fuer-kranke-mama-traumschiff-star-schwaermt-von-florian-silbereisen_f5ac4932-35d3-4044-be40-0df11786e26b.html",
+              "source": "BUNTE.de"
+            },
+            {
+              "title": "ZDF-„Traumschiff” an Neujahr: Uschi Glas schaut ihre eigenen Filme nicht – doch ihre Fans haben sie ausgetrickst!",
+              "url": "https://www.rtl.de/unterhaltung/stars/zdf-traumschiff-an-neujahr-uschi-glas-schaut-ihre-eigenen-filme-nicht-doch-ihre-fans-haben-sie-ausgetrickst-id31691800.html",
+              "source": "RTL.de"
+            },
+            {
+              "title": "\"Traumschiff\" mit Florian Silbereisen und Uschi Glas: Fremdscham mit Meerblick",
+              "url": "https://web.de/magazine/unterhaltung/tv-shows/traumschiff-florian-silbereisen-uschi-glas-fremdscham-meerblick-43081686",
+              "source": "WEB.DE"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9eFtfIPkKmetoYsnxWTkun5PChrXvHUbFY8a6CSP5MCJi_QH59XCo98k0v0E",
+          "imageSource": "BUNTE.de"
+        }
+      ]
+    }
+  ]
+}

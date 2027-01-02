@@ -1,0 +1,243 @@
+{
+  "country": "GB",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "aljazeera",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-02T00:30:00.000Z",
+          "news": [
+            {
+              "title": "Al Jazeera network banned from operating in Pakistan",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+              "source": "BBC"
+            },
+            {
+              "title": "Al Jazeera Condemns Closure of Its Bureau in Pakistan and Calls for Immediate Reversal",
+              "url": "https://network.aljazeera.net/en/press-releases/al-jazeera-condemns-closure-its-bureau-pakistan-and-calls-immediate-reversal",
+              "source": "Al Jazeera Media Network"
+            },
+            {
+              "title": "Pakistan’s escalating press crackdown",
+              "url": "https://mondediplo.com/outsidein/pakistan-media-crackdown",
+              "source": "Le Monde diplomatique - English edition"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL7IT-TFK0gIaxXoUaoaBox8nLSst28N5cdbUCX1Hb8_gTmlbO5VWn251Z_m8",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "flightradar24",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+              "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+              "source": "ESPN"
+            },
+            {
+              "title": "ROTOR Act becomes law",
+              "url": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/",
+              "source": "Flightradar24"
+            },
+            {
+              "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+              "source": "The Guardian"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCotXDdXVwbVAIe5kKjxt-I13-8Lz8wF5Wzs08lvsAAcJmBKmC3Cxn59FnVNk",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "qatar airways",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:20:00.000Z",
+          "news": [
+            {
+              "title": "1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (With A Catch)",
+              "url": "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/",
+              "source": "Simple Flying"
+            },
+            {
+              "title": "Qatar Airways Sends Its A380 A7-APC to Storage in Tarbes",
+              "url": "https://migflug.com/afterburner/qatar-airways-a380-a7-apc-tarbes-storage-tarmac-aerosave-2026/",
+              "source": "MiGFlug"
+            },
+            {
+              "title": "Qatar Airways Retires Its Oldest Airbus A380",
+              "url": "https://djsaviation.net/qatar-airways-retires-its-oldest-airbus-a380/",
+              "source": "Dj's Aviation"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZiazxMbbXR-PMJ7EhzctKSQ3ImMy4zDFAdwr5lQKp1I8rA_kNrzPgekZLDZY",
+          "imageSource": "Simple Flying"
+        },
+        {
+          "title": "dubai news",
+          "traffic": "500+",
+          "category": "Technology",
+          "started": "2027-01-02T00:10:00.000Z",
+          "news": [
+            {
+              "title": "Dubai Executive Council approved over Dh33.5 billion in projects and strategies in 2026",
+              "url": "https://gulfnews.com/uae/government/dubai-executive-council-approved-over-dh335-billion-in-projects-and-strategies-in-2026-1.500802559",
+              "source": "Gulf News"
+            },
+            {
+              "title": "Fugitive Scots hood linked to missing Gillespie brothers flees Dubai over ‘£90k drug rip-off bounty’",
+              "url": "https://www.thescottishsun.co.uk/news/17266350/scots-hood-linked-gillespies-flees-dubai/",
+              "source": "The Scottish Sun"
+            },
+            {
+              "title": "UK Government Warns Travellers to Avoid \"All But Essential Travel\" to Dubai and Other Middle East Destinations",
+              "url": "https://www.paddleyourownkanoo.com/2027/01/01/uk-government-warns-travellers-to-avoid-all-but-essential-travel-to-dubai-and-other-middle-east-destinations/",
+              "source": "PYOK"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-j2Q-sDNXUFWgTjm768arWEAYTsLquZxfunSjuKdtvZUrLWs3YpCb94jzR_A",
+          "imageSource": "Gulf News"
+        },
+        {
+          "title": "uae",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": [
+            {
+              "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+              "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo",
+              "source": "BBC"
+            },
+            {
+              "title": "UAE orders terror charges against copilot who tried to hijack flydubai flight to Israel",
+              "url": "https://www.timesofisrael.com/uae-orders-terror-charges-against-copilot-who-tried-to-hijack-flydubai-flight-to-israel/",
+              "source": "The Times of Israel"
+            },
+            {
+              "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+              "url": "https://www.reuters.com/world/middle-east/uae-orders-trial-flydubai-co-pilot-hijacking-attempted-murder-charges-2026-12-30/",
+              "source": "Reuters"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdikRLFbHMNv6alhJWOEqqAxpdFRqUskXbvJS-8WfzUAQ00cBs8aQuawbQIkw",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "عيد رأس السنة",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-02T00:00:00.000Z",
+          "news": [
+            {
+              "title": "إشغالات فنادق القاهرة والجيزة سجلت 90% خلال احتفالات ليلة رأس السنة",
+              "url": "https://www.youlyou.com/136184",
+              "source": "https://www.youlyou.com/"
+            },
+            {
+              "title": "علي غنيم: انضمام 268 محلا لعضوية الغرفة وفرعا جديدا بالإسكندرية وتوقعات بطفرة سياحية في 2027",
+              "url": "https://daralmaref.com/News/2625801.aspx",
+              "source": "بوابة دار المعارف"
+            },
+            {
+              "title": "رئيس غرفة المطاعم السياحية: الإشغالات بالقاهرة والجيزة بلغت 90% ليلة رأس السنة",
+              "url": "https://www.elbalad.news/7240049",
+              "source": "صدى البلد"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCJ04RECDVuekcONDLefd6--zoxnHViYKQ1-xpFX9H0Ds5bU2Gmm4Lkd938-o",
+          "imageSource": "https://www.youlyou.com/"
+        },
+        {
+          "title": "oil price",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:50:00.000Z",
+          "news": [
+            {
+              "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+              "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+              "source": "Crude Oil Prices Today | OilPrice.com"
+            },
+            {
+              "title": "Mexico’s CFE Renewable Energy Investment Model for 2027",
+              "url": "https://www.vallartadaily.com/mexico-cfe-renewable-energy-mixed-investment-january-2027/",
+              "source": "Vallarta Daily"
+            },
+            {
+              "title": "Grid Access Shifts Mexico's Wind Pipeline Beyond Oaxaca",
+              "url": "https://mexicobusiness.news/energy/news/grid-access-shifts-mexicos-wind-pipeline-beyond-oaxaca",
+              "source": "Mexico Business News"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQDCDi03LJVH3v0MA-RRKknHEENgeEUnzS6Kj2l4VCTkt0JegRKW1Y7bIoBk0",
+          "imageSource": "Crude Oil Prices Today | OilPrice.com"
+        },
+        {
+          "title": "dcl",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:50:00.000Z",
+          "news": [
+            {
+              "title": "Gabi's apology, new contract, new hero and 'Air DCL' - Leeds United's best images of 2026",
+              "url": "https://www.leedsunited.com/en/news/gabis-apology-new-contract-new-hero-and-air-dcl-leeds-uniteds-best-images-of-2026",
+              "source": "Leeds United | Official Website"
+            },
+            {
+              "title": "Leeds United’s 2026: Unstoppable Calvert-Lewin, Old Trafford curse and European dreams - The Athletic",
+              "url": "https://www.nytimes.com/athletic/7865849/2026/12/31/leeds-united-2026-review/",
+              "source": "The New York Times"
+            },
+            {
+              "title": "'Everyone wants the sky from Leeds, and we're prepared to do our best to give it to them'",
+              "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/james-justin-on-leeds-uniteds-2026-and-what-2027-has-in-store-everyone-wants-the-sky-from-leeds-and-well-do-our-best-to-give-it-to-them-9524196",
+              "source": "Yorkshire Post"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScCzst7qnJAb5kn1DCJs-3I14R_3zmR-Cc6KSm62GkUOaIYLq6vZYRZqgr8B4",
+          "imageSource": "Leeds United | Official Website"
+        },
+        {
+          "title": "emma raducanu",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T23:40:00.000Z",
+          "news": [
+            {
+              "title": "From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup",
+              "url": "https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup",
+              "source": "The Guardian"
+            },
+            {
+              "title": "Emma Raducanu 'confident' but expects 'hiccups' before return from injury at United Cup",
+              "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do",
+              "source": "BBC"
+            },
+            {
+              "title": "Emma Raducanu vs Diane Parry: Score and latest United Cup updates",
+              "url": "https://www.telegraph.co.uk/tennis/2027/01/01/raducanu-vs-parry-live-score-latest-united-cup-updates-gb/",
+              "source": "The Telegraph"
+            }
+          ],
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1McgtQA7HVj2vcAGPAacURHA2YXGhUjlNYXnRupd7gSHEfcP0k35zsYeWes",
+          "imageSource": "The Guardian"
+        },
+        {
+          "title": "bbc persian",
+          "traffic": "100+",
+          "category": "News",
+          "started": "2027-01-01T23:40:00.000Z",
+          "news": []
+        }
+      ]
+    }
+  ]
+}

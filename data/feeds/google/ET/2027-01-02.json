@@ -1,0 +1,261 @@
+{
+  "country": "ET",
+  "date": "2027-01-02",
+  "snapshots": [
+    {
+      "capturedAt": "2027-01-02T00:50:51.355Z",
+      "items": [
+        {
+          "title": "leeds vs everton",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T19:00:00.000Z",
+          "news": [
+            {
+              "title": "Leeds cruise past Everton to go fourth in Premier League",
+              "url": "https://www.bbc.com/sport/football/live/cr0jjne4v6nxt",
+              "source": "BBC"
+            },
+            {
+              "title": "Leeds 3-1 Everton: Dominic Calvert-Lewin shines and Jordan Pickford has difficult night as Daniel Farke's side move fourth",
+              "url": "https://www.skysports.com/football/news/13626788/leeds-3-1-everton-dominic-calvert-lewin-shines-and-jordan-pickford-has-difficult-night-as-daniel-farkes-move-fourth",
+              "source": "Sky Sports"
+            },
+            {
+              "title": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
+              "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
+              "source": "Leeds United | Official Website"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRvSr2fXuCiSFI3Cs7x1yrCR9sJOMgAZ1Y2e7xnviqaajDUXO2zkq7qszYM5fM",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "al-nassr vs al hilal sfc standings",
+          "traffic": "10000+",
+          "category": "Sports",
+          "started": "2027-01-01T18:40:00.000Z",
+          "news": [
+            {
+              "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
+              "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
+              "source": "ESPN"
+            },
+            {
+              "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+              "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
+              "source": "BBC"
+            },
+            {
+              "title": "Al-Ahli's history shattered and Al-Nassr's world-beating run ended: records adorn Al-Hilal's Riyadh derby win",
+              "url": "https://www.goal.com/en/news/al-ahli-s-history-shattered-and-al-nassr-s-world-beating-run-ended-records-adorn-al-hilal-s-riyadh-derby-win/bltcbed402e38f6ff37",
+              "source": "Goal.com"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRJLgcDplnqv7Z5xNDz2giFUk5gsS-dpurBmXhmqQ52R6QeExA2A74MGzLyrv0",
+          "imageSource": "ESPN"
+        },
+        {
+          "title": "weather tomorrow",
+          "traffic": "10000+",
+          "category": "News",
+          "started": "2027-01-01T17:40:00.000Z",
+          "news": [
+            {
+              "title": "UAE rain alert: Flash flood warnings as heavy showers leave roads waterlogged in Ras Al Khaimah",
+              "url": "https://gulfnews.com/uae/weather/uae-rain-alert-flash-flood-alerts-as-heavy-showers-flood-roads-in-ras-al-khaimah-1.500802845",
+              "source": "Gulf News"
+            },
+            {
+              "title": "Abu Dhabi Police urge motorists to exercise caution during rainy weather",
+              "url": "https://www.emirates247.com/uae/abu-dhabi-police-urge-motorists-to-exercise-caution-during-rainy-weather/9462",
+              "source": "Emirates 24|7"
+            },
+            {
+              "title": "UAE rainfall in January 2027 expected to be around or above average: NCM",
+              "url": "https://www.gulftoday.ae/news/2027/01/01/uae-rainfall-in-january-2027-expected-to-be-around-or-above-average-ncm",
+              "source": "Gulf Today"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTzafbvs1wnyMzHozYYjne_N0jb9ANxskkl0OvT6CtgxUfeni5rL3yczYnF00c",
+          "imageSource": "Gulf News"
+        },
+        {
+          "title": "robinio vaz",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T17:10:00.000Z",
+          "news": [
+            {
+              "title": "Deux clubs sont déjà prêts à relancer Robinio Vaz !",
+              "url": "https://www.footmercato.net/a439199501205351739-deux-clubs-sont-deja-prets-a-relancer-robinio-vaz",
+              "source": "Foot Mercato"
+            },
+            {
+              "title": "RC Lens Mercato : la voie est libre pour cet ancien buteur de l’OM !",
+              "url": "https://www.butfootballclub.fr/1726134-rc-lens-mercato-la-voie-est-libre-pour-cet-ancien-buteur-de-lom/",
+              "source": "But! Football Club"
+            },
+            {
+              "title": "« Je ne l’ai pas vu depuis le 19 décembre » : ce joueur français, passé par l’OM, est introuvable selon son entraîneur",
+              "url": "https://www.ouest-france.fr/sport/football/je-ne-lai-pas-vu-depuis-le-19-decembre-ce-joueur-francais-passe-par-lom-est-introuvable-selon-son-entraineur-c401fb44-05c4-11f2-8f3f-4b9fb244b22a",
+              "source": "Ouest-France"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQN8z4blULO5M5_iLYi9DCT2k2Aph5nagVmJarAMseqGMEnYpfC2YBykFjbQlM",
+          "imageSource": "Foot Mercato"
+        },
+        {
+          "title": "burnley vs sheffield united",
+          "traffic": "1000+",
+          "category": "News",
+          "started": "2027-01-01T17:00:00.000Z",
+          "news": [
+            {
+              "title": "Burnley 4-2 Sheffield United: Clarets win after stunning comeback",
+              "url": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt",
+              "source": "BBC"
+            },
+            {
+              "title": "Ghana captain Jordan Ayew continues impressive run with another goal for Sheffield United on New Year’s Day",
+              "url": "https://ghanasoccernet.com/ghana-captain-jordan-ayew-continues-impressive-run-with-another-goal-for-sheffield-united-on-new-years-day",
+              "source": "GhanaSoccernet"
+            },
+            {
+              "title": "Burnley's stunning comeback moves it to safety",
+              "url": "https://www.beinsports.com/en-au/football/championship/articles-video/burnley-s-stunning-comeback-moves-it-to-safety-2027-01-01",
+              "source": "beIN SPORTS"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1FA6q68ipuPubgqQWFka-BbOD2NGCNYLGbL5MEZl16Ku6WjAtxImoiMlDjUk",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "meat",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T16:40:00.000Z",
+          "news": [
+            {
+              "title": "Cajun Meat Market Collaboration Bringing Specialty Butcher and Seafood Shop to Houma",
+              "url": "https://whatnow.com/new-orleans/retail/cajun-meat-market-collaboration-bringing-specialty-butcher-and-seafood-shop-to-houma/",
+              "source": "Whatnow"
+            },
+            {
+              "title": "South African Meat Exports to Ethiopia Surge 73 Percent in Two Years, Surpassing Five Million US Dollars",
+              "url": "https://birrmetrics.com/south-african-meat-exports-to-ethiopia-surge-73-percent-in-two-years-surpassing-five-million-us-dollars/",
+              "source": "Birr Metrics"
+            },
+            {
+              "title": "Terry Sullivan turned an Old Town Lewisville meat market into a smokehouse built on fire and hospitality",
+              "url": "https://dentonrc.com/denton_county_mag/terry-sullivan-turned-an-old-town-lewisville-meat-market-into-a-smokehouse-built-on-fire/article_ccd8ed21-a6c4-45e0-af4c-74c87f22b5a8.html",
+              "source": "Denton Record-Chronicle"
+            }
+          ],
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7Dk_RMTeJBKCqPBPdkdeuT7NreYzz5tjfCl-NzM8cxlTb3YfM9Di9migsdS4",
+          "imageSource": "Whatnow"
+        },
+        {
+          "title": "somalia",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T16:30:00.000Z",
+          "news": [
+            {
+              "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline",
+              "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/",
+              "source": "Reuters"
+            },
+            {
+              "title": "Dahabshiil pledges compliance amid US remittance restrictions",
+              "url": "https://capitalfm.africa/dahabshiil-pledges-compliance-amid-us-remittance-restrictions/",
+              "source": "Capital FM Africa"
+            },
+            {
+              "title": "Xannibaadda Xawaaladaha: Malaayiin Soomaaliyeed oo laga jarayo il-nololeedkoodii",
+              "url": "https://www.hiiraan.com/op4/2027/Jan/207152/xannibaadda_xawaaladaha_malaayiin_soomaaliyeed_oo_laga_jarayo_ilnololeedkoodii.aspx",
+              "source": "Hiiraan Online"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQTcVFkPFykYV1a7aq5Wc3weh3KBIrTd6pl-XHai0EXn3M8WKf4MAASmMkkl9s",
+          "imageSource": "Reuters"
+        },
+        {
+          "title": "kobbie mainoo",
+          "traffic": "200+",
+          "category": "News",
+          "started": "2027-01-01T16:20:00.000Z",
+          "news": [
+            {
+              "title": "Man Utd have clicked under Pochettino - Mainoo",
+              "url": "https://www.bbc.com/sport/football/articles/cvlyyw1zk193o",
+              "source": "BBC"
+            },
+            {
+              "title": "Kobbie Mainoo’s mad year – from outcast to ‘one of best in the world’",
+              "url": "https://www.telegraph.co.uk/football/2026/12/31/kobbie-mainoos-mad-year-from-outcast-one-of-best-in-world/",
+              "source": "The Telegraph"
+            },
+            {
+              "title": "Senne Lammens hails Mauricio Pochettino's Manchester United staff: 'You see another side of them'",
+              "url": "https://m.dongqiudi.com/en/news/572653",
+              "source": "懂球帝"
+            }
+          ],
+          "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR7WJlwTUFnLkVBfxBpc6q3ix734jePv9qPtDjaIQgr6x0grGrRRTTjBMaAkM4",
+          "imageSource": "BBC"
+        },
+        {
+          "title": "georgina rodríguez",
+          "traffic": "500+",
+          "category": "News",
+          "started": "2027-01-01T16:10:00.000Z",
+          "news": [
+            {
+              "title": "Georgina Rodríguez stands proudly by Cristiano Ronaldo's side with their sons on his big night",
+              "url": "https://www.hola.com/us/celebrities/20261230943791/georgina-rodriguez-cristiano-ronaldo-sons-globe-soccer-awards/",
+              "source": "HOLA"
+            },
+            {
+              "title": "Georgina Rodríguez Stuns in Gucci Miniskirt in Rare Family Photo With Ronaldo",
+              "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/georgina-rodr-guez-stuns-gucci-070029349.html",
+              "source": "Yahoo"
+            },
+            {
+              "title": "Cristiano Ronaldo’s wife Georgina Rodriguez flaunts incredible figure in leather skirt",
+              "url": "https://www.thesun.co.uk/sport/41542273/georgina-rodriguez-flaunts-figure-leather-skirt/",
+              "source": "The Sun"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRmeBnfsLr4D7uGhIr5gBBjXViWc2a0RzYm7NLSGSPn7KdLVrPzCrmCcFd5V4",
+          "imageSource": "HOLA"
+        },
+        {
+          "title": "saudi pro league",
+          "traffic": "500+",
+          "category": "Sports",
+          "started": "2027-01-01T16:10:00.000Z",
+          "news": [
+            {
+              "title": "Licensable picture: Missile alert in Tel Aviv: Israelis take cover in shelters",
+              "url": "https://www.reutersconnect.com/item/missile-alert-in-tel-aviv-israelis-take-cover-in-shelters/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMUFOQURMMDAwTVg3VzYz",
+              "source": "Reuters Connect"
+            },
+            {
+              "title": "5 killed, 12 missing in flash floods on Indonesia's Sulawesi island",
+              "url": "https://aa.com.tr/en/asia-pacific/5-killed-12-missing-in-flash-floods-on-indonesias-sulawesi-island/4177855",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "title": "Licensable video: 5 killed, 12 missing in flash floods on Indonesia's Sulawesi island",
+              "url": "https://www.reutersconnect.com/item/5-killed-12-missing-in-flash-floods-on-indonesias-sulawesi-island/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX09XQU5BQ0FBVklERU8yMDI3MDEwMTQzNTEzNzIy",
+              "source": "Reuters Connect"
+            }
+          ],
+          "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQrRro1tDZj4PgkmjE8-ZvTXu6FTZrzczS1nwsmlyeuGQITU7GIlfeOR5Cl3Fo",
+          "imageSource": "Reuters Connect"
+        }
+      ]
+    }
+  ]
+}
